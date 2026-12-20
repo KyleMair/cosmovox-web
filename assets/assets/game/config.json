@@ -929,32 +929,6 @@
       "Ion Basilisk"
     ]
   },
-  "battles": {
-    "edge": 0.15,
-    "stagesPerArena": 2,
-    "decksPerDay": 3,
-    "slots": [
-      "choice",
-      "choice",
-      "choice",
-      "reverse_choice",
-      "reverse_choice",
-      "listen_choice",
-      "listen_choice",
-      "tiles",
-      "tiles",
-      "typed"
-    ],
-    "startHull": 100,
-    "baseDamage": 10,
-    "startRating": 1000,
-    "botK": 16,
-    "winShards": 15,
-    "lossShards": 5,
-    "rewardedPerDay": 5,
-    "rewardedArenas": 3,
-    "pastSelfDays": 14
-  },
   "gear": {
     "costGrowth": 2.13,
     "shardCap": 0.3,
