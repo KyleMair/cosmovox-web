@@ -1,0 +1,601 @@
+{
+  "id": "lexicon",
+  "name": "Vocabulary",
+  "concept": "Core words (A1)",
+  "description": "Build a core vocabulary theme by theme: greetings, people, food, home and city, and everyday verbs.",
+  "icon": "book",
+  "color": "#6FBF73",
+  "requires": {
+    "sounds": 6
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which Spanish word matches?",
+    "typed": "Type it in English",
+    "listen_choice": "Which word did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Word Diver",
+      "label": "Title: Word Diver"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Lexicon Keeper",
+      "label": "Title: Lexicon Keeper"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2,500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Words",
+      "label": "Title: Master of Words"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lex_greetings",
+      "title": "Greetings",
+      "description": "Hello, goodbye, please and thank you. (A1)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_hola",
+          "prompt": "hola",
+          "answer": "hello",
+          "example": "¡Hola, Ana!",
+          "exampleMeaning": "Hello, Ana!"
+        },
+        {
+          "id": "lex_adios",
+          "prompt": "adiós",
+          "answer": "goodbye",
+          "example": "Adiós, hasta mañana.",
+          "exampleMeaning": "Goodbye, see you tomorrow."
+        },
+        {
+          "id": "lex_buenos_dias",
+          "prompt": "buenos días",
+          "answer": "good morning",
+          "example": "Buenos días, señora.",
+          "exampleMeaning": "Good morning, madam."
+        },
+        {
+          "id": "lex_buenas_noches",
+          "prompt": "buenas noches",
+          "answer": "good night",
+          "meaning": "also \"good evening\"",
+          "example": "Buenas noches, papá.",
+          "exampleMeaning": "Good night, Dad."
+        },
+        {
+          "id": "lex_por_favor",
+          "prompt": "por favor",
+          "answer": "please",
+          "example": "Un café, por favor.",
+          "exampleMeaning": "A coffee, please."
+        },
+        {
+          "id": "lex_gracias",
+          "prompt": "gracias",
+          "answer": "thank you",
+          "example": "Muchas gracias.",
+          "exampleMeaning": "Thank you very much."
+        },
+        {
+          "id": "lex_de_nada",
+          "prompt": "de nada",
+          "answer": "you're welcome",
+          "example": "—Gracias. —De nada.",
+          "exampleMeaning": "—Thanks. —You're welcome."
+        },
+        {
+          "id": "lex_perdon",
+          "prompt": "perdón",
+          "answer": "sorry",
+          "meaning": "also \"excuse me\"",
+          "example": "Perdón, ¿dónde está el baño?",
+          "exampleMeaning": "Excuse me, where is the bathroom?"
+        },
+        {
+          "id": "lex_si",
+          "prompt": "sí",
+          "answer": "yes",
+          "example": "Sí, claro.",
+          "exampleMeaning": "Yes, of course."
+        },
+        {
+          "id": "lex_no",
+          "prompt": "no",
+          "answer": "no",
+          "example": "No, gracias.",
+          "exampleMeaning": "No, thank you."
+        }
+      ]
+    },
+    {
+      "id": "lex_people",
+      "title": "People & Family",
+      "description": "Mother, friend, child and more. (A1)",
+      "xpPerCard": 11,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "lex_madre",
+          "prompt": "la madre",
+          "answer": "mother",
+          "example": "Mi madre es doctora.",
+          "exampleMeaning": "My mother is a doctor."
+        },
+        {
+          "id": "lex_padre",
+          "prompt": "el padre",
+          "answer": "father",
+          "example": "Mi padre trabaja aquí.",
+          "exampleMeaning": "My father works here."
+        },
+        {
+          "id": "lex_hermano",
+          "prompt": "el hermano",
+          "answer": "brother",
+          "example": "Tengo un hermano.",
+          "exampleMeaning": "I have a brother."
+        },
+        {
+          "id": "lex_hermana",
+          "prompt": "la hermana",
+          "answer": "sister",
+          "example": "Mi hermana vive en Lima.",
+          "exampleMeaning": "My sister lives in Lima."
+        },
+        {
+          "id": "lex_hijo",
+          "prompt": "el hijo",
+          "answer": "son",
+          "meaning": "los hijos: children",
+          "example": "Su hijo tiene diez años.",
+          "exampleMeaning": "Her son is ten."
+        },
+        {
+          "id": "lex_amigo",
+          "prompt": "el amigo",
+          "answer": "friend (male)",
+          "meaning": "la amiga: female friend",
+          "example": "Es mi amigo Pablo.",
+          "exampleMeaning": "He's my friend Pablo."
+        },
+        {
+          "id": "lex_hombre",
+          "prompt": "el hombre",
+          "answer": "man",
+          "example": "El hombre lee.",
+          "exampleMeaning": "The man is reading."
+        },
+        {
+          "id": "lex_mujer",
+          "prompt": "la mujer",
+          "answer": "woman",
+          "meaning": "also \"wife\"",
+          "example": "La mujer canta.",
+          "exampleMeaning": "The woman is singing."
+        },
+        {
+          "id": "lex_nino",
+          "prompt": "el niño",
+          "answer": "boy",
+          "meaning": "la niña: girl; los niños: children",
+          "example": "El niño juega.",
+          "exampleMeaning": "The boy is playing."
+        },
+        {
+          "id": "lex_gente",
+          "prompt": "la gente",
+          "answer": "people",
+          "meaning": "singular in Spanish",
+          "example": "La gente es amable.",
+          "exampleMeaning": "The people are kind."
+        }
+      ]
+    },
+    {
+      "id": "lex_food",
+      "title": "Food & Drink",
+      "description": "Water, bread, coffee and the rest of the menu. (A1)",
+      "xpPerCard": 11,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_agua",
+          "prompt": "el agua",
+          "answer": "water",
+          "meaning": "feminine, but el before a stressed a",
+          "example": "Quiero agua, por favor.",
+          "exampleMeaning": "I'd like water, please."
+        },
+        {
+          "id": "lex_pan",
+          "prompt": "el pan",
+          "answer": "bread",
+          "example": "El pan está fresco.",
+          "exampleMeaning": "The bread is fresh."
+        },
+        {
+          "id": "lex_cafe",
+          "prompt": "el café",
+          "answer": "coffee",
+          "example": "Un café con leche.",
+          "exampleMeaning": "A coffee with milk."
+        },
+        {
+          "id": "lex_leche",
+          "prompt": "la leche",
+          "answer": "milk",
+          "example": "La leche está fría.",
+          "exampleMeaning": "The milk is cold."
+        },
+        {
+          "id": "lex_manzana",
+          "prompt": "la manzana",
+          "answer": "apple",
+          "example": "Como una manzana.",
+          "exampleMeaning": "I eat an apple."
+        },
+        {
+          "id": "lex_queso",
+          "prompt": "el queso",
+          "answer": "cheese",
+          "example": "Me gusta el queso.",
+          "exampleMeaning": "I like cheese."
+        },
+        {
+          "id": "lex_pollo",
+          "prompt": "el pollo",
+          "answer": "chicken",
+          "example": "Pollo con arroz.",
+          "exampleMeaning": "Chicken with rice."
+        },
+        {
+          "id": "lex_arroz",
+          "prompt": "el arroz",
+          "answer": "rice",
+          "example": "El arroz está listo.",
+          "exampleMeaning": "The rice is ready."
+        },
+        {
+          "id": "lex_huevo",
+          "prompt": "el huevo",
+          "answer": "egg",
+          "example": "Dos huevos, por favor.",
+          "exampleMeaning": "Two eggs, please."
+        },
+        {
+          "id": "lex_cerveza",
+          "prompt": "la cerveza",
+          "answer": "beer",
+          "example": "Una cerveza fría.",
+          "exampleMeaning": "A cold beer."
+        }
+      ]
+    },
+    {
+      "id": "lex_city",
+      "title": "Home & City",
+      "description": "House, street, school and shop. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_casa",
+          "prompt": "la casa",
+          "answer": "house",
+          "meaning": "en casa: at home",
+          "example": "Estoy en casa.",
+          "exampleMeaning": "I'm at home."
+        },
+        {
+          "id": "lex_calle",
+          "prompt": "la calle",
+          "answer": "street",
+          "example": "La calle es larga.",
+          "exampleMeaning": "The street is long."
+        },
+        {
+          "id": "lex_ciudad",
+          "prompt": "la ciudad",
+          "answer": "city",
+          "example": "Es una ciudad grande.",
+          "exampleMeaning": "It's a big city."
+        },
+        {
+          "id": "lex_escuela",
+          "prompt": "la escuela",
+          "answer": "school",
+          "example": "Voy a la escuela.",
+          "exampleMeaning": "I'm going to school."
+        },
+        {
+          "id": "lex_tienda",
+          "prompt": "la tienda",
+          "answer": "shop",
+          "example": "La tienda está cerrada.",
+          "exampleMeaning": "The shop is closed."
+        },
+        {
+          "id": "lex_trabajo",
+          "prompt": "el trabajo",
+          "answer": "work",
+          "meaning": "also \"job\"",
+          "example": "Estoy en el trabajo.",
+          "exampleMeaning": "I'm at work."
+        },
+        {
+          "id": "lex_banco",
+          "prompt": "el banco",
+          "answer": "bank",
+          "meaning": "also \"bench\"",
+          "example": "El banco abre a las nueve.",
+          "exampleMeaning": "The bank opens at nine."
+        },
+        {
+          "id": "lex_coche",
+          "prompt": "el coche",
+          "answer": "car",
+          "meaning": "el carro in much of Latin America",
+          "example": "Mi coche es rojo.",
+          "exampleMeaning": "My car is red."
+        },
+        {
+          "id": "lex_cuarto",
+          "prompt": "el cuarto",
+          "answer": "room",
+          "meaning": "also \"quarter\"",
+          "example": "Mi cuarto es pequeño.",
+          "exampleMeaning": "My room is small."
+        },
+        {
+          "id": "lex_puerta",
+          "prompt": "la puerta",
+          "answer": "door",
+          "example": "Cierra la puerta.",
+          "exampleMeaning": "Close the door."
+        }
+      ]
+    },
+    {
+      "id": "lex_verbs",
+      "title": "Everyday Verbs",
+      "description": "To be, to have, to go, to want... (A1)",
+      "xpPerCard": 13,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_hablar",
+          "prompt": "hablar",
+          "answer": "to speak",
+          "example": "Quiero hablar español.",
+          "exampleMeaning": "I want to speak Spanish."
+        },
+        {
+          "id": "lex_comer",
+          "prompt": "comer",
+          "answer": "to eat",
+          "example": "Vamos a comer.",
+          "exampleMeaning": "Let's eat."
+        },
+        {
+          "id": "lex_vivir",
+          "prompt": "vivir",
+          "answer": "to live",
+          "example": "Quiero vivir aquí.",
+          "exampleMeaning": "I want to live here."
+        },
+        {
+          "id": "lex_tener",
+          "prompt": "tener",
+          "answer": "to have",
+          "example": "Tengo dos gatos.",
+          "exampleMeaning": "I have two cats."
+        },
+        {
+          "id": "lex_ir",
+          "prompt": "ir",
+          "answer": "to go",
+          "example": "Voy a ir mañana.",
+          "exampleMeaning": "I'm going to go tomorrow."
+        },
+        {
+          "id": "lex_querer",
+          "prompt": "querer",
+          "answer": "to want",
+          "meaning": "also \"to love\"",
+          "example": "Quiero un café.",
+          "exampleMeaning": "I want a coffee."
+        },
+        {
+          "id": "lex_poder",
+          "prompt": "poder",
+          "answer": "to be able to",
+          "meaning": "can",
+          "example": "No puedo ir.",
+          "exampleMeaning": "I can't go."
+        },
+        {
+          "id": "lex_hacer",
+          "prompt": "hacer",
+          "answer": "to do",
+          "meaning": "also \"to make\"",
+          "example": "¿Qué vas a hacer?",
+          "exampleMeaning": "What are you going to do?"
+        },
+        {
+          "id": "lex_saber",
+          "prompt": "saber",
+          "answer": "to know (a fact)",
+          "example": "No sé.",
+          "exampleMeaning": "I don't know."
+        },
+        {
+          "id": "lex_ver",
+          "prompt": "ver",
+          "answer": "to see",
+          "example": "Quiero ver la ciudad.",
+          "exampleMeaning": "I want to see the city."
+        }
+      ]
+    },
+    {
+      "id": "lex_adjectives",
+      "title": "Describing Things",
+      "description": "Big, small, good, bad and colours. (A1)",
+      "xpPerCard": 13,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_grande",
+          "prompt": "grande",
+          "answer": "big",
+          "example": "Una casa grande.",
+          "exampleMeaning": "A big house."
+        },
+        {
+          "id": "lex_pequeno",
+          "prompt": "pequeño",
+          "answer": "small",
+          "example": "Un perro pequeño.",
+          "exampleMeaning": "A small dog."
+        },
+        {
+          "id": "lex_bueno",
+          "prompt": "bueno",
+          "answer": "good",
+          "meaning": "buen before a masculine noun",
+          "example": "Es un buen libro.",
+          "exampleMeaning": "It's a good book."
+        },
+        {
+          "id": "lex_malo",
+          "prompt": "malo",
+          "answer": "bad",
+          "meaning": "mal before a masculine noun",
+          "example": "Un mal día.",
+          "exampleMeaning": "A bad day."
+        },
+        {
+          "id": "lex_nuevo",
+          "prompt": "nuevo",
+          "answer": "new",
+          "example": "Un coche nuevo.",
+          "exampleMeaning": "A new car."
+        },
+        {
+          "id": "lex_viejo",
+          "prompt": "viejo",
+          "answer": "old",
+          "example": "Un libro viejo.",
+          "exampleMeaning": "An old book."
+        },
+        {
+          "id": "lex_rojo",
+          "prompt": "rojo",
+          "answer": "red",
+          "example": "La puerta roja.",
+          "exampleMeaning": "The red door."
+        },
+        {
+          "id": "lex_azul",
+          "prompt": "azul",
+          "answer": "blue",
+          "meaning": "same for masculine and feminine",
+          "example": "El cielo azul.",
+          "exampleMeaning": "The blue sky."
+        },
+        {
+          "id": "lex_verde",
+          "prompt": "verde",
+          "answer": "green",
+          "example": "Una manzana verde.",
+          "exampleMeaning": "A green apple."
+        },
+        {
+          "id": "lex_blanco",
+          "prompt": "blanco",
+          "answer": "white",
+          "example": "El gato blanco.",
+          "exampleMeaning": "The white cat."
+        }
+      ]
+    }
+  ]
+}

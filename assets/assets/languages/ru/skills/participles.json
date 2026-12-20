@@ -1,0 +1,893 @@
+{
+  "id": "participles",
+  "name": "Participles & Short Forms",
+  "concept": "Short adjectives, participles and verbal adverbs (B1)",
+  "description": "Read and use short forms, active and passive participles and verbal adverbs, as in TORFL-1 texts.",
+  "icon": "participle",
+  "color": "#C792EA",
+  "requires": {
+    "motion": 20
+  },
+  "instructions": {
+    "choice": "Pick the right Russian form",
+    "reverse_choice": "What does this mean?",
+    "typed": "Type it in Russian",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Form Shaper",
+      "label": "Title: Form Shaper"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Participle Sage",
+      "label": "Title: Participle Sage"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2,500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Forms",
+      "label": "Title: Master of Forms"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "prt_short_adj",
+      "title": "Short Adjectives",
+      "description": "рад, готов, занят, прав, болен, нужен: predicate forms that agree with the subject. (B1)",
+      "xpPerCard": 56,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "prt_ya_rad",
+          "prompt": "I'm glad (man)",
+          "answer": "я рад",
+          "meaning": "рад has only short forms",
+          "confusables": [
+            "prt_ona_rada"
+          ],
+          "example": "Я очень рад вас видеть.",
+          "exampleMeaning": "I'm very glad to see you.",
+          "audio": "я рад"
+        },
+        {
+          "id": "prt_ona_rada",
+          "prompt": "she is glad",
+          "answer": "она рада",
+          "meaning": "feminine: -а",
+          "confusables": [
+            "prt_ya_rad"
+          ],
+          "example": "Она рада, что ты пришёл.",
+          "exampleMeaning": "She's glad you came.",
+          "audio": "она рада"
+        },
+        {
+          "id": "prt_ya_gotov",
+          "prompt": "I'm ready (man)",
+          "answer": "я готов",
+          "meaning": "готовый → готов",
+          "example": "Я готов, пойдём!",
+          "exampleMeaning": "I'm ready, let's go!",
+          "audio": "я готов"
+        },
+        {
+          "id": "prt_my_gotovy",
+          "prompt": "we are ready",
+          "answer": "мы готовы",
+          "meaning": "plural: -ы",
+          "example": "Мы готовы начать.",
+          "exampleMeaning": "We're ready to start.",
+          "audio": "мы готовы"
+        },
+        {
+          "id": "prt_on_zanyat",
+          "prompt": "he is busy",
+          "answer": "он занят",
+          "meaning": "занятой → занят",
+          "confusables": [
+            "prt_ona_zanyata"
+          ],
+          "example": "Извините, он сейчас занят.",
+          "exampleMeaning": "Sorry, he's busy right now.",
+          "audio": "он занят"
+        },
+        {
+          "id": "prt_ona_zanyata",
+          "prompt": "she is busy",
+          "answer": "она занята",
+          "meaning": "feminine: занята",
+          "confusables": [
+            "prt_on_zanyat"
+          ],
+          "example": "Она занята до вечера.",
+          "exampleMeaning": "She's busy until the evening.",
+          "audio": "она занята"
+        },
+        {
+          "id": "prt_vy_pravy",
+          "prompt": "you are right (formal)",
+          "answer": "вы правы",
+          "meaning": "прав, права, правы",
+          "example": "Да, вы правы.",
+          "exampleMeaning": "Yes, you're right.",
+          "audio": "вы правы"
+        },
+        {
+          "id": "prt_on_bolen",
+          "prompt": "he is ill",
+          "answer": "он болен",
+          "meaning": "больной → болен",
+          "example": "Он болен и не придёт.",
+          "exampleMeaning": "He's ill and won't come.",
+          "audio": "он болен"
+        },
+        {
+          "id": "prt_nuzhna_pomoshch",
+          "prompt": "I need help",
+          "answer": "мне нужна помощь",
+          "accept": [
+            "мне нужна ваша помощь"
+          ],
+          "meaning": "нужен agrees with the thing needed",
+          "example": "Мне нужна ваша помощь.",
+          "exampleMeaning": "I need your help.",
+          "audio": "мне нужна помощь"
+        },
+        {
+          "id": "prt_ty_svoboden",
+          "prompt": "are you free? (informal, to a man)",
+          "answer": "ты свободен",
+          "meaning": "свободный → свободен",
+          "example": "Ты свободен сегодня вечером?",
+          "exampleMeaning": "Are you free tonight?",
+          "audio": "ты свободен"
+        },
+        {
+          "id": "prt_on_dolzhen",
+          "prompt": "he must",
+          "answer": "он должен",
+          "meaning": "должен, должна, должны",
+          "example": "Он должен много работать.",
+          "exampleMeaning": "He has to work a lot.",
+          "audio": "он должен"
+        },
+        {
+          "id": "prt_platye_veliko",
+          "prompt": "the dress is too big for me",
+          "answer": "платье мне велико",
+          "meaning": "short form = 'too big' for clothes",
+          "example": "Это платье мне велико.",
+          "exampleMeaning": "This dress is too big for me.",
+          "audio": "платье мне велико"
+        }
+      ]
+    },
+    {
+      "id": "prt_short_passive",
+      "title": "Short Passive Participles",
+      "description": "закрыт, открыт, написан, сделан: states and results. (B1)",
+      "xpPerCard": 58,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "prt_magazin_zakryt",
+          "prompt": "the shop is closed",
+          "answer": "магазин закрыт",
+          "meaning": "закрыть → закрыт",
+          "confusables": [
+            "prt_dver_otkryta"
+          ],
+          "example": "Магазин закрыт на обед.",
+          "exampleMeaning": "The shop is closed for lunch.",
+          "audio": "магазин закрыт"
+        },
+        {
+          "id": "prt_dver_otkryta",
+          "prompt": "the door is open",
+          "answer": "дверь открыта",
+          "meaning": "feminine: открыта",
+          "confusables": [
+            "prt_magazin_zakryt"
+          ],
+          "example": "Дверь открыта, входите.",
+          "exampleMeaning": "The door's open, come in.",
+          "audio": "дверь открыта"
+        },
+        {
+          "id": "prt_muzey_zakryt_segodnya",
+          "prompt": "the museum is closed today",
+          "answer": "музей сегодня закрыт",
+          "accept": [
+            "сегодня музей закрыт"
+          ],
+          "meaning": "adverb before the participle",
+          "example": "Музей сегодня закрыт на ремонт.",
+          "exampleMeaning": "The museum is closed for repairs today.",
+          "audio": "музей сегодня закрыт"
+        },
+        {
+          "id": "prt_pismo_napisano",
+          "prompt": "the letter has been written",
+          "answer": "письмо написано",
+          "meaning": "neuter: написано",
+          "example": "Письмо написано, можно отправлять.",
+          "exampleMeaning": "The letter is written, it can be sent.",
+          "audio": "письмо написано"
+        },
+        {
+          "id": "prt_kniga_napisana_tolstym",
+          "prompt": "the book was written by Tolstoy",
+          "answer": "книга написана Толстым",
+          "meaning": "agent in the instrumental",
+          "example": "Эта книга написана Толстым.",
+          "exampleMeaning": "This book was written by Tolstoy.",
+          "audio": "книга написана Толстым"
+        },
+        {
+          "id": "prt_bilety_prodany",
+          "prompt": "the tickets are sold out",
+          "answer": "билеты проданы",
+          "meaning": "plural: проданы",
+          "example": "Все билеты проданы.",
+          "exampleMeaning": "All the tickets are sold out.",
+          "audio": "билеты проданы"
+        },
+        {
+          "id": "prt_rabota_sdelana",
+          "prompt": "the work is done",
+          "answer": "работа сделана",
+          "meaning": "feminine: сделана",
+          "example": "Работа сделана хорошо.",
+          "exampleMeaning": "The work is well done.",
+          "audio": "работа сделана"
+        },
+        {
+          "id": "prt_dom_postroen",
+          "prompt": "the house was built long ago",
+          "answer": "дом построен давно",
+          "accept": [
+            "дом давно построен"
+          ],
+          "meaning": "построить → построен",
+          "example": "Этот дом построен давно.",
+          "exampleMeaning": "This house was built long ago.",
+          "audio": "дом построен давно"
+        },
+        {
+          "id": "prt_problema_reshena",
+          "prompt": "the problem is solved",
+          "answer": "проблема решена",
+          "meaning": "решить → решена",
+          "example": "Проблема уже решена.",
+          "exampleMeaning": "The problem has already been solved.",
+          "audio": "проблема решена"
+        },
+        {
+          "id": "prt_stolik_zakazan",
+          "prompt": "the table is booked",
+          "answer": "столик заказан",
+          "meaning": "заказать → заказан",
+          "example": "Столик заказан на семь часов.",
+          "exampleMeaning": "The table is booked for seven o'clock.",
+          "audio": "столик заказан"
+        }
+      ]
+    },
+    {
+      "id": "prt_present_active",
+      "title": "Present Active Participles",
+      "description": "-ущий/-ющий, -ащий/-ящий: 'who is doing'. Mostly written style. (B1)",
+      "xpPerCard": 60,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "prt_lyudi_zhivushchie",
+          "prompt": "people living in Moscow",
+          "answer": "люди, живущие в Москве",
+          "accept": [
+            "люди живущие в Москве"
+          ],
+          "meaning": "живут → живущие",
+          "example": "Люди, живущие в Москве, много работают.",
+          "exampleMeaning": "People living in Moscow work a lot.",
+          "audio": "люди, живущие в Москве"
+        },
+        {
+          "id": "prt_rabotayushchaya_mat",
+          "prompt": "a working mother",
+          "answer": "работающая мать",
+          "meaning": "работают → работающая",
+          "example": "Работающая мать всегда занята.",
+          "exampleMeaning": "A working mother is always busy.",
+          "audio": "работающая мать"
+        },
+        {
+          "id": "prt_sleduyushchaya_ostanovka",
+          "prompt": "the next stop",
+          "answer": "следующая остановка",
+          "meaning": "следовать → следующий",
+          "example": "Следующая остановка — «Арбатская».",
+          "exampleMeaning": "Next stop: Arbatskaya.",
+          "audio": "следующая остановка"
+        },
+        {
+          "id": "prt_stoyashchy_u_dveri",
+          "prompt": "the man standing by the door",
+          "answer": "человек, стоящий у двери",
+          "accept": [
+            "человек стоящий у двери"
+          ],
+          "meaning": "стоят → стоящий",
+          "example": "Человек, стоящий у двери, — мой брат.",
+          "exampleMeaning": "The man standing by the door is my brother.",
+          "audio": "человек, стоящий у двери"
+        },
+        {
+          "id": "prt_izuchayushchy_russky",
+          "prompt": "a student studying Russian",
+          "answer": "студент, изучающий русский язык",
+          "accept": [
+            "студент изучающий русский язык"
+          ],
+          "meaning": "изучают → изучающий",
+          "example": "Студент, изучающий русский язык, читает Пушкина.",
+          "exampleMeaning": "A student studying Russian is reading Pushkin.",
+          "audio": "студент, изучающий русский язык"
+        },
+        {
+          "id": "prt_letyashchie_ptitsy",
+          "prompt": "flying birds",
+          "answer": "летящие птицы",
+          "meaning": "летят → летящие",
+          "example": "Мы смотрели на летящих птиц.",
+          "exampleMeaning": "We watched the birds flying.",
+          "audio": "летящие птицы"
+        },
+        {
+          "id": "prt_kuryashchie",
+          "prompt": "smokers",
+          "answer": "курящие",
+          "meaning": "participle used as a noun",
+          "example": "Курящих просят выйти на улицу.",
+          "exampleMeaning": "Smokers are asked to go outside.",
+          "audio": "курящие"
+        },
+        {
+          "id": "prt_vedushchy_spetsialist",
+          "prompt": "a leading specialist",
+          "answer": "ведущий специалист",
+          "meaning": "ведут → ведущий",
+          "example": "Он ведущий специалист в этой области.",
+          "exampleMeaning": "He's a leading specialist in this field.",
+          "audio": "ведущий специалист"
+        },
+        {
+          "id": "prt_nachinayushchy_pisatel",
+          "prompt": "a beginning writer",
+          "answer": "начинающий писатель",
+          "meaning": "начинают → начинающий",
+          "example": "Это книга начинающего писателя.",
+          "exampleMeaning": "This is a book by a beginning writer.",
+          "audio": "начинающий писатель"
+        },
+        {
+          "id": "prt_govoryashchy_po_russki",
+          "prompt": "a person who speaks Russian",
+          "answer": "человек, говорящий по-русски",
+          "accept": [
+            "человек говорящий по-русски"
+          ],
+          "meaning": "говорят → говорящий",
+          "example": "Нам нужен человек, говорящий по-русски.",
+          "exampleMeaning": "We need someone who speaks Russian.",
+          "audio": "человек, говорящий по-русски"
+        }
+      ]
+    },
+    {
+      "id": "prt_past_active",
+      "title": "Past Active Participles",
+      "description": "-вший, -ший: 'who did'. Mostly written style. (B1)",
+      "xpPerCard": 62,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "prt_pozvonivshy",
+          "prompt": "the man who called",
+          "answer": "позвонивший человек",
+          "meaning": "позвонил → позвонивший",
+          "example": "Позвонивший человек не назвал имени.",
+          "exampleMeaning": "The man who called didn't give his name.",
+          "audio": "позвонивший человек"
+        },
+        {
+          "id": "prt_sdavshy_ekzamen",
+          "prompt": "the student who passed the exam",
+          "answer": "студент, сдавший экзамен",
+          "accept": [
+            "студент сдавший экзамен"
+          ],
+          "meaning": "сдал → сдавший",
+          "example": "Студент, сдавший экзамен, получил диплом.",
+          "exampleMeaning": "The student who passed the exam got a diploma.",
+          "audio": "студент, сдавший экзамен"
+        },
+        {
+          "id": "prt_zhivshy_v_rossii",
+          "prompt": "a person who lived in Russia",
+          "answer": "человек, живший в России",
+          "accept": [
+            "человек живший в России"
+          ],
+          "meaning": "жил → живший",
+          "example": "Человек, живший в России, знает эту песню.",
+          "exampleMeaning": "Someone who has lived in Russia knows this song.",
+          "audio": "человек, живший в России"
+        },
+        {
+          "id": "prt_voshedshaya",
+          "prompt": "the girl who came in",
+          "answer": "вошедшая девушка",
+          "meaning": "вошёл → вошедший",
+          "example": "Вошедшая девушка поздоровалась.",
+          "exampleMeaning": "The girl who came in said hello.",
+          "audio": "вошедшая девушка"
+        },
+        {
+          "id": "prt_napisavshy_pismo",
+          "prompt": "the man who wrote the letter",
+          "answer": "человек, написавший письмо",
+          "accept": [
+            "человек написавший письмо"
+          ],
+          "meaning": "написал → написавший",
+          "example": "Человек, написавший письмо, ждёт ответа.",
+          "exampleMeaning": "The man who wrote the letter is waiting for an answer.",
+          "audio": "человек, написавший письмо"
+        },
+        {
+          "id": "prt_proshedshy_god",
+          "prompt": "the past year",
+          "answer": "прошедший год",
+          "meaning": "прошёл → прошедший",
+          "example": "Прошедший год был трудным.",
+          "exampleMeaning": "The past year was difficult.",
+          "audio": "прошедший год"
+        },
+        {
+          "id": "prt_priekhavshaya",
+          "prompt": "the woman who arrived",
+          "answer": "приехавшая женщина",
+          "meaning": "приехала → приехавшая",
+          "example": "Приехавшая женщина искала гостиницу.",
+          "exampleMeaning": "The woman who had arrived was looking for a hotel.",
+          "audio": "приехавшая женщина"
+        },
+        {
+          "id": "prt_opavshie_listya",
+          "prompt": "fallen leaves",
+          "answer": "опавшие листья",
+          "meaning": "опали → опавшие",
+          "example": "В парке много опавших листьев.",
+          "exampleMeaning": "There are lots of fallen leaves in the park.",
+          "audio": "опавшие листья"
+        },
+        {
+          "id": "prt_byvshy_muzh",
+          "prompt": "ex-husband",
+          "answer": "бывший муж",
+          "meaning": "был → бывший: former",
+          "example": "Это её бывший муж.",
+          "exampleMeaning": "This is her ex-husband.",
+          "audio": "бывший муж"
+        },
+        {
+          "id": "prt_propavshaya_sobaka",
+          "prompt": "the missing dog",
+          "answer": "пропавшая собака",
+          "meaning": "пропала → пропавшая",
+          "example": "Пропавшая собака вернулась домой.",
+          "exampleMeaning": "The missing dog came back home.",
+          "audio": "пропавшая собака"
+        }
+      ]
+    },
+    {
+      "id": "prt_passive_full",
+      "title": "Passive Participles",
+      "description": "-емый/-имый (present) and -нный/-тый (past): 'which is/was done'. (B1)",
+      "xpPerCard": 64,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "prt_lyubimaya_kniga",
+          "prompt": "a favourite book",
+          "answer": "любимая книга",
+          "meaning": "любить → любимый",
+          "example": "Это моя любимая книга.",
+          "exampleMeaning": "This is my favourite book.",
+          "audio": "любимая книга"
+        },
+        {
+          "id": "prt_uvazhaemy",
+          "prompt": "a respected teacher",
+          "answer": "уважаемый учитель",
+          "meaning": "уважать → уважаемый",
+          "example": "Он уважаемый учитель.",
+          "exampleMeaning": "He's a respected teacher.",
+          "audio": "уважаемый учитель"
+        },
+        {
+          "id": "prt_prochitannaya_kniga",
+          "prompt": "a book (that has been) read",
+          "answer": "прочитанная книга",
+          "meaning": "прочитать → прочитанный",
+          "example": "Прочитанная книга лежит на полке.",
+          "exampleMeaning": "The book I've read is on the shelf.",
+          "audio": "прочитанная книга"
+        },
+        {
+          "id": "prt_razbitaya_chashka",
+          "prompt": "a broken cup",
+          "answer": "разбитая чашка",
+          "meaning": "разбить → разбитый",
+          "example": "На полу лежит разбитая чашка.",
+          "exampleMeaning": "There's a broken cup on the floor.",
+          "audio": "разбитая чашка"
+        },
+        {
+          "id": "prt_zakrytaya_dver",
+          "prompt": "a closed door",
+          "answer": "закрытая дверь",
+          "meaning": "закрыть → закрытый",
+          "confusables": [
+            "prt_dver_otkryta"
+          ],
+          "example": "За закрытой дверью тихо.",
+          "exampleMeaning": "It's quiet behind the closed door.",
+          "audio": "закрытая дверь"
+        },
+        {
+          "id": "prt_poluchennoe_pismo",
+          "prompt": "the letter received",
+          "answer": "полученное письмо",
+          "meaning": "получить → полученный",
+          "example": "Полученное письмо было от мамы.",
+          "exampleMeaning": "The letter I received was from mum.",
+          "audio": "полученное письмо"
+        },
+        {
+          "id": "prt_prodanny_dom",
+          "prompt": "a sold house",
+          "answer": "проданный дом",
+          "meaning": "продать → проданный",
+          "example": "Проданный дом стоял пустым.",
+          "exampleMeaning": "The sold house stood empty.",
+          "audio": "проданный дом"
+        },
+        {
+          "id": "prt_zabytoe_slovo",
+          "prompt": "a forgotten word",
+          "answer": "забытое слово",
+          "meaning": "забыть → забытый",
+          "example": "Я вспомнил забытое слово.",
+          "exampleMeaning": "I remembered the forgotten word.",
+          "audio": "забытое слово"
+        },
+        {
+          "id": "prt_podarennaya_kniga",
+          "prompt": "a book given as a present",
+          "answer": "подаренная книга",
+          "meaning": "подарить → подаренный",
+          "example": "Это книга, подаренная другом.",
+          "exampleMeaning": "This is a book given to me by a friend.",
+          "audio": "подаренная книга"
+        },
+        {
+          "id": "prt_priglashyonnye_gosti",
+          "prompt": "the invited guests",
+          "answer": "приглашённые гости",
+          "accept": [
+            "приглашенные гости"
+          ],
+          "meaning": "пригласить → приглашённый",
+          "example": "Приглашённые гости уже пришли.",
+          "exampleMeaning": "The invited guests have already arrived.",
+          "audio": "приглашённые гости"
+        }
+      ]
+    },
+    {
+      "id": "prt_gerunds",
+      "title": "Verbal Adverbs",
+      "description": "читая (while doing), прочитав (having done). (B1)",
+      "xpPerCard": 68,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "arcology"
+      ],
+      "cards": [
+        {
+          "id": "prt_chitaya",
+          "prompt": "while reading",
+          "answer": "читая",
+          "meaning": "impf.: -я, same time",
+          "confusables": [
+            "prt_prochitav"
+          ],
+          "example": "Читая книгу, он уснул.",
+          "exampleMeaning": "While reading a book, he fell asleep.",
+          "audio": "читая"
+        },
+        {
+          "id": "prt_prochitav",
+          "prompt": "having read",
+          "answer": "прочитав",
+          "meaning": "pf.: -в, done before",
+          "confusables": [
+            "prt_chitaya"
+          ],
+          "example": "Прочитав письмо, она улыбнулась.",
+          "exampleMeaning": "Having read the letter, she smiled.",
+          "audio": "прочитав"
+        },
+        {
+          "id": "prt_gulyaya",
+          "prompt": "while walking",
+          "answer": "гуляя",
+          "meaning": "гулять → гуляя",
+          "example": "Гуляя по парку, я встретил друга.",
+          "exampleMeaning": "While walking in the park, I met a friend.",
+          "audio": "гуляя"
+        },
+        {
+          "id": "prt_vernuvshis_domoy",
+          "prompt": "having returned home",
+          "answer": "вернувшись домой",
+          "meaning": "-ся → -сь",
+          "example": "Вернувшись домой, он поужинал.",
+          "exampleMeaning": "Having returned home, he had dinner.",
+          "audio": "вернувшись домой"
+        },
+        {
+          "id": "prt_ne_dumaya",
+          "prompt": "without thinking",
+          "answer": "не думая",
+          "meaning": "не + verbal adverb",
+          "example": "Он ответил, не думая.",
+          "exampleMeaning": "He answered without thinking.",
+          "audio": "не думая"
+        },
+        {
+          "id": "prt_ulybayas",
+          "prompt": "smiling",
+          "answer": "улыбаясь",
+          "meaning": "улыбаться → улыбаясь",
+          "example": "Она сказала это, улыбаясь.",
+          "exampleMeaning": "She said it with a smile.",
+          "audio": "улыбаясь"
+        },
+        {
+          "id": "prt_zakonchiv_rabotu",
+          "prompt": "having finished work",
+          "answer": "закончив работу",
+          "meaning": "закончить → закончив",
+          "example": "Закончив работу, мы пошли домой.",
+          "exampleMeaning": "Having finished work, we went home.",
+          "audio": "закончив работу"
+        },
+        {
+          "id": "prt_slushaya_muzyku",
+          "prompt": "listening to music",
+          "answer": "слушая музыку",
+          "meaning": "слушать → слушая",
+          "example": "Я бегаю, слушая музыку.",
+          "exampleMeaning": "I run while listening to music.",
+          "audio": "слушая музыку"
+        },
+        {
+          "id": "prt_poproshchavshis",
+          "prompt": "having said goodbye",
+          "answer": "попрощавшись",
+          "meaning": "попрощаться → попрощавшись",
+          "example": "Попрощавшись, он ушёл.",
+          "exampleMeaning": "Having said goodbye, he left.",
+          "audio": "попрощавшись"
+        },
+        {
+          "id": "prt_sidya_doma",
+          "prompt": "sitting at home",
+          "answer": "сидя дома",
+          "meaning": "сидеть → сидя",
+          "example": "Сидя дома, я много читаю.",
+          "exampleMeaning": "Sitting at home, I read a lot.",
+          "audio": "сидя дома"
+        }
+      ]
+    },
+    {
+      "id": "rb2_passive",
+      "title": "The Passive",
+      "description": "Строится, был построен, построили. (B2)",
+      "xpPerCard": 19,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rb2_stroitsya",
+          "prompt": "is being built",
+          "answer": "строится",
+          "audio": "строится",
+          "meaning": "imperfective + -ся: a process",
+          "example": "Новый мост строится уже два года.",
+          "exampleMeaning": "The new bridge has been under construction for two years.",
+          "cloze": "Новый мост [строится] уже два года.",
+          "clozeOptions": [
+            "построен",
+            "строит"
+          ],
+          "clozeMeaning": "The new bridge has been under construction for two years."
+        },
+        {
+          "id": "rb2_byl_postroen",
+          "prompt": "was built",
+          "answer": "был построен",
+          "audio": "был построен",
+          "meaning": "short passive participle: a result",
+          "example": "Собор был построен в XVI веке.",
+          "exampleMeaning": "The cathedral was built in the 16th century.",
+          "cloze": "Собор был [построен] в XVI веке.",
+          "clozeOptions": [
+            "строится",
+            "построила"
+          ],
+          "clozeMeaning": "The cathedral was built in the 16th century."
+        },
+        {
+          "id": "rb2_postroili",
+          "prompt": "they built; was built",
+          "answer": "построили",
+          "audio": "построили",
+          "meaning": "a 3rd person plural with no subject is the most common passive",
+          "example": "Здесь построили новую школу.",
+          "exampleMeaning": "A new school was built here.",
+          "cloze": "Здесь [построили] новую школу.",
+          "clozeOptions": [
+            "построен",
+            "строится"
+          ],
+          "clozeMeaning": "A new school was built here."
+        },
+        {
+          "id": "rb2_bylo_resheno",
+          "prompt": "it was decided",
+          "answer": "было решено",
+          "audio": "было решено",
+          "example": "Было решено отложить встречу.",
+          "exampleMeaning": "It was decided to postpone the meeting.",
+          "cloze": "Было [решено] отложить встречу.",
+          "clozeOptions": [
+            "решили",
+            "решалось"
+          ],
+          "clozeMeaning": "It was decided to postpone the meeting."
+        },
+        {
+          "id": "rb2_zakryt",
+          "prompt": "the museum is closed",
+          "answer": "музей закрыт",
+          "audio": "музей закрыт",
+          "example": "Музей закрыт на ремонт.",
+          "exampleMeaning": "The museum is closed for renovation.",
+          "cloze": "Музей [закрыт] на ремонт.",
+          "clozeOptions": [
+            "закрыла",
+            "закрывает"
+          ],
+          "clozeMeaning": "The museum is closed for renovation."
+        },
+        {
+          "id": "rb2_govoryat",
+          "prompt": "they say that",
+          "answer": "говорят, что",
+          "audio": "говорят, что",
+          "example": "Говорят, что зима будет холодной.",
+          "exampleMeaning": "They say the winter will be cold.",
+          "cloze": "[Говорят], что зима будет холодной.",
+          "clozeOptions": [
+            "Говорится",
+            "Сказано"
+          ],
+          "clozeMeaning": "They say the winter will be cold."
+        }
+      ]
+    }
+  ]
+}

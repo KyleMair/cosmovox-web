@@ -1,0 +1,296 @@
+{
+  "id": "negation",
+  "name": "Not and Questions",
+  "concept": "nicht, kein and the W-questions",
+  "description": "nicht negates verbs and adjectives, kein negates nouns. Questions start with a W-word or the verb.",
+  "icon": "shield",
+  "color": "#C9184A",
+  "requires": {
+    "present": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Questioner",
+      "label": "Title: Questioner"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Contrarian",
+      "label": "Title: Contrarian"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of No",
+      "label": "Title: Master of No"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "neg_nicht",
+      "title": "nicht or kein",
+      "description": "Saying no. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "neg_nicht_hier",
+          "prompt": "not here",
+          "answer": "nicht hier",
+          "audio": "nicht hier",
+          "meaning": "nicht: not",
+          "example": "Er ist nicht hier.",
+          "exampleMeaning": "He's not here.",
+          "cloze": "Er ist [nicht] hier.",
+          "clozeOptions": [
+            "kein",
+            "keine"
+          ],
+          "clozeMeaning": "He's not here."
+        },
+        {
+          "id": "neg_nicht_gut",
+          "prompt": "not good",
+          "answer": "nicht gut",
+          "audio": "nicht gut",
+          "example": "Das ist nicht gut.",
+          "exampleMeaning": "That's not good.",
+          "cloze": "Das ist [nicht] gut.",
+          "clozeOptions": [
+            "kein",
+            "nein"
+          ],
+          "clozeMeaning": "That's not good."
+        },
+        {
+          "id": "neg_kein_problem",
+          "prompt": "no problem",
+          "answer": "kein Problem",
+          "audio": "kein Problem",
+          "meaning": "kein with a noun",
+          "example": "Das ist kein Problem.",
+          "exampleMeaning": "That's no problem.",
+          "cloze": "Das ist [kein] Problem.",
+          "clozeOptions": [
+            "nicht",
+            "keine"
+          ],
+          "clozeMeaning": "That's no problem."
+        },
+        {
+          "id": "neg_keine_ahnung",
+          "prompt": "no idea",
+          "answer": "keine Ahnung",
+          "audio": "keine Ahnung",
+          "example": "Ich habe keine Ahnung.",
+          "exampleMeaning": "I have no idea.",
+          "cloze": "Ich habe [keine] Ahnung.",
+          "clozeOptions": [
+            "nicht",
+            "kein"
+          ],
+          "clozeMeaning": "I have no idea."
+        },
+        {
+          "id": "neg_nicht_mehr",
+          "prompt": "no longer",
+          "answer": "nicht mehr",
+          "audio": "nicht mehr",
+          "example": "Ich rauche nicht mehr.",
+          "exampleMeaning": "I don't smoke any more.",
+          "cloze": "Ich rauche [nicht] mehr.",
+          "clozeOptions": [
+            "kein",
+            "keine"
+          ],
+          "clozeMeaning": "I don't smoke any more."
+        },
+        {
+          "id": "neg_doch",
+          "prompt": "yes (contradicting a no)",
+          "answer": "doch",
+          "audio": "doch",
+          "meaning": "doch answers a negative question with yes",
+          "example": "Kommst du nicht? – Doch!",
+          "exampleMeaning": "Aren't you coming? – Yes, I am!",
+          "cloze": "Kommst du nicht? – [Doch]!",
+          "clozeOptions": [
+            "Ja",
+            "Nein"
+          ],
+          "clozeMeaning": "Aren't you coming? – Yes, I am!"
+        }
+      ]
+    },
+    {
+      "id": "neg_w",
+      "title": "W-Questions",
+      "description": "wer, was, wo, wann, wie, warum. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "neg_wer",
+          "prompt": "who",
+          "answer": "wer",
+          "audio": "wer",
+          "example": "Wer ist das?",
+          "exampleMeaning": "Who is that?",
+          "cloze": "[Wer] ist das?",
+          "clozeOptions": [
+            "Was",
+            "Wo"
+          ],
+          "clozeMeaning": "Who is that?"
+        },
+        {
+          "id": "neg_was",
+          "prompt": "what",
+          "answer": "was",
+          "audio": "was",
+          "example": "Was machst du?",
+          "exampleMeaning": "What are you doing?",
+          "cloze": "[Was] machst du?",
+          "clozeOptions": [
+            "Wer",
+            "Wie"
+          ],
+          "clozeMeaning": "What are you doing?"
+        },
+        {
+          "id": "neg_wo",
+          "prompt": "where",
+          "answer": "wo",
+          "audio": "wo",
+          "example": "Wo ist der Bahnhof?",
+          "exampleMeaning": "Where is the station?",
+          "cloze": "[Wo] ist der Bahnhof?",
+          "clozeOptions": [
+            "Wer",
+            "Wann"
+          ],
+          "clozeMeaning": "Where is the station?"
+        },
+        {
+          "id": "neg_wann",
+          "prompt": "when",
+          "answer": "wann",
+          "audio": "wann",
+          "example": "Wann kommst du?",
+          "exampleMeaning": "When are you coming?",
+          "cloze": "[Wann] kommst du?",
+          "clozeOptions": [
+            "Wo",
+            "Wer"
+          ],
+          "clozeMeaning": "When are you coming?"
+        },
+        {
+          "id": "neg_warum",
+          "prompt": "why",
+          "answer": "warum",
+          "audio": "warum",
+          "example": "Warum lernst du Deutsch?",
+          "exampleMeaning": "Why are you learning German?",
+          "cloze": "[Warum] lernst du Deutsch?",
+          "clozeOptions": [
+            "Wann",
+            "Wer"
+          ],
+          "clozeMeaning": "Why are you learning German?"
+        },
+        {
+          "id": "neg_wohin",
+          "prompt": "where to",
+          "answer": "wohin",
+          "audio": "wohin",
+          "meaning": "wohin: movement towards",
+          "example": "Wohin gehst du?",
+          "exampleMeaning": "Where are you going?",
+          "cloze": "[Wohin] gehst du?",
+          "clozeOptions": [
+            "Woher",
+            "Wann"
+          ],
+          "clozeMeaning": "Where are you going?"
+        },
+        {
+          "id": "neg_wie_viel",
+          "prompt": "how much",
+          "answer": "wie viel",
+          "audio": "wie viel",
+          "example": "Wie viel kostet das?",
+          "exampleMeaning": "How much does that cost?",
+          "cloze": "[Wie viel] kostet das?",
+          "clozeOptions": [
+            "Was",
+            "Wann"
+          ],
+          "clozeMeaning": "How much does that cost?"
+        }
+      ]
+    }
+  ]
+}

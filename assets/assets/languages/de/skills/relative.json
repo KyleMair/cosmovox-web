@@ -1,0 +1,282 @@
+{
+  "id": "relative",
+  "name": "Relative Clauses",
+  "concept": "der Mann, der …; das Buch, das …",
+  "description": "Relative pronouns look like der/die/das and send the verb to the end: der Mann, der dort steht.",
+  "icon": "link",
+  "color": "#457B9D",
+  "requires": {
+    "connectors": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Describer",
+      "label": "Title: Describer"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Clause Weaver",
+      "label": "Title: Clause Weaver"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Relations",
+      "label": "Title: Master of Relations"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "rel_basic",
+      "title": "Who and Which",
+      "description": "der, die, das as relative pronouns. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rel_der",
+          "prompt": "the man who is standing there",
+          "answer": "der Mann, der dort steht",
+          "audio": "der Mann, der dort steht",
+          "example": "Kennst du den Mann, der dort steht?",
+          "exampleMeaning": "Do you know the man who is standing there?",
+          "cloze": "Kennst du den Mann, [der] dort steht?",
+          "clozeOptions": [
+            "den",
+            "die"
+          ],
+          "clozeMeaning": "Do you know the man who is standing there?"
+        },
+        {
+          "id": "rel_die",
+          "prompt": "the woman who lives here",
+          "answer": "die Frau, die hier wohnt",
+          "audio": "die Frau, die hier wohnt",
+          "example": "Die Frau, die hier wohnt, ist Lehrerin.",
+          "exampleMeaning": "The woman who lives here is a teacher.",
+          "cloze": "Die Frau, [die] hier wohnt, ist Lehrerin.",
+          "clozeOptions": [
+            "der",
+            "das"
+          ],
+          "clozeMeaning": "The woman who lives here is a teacher."
+        },
+        {
+          "id": "rel_das",
+          "prompt": "the book that I'm reading",
+          "answer": "das Buch, das ich lese",
+          "audio": "das Buch, das ich lese",
+          "example": "Das Buch, das ich lese, ist spannend.",
+          "exampleMeaning": "The book I'm reading is exciting.",
+          "cloze": "Das Buch, [das] ich lese, ist spannend.",
+          "clozeOptions": [
+            "dass",
+            "der"
+          ],
+          "clozeMeaning": "The book I'm reading is exciting."
+        },
+        {
+          "id": "rel_den",
+          "prompt": "whom I know",
+          "answer": "den ich kenne",
+          "audio": "den ich kenne",
+          "meaning": "object, masculine: den",
+          "example": "Das ist der Arzt, den ich kenne.",
+          "exampleMeaning": "This is the doctor I know.",
+          "cloze": "Das ist der Arzt, [den] ich kenne.",
+          "clozeOptions": [
+            "der",
+            "dem"
+          ],
+          "clozeMeaning": "This is the doctor I know."
+        },
+        {
+          "id": "rel_dem",
+          "prompt": "whom I help",
+          "answer": "dem ich helfe",
+          "audio": "dem ich helfe",
+          "meaning": "dative: dem",
+          "example": "Das ist der Nachbar, dem ich oft helfe.",
+          "exampleMeaning": "This is the neighbour I often help.",
+          "cloze": "Das ist der Nachbar, [dem] ich oft helfe.",
+          "clozeOptions": [
+            "den",
+            "der"
+          ],
+          "clozeMeaning": "This is the neighbour I often help."
+        },
+        {
+          "id": "rel_mit_dem",
+          "prompt": "with whom I work",
+          "answer": "mit dem ich arbeite",
+          "audio": "mit dem ich arbeite",
+          "meaning": "preposition + relative pronoun",
+          "example": "Das ist der Kollege, mit dem ich arbeite.",
+          "exampleMeaning": "That's the colleague I work with.",
+          "cloze": "Das ist der Kollege, mit [dem] ich arbeite.",
+          "clozeOptions": [
+            "den",
+            "der"
+          ],
+          "clozeMeaning": "That's the colleague I work with."
+        }
+      ]
+    },
+    {
+      "id": "rel_was_wo",
+      "title": "was, wo, worüber",
+      "description": "Other ways to relate. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rel_alles_was",
+          "prompt": "everything that",
+          "answer": "alles, was",
+          "audio": "alles, was",
+          "meaning": "after alles, nichts, etwas: was",
+          "example": "Das ist alles, was ich weiß.",
+          "exampleMeaning": "That's all I know.",
+          "cloze": "Das ist alles, [was] ich weiß.",
+          "clozeOptions": [
+            "das",
+            "dass"
+          ],
+          "clozeMeaning": "That's all I know."
+        },
+        {
+          "id": "rel_nichts_was",
+          "prompt": "nothing that",
+          "answer": "nichts, was",
+          "audio": "nichts, was",
+          "example": "Es gibt nichts, was er nicht kann.",
+          "exampleMeaning": "There's nothing he can't do.",
+          "cloze": "Es gibt nichts, [was] er nicht kann.",
+          "clozeOptions": [
+            "das",
+            "wo"
+          ],
+          "clozeMeaning": "There's nothing he can't do."
+        },
+        {
+          "id": "rel_wo",
+          "prompt": "the town where",
+          "answer": "die Stadt, wo",
+          "audio": "die Stadt, wo",
+          "meaning": "places: wo",
+          "example": "Das ist die Stadt, wo ich geboren bin.",
+          "exampleMeaning": "That's the town where I was born.",
+          "cloze": "Das ist die Stadt, [wo] ich geboren bin.",
+          "clozeOptions": [
+            "was",
+            "wann"
+          ],
+          "clozeMeaning": "That's the town where I was born."
+        },
+        {
+          "id": "rel_deren",
+          "prompt": "whose (feminine, plural)",
+          "answer": "deren",
+          "audio": "deren",
+          "example": "Die Frau, deren Auto rot ist, ist meine Nachbarin.",
+          "exampleMeaning": "The woman whose car is red is my neighbour.",
+          "cloze": "Die Frau, [deren] Auto rot ist, ist meine Nachbarin.",
+          "clozeOptions": [
+            "dessen",
+            "die"
+          ],
+          "clozeMeaning": "The woman whose car is red is my neighbour."
+        },
+        {
+          "id": "rel_dessen",
+          "prompt": "whose (masculine, neuter)",
+          "answer": "dessen",
+          "audio": "dessen",
+          "example": "Der Mann, dessen Hund bellt, heißt Peter.",
+          "exampleMeaning": "The man whose dog is barking is called Peter.",
+          "cloze": "Der Mann, [dessen] Hund bellt, heißt Peter.",
+          "clozeOptions": [
+            "deren",
+            "der"
+          ],
+          "clozeMeaning": "The man whose dog is barking is called Peter."
+        },
+        {
+          "id": "rel_worueber",
+          "prompt": "about which; what … about",
+          "answer": "worüber",
+          "audio": "worüber",
+          "meaning": "wo(r) + preposition",
+          "example": "Das ist etwas, worüber ich oft nachdenke.",
+          "exampleMeaning": "That's something I often think about.",
+          "cloze": "Das ist etwas, [worüber] ich oft nachdenke.",
+          "clozeOptions": [
+            "was",
+            "darüber"
+          ],
+          "clozeMeaning": "That's something I often think about."
+        }
+      ]
+    }
+  ]
+}

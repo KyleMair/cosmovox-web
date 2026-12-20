@@ -1,0 +1,711 @@
+{
+  "id": "te_form",
+  "name": "The て-Form",
+  "concept": "Please, -ing, may I, must not",
+  "description": "The て-form joins verbs to everything: てください (please), ています (-ing; a state), てもいいです (may), てはいけません (must not).",
+  "icon": "verb",
+  "color": "#E07A9B",
+  "requires": {
+    "verbs": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Connector",
+      "label": "Title: Connector"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Link Pilot",
+      "label": "Title: Link Pilot"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of て",
+      "label": "Title: Master of て"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "tef_kudasai",
+      "title": "Please Do…",
+      "description": "て-form + ください. (A2)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "tef_mite",
+          "prompt": "please look",
+          "answer": "みてください",
+          "audio": "みてください",
+          "meaning": "て-form + ください: a polite request",
+          "example": "これをみてください。",
+          "exampleMeaning": "Please look at this.",
+          "cloze": "これを[みてください]。",
+          "clozeOptions": [
+            "みます",
+            "みました"
+          ],
+          "clozeMeaning": "Please look at this.",
+          "written": [
+            "見てください"
+          ]
+        },
+        {
+          "id": "tef_matte",
+          "prompt": "please wait",
+          "answer": "まってください",
+          "audio": "まってください",
+          "meaning": "う-verbs ending つ, う, る → って",
+          "example": "ちょっとまってください。",
+          "exampleMeaning": "Please wait a moment.",
+          "cloze": "ちょっと[まってください]。",
+          "clozeOptions": [
+            "まちます",
+            "まちました"
+          ],
+          "clozeMeaning": "Please wait a moment.",
+          "written": [
+            "待ってください"
+          ]
+        },
+        {
+          "id": "tef_kaite",
+          "prompt": "please write",
+          "answer": "かいてください",
+          "audio": "かいてください",
+          "meaning": "く → いて",
+          "example": "なまえをかいてください。",
+          "exampleMeaning": "Please write your name.",
+          "cloze": "なまえを[かいてください]。",
+          "clozeOptions": [
+            "かきます",
+            "かきました"
+          ],
+          "clozeMeaning": "Please write your name.",
+          "written": [
+            "書いてください"
+          ]
+        },
+        {
+          "id": "tef_yonde",
+          "prompt": "please read",
+          "answer": "よんでください",
+          "audio": "よんでください",
+          "meaning": "む, ぶ, ぬ → んで",
+          "example": "このぶんをよんでください。",
+          "exampleMeaning": "Please read this sentence.",
+          "cloze": "このぶんを[よんでください]。",
+          "clozeOptions": [
+            "よみます",
+            "よみました"
+          ],
+          "clozeMeaning": "Please read this sentence.",
+          "written": [
+            "読んでください"
+          ]
+        },
+        {
+          "id": "tef_itte",
+          "prompt": "please say it",
+          "answer": "いってください",
+          "audio": "いってください",
+          "meaning": "いう → いって",
+          "example": "もういちどいってください。",
+          "exampleMeaning": "Please say it again.",
+          "cloze": "もういちど[いってください]。",
+          "clozeOptions": [
+            "いいます",
+            "いいました"
+          ],
+          "clozeMeaning": "Please say it again.",
+          "written": [
+            "言ってください"
+          ]
+        },
+        {
+          "id": "tef_kite",
+          "prompt": "please come",
+          "answer": "きてください",
+          "audio": "きてください",
+          "meaning": "くる → きて (irregular)",
+          "example": "あしたきてください。",
+          "exampleMeaning": "Please come tomorrow.",
+          "cloze": "あした[きてください]。",
+          "clozeOptions": [
+            "きます",
+            "きました"
+          ],
+          "clozeMeaning": "Please come tomorrow.",
+          "written": [
+            "来てください"
+          ]
+        },
+        {
+          "id": "tef_shite",
+          "prompt": "please do (it)",
+          "answer": "してください",
+          "audio": "してください",
+          "meaning": "する → して (irregular)",
+          "example": "しゅくだいをしてください。",
+          "exampleMeaning": "Please do your homework.",
+          "cloze": "しゅくだいを[してください]。",
+          "clozeOptions": [
+            "します",
+            "しました"
+          ],
+          "clozeMeaning": "Please do your homework."
+        }
+      ]
+    },
+    {
+      "id": "tef_teimasu",
+      "title": "Doing Now, Living, Knowing",
+      "description": "て-form + います. (A2)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "tef_tabete_imasu",
+          "prompt": "am eating",
+          "answer": "たべています",
+          "audio": "たべています",
+          "meaning": "て-form + います: happening now",
+          "example": "いまごはんをたべています。",
+          "exampleMeaning": "I'm eating now.",
+          "cloze": "いまごはんを[たべています]。",
+          "clozeOptions": [
+            "たべます",
+            "たべました"
+          ],
+          "clozeMeaning": "I'm eating now.",
+          "written": [
+            "食べています"
+          ]
+        },
+        {
+          "id": "tef_yonde_imasu",
+          "prompt": "am reading",
+          "answer": "よんでいます",
+          "audio": "よんでいます",
+          "example": "へやでほんをよんでいます。",
+          "exampleMeaning": "I'm reading a book in my room.",
+          "cloze": "へやでほんを[よんでいます]。",
+          "clozeOptions": [
+            "よみます",
+            "よみました"
+          ],
+          "clozeMeaning": "I'm reading a book in my room.",
+          "written": [
+            "読んでいます"
+          ]
+        },
+        {
+          "id": "tef_sunde_imasu",
+          "prompt": "live (somewhere)",
+          "answer": "すんでいます",
+          "audio": "すんでいます",
+          "meaning": "すむ → すんでいます: a lasting state",
+          "example": "とうきょうにすんでいます。",
+          "exampleMeaning": "I live in Tokyo.",
+          "cloze": "とうきょうに[すんでいます]。",
+          "clozeOptions": [
+            "すみます",
+            "すみました"
+          ],
+          "clozeMeaning": "I live in Tokyo.",
+          "written": [
+            "住んでいます"
+          ]
+        },
+        {
+          "id": "tef_shitte_imasu",
+          "prompt": "know",
+          "answer": "しっています",
+          "audio": "しっています",
+          "meaning": "the negative is しりません",
+          "example": "そのひとをしっています。",
+          "exampleMeaning": "I know that person.",
+          "cloze": "そのひとを[しっています]。",
+          "clozeOptions": [
+            "しります",
+            "しりました"
+          ],
+          "clozeMeaning": "I know that person.",
+          "written": [
+            "知っています"
+          ]
+        },
+        {
+          "id": "tef_kekkon",
+          "prompt": "am married",
+          "answer": "けっこんしています",
+          "audio": "けっこんしています",
+          "example": "あねはけっこんしています。",
+          "exampleMeaning": "My older sister is married.",
+          "cloze": "あねは[けっこんしています]。",
+          "clozeOptions": [
+            "けっこんします",
+            "けっこんしました"
+          ],
+          "clozeMeaning": "My older sister is married.",
+          "written": [
+            "結婚しています"
+          ]
+        },
+        {
+          "id": "tef_hataraite",
+          "prompt": "work (at a job)",
+          "answer": "はたらいています",
+          "audio": "はたらいています",
+          "example": "ぎんこうではたらいています。",
+          "exampleMeaning": "I work at a bank.",
+          "cloze": "ぎんこうで[はたらいています]。",
+          "clozeOptions": [
+            "はたらきます",
+            "はたらきました"
+          ],
+          "clozeMeaning": "I work at a bank.",
+          "written": [
+            "働いています"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tef_permission",
+      "title": "May I? Must Not",
+      "description": "てもいい, てはいけない, てから. (A2)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "tef_suwattemo",
+          "prompt": "may I sit down",
+          "answer": "すわってもいいですか",
+          "audio": "すわってもいいですか",
+          "meaning": "て-form + もいいですか: asking permission",
+          "example": "ここにすわってもいいですか。",
+          "exampleMeaning": "May I sit here?",
+          "cloze": "ここに[すわっても]いいですか。",
+          "clozeOptions": [
+            "すわって",
+            "すわります"
+          ],
+          "clozeMeaning": "May I sit here?",
+          "written": [
+            "座ってもいいですか"
+          ]
+        },
+        {
+          "id": "tef_tottemo",
+          "prompt": "may I take a photo",
+          "answer": "しゃしんをとってもいいですか",
+          "audio": "しゃしんをとってもいいですか",
+          "example": "ここでしゃしんをとってもいいですか。",
+          "exampleMeaning": "May I take photos here?",
+          "cloze": "ここでしゃしんを[とっても]いいですか。",
+          "clozeOptions": [
+            "とって",
+            "とります"
+          ],
+          "clozeMeaning": "May I take photos here?",
+          "written": [
+            "写真を撮ってもいいですか"
+          ]
+        },
+        {
+          "id": "tef_suttewa",
+          "prompt": "you must not smoke",
+          "answer": "たばこをすってはいけません",
+          "audio": "たばこをすってはいけません",
+          "meaning": "て-form + はいけません: not allowed",
+          "example": "ここでたばこをすってはいけません。",
+          "exampleMeaning": "You mustn't smoke here.",
+          "cloze": "ここでたばこを[すっては]いけません。",
+          "clozeOptions": [
+            "すっても",
+            "すいます"
+          ],
+          "clozeMeaning": "You mustn't smoke here.",
+          "written": [
+            "煙草を吸ってはいけません"
+          ]
+        },
+        {
+          "id": "tef_haittewa",
+          "prompt": "you must not go in",
+          "answer": "はいってはいけません",
+          "audio": "はいってはいけません",
+          "example": "このへやにはいってはいけません。",
+          "exampleMeaning": "You mustn't go into this room.",
+          "cloze": "このへやに[はいっては]いけません。",
+          "clozeOptions": [
+            "はいっても",
+            "はいります"
+          ],
+          "clozeMeaning": "You mustn't go into this room.",
+          "written": [
+            "入ってはいけません"
+          ]
+        },
+        {
+          "id": "tef_okite",
+          "prompt": "I get up and wash my face",
+          "answer": "おきて、かおをあらいます",
+          "audio": "おきて、かおをあらいます",
+          "meaning": "the て-form joins actions in order",
+          "example": "あさおきて、かおをあらいます。",
+          "exampleMeaning": "In the morning I get up and wash my face.",
+          "cloze": "あさ[おきて]、かおをあらいます。",
+          "clozeOptions": [
+            "おきます",
+            "おきた"
+          ],
+          "clozeMeaning": "In the morning I get up and wash my face.",
+          "written": [
+            "起きて、顔を洗います"
+          ]
+        },
+        {
+          "id": "tef_tetekara",
+          "prompt": "after eating",
+          "answer": "たべてから",
+          "audio": "たべてから",
+          "meaning": "て-form + から: after doing",
+          "example": "ごはんをたべてから、べんきょうします。",
+          "exampleMeaning": "After eating, I study.",
+          "cloze": "ごはんを[たべてから]、べんきょうします。",
+          "clozeOptions": [
+            "たべたから",
+            "たべるから"
+          ],
+          "clozeMeaning": "After eating, I study.",
+          "written": [
+            "食べてから"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tef_b2_shimau",
+      "title": "Done, Ready, Try, Change",
+      "description": "てしまう, ておく, てみる, てくる. (B2)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jb2_te_shimau",
+          "prompt": "I went and forgot",
+          "answer": "わすれてしまいました",
+          "audio": "わすれてしまいました",
+          "meaning": "てしまう: done completely, or with regret",
+          "example": "かさをわすれてしまいました。",
+          "exampleMeaning": "I went and forgot my umbrella.",
+          "cloze": "かさを[わすれて]しまいました。",
+          "clozeOptions": [
+            "わすれ",
+            "わすれる"
+          ],
+          "clozeMeaning": "I went and forgot my umbrella.",
+          "written": [
+            "忘れてしまいました"
+          ]
+        },
+        {
+          "id": "jb2_chau",
+          "prompt": "ate it all (casual)",
+          "answer": "たべちゃった",
+          "audio": "たべちゃった",
+          "meaning": "てしまう → ちゃう in speech",
+          "example": "ケーキ、ぜんぶたべちゃった。",
+          "exampleMeaning": "I ate the whole cake.",
+          "cloze": "ケーキ、ぜんぶ[たべちゃった]。",
+          "clozeOptions": [
+            "たべた",
+            "たべて"
+          ],
+          "clozeMeaning": "I ate the whole cake.",
+          "written": [
+            "食べちゃった"
+          ]
+        },
+        {
+          "id": "jb2_te_oku",
+          "prompt": "I'll book it in advance",
+          "answer": "よやくしておきます",
+          "audio": "よやくしておきます",
+          "meaning": "ておく: do in preparation",
+          "example": "レストランをよやくしておきます。",
+          "exampleMeaning": "I'll book the restaurant in advance.",
+          "cloze": "レストランを[よやくして]おきます。",
+          "clozeOptions": [
+            "よやく",
+            "よやくする"
+          ],
+          "clozeMeaning": "I'll book the restaurant in advance.",
+          "written": [
+            "予約しておきます"
+          ]
+        },
+        {
+          "id": "jb2_te_miru",
+          "prompt": "may I try it on",
+          "answer": "きてみてもいいですか",
+          "audio": "きてみてもいいですか",
+          "meaning": "てみる: try and see",
+          "example": "このふくをきてみてもいいですか。",
+          "exampleMeaning": "May I try on these clothes?",
+          "cloze": "このふくを[きて]みてもいいですか。",
+          "clozeOptions": [
+            "き",
+            "きる"
+          ],
+          "clozeMeaning": "May I try on these clothes?",
+          "written": [
+            "着てみてもいいですか"
+          ]
+        },
+        {
+          "id": "jb2_te_kuru",
+          "prompt": "has been increasing",
+          "answer": "ふえてきました",
+          "audio": "ふえてきました",
+          "meaning": "てくる: change up to now",
+          "example": "かんこうきゃくがふえてきました。",
+          "exampleMeaning": "Tourists have been increasing.",
+          "cloze": "かんこうきゃくが[ふえて]きました。",
+          "clozeOptions": [
+            "ふえ",
+            "ふえる"
+          ],
+          "clozeMeaning": "Tourists have been increasing.",
+          "written": [
+            "増えてきました"
+          ]
+        },
+        {
+          "id": "jb2_te_iku",
+          "prompt": "will keep changing",
+          "answer": "かわっていくでしょう",
+          "audio": "かわっていくでしょう",
+          "meaning": "ていく: change from now on",
+          "example": "これからせかいはかわっていくでしょう。",
+          "exampleMeaning": "From now on the world will keep changing.",
+          "cloze": "これからせかいは[かわって]いくでしょう。",
+          "clozeOptions": [
+            "かわり",
+            "かわる"
+          ],
+          "clozeMeaning": "From now on the world will keep changing.",
+          "written": [
+            "変わっていくでしょう"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tef_b2_tokoro",
+      "title": "Just, About To, Keep On",
+      "description": "ところ, ばかり, つづける, はじめる. (B2)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jb2_tokoro",
+          "prompt": "am about to go out",
+          "answer": "でかけるところです",
+          "audio": "でかけるところです",
+          "meaning": "dictionary form + ところ: about to",
+          "example": "いまでかけるところです。",
+          "exampleMeaning": "I'm just about to go out.",
+          "cloze": "いまでかける[ところ]です。",
+          "clozeOptions": [
+            "ばかり",
+            "はず"
+          ],
+          "clozeMeaning": "I'm just about to go out.",
+          "written": [
+            "出かけるところです"
+          ]
+        },
+        {
+          "id": "jb2_teiru_tokoro",
+          "prompt": "am in the middle of eating",
+          "answer": "たべているところです",
+          "audio": "たべているところです",
+          "meaning": "ている + ところ: in the middle of",
+          "example": "いまごはんをたべているところです。",
+          "exampleMeaning": "I'm in the middle of eating.",
+          "cloze": "いまごはんをたべている[ところ]です。",
+          "clozeOptions": [
+            "ばかり",
+            "はず"
+          ],
+          "clozeMeaning": "I'm in the middle of eating."
+        },
+        {
+          "id": "jb2_ta_tokoro",
+          "prompt": "have just got home",
+          "answer": "かえったところです",
+          "audio": "かえったところです",
+          "meaning": "た + ところ: just this moment",
+          "example": "いまかえったところです。",
+          "exampleMeaning": "I've just got home.",
+          "cloze": "いまかえった[ところ]です。",
+          "clozeOptions": [
+            "つもり",
+            "はず"
+          ],
+          "clozeMeaning": "I've just got home.",
+          "written": [
+            "帰ったところです"
+          ]
+        },
+        {
+          "id": "jb2_ta_bakari",
+          "prompt": "came only recently",
+          "answer": "きたばかりです",
+          "audio": "きたばかりです",
+          "meaning": "た + ばかり: recently (feels recent)",
+          "example": "にほんにきたばかりです。",
+          "exampleMeaning": "I've only just come to Japan.",
+          "cloze": "にほんにきた[ばかり]です。",
+          "clozeOptions": [
+            "つもり",
+            "はず"
+          ],
+          "clozeMeaning": "I've only just come to Japan.",
+          "written": [
+            "来たばかりです"
+          ]
+        },
+        {
+          "id": "jb2_tsuzukeru",
+          "prompt": "keep reading",
+          "answer": "よみつづけます",
+          "audio": "よみつづけます",
+          "meaning": "ます-stem + つづける: continue",
+          "example": "さいごまでよみつづけます。",
+          "exampleMeaning": "I'll keep reading to the end.",
+          "cloze": "さいごまで[よみつづけ]ます。",
+          "clozeOptions": [
+            "よみはじめ",
+            "よみおわり"
+          ],
+          "clozeMeaning": "I'll keep reading to the end.",
+          "written": [
+            "読み続けます"
+          ]
+        },
+        {
+          "id": "jb2_hajimeru",
+          "prompt": "started to rain",
+          "answer": "ふりはじめました",
+          "audio": "ふりはじめました",
+          "meaning": "ます-stem + はじめる: start",
+          "example": "あめがふりはじめました。",
+          "exampleMeaning": "It started to rain.",
+          "cloze": "あめが[ふりはじめ]ました。",
+          "clozeOptions": [
+            "ふりつづけ",
+            "ふりおわり"
+          ],
+          "clozeMeaning": "It started to rain.",
+          "written": [
+            "降り始めました"
+          ]
+        }
+      ]
+    }
+  ]
+}

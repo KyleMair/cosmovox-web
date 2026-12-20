@@ -1,0 +1,289 @@
+{
+  "id": "discours",
+  "name": "Reported Speech",
+  "concept": "Il a dit que…, elle m'a demandé si…",
+  "description": "Pass on what someone said. Tenses shift back: « Je suis fatigué » becomes il a dit qu'il était fatigué.",
+  "icon": "speech",
+  "color": "#E0A84F",
+  "requires": {
+    "narration": 6,
+    "hypothese": 4
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Messenger",
+      "label": "Title: Messenger"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Correspondent",
+      "label": "Title: Correspondent"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Reports",
+      "label": "Title: Master of Reports"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fdi_statements",
+      "title": "Il a Dit Que…",
+      "description": "Shifting tenses back. (B2)",
+      "xpPerCard": 19,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fdi_il_etait_fatigue",
+          "prompt": "he said he was tired",
+          "answer": "il a dit qu'il était fatigué",
+          "audio": "il a dit qu'il était fatigué",
+          "meaning": "présent → imparfait",
+          "example": "Il a dit qu'il était fatigué.",
+          "exampleMeaning": "He said he was tired.",
+          "cloze": "Il a dit qu'il [était] fatigué.",
+          "clozeOptions": [
+            "est",
+            "sera"
+          ],
+          "clozeMeaning": "He said he was tired."
+        },
+        {
+          "id": "fdi_viendrait",
+          "prompt": "she said she would come",
+          "answer": "elle a dit qu'elle viendrait",
+          "audio": "elle a dit qu'elle viendrait",
+          "meaning": "futur → conditionnel",
+          "example": "Elle a dit qu'elle viendrait demain.",
+          "exampleMeaning": "She said she would come tomorrow.",
+          "cloze": "Elle a dit qu'elle [viendrait] demain.",
+          "clozeOptions": [
+            "viendra",
+            "vient"
+          ],
+          "clozeMeaning": "She said she would come tomorrow."
+        },
+        {
+          "id": "fdi_avait_fini",
+          "prompt": "he said he had finished",
+          "answer": "il a dit qu'il avait fini",
+          "audio": "il a dit qu'il avait fini",
+          "meaning": "passé composé → plus-que-parfait",
+          "example": "Il a dit qu'il avait fini le rapport.",
+          "exampleMeaning": "He said he had finished the report.",
+          "cloze": "Il a dit qu'il [avait] fini le rapport.",
+          "clozeOptions": [
+            "a",
+            "aura"
+          ],
+          "clozeMeaning": "He said he had finished the report."
+        },
+        {
+          "id": "fdi_le_lendemain",
+          "prompt": "the next day",
+          "answer": "le lendemain",
+          "audio": "le lendemain",
+          "meaning": "demain → le lendemain",
+          "example": "Il a dit qu'il partirait le lendemain.",
+          "exampleMeaning": "He said he would leave the next day.",
+          "cloze": "Il a dit qu'il partirait [le lendemain].",
+          "clozeOptions": [
+            "demain",
+            "hier"
+          ],
+          "clozeMeaning": "He said he would leave the next day."
+        },
+        {
+          "id": "fdi_la_veille",
+          "prompt": "the day before",
+          "answer": "la veille",
+          "audio": "la veille",
+          "meaning": "hier → la veille",
+          "example": "Elle a dit qu'elle l'avait vu la veille.",
+          "exampleMeaning": "She said she had seen him the day before.",
+          "cloze": "Elle a dit qu'elle l'avait vu [la veille].",
+          "clozeOptions": [
+            "hier",
+            "le lendemain"
+          ],
+          "clozeMeaning": "She said she had seen him the day before."
+        },
+        {
+          "id": "fdi_a_affirme",
+          "prompt": "stated that",
+          "answer": "a affirmé que",
+          "audio": "a affirmé que",
+          "example": "Le ministre a affirmé que tout allait bien.",
+          "exampleMeaning": "The minister stated that all was well.",
+          "cloze": "Le ministre [a affirmé] que tout allait bien.",
+          "clozeOptions": [
+            "a demandé",
+            "a ordonné"
+          ],
+          "clozeMeaning": "The minister stated that all was well."
+        }
+      ]
+    },
+    {
+      "id": "fdi_questions",
+      "title": "Questions and Orders",
+      "description": "Elle m'a demandé si… (B2)",
+      "xpPerCard": 19,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "fdi_demande_si",
+          "prompt": "he asked me if",
+          "answer": "il m'a demandé si",
+          "audio": "il m'a demandé si",
+          "meaning": "yes/no question → si",
+          "example": "Il m'a demandé si j'avais faim.",
+          "exampleMeaning": "He asked me if I was hungry.",
+          "cloze": "Il m'a demandé [si] j'avais faim.",
+          "clozeOptions": [
+            "que",
+            "quand"
+          ],
+          "clozeMeaning": "He asked me if I was hungry."
+        },
+        {
+          "id": "fdi_ce_que",
+          "prompt": "she asked me what I wanted",
+          "answer": "elle m'a demandé ce que je voulais",
+          "audio": "elle m'a demandé ce que je voulais",
+          "meaning": "qu'est-ce que → ce que",
+          "example": "Elle m'a demandé ce que je voulais.",
+          "exampleMeaning": "She asked me what I wanted.",
+          "cloze": "Elle m'a demandé [ce que] je voulais.",
+          "clozeOptions": [
+            "qu'est-ce que",
+            "que"
+          ],
+          "clozeMeaning": "She asked me what I wanted."
+        },
+        {
+          "id": "fdi_ce_qui",
+          "prompt": "he wanted to know what had happened",
+          "answer": "il voulait savoir ce qui s'était passé",
+          "audio": "il voulait savoir ce qui s'était passé",
+          "meaning": "qu'est-ce qui → ce qui",
+          "example": "Il voulait savoir ce qui s'était passé.",
+          "exampleMeaning": "He wanted to know what had happened.",
+          "cloze": "Il voulait savoir [ce qui] s'était passé.",
+          "clozeOptions": [
+            "ce que",
+            "qu'est-ce qui"
+          ],
+          "clozeMeaning": "He wanted to know what had happened."
+        },
+        {
+          "id": "fdi_de_partir",
+          "prompt": "he told me to leave",
+          "answer": "il m'a dit de partir",
+          "audio": "il m'a dit de partir",
+          "meaning": "order → de + infinitive",
+          "example": "Il m'a dit de partir tout de suite.",
+          "exampleMeaning": "He told me to leave immediately.",
+          "cloze": "Il m'a dit [de] partir tout de suite.",
+          "clozeOptions": [
+            "que",
+            "à"
+          ],
+          "clozeMeaning": "He told me to leave immediately."
+        },
+        {
+          "id": "fdi_ou_j_habitais",
+          "prompt": "she asked me where I lived",
+          "answer": "elle m'a demandé où j'habitais",
+          "audio": "elle m'a demandé où j'habitais",
+          "example": "Elle m'a demandé où j'habitais.",
+          "exampleMeaning": "She asked me where I lived.",
+          "cloze": "Elle m'a demandé où j'[habitais].",
+          "clozeOptions": [
+            "habite",
+            "habiterai"
+          ],
+          "clozeMeaning": "She asked me where I lived."
+        },
+        {
+          "id": "fdi_s_est_demande",
+          "prompt": "he wondered why",
+          "answer": "il s'est demandé pourquoi",
+          "audio": "il s'est demandé pourquoi",
+          "meaning": "se demander: to wonder",
+          "example": "Il s'est demandé pourquoi elle pleurait.",
+          "exampleMeaning": "He wondered why she was crying.",
+          "cloze": "Il s'est [demandé] pourquoi elle pleurait.",
+          "clozeOptions": [
+            "demandée",
+            "demande"
+          ],
+          "clozeMeaning": "He wondered why she was crying."
+        }
+      ]
+    }
+  ]
+}

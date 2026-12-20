@@ -1,0 +1,426 @@
+{
+  "id": "irregular",
+  "name": "Changing Verbs",
+  "concept": "Vowel changes and modal verbs",
+  "description": "Some verbs change their vowel with du and er: fahren → du fährst, essen → er isst. And the modals: können, müssen, wollen.",
+  "icon": "verb",
+  "color": "#D4A373",
+  "requires": {
+    "present": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Shapeshifter",
+      "label": "Title: Shapeshifter"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Modal Mind",
+      "label": "Title: Modal Mind"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Change",
+      "label": "Title: Master of Change"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "irr_vowel",
+      "title": "Vowel Changes",
+      "description": "a → ä, e → i, e → ie. (A1)",
+      "xpPerCard": 13,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "irr_faehrst",
+          "prompt": "you drive; you go (du)",
+          "answer": "du fährst",
+          "audio": "du fährst",
+          "meaning": "fahren: a → ä",
+          "example": "Du fährst zu schnell.",
+          "exampleMeaning": "You drive too fast.",
+          "cloze": "Du [fährst] zu schnell.",
+          "clozeOptions": [
+            "fahrst",
+            "fahrt"
+          ],
+          "clozeMeaning": "You drive too fast."
+        },
+        {
+          "id": "irr_isst",
+          "prompt": "he eats",
+          "answer": "er isst",
+          "audio": "er isst",
+          "meaning": "essen: e → i",
+          "example": "Er isst einen Apfel.",
+          "exampleMeaning": "He's eating an apple.",
+          "cloze": "Er [isst] einen Apfel.",
+          "clozeOptions": [
+            "esst",
+            "esse"
+          ],
+          "clozeMeaning": "He's eating an apple."
+        },
+        {
+          "id": "irr_sprichst",
+          "prompt": "you speak (du)",
+          "answer": "du sprichst",
+          "audio": "du sprichst",
+          "meaning": "sprechen: e → i",
+          "example": "Sprichst du Deutsch?",
+          "exampleMeaning": "Do you speak German?",
+          "cloze": "[Sprichst] du Deutsch?",
+          "clozeOptions": [
+            "Sprechst",
+            "Spricht"
+          ],
+          "clozeMeaning": "Do you speak German?"
+        },
+        {
+          "id": "irr_liest",
+          "prompt": "she reads",
+          "answer": "sie liest",
+          "audio": "sie liest",
+          "meaning": "lesen: e → ie",
+          "example": "Sie liest die Zeitung.",
+          "exampleMeaning": "She reads the newspaper.",
+          "cloze": "Sie [liest] die Zeitung.",
+          "clozeOptions": [
+            "lest",
+            "lese"
+          ],
+          "clozeMeaning": "She reads the newspaper."
+        },
+        {
+          "id": "irr_siehst",
+          "prompt": "you see (du)",
+          "answer": "du siehst",
+          "audio": "du siehst",
+          "meaning": "sehen: e → ie",
+          "example": "Siehst du das Haus?",
+          "exampleMeaning": "Do you see the house?",
+          "cloze": "[Siehst] du das Haus?",
+          "clozeOptions": [
+            "Sehst",
+            "Sieht"
+          ],
+          "clozeMeaning": "Do you see the house?"
+        },
+        {
+          "id": "irr_nimmt",
+          "prompt": "he takes",
+          "answer": "er nimmt",
+          "audio": "er nimmt",
+          "meaning": "nehmen: nimmt",
+          "example": "Er nimmt den Bus.",
+          "exampleMeaning": "He takes the bus.",
+          "cloze": "Er [nimmt] den Bus.",
+          "clozeOptions": [
+            "nehmt",
+            "nehme"
+          ],
+          "clozeMeaning": "He takes the bus."
+        },
+        {
+          "id": "irr_schlaeft",
+          "prompt": "the baby is sleeping",
+          "answer": "das Baby schläft",
+          "audio": "das Baby schläft",
+          "meaning": "schlafen: a → ä",
+          "example": "Psst, das Baby schläft.",
+          "exampleMeaning": "Shh, the baby is sleeping.",
+          "cloze": "Psst, das Baby [schläft].",
+          "clozeOptions": [
+            "schlaft",
+            "schlafe"
+          ],
+          "clozeMeaning": "Shh, the baby is sleeping."
+        }
+      ]
+    },
+    {
+      "id": "irr_modal",
+      "title": "Can, Must, Want",
+      "description": "Modal verbs send the main verb to the end. (A1)",
+      "xpPerCard": 13,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "irr_kann",
+          "prompt": "I can",
+          "answer": "ich kann",
+          "audio": "ich kann",
+          "meaning": "können: ich kann, du kannst",
+          "example": "Ich kann schwimmen.",
+          "exampleMeaning": "I can swim.",
+          "cloze": "Ich [kann] schwimmen.",
+          "clozeOptions": [
+            "muss",
+            "will"
+          ],
+          "clozeMeaning": "I can swim."
+        },
+        {
+          "id": "irr_muss",
+          "prompt": "I must; I have to",
+          "answer": "ich muss",
+          "audio": "ich muss",
+          "meaning": "müssen: ich muss",
+          "example": "Ich muss arbeiten.",
+          "exampleMeaning": "I have to work.",
+          "cloze": "Ich [muss] arbeiten.",
+          "clozeOptions": [
+            "kann",
+            "darf"
+          ],
+          "clozeMeaning": "I have to work."
+        },
+        {
+          "id": "irr_will",
+          "prompt": "I want",
+          "answer": "ich will",
+          "audio": "ich will",
+          "meaning": "wollen: ich will (not \"I will\")",
+          "example": "Ich will nach Berlin fahren.",
+          "exampleMeaning": "I want to go to Berlin.",
+          "cloze": "Ich [will] nach Berlin fahren.",
+          "clozeOptions": [
+            "werde",
+            "muss"
+          ],
+          "clozeMeaning": "I want to go to Berlin."
+        },
+        {
+          "id": "irr_moechte",
+          "prompt": "I'd like",
+          "answer": "ich möchte",
+          "audio": "ich möchte",
+          "meaning": "the polite way to want",
+          "example": "Ich möchte ein Wasser.",
+          "exampleMeaning": "I'd like a water.",
+          "cloze": "Ich [möchte] ein Wasser.",
+          "clozeOptions": [
+            "mag",
+            "muss"
+          ],
+          "clozeMeaning": "I'd like a water."
+        },
+        {
+          "id": "irr_darf",
+          "prompt": "may I",
+          "answer": "darf ich",
+          "audio": "darf ich",
+          "meaning": "dürfen: to be allowed",
+          "example": "Darf ich hier sitzen?",
+          "exampleMeaning": "May I sit here?",
+          "cloze": "[Darf] ich hier sitzen?",
+          "clozeOptions": [
+            "Muss",
+            "Will"
+          ],
+          "clozeMeaning": "May I sit here?"
+        },
+        {
+          "id": "irr_kannst",
+          "prompt": "can you (du)",
+          "answer": "kannst du",
+          "audio": "kannst du",
+          "example": "Kannst du mir helfen?",
+          "exampleMeaning": "Can you help me?",
+          "cloze": "[Kannst] du mir helfen?",
+          "clozeOptions": [
+            "Kann",
+            "Könnt"
+          ],
+          "clozeMeaning": "Can you help me?"
+        },
+        {
+          "id": "irr_mag",
+          "prompt": "I like",
+          "answer": "ich mag",
+          "audio": "ich mag",
+          "meaning": "mögen + a noun: I like it",
+          "example": "Ich mag Schokolade.",
+          "exampleMeaning": "I like chocolate.",
+          "cloze": "Ich [mag] Schokolade.",
+          "clozeOptions": [
+            "möchte",
+            "kann"
+          ],
+          "clozeMeaning": "I like chocolate."
+        }
+      ]
+    },
+    {
+      "id": "irr_imperativ",
+      "title": "Commands",
+      "description": "The imperative. (A2)",
+      "xpPerCard": 13,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "irr_komm",
+          "prompt": "Come! (du)",
+          "answer": "Komm",
+          "audio": "Komm",
+          "meaning": "du-command: stem, no du",
+          "example": "Komm schnell!",
+          "exampleMeaning": "Come quickly!",
+          "cloze": "[Komm] schnell!",
+          "clozeOptions": [
+            "Kommst",
+            "Kommt"
+          ],
+          "clozeMeaning": "Come quickly!"
+        },
+        {
+          "id": "irr_kommen_sie",
+          "prompt": "Come! (Sie)",
+          "answer": "Kommen Sie",
+          "audio": "Kommen Sie",
+          "meaning": "Sie-command: verb + Sie",
+          "example": "Kommen Sie bitte herein!",
+          "exampleMeaning": "Please come in!",
+          "cloze": "[Kommen] Sie bitte herein!",
+          "clozeOptions": [
+            "Komm",
+            "Kommt"
+          ],
+          "clozeMeaning": "Please come in!"
+        },
+        {
+          "id": "irr_kommt",
+          "prompt": "Come! (you all)",
+          "answer": "Kommt",
+          "audio": "Kommt",
+          "meaning": "ihr-command: like the ihr form",
+          "example": "Kinder, kommt essen!",
+          "exampleMeaning": "Children, come and eat!",
+          "cloze": "Kinder, [kommt] essen!",
+          "clozeOptions": [
+            "komm",
+            "kommen"
+          ],
+          "clozeMeaning": "Children, come and eat!"
+        },
+        {
+          "id": "irr_nimm",
+          "prompt": "Take! (du)",
+          "answer": "Nimm",
+          "audio": "Nimm",
+          "meaning": "e → i verbs keep the change: nimm",
+          "example": "Nimm doch noch ein Stück!",
+          "exampleMeaning": "Have another piece!",
+          "cloze": "[Nimm] doch noch ein Stück!",
+          "clozeOptions": [
+            "Nehm",
+            "Nimmst"
+          ],
+          "clozeMeaning": "Have another piece!"
+        },
+        {
+          "id": "irr_sei",
+          "prompt": "Be quiet! (du)",
+          "answer": "Sei ruhig",
+          "audio": "Sei ruhig",
+          "meaning": "sein → sei",
+          "example": "Sei bitte ruhig!",
+          "exampleMeaning": "Please be quiet!",
+          "cloze": "[Sei] bitte ruhig!",
+          "clozeOptions": [
+            "Bist",
+            "Seid"
+          ],
+          "clozeMeaning": "Please be quiet!"
+        },
+        {
+          "id": "irr_lass_uns",
+          "prompt": "Let's go",
+          "answer": "Lass uns gehen",
+          "audio": "Lass uns gehen",
+          "example": "Lass uns nach Hause gehen.",
+          "exampleMeaning": "Let's go home.",
+          "cloze": "[Lass] uns nach Hause gehen.",
+          "clozeOptions": [
+            "Lasst",
+            "Lassen"
+          ],
+          "clozeMeaning": "Let's go home."
+        }
+      ]
+    }
+  ]
+}

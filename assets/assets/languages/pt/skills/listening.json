@@ -1,0 +1,451 @@
+{
+  "id": "listening",
+  "name": "Listening",
+  "concept": "Everyday phrases by ear",
+  "description": "Phrases you will hear in cafés, shops and on the bus.",
+  "icon": "ear",
+  "color": "#2A9D8F",
+  "requires": {
+    "basics": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Listener",
+      "label": "Title: Listener"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Eavesdropper",
+      "label": "Title: Eavesdropper"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Ear",
+      "label": "Title: Master of the Ear"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lis_daily",
+      "title": "Everyday Phrases",
+      "description": "Things you will hear. (A1)",
+      "xpPerCard": 10,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_mais_alguma",
+          "prompt": "Mais alguma coisa?",
+          "answer": "Anything else?"
+        },
+        {
+          "id": "lis_pois_nao",
+          "prompt": "Pois não?",
+          "answer": "Can I help you?"
+        },
+        {
+          "id": "lis_ta_bom",
+          "prompt": "Tá bom.",
+          "answer": "OK. Fine."
+        },
+        {
+          "id": "lis_claro",
+          "prompt": "Claro!",
+          "answer": "Of course!"
+        },
+        {
+          "id": "lis_valeu",
+          "prompt": "Valeu!",
+          "answer": "Thanks! Cheers!"
+        },
+        {
+          "id": "lis_imagina",
+          "prompt": "Imagina!",
+          "answer": "Don't mention it!"
+        },
+        {
+          "id": "lis_um_momento",
+          "prompt": "Um momento, por favor.",
+          "answer": "One moment, please."
+        },
+        {
+          "id": "lis_como",
+          "prompt": "Como?",
+          "answer": "Pardon?"
+        }
+      ]
+    },
+    {
+      "id": "lis_travel",
+      "title": "On the Move",
+      "description": "Buses and directions. (A1)",
+      "xpPerCard": 10,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_ponto",
+          "prompt": "Onde fica o ponto de ônibus?",
+          "answer": "Where is the bus stop?"
+        },
+        {
+          "id": "lis_atrasado",
+          "prompt": "O ônibus está atrasado.",
+          "answer": "The bus is late."
+        },
+        {
+          "id": "lis_passagem",
+          "prompt": "Passagem, por favor.",
+          "answer": "Ticket, please."
+        },
+        {
+          "id": "lis_em_frente",
+          "prompt": "Siga em frente.",
+          "answer": "Go straight on."
+        },
+        {
+          "id": "lis_esquerda",
+          "prompt": "Depois à esquerda.",
+          "answer": "Then left."
+        },
+        {
+          "id": "lis_direita",
+          "prompt": "A primeira à direita.",
+          "answer": "The first on the right."
+        },
+        {
+          "id": "lis_longe",
+          "prompt": "É longe?",
+          "answer": "Is it far?"
+        },
+        {
+          "id": "lis_proxima",
+          "prompt": "Próxima parada: Centro.",
+          "answer": "Next stop: City Centre."
+        }
+      ]
+    },
+    {
+      "id": "lis_a2",
+      "title": "Small Talk",
+      "description": "Chatting. (A2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_que_faz",
+          "prompt": "O que você faz da vida?",
+          "answer": "What do you do for a living?"
+        },
+        {
+          "id": "lis_ha_quanto",
+          "prompt": "Há quanto tempo você mora aqui?",
+          "answer": "How long have you lived here?"
+        },
+        {
+          "id": "lis_bom_fds",
+          "prompt": "Bom fim de semana!",
+          "answer": "Have a nice weekend!"
+        },
+        {
+          "id": "lis_igualmente",
+          "prompt": "Obrigado, igualmente!",
+          "answer": "Thanks, you too!"
+        },
+        {
+          "id": "lis_que_legal",
+          "prompt": "Que legal!",
+          "answer": "How cool!"
+        },
+        {
+          "id": "lis_que_pena",
+          "prompt": "Que pena!",
+          "answer": "What a pity!"
+        },
+        {
+          "id": "lis_to_a_fim",
+          "prompt": "Não tô a fim.",
+          "answer": "I don't feel like it."
+        },
+        {
+          "id": "lis_nao_tem_problema",
+          "prompt": "Não tem problema.",
+          "answer": "No problem."
+        },
+        {
+          "id": "lis_divirta_se",
+          "prompt": "Divirta-se!",
+          "answer": "Have fun!"
+        },
+        {
+          "id": "lis_parabens",
+          "prompt": "Parabéns!",
+          "answer": "Congratulations! Happy birthday!"
+        }
+      ]
+    },
+    {
+      "id": "lis_b1",
+      "title": "Announcements and Phone Calls",
+      "description": "Avisos. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_atencao",
+          "prompt": "Atenção, senhores passageiros.",
+          "answer": "Attention, passengers."
+        },
+        {
+          "id": "lis_cancelado",
+          "prompt": "O voo foi cancelado.",
+          "answer": "The flight has been cancelled."
+        },
+        {
+          "id": "lis_greve",
+          "prompt": "Hoje tem greve de ônibus.",
+          "answer": "There's a bus strike today."
+        },
+        {
+          "id": "lis_bagagem",
+          "prompt": "Não deixe sua bagagem sozinha.",
+          "answer": "Do not leave your luggage unattended."
+        },
+        {
+          "id": "lis_alo",
+          "prompt": "Alô, quem fala?",
+          "answer": "Hello, who is speaking?"
+        },
+        {
+          "id": "lis_recado",
+          "prompt": "Posso deixar um recado?",
+          "answer": "Can I leave a message?"
+        },
+        {
+          "id": "lis_vou_transferir",
+          "prompt": "Vou transferir a ligação.",
+          "answer": "I'll transfer the call."
+        },
+        {
+          "id": "lis_retorno",
+          "prompt": "Eu te retorno mais tarde.",
+          "answer": "I'll call you back later."
+        },
+        {
+          "id": "lis_engano",
+          "prompt": "Foi engano.",
+          "answer": "Wrong number."
+        },
+        {
+          "id": "lis_repetir",
+          "prompt": "Pode repetir, por favor?",
+          "answer": "Could you repeat that, please?"
+        },
+        {
+          "id": "lis_caiu",
+          "prompt": "A ligação caiu.",
+          "answer": "The call dropped."
+        },
+        {
+          "id": "lis_sem_sinal",
+          "prompt": "Estou sem sinal.",
+          "answer": "I've got no signal."
+        }
+      ]
+    },
+    {
+      "id": "lis_b2",
+      "title": "Colloquial Portuguese",
+      "description": "A língua falada. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "lis_e_dai",
+          "prompt": "E daí?",
+          "answer": "So what?"
+        },
+        {
+          "id": "lis_besteira",
+          "prompt": "Besteira!",
+          "answer": "Nonsense!"
+        },
+        {
+          "id": "lis_que_loucura",
+          "prompt": "Que loucura!",
+          "answer": "That's crazy!"
+        },
+        {
+          "id": "lis_ah_ta",
+          "prompt": "Ah, tá!",
+          "answer": "Oh, I see!"
+        },
+        {
+          "id": "lis_vamos_ver",
+          "prompt": "Vamos ver.",
+          "answer": "We'll see."
+        },
+        {
+          "id": "lis_serio",
+          "prompt": "Sério?",
+          "answer": "Seriously?"
+        },
+        {
+          "id": "lis_nem_ideia",
+          "prompt": "Não faço a menor ideia.",
+          "answer": "I haven't the faintest idea."
+        },
+        {
+          "id": "lis_relaxa",
+          "prompt": "Relaxa!",
+          "answer": "Relax! Chill!"
+        },
+        {
+          "id": "lis_faz_sentido",
+          "prompt": "Faz sentido.",
+          "answer": "Makes sense."
+        },
+        {
+          "id": "lis_to_morto",
+          "prompt": "Tô morto de cansado.",
+          "answer": "I'm dead tired."
+        }
+      ]
+    },
+    {
+      "id": "lis_c1",
+      "title": "Fast Speech",
+      "description": "Spoken shortcuts. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_ce_ta",
+          "prompt": "Cê tá bem?",
+          "answer": "Are you OK? (você está)"
+        },
+        {
+          "id": "lis_pra",
+          "prompt": "Vou pra casa.",
+          "answer": "I'm going home. (para → pra)"
+        },
+        {
+          "id": "lis_num_sei",
+          "prompt": "Num sei, não.",
+          "answer": "Dunno. (não sei)"
+        },
+        {
+          "id": "lis_ta_ligado",
+          "prompt": "Tá ligado?",
+          "answer": "Get it? You know?"
+        },
+        {
+          "id": "lis_partiu",
+          "prompt": "Partiu praia!",
+          "answer": "Beach, let's go!"
+        },
+        {
+          "id": "lis_bora",
+          "prompt": "Bora!",
+          "answer": "Let's go! (vamos embora)"
+        },
+        {
+          "id": "lis_ce_viu",
+          "prompt": "Cê viu isso?",
+          "answer": "Did you see that?"
+        },
+        {
+          "id": "lis_to_nem_ai",
+          "prompt": "Tô nem aí.",
+          "answer": "I couldn't care less."
+        },
+        {
+          "id": "lis_fala_serio",
+          "prompt": "Fala sério!",
+          "answer": "Get real! No way!"
+        },
+        {
+          "id": "lis_demorou",
+          "prompt": "Demorou!",
+          "answer": "Sure! Deal! (Brazil)"
+        }
+      ]
+    }
+  ]
+}

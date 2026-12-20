@@ -1,0 +1,353 @@
+{
+  "id": "en_es",
+  "name": "English",
+  "nativeName": "Inglés para hispanohablantes",
+  "from": "es",
+  "skills": [
+    "skills/sounds.json",
+    "skills/lexicon.json",
+    "skills/false_friends.json",
+    "skills/to_be.json",
+    "skills/present.json",
+    "skills/numbers.json",
+    "skills/listening.json",
+    "skills/sentences.json",
+    "skills/past.json",
+    "skills/pronouns.json",
+    "skills/prepositions.json",
+    "skills/future.json",
+    "skills/modals.json",
+    "skills/comparatives.json",
+    "skills/reading.json"
+  ],
+  "speech": {
+    "locale": "en-US",
+    "locales": [
+      "en-US",
+      "en-GB",
+      "en-AU"
+    ]
+  },
+  "planets": [
+    {
+      "id": "echo",
+      "name": "Echo",
+      "skills": [
+        "sounds"
+      ],
+      "palette": {
+        "base": "#7FA3C9",
+        "shade": "#3B5470",
+        "highlight": "#C4DAF0",
+        "accent": "#8FBCE0"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {},
+      "subtitle": "Mundo de montañas que responden"
+    },
+    {
+      "id": "wordhaven",
+      "name": "Wordhaven",
+      "skills": [
+        "lexicon"
+      ],
+      "palette": {
+        "base": "#3E9E5C",
+        "shade": "#1D5230",
+        "highlight": "#8FDB9F",
+        "accent": "#6FBF73"
+      },
+      "features": {
+        "rings": false,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "sounds": 12
+        }
+      },
+      "subtitle": "Puerto de las palabras"
+    },
+    {
+      "id": "mirage",
+      "name": "Mirage",
+      "skills": [
+        "false_friends"
+      ],
+      "palette": {
+        "base": "#D9A05B",
+        "shade": "#73502A",
+        "highlight": "#F5D6A3",
+        "accent": "#E07A9B"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "lexicon": 15
+        }
+      },
+      "subtitle": "Desierto de espejismos y falsos amigos"
+    },
+    {
+      "id": "beacon",
+      "name": "Beacon",
+      "skills": [
+        "to_be"
+      ],
+      "palette": {
+        "base": "#3B86C4",
+        "shade": "#1B4468",
+        "highlight": "#8CCBF0",
+        "accent": "#5BC0EB"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "false_friends": 10
+        }
+      },
+      "subtitle": "Mundo helado de faros"
+    },
+    {
+      "id": "routine",
+      "name": "Routine",
+      "skills": [
+        "present"
+      ],
+      "palette": {
+        "base": "#C9A13B",
+        "shade": "#6B521B",
+        "highlight": "#F0D98A",
+        "accent": "#E0C84F"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "to_be": 15
+        }
+      },
+      "subtitle": "Mundo fábrica de la rutina diaria"
+    },
+    {
+      "id": "clockwork",
+      "name": "Clockwork",
+      "skills": [
+        "numbers",
+        "listening"
+      ],
+      "palette": {
+        "base": "#D9773A",
+        "shade": "#73381A",
+        "highlight": "#F6B784",
+        "accent": "#F28F3B"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "present": 15
+        }
+      },
+      "subtitle": "Luna de relojes y números"
+    },
+    {
+      "id": "syntax",
+      "name": "Syntax",
+      "skills": [
+        "sentences"
+      ],
+      "palette": {
+        "base": "#7E64C9",
+        "shade": "#3D2B70",
+        "highlight": "#C4B2F2",
+        "accent": "#9B7FE0"
+      },
+      "features": {
+        "rings": true,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "numbers": 15,
+          "listening": 12
+        }
+      },
+      "subtitle": "Mundo de cristal de las oraciones"
+    },
+    {
+      "id": "yesterday",
+      "name": "Yesterday",
+      "skills": [
+        "past"
+      ],
+      "palette": {
+        "base": "#B85A45",
+        "shade": "#5E2A1F",
+        "highlight": "#E8A08C",
+        "accent": "#D96C4F"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "sentences": 12
+        }
+      },
+      "subtitle": "Mundo en ruinas del pasado"
+    },
+    {
+      "id": "mirror",
+      "name": "Mirror",
+      "skills": [
+        "pronouns"
+      ],
+      "palette": {
+        "base": "#3FA88E",
+        "shade": "#1C5446",
+        "highlight": "#93E0C9",
+        "accent": "#4FC1A6"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "past": 15
+        }
+      },
+      "subtitle": "Mundo espejo de quién es quién"
+    },
+    {
+      "id": "anchor",
+      "name": "Anchor",
+      "skills": [
+        "prepositions"
+      ],
+      "palette": {
+        "base": "#A65BC4",
+        "shade": "#512A63",
+        "highlight": "#DDA8F0",
+        "accent": "#C46BD9"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "pronouns": 12
+        }
+      },
+      "subtitle": "Puerto de in, on y at"
+    },
+    {
+      "id": "tomorrow",
+      "name": "Tomorrow",
+      "skills": [
+        "future"
+      ],
+      "palette": {
+        "base": "#3B86C4",
+        "shade": "#1B4468",
+        "highlight": "#8CCBF0",
+        "accent": "#5BC0EB"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "prepositions": 12
+        }
+      },
+      "subtitle": "Mundo del amanecer y los planes"
+    },
+    {
+      "id": "compass",
+      "name": "Compass",
+      "skills": [
+        "modals"
+      ],
+      "palette": {
+        "base": "#C9963B",
+        "shade": "#6B4C1B",
+        "highlight": "#F0D08A",
+        "accent": "#E0A84F"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "future": 12
+        }
+      },
+      "subtitle": "Mundo brújula de consejos y reglas"
+    },
+    {
+      "id": "summit",
+      "name": "Summit",
+      "skills": [
+        "comparatives"
+      ],
+      "palette": {
+        "base": "#7FA347",
+        "shade": "#3D5221",
+        "highlight": "#C4E08F",
+        "accent": "#8FB84F"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "modals": 12
+        }
+      },
+      "subtitle": "Cordillera de lo más alto"
+    },
+    {
+      "id": "archive",
+      "name": "Archive",
+      "skills": [
+        "reading"
+      ],
+      "palette": {
+        "base": "#9C7A5B",
+        "shade": "#4D3A28",
+        "highlight": "#D9BFA3",
+        "accent": "#B8946B"
+      },
+      "features": {
+        "rings": true,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "sentences": 15
+        }
+      },
+      "subtitle": "Luna biblioteca de carteles y mensajes"
+    }
+  ]
+}

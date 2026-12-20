@@ -1,0 +1,209 @@
+{
+  "id": "sounds",
+  "name": "Sounds",
+  "concept": "Long vowels and the small っ",
+  "description": "Japanese counts beats. A long vowel or a small っ adds one, and changes the word: おばさん is your aunt, おばあさん your grandmother.",
+  "icon": "ear",
+  "color": "#E0A84F",
+  "requires": {
+    "katakana": 4
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word is it?",
+    "listen_choice": "Which word did you hear? Count the beats",
+    "speak": "Say it, keeping every beat"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Beat Counter",
+      "label": "Title: Beat Counter"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Rhythm Keeper",
+      "label": "Title: Rhythm Keeper"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Sounds",
+      "label": "Title: Master of Sounds"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "snd_long",
+      "title": "Long Vowels",
+      "description": "おばさん or おばあさん: one extra beat. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "snd_obasan",
+          "prompt": "おばさん",
+          "answer": "aunt",
+          "meaning": "four beats: o-ba-sa-n"
+        },
+        {
+          "id": "snd_obaasan",
+          "prompt": "おばあさん",
+          "answer": "grandmother",
+          "meaning": "five beats: o-ba-a-sa-n; hold the a"
+        },
+        {
+          "id": "snd_ojisan",
+          "prompt": "おじさん",
+          "answer": "uncle",
+          "meaning": "o-ji-sa-n"
+        },
+        {
+          "id": "snd_ojiisan",
+          "prompt": "おじいさん",
+          "answer": "grandfather",
+          "meaning": "o-ji-i-sa-n; hold the i"
+        },
+        {
+          "id": "snd_biru",
+          "prompt": "ビル",
+          "answer": "building",
+          "meaning": "two beats"
+        },
+        {
+          "id": "snd_biiru",
+          "prompt": "ビール",
+          "answer": "beer (the drink)",
+          "meaning": "three beats: ー holds the i"
+        },
+        {
+          "id": "snd_yuki",
+          "prompt": "ゆき",
+          "answer": "snow",
+          "meaning": "two beats"
+        },
+        {
+          "id": "snd_yuuki",
+          "prompt": "ゆうき",
+          "answer": "courage",
+          "meaning": "three beats: yu-u-ki"
+        },
+        {
+          "id": "snd_e",
+          "prompt": "え",
+          "answer": "picture",
+          "meaning": "one beat"
+        },
+        {
+          "id": "snd_ee",
+          "prompt": "ええ",
+          "answer": "yes (casual)",
+          "meaning": "two beats"
+        }
+      ]
+    },
+    {
+      "id": "snd_small_tsu",
+      "title": "The Small っ",
+      "description": "きて or きって: a silent beat. (A1)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "snd_kite",
+          "prompt": "きて",
+          "answer": "come (and…)",
+          "meaning": "two beats"
+        },
+        {
+          "id": "snd_kitte",
+          "prompt": "きって",
+          "answer": "stamp (postage)",
+          "meaning": "three beats: pause before t"
+        },
+        {
+          "id": "snd_saka",
+          "prompt": "さか",
+          "answer": "slope",
+          "meaning": "two beats"
+        },
+        {
+          "id": "snd_sakka",
+          "prompt": "さっか",
+          "answer": "writer",
+          "meaning": "three beats: pause before k"
+        },
+        {
+          "id": "snd_oto",
+          "prompt": "おと",
+          "answer": "sound",
+          "meaning": "two beats"
+        },
+        {
+          "id": "snd_otto",
+          "prompt": "おっと",
+          "answer": "husband",
+          "meaning": "three beats: pause before t"
+        },
+        {
+          "id": "snd_ita",
+          "prompt": "いた",
+          "answer": "was there",
+          "meaning": "two beats"
+        },
+        {
+          "id": "snd_itta",
+          "prompt": "いった",
+          "answer": "went",
+          "meaning": "three beats: pause before t"
+        }
+      ]
+    }
+  ]
+}

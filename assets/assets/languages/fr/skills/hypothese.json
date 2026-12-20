@@ -1,0 +1,392 @@
+{
+  "id": "hypothese",
+  "name": "If Only…",
+  "concept": "Si clauses and the past conditional",
+  "description": "All three si patterns, and regret: si j'avais su, je serais venu. The past conditional is the conditional of avoir/être + participle.",
+  "icon": "verb",
+  "color": "#C97B5B",
+  "requires": {
+    "subjonctif": 10,
+    "future": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Dreamer",
+      "label": "Title: Dreamer"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "What-If Pilot",
+      "label": "Title: What-If Pilot"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Maybes",
+      "label": "Title: Master of Maybes"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fhy_si",
+      "title": "Three Kinds of If",
+      "description": "Si + présent, imparfait, plus-que-parfait. (B2)",
+      "xpPerCard": 19,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fhy_si_present",
+          "prompt": "if it rains, I'll stay",
+          "answer": "s'il pleut, je reste",
+          "audio": "s'il pleut, je reste",
+          "meaning": "si + présent → présent or futur",
+          "example": "S'il pleut demain, je resterai chez moi.",
+          "exampleMeaning": "If it rains tomorrow, I'll stay home.",
+          "cloze": "S'il [pleut] demain, je resterai chez moi.",
+          "clozeOptions": [
+            "pleuvait",
+            "pleuvra"
+          ],
+          "clozeMeaning": "If it rains tomorrow, I'll stay home."
+        },
+        {
+          "id": "fhy_si_imparfait",
+          "prompt": "if I were rich",
+          "answer": "si j'étais riche",
+          "audio": "si j'étais riche",
+          "meaning": "si + imparfait → conditionnel; never si + conditionnel",
+          "example": "Si j'étais riche, j'achèterais une île.",
+          "exampleMeaning": "If I were rich, I'd buy an island.",
+          "cloze": "Si j'[étais] riche, j'achèterais une île.",
+          "clozeOptions": [
+            "serais",
+            "suis"
+          ],
+          "clozeMeaning": "If I were rich, I'd buy an island."
+        },
+        {
+          "id": "fhy_si_pqp",
+          "prompt": "if I had known",
+          "answer": "si j'avais su",
+          "audio": "si j'avais su",
+          "meaning": "si + plus-que-parfait → conditionnel passé",
+          "example": "Si j'avais su, je serais venu.",
+          "exampleMeaning": "If I'd known, I would have come.",
+          "cloze": "Si j'[avais su], je serais venu.",
+          "clozeOptions": [
+            "aurais su",
+            "ai su"
+          ],
+          "clozeMeaning": "If I'd known, I would have come."
+        },
+        {
+          "id": "fhy_serais_venu",
+          "prompt": "I would have come",
+          "answer": "je serais venu",
+          "audio": "je serais venu",
+          "example": "Je serais venu, mais j'étais malade.",
+          "exampleMeaning": "I would have come, but I was ill.",
+          "cloze": "Je [serais] venu, mais j'étais malade.",
+          "clozeOptions": [
+            "suis",
+            "étais"
+          ],
+          "clozeMeaning": "I would have come, but I was ill."
+        },
+        {
+          "id": "fhy_aurais_du",
+          "prompt": "I should have",
+          "answer": "j'aurais dû",
+          "audio": "j'aurais dû",
+          "example": "J'aurais dû t'écouter.",
+          "exampleMeaning": "I should have listened to you.",
+          "cloze": "J'[aurais dû] t'écouter.",
+          "clozeOptions": [
+            "ai dû",
+            "devais"
+          ],
+          "clozeMeaning": "I should have listened to you."
+        },
+        {
+          "id": "fhy_aurait_pu",
+          "prompt": "it could have been worse",
+          "answer": "ça aurait pu être pire",
+          "audio": "ça aurait pu être pire",
+          "example": "Ça aurait pu être pire.",
+          "exampleMeaning": "It could have been worse.",
+          "cloze": "Ça [aurait pu] être pire.",
+          "clozeOptions": [
+            "a pu",
+            "pourrait"
+          ],
+          "clozeMeaning": "It could have been worse."
+        }
+      ]
+    },
+    {
+      "id": "fhy_more",
+      "title": "Other Ways to Suppose",
+      "description": "Au cas où, même si, à moins que. (B2)",
+      "xpPerCard": 19,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "fhy_au_cas_ou",
+          "prompt": "in case",
+          "answer": "au cas où",
+          "audio": "au cas où",
+          "meaning": "+ conditional",
+          "example": "Prends un parapluie au cas où il pleuvrait.",
+          "exampleMeaning": "Take an umbrella in case it rains.",
+          "cloze": "Prends un parapluie [au cas où] il pleuvrait.",
+          "clozeOptions": [
+            "même si",
+            "pourvu que"
+          ],
+          "clozeMeaning": "Take an umbrella in case it rains."
+        },
+        {
+          "id": "fhy_meme_si",
+          "prompt": "even if",
+          "answer": "même si",
+          "audio": "même si",
+          "meaning": "+ indicative",
+          "example": "Même si c'est difficile, je continue.",
+          "exampleMeaning": "Even if it's hard, I'm carrying on.",
+          "cloze": "[Même si] c'est difficile, je continue.",
+          "clozeOptions": [
+            "Bien que",
+            "Au cas où"
+          ],
+          "clozeMeaning": "Even if it's hard, I'm carrying on."
+        },
+        {
+          "id": "fhy_a_moins_que",
+          "prompt": "unless",
+          "answer": "à moins que",
+          "audio": "à moins que",
+          "meaning": "+ subjunctive",
+          "example": "J'irai, à moins qu'il fasse trop froid.",
+          "exampleMeaning": "I'll go, unless it's too cold.",
+          "cloze": "J'irai, [à moins qu']il fasse trop froid.",
+          "clozeOptions": [
+            "même s",
+            "au cas où"
+          ],
+          "clozeMeaning": "I'll go, unless it's too cold."
+        },
+        {
+          "id": "fhy_pourvu_que",
+          "prompt": "as long as; let's hope",
+          "answer": "pourvu que",
+          "audio": "pourvu que",
+          "meaning": "+ subjunctive",
+          "example": "Pourvu qu'il fasse beau !",
+          "exampleMeaning": "Let's hope the weather's nice!",
+          "cloze": "[Pourvu qu']il fasse beau !",
+          "clozeOptions": [
+            "Même s",
+            "Au cas où"
+          ],
+          "clozeMeaning": "Let's hope the weather's nice!"
+        },
+        {
+          "id": "fhy_sinon",
+          "prompt": "otherwise; or else",
+          "answer": "sinon",
+          "audio": "sinon",
+          "example": "Dépêche-toi, sinon on va rater le train.",
+          "exampleMeaning": "Hurry up, or else we'll miss the train.",
+          "cloze": "Dépêche-toi, [sinon] on va rater le train.",
+          "clozeOptions": [
+            "si",
+            "donc"
+          ],
+          "clozeMeaning": "Hurry up, or else we'll miss the train."
+        },
+        {
+          "id": "fhy_a_ta_place",
+          "prompt": "if I were you",
+          "answer": "à ta place",
+          "audio": "à ta place",
+          "meaning": "literally: in your place",
+          "example": "À ta place, je n'hésiterais pas.",
+          "exampleMeaning": "If I were you, I wouldn't hesitate.",
+          "cloze": "[À ta place], je n'hésiterais pas.",
+          "clozeOptions": [
+            "Si tu étais",
+            "Au cas où"
+          ],
+          "clozeMeaning": "If I were you, I wouldn't hesitate."
+        }
+      ]
+    },
+    {
+      "id": "fhy_causatif",
+      "title": "Faire Faire",
+      "description": "Getting things done. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fhy_faire_reparer",
+          "prompt": "I'm having my car repaired",
+          "answer": "je fais réparer ma voiture",
+          "audio": "je fais réparer ma voiture",
+          "meaning": "faire + infinitive: have something done",
+          "example": "Je fais réparer ma voiture.",
+          "exampleMeaning": "I'm getting my car repaired.",
+          "cloze": "Je [fais] réparer ma voiture.",
+          "clozeOptions": [
+            "suis",
+            "ai"
+          ],
+          "clozeMeaning": "I'm getting my car repaired."
+        },
+        {
+          "id": "fhy_se_faire_couper",
+          "prompt": "I got my hair cut",
+          "answer": "je me suis fait couper les cheveux",
+          "audio": "je me suis fait couper les cheveux",
+          "example": "Je me suis fait couper les cheveux.",
+          "exampleMeaning": "I had my hair cut.",
+          "cloze": "Je me suis [fait] couper les cheveux.",
+          "clozeOptions": [
+            "faite",
+            "faire"
+          ],
+          "clozeMeaning": "I had my hair cut."
+        },
+        {
+          "id": "fhy_faire_rire",
+          "prompt": "he makes me laugh",
+          "answer": "il me fait rire",
+          "audio": "il me fait rire",
+          "example": "Ce film me fait toujours rire.",
+          "exampleMeaning": "This film always makes me laugh.",
+          "cloze": "Ce film me [fait] toujours rire.",
+          "clozeOptions": [
+            "rend",
+            "laisse"
+          ],
+          "clozeMeaning": "This film always makes me laugh."
+        },
+        {
+          "id": "fhy_laisser_passer",
+          "prompt": "let me through",
+          "answer": "laissez-moi passer",
+          "audio": "laissez-moi passer",
+          "meaning": "laisser + infinitive: let",
+          "example": "Pardon, laissez-moi passer.",
+          "exampleMeaning": "Excuse me, let me through.",
+          "cloze": "Pardon, [laissez-moi] passer.",
+          "clozeOptions": [
+            "faites-moi",
+            "me laissez"
+          ],
+          "clozeMeaning": "Excuse me, let me through."
+        },
+        {
+          "id": "fhy_faire_savoir",
+          "prompt": "let me know",
+          "answer": "faites-moi savoir",
+          "audio": "faites-moi savoir",
+          "example": "Faites-moi savoir si vous venez.",
+          "exampleMeaning": "Let me know if you are coming.",
+          "cloze": "[Faites-moi] savoir si vous venez.",
+          "clozeOptions": [
+            "Laissez-moi",
+            "Rendez-moi"
+          ],
+          "clozeMeaning": "Let me know if you are coming."
+        },
+        {
+          "id": "fhy_se_faire_voler",
+          "prompt": "I had my phone stolen",
+          "answer": "je me suis fait voler mon portable",
+          "audio": "je me suis fait voler mon portable",
+          "meaning": "se faire + infinitive: something happens to you",
+          "example": "Je me suis fait voler mon portable dans le métro.",
+          "exampleMeaning": "My phone got stolen on the metro.",
+          "cloze": "Je me suis fait [voler] mon portable dans le métro.",
+          "clozeOptions": [
+            "volé",
+            "vole"
+          ],
+          "clozeMeaning": "My phone got stolen on the metro."
+        }
+      ]
+    }
+  ]
+}

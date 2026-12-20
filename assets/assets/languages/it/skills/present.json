@@ -1,0 +1,565 @@
+{
+  "id": "present",
+  "name": "Present Tense",
+  "concept": "-are, -ere, -ire verbs",
+  "description": "Drop the ending and add the right one: parlo, parli, parla, parliamo, parlate, parlano. The subject is often left out.",
+  "icon": "verb",
+  "color": "#3FA7D6",
+  "requires": {
+    "essere_avere": 6
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Doer",
+      "label": "Title: Doer"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Conjugator",
+      "label": "Title: Conjugator"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Present",
+      "label": "Title: Master of the Present"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pres_are",
+      "title": "-are Verbs",
+      "description": "parlare, abitare, mangiare. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pres_parlo",
+          "prompt": "I speak",
+          "answer": "parlo",
+          "audio": "parlo",
+          "meaning": "io: -o",
+          "example": "Parlo un po' di italiano.",
+          "exampleMeaning": "I speak a little Italian.",
+          "cloze": "[Parlo] un po' di italiano.",
+          "clozeOptions": [
+            "Parli",
+            "Parla"
+          ],
+          "clozeMeaning": "I speak a little Italian."
+        },
+        {
+          "id": "pres_abiti",
+          "prompt": "you live (tu)",
+          "answer": "abiti",
+          "audio": "abiti",
+          "meaning": "tu: -i",
+          "example": "Dove abiti?",
+          "exampleMeaning": "Where do you live?",
+          "cloze": "Dove [abiti]?",
+          "clozeOptions": [
+            "abito",
+            "abita"
+          ],
+          "clozeMeaning": "Where do you live?"
+        },
+        {
+          "id": "pres_mangia",
+          "prompt": "he eats; she eats",
+          "answer": "mangia",
+          "audio": "mangia",
+          "meaning": "lui/lei: -a",
+          "example": "Mangia sempre la pizza.",
+          "exampleMeaning": "He always eats pizza.",
+          "cloze": "[Mangia] sempre la pizza.",
+          "clozeOptions": [
+            "Mangio",
+            "Mangi"
+          ],
+          "clozeMeaning": "He always eats pizza."
+        },
+        {
+          "id": "pres_lavoriamo",
+          "prompt": "we work",
+          "answer": "lavoriamo",
+          "audio": "lavoriamo",
+          "meaning": "noi: -iamo",
+          "example": "Lavoriamo insieme.",
+          "exampleMeaning": "We work together.",
+          "cloze": "[Lavoriamo] insieme.",
+          "clozeOptions": [
+            "Lavorate",
+            "Lavorano"
+          ],
+          "clozeMeaning": "We work together."
+        },
+        {
+          "id": "pres_comprate",
+          "prompt": "you buy (you all)",
+          "answer": "comprate",
+          "audio": "comprate",
+          "meaning": "voi: -ate",
+          "example": "Cosa comprate?",
+          "exampleMeaning": "What are you buying?",
+          "cloze": "Cosa [comprate]?",
+          "clozeOptions": [
+            "comprano",
+            "compri"
+          ],
+          "clozeMeaning": "What are you buying?"
+        },
+        {
+          "id": "pres_arrivano",
+          "prompt": "they arrive",
+          "answer": "arrivano",
+          "audio": "arrivano",
+          "meaning": "loro: -ano",
+          "example": "Arrivano domani.",
+          "exampleMeaning": "They're arriving tomorrow.",
+          "cloze": "[Arrivano] domani.",
+          "clozeOptions": [
+            "Arriva",
+            "Arrivate"
+          ],
+          "clozeMeaning": "They're arriving tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "pres_ere_ire",
+      "title": "-ere and -ire Verbs",
+      "description": "leggere, dormire, finire. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "pres_leggo",
+          "prompt": "I read",
+          "answer": "leggo",
+          "audio": "leggo",
+          "meaning": "-ere: -o, -i, -e",
+          "example": "Leggo il giornale.",
+          "exampleMeaning": "I read the newspaper.",
+          "cloze": "[Leggo] il giornale.",
+          "clozeOptions": [
+            "Leggi",
+            "Legge"
+          ],
+          "clozeMeaning": "I read the newspaper."
+        },
+        {
+          "id": "pres_scrivi",
+          "prompt": "you write (tu)",
+          "answer": "scrivi",
+          "audio": "scrivi",
+          "example": "Scrivi una lettera?",
+          "exampleMeaning": "Are you writing a letter?",
+          "cloze": "[Scrivi] una lettera?",
+          "clozeOptions": [
+            "Scrivo",
+            "Scrive"
+          ],
+          "clozeMeaning": "Are you writing a letter?"
+        },
+        {
+          "id": "pres_prendono",
+          "prompt": "they take",
+          "answer": "prendono",
+          "audio": "prendono",
+          "meaning": "-ere loro: -ono",
+          "example": "Prendono il treno.",
+          "exampleMeaning": "They take the train.",
+          "cloze": "[Prendono] il treno.",
+          "clozeOptions": [
+            "Prendano",
+            "Prende"
+          ],
+          "clozeMeaning": "They take the train."
+        },
+        {
+          "id": "pres_dormo",
+          "prompt": "I sleep",
+          "answer": "dormo",
+          "audio": "dormo",
+          "meaning": "-ire: like -ere",
+          "example": "Dormo otto ore.",
+          "exampleMeaning": "I sleep eight hours.",
+          "cloze": "[Dormo] otto ore.",
+          "clozeOptions": [
+            "Dormi",
+            "Dorme"
+          ],
+          "clozeMeaning": "I sleep eight hours."
+        },
+        {
+          "id": "pres_parte",
+          "prompt": "he leaves; it departs",
+          "answer": "parte",
+          "audio": "parte",
+          "example": "Il treno parte alle sei.",
+          "exampleMeaning": "The train leaves at six.",
+          "cloze": "Il treno [parte] alle sei.",
+          "clozeOptions": [
+            "parto",
+            "parti"
+          ],
+          "clozeMeaning": "The train leaves at six."
+        },
+        {
+          "id": "pres_finisco",
+          "prompt": "I finish",
+          "answer": "finisco",
+          "audio": "finisco",
+          "meaning": "some -ire verbs add -isc-",
+          "example": "Finisco alle cinque.",
+          "exampleMeaning": "I finish at five.",
+          "cloze": "[Finisco] alle cinque.",
+          "clozeOptions": [
+            "Fino",
+            "Finisci"
+          ],
+          "clozeMeaning": "I finish at five."
+        }
+      ]
+    },
+    {
+      "id": "pres_vocab",
+      "title": "Verbs to Know",
+      "description": "Infinitives. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pres_cercare",
+          "prompt": "cercare",
+          "answer": "to look for"
+        },
+        {
+          "id": "pres_trovare",
+          "prompt": "trovare",
+          "answer": "to find"
+        },
+        {
+          "id": "pres_pagare",
+          "prompt": "pagare",
+          "answer": "to pay"
+        },
+        {
+          "id": "pres_aspettare",
+          "prompt": "aspettare",
+          "answer": "to wait (for)"
+        },
+        {
+          "id": "pres_capire",
+          "prompt": "capire",
+          "answer": "to understand"
+        },
+        {
+          "id": "pres_chiedere",
+          "prompt": "chiedere",
+          "answer": "to ask"
+        },
+        {
+          "id": "pres_vivere",
+          "prompt": "vivere",
+          "answer": "to live"
+        },
+        {
+          "id": "pres_aprire",
+          "prompt": "aprire",
+          "answer": "to open"
+        },
+        {
+          "id": "pres_chiudere",
+          "prompt": "chiudere",
+          "answer": "to close"
+        },
+        {
+          "id": "pres_ascoltare",
+          "prompt": "ascoltare",
+          "answer": "to listen to"
+        }
+      ]
+    },
+    {
+      "id": "pres_reflexive",
+      "title": "Reflexive Verbs",
+      "description": "mi alzo, ti chiami. (A2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pres_mi_alzo",
+          "prompt": "I get up",
+          "answer": "mi alzo",
+          "audio": "mi alzo",
+          "meaning": "alzarsi: mi, ti, si, ci, vi, si",
+          "example": "Mi alzo alle sette.",
+          "exampleMeaning": "I get up at seven.",
+          "cloze": "[Mi] alzo alle sette.",
+          "clozeOptions": [
+            "Ti",
+            "Si"
+          ],
+          "clozeMeaning": "I get up at seven."
+        },
+        {
+          "id": "pres_ti_svegli",
+          "prompt": "you wake up (tu)",
+          "answer": "ti svegli",
+          "audio": "ti svegli",
+          "example": "A che ora ti svegli?",
+          "exampleMeaning": "What time do you wake up?",
+          "cloze": "A che ora [ti] svegli?",
+          "clozeOptions": [
+            "mi",
+            "si"
+          ],
+          "clozeMeaning": "What time do you wake up?"
+        },
+        {
+          "id": "pres_si_veste",
+          "prompt": "she gets dressed",
+          "answer": "si veste",
+          "audio": "si veste",
+          "example": "Si veste in fretta.",
+          "exampleMeaning": "She gets dressed in a hurry.",
+          "cloze": "[Si] veste in fretta.",
+          "clozeOptions": [
+            "Ci",
+            "Mi"
+          ],
+          "clozeMeaning": "She gets dressed in a hurry."
+        },
+        {
+          "id": "pres_ci_vediamo",
+          "prompt": "we'll see each other; see you",
+          "answer": "ci vediamo",
+          "audio": "ci vediamo",
+          "example": "Ci vediamo domani!",
+          "exampleMeaning": "See you tomorrow!",
+          "cloze": "[Ci] vediamo domani!",
+          "clozeOptions": [
+            "Si",
+            "Vi"
+          ],
+          "clozeMeaning": "See you tomorrow!"
+        },
+        {
+          "id": "pres_mi_sono_divertito",
+          "prompt": "I had fun",
+          "answer": "mi sono divertito",
+          "audio": "mi sono divertito",
+          "meaning": "reflexives take essere in the past",
+          "example": "Mi sono divertito molto.",
+          "exampleMeaning": "I had a lot of fun.",
+          "cloze": "Mi [sono] divertito molto.",
+          "clozeOptions": [
+            "ho",
+            "è"
+          ],
+          "clozeMeaning": "I had a lot of fun."
+        },
+        {
+          "id": "pres_si_parla",
+          "prompt": "is spoken; one speaks",
+          "answer": "si parla",
+          "audio": "si parla",
+          "meaning": "si: one, people",
+          "example": "Qui si parla inglese.",
+          "exampleMeaning": "English is spoken here.",
+          "cloze": "Qui [si] parla inglese.",
+          "clozeOptions": [
+            "ci",
+            "ne"
+          ],
+          "clozeMeaning": "English is spoken here."
+        }
+      ]
+    },
+    {
+      "id": "pres_gerund",
+      "title": "Right Now",
+      "description": "stare + gerundio. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pres_sto_mangiando",
+          "prompt": "I'm eating (right now)",
+          "answer": "sto mangiando",
+          "audio": "sto mangiando",
+          "meaning": "-are → -ando",
+          "example": "Non posso, sto mangiando.",
+          "exampleMeaning": "I can't, I'm eating.",
+          "cloze": "Non posso, sto [mangiando].",
+          "clozeOptions": [
+            "mangiato",
+            "mangiare"
+          ],
+          "clozeMeaning": "I can't, I'm eating."
+        },
+        {
+          "id": "pres_stai_facendo",
+          "prompt": "you are doing (tu)",
+          "answer": "stai facendo",
+          "audio": "stai facendo",
+          "meaning": "fare → facendo",
+          "example": "Cosa stai facendo?",
+          "exampleMeaning": "What are you doing?",
+          "cloze": "Cosa stai [facendo]?",
+          "clozeOptions": [
+            "fando",
+            "fatto"
+          ],
+          "clozeMeaning": "What are you doing?"
+        },
+        {
+          "id": "pres_sta_piovendo",
+          "prompt": "it's raining",
+          "answer": "sta piovendo",
+          "audio": "sta piovendo",
+          "meaning": "-ere → -endo",
+          "example": "Prendi l'ombrello, sta piovendo.",
+          "exampleMeaning": "Take an umbrella, it's raining.",
+          "cloze": "Prendi l'ombrello, sta [piovendo].",
+          "clozeOptions": [
+            "piovuto",
+            "piove"
+          ],
+          "clozeMeaning": "Take an umbrella, it's raining."
+        },
+        {
+          "id": "pres_stavo_dormendo",
+          "prompt": "I was sleeping",
+          "answer": "stavo dormendo",
+          "audio": "stavo dormendo",
+          "example": "Stavo dormendo quando hai chiamato.",
+          "exampleMeaning": "I was sleeping when you called.",
+          "cloze": "[Stavo] dormendo quando hai chiamato.",
+          "clozeOptions": [
+            "Sto",
+            "Stavi"
+          ],
+          "clozeMeaning": "I was sleeping when you called."
+        },
+        {
+          "id": "pres_sto_per",
+          "prompt": "I'm about to go out",
+          "answer": "sto per uscire",
+          "audio": "sto per uscire",
+          "meaning": "stare per: about to",
+          "example": "Sto per uscire.",
+          "exampleMeaning": "I'm about to go out.",
+          "cloze": "Sto [per] uscire.",
+          "clozeOptions": [
+            "a",
+            "di"
+          ],
+          "clozeMeaning": "I'm about to go out."
+        },
+        {
+          "id": "pres_studiando",
+          "prompt": "by studying",
+          "answer": "studiando",
+          "audio": "studiando",
+          "meaning": "the gerund: by doing",
+          "example": "Si impara studiando.",
+          "exampleMeaning": "You learn by studying.",
+          "cloze": "Si impara [studiando].",
+          "clozeOptions": [
+            "studiare",
+            "studiato"
+          ],
+          "clozeMeaning": "You learn by studying."
+        }
+      ]
+    }
+  ]
+}

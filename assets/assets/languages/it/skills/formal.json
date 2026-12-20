@@ -1,0 +1,387 @@
+{
+  "id": "formal",
+  "name": "Formal Style",
+  "concept": "Implicit clauses and formal register",
+  "description": "Written Italian compresses clauses: Finito il lavoro, … Avendo letto il testo, … And the polished Lei of letters and offices.",
+  "icon": "scroll",
+  "color": "#355070",
+  "requires": {
+    "passive": 12,
+    "ipotesi": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Scribe",
+      "label": "Title: Scribe"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Official",
+      "label": "Title: Official"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Written Word",
+      "label": "Title: Master of the Written Word"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "frm_implicit",
+      "title": "Compressed Clauses",
+      "description": "Participle and gerund. (C1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "frm_finito",
+          "prompt": "once the work was finished",
+          "answer": "finito il lavoro",
+          "audio": "finito il lavoro",
+          "meaning": "participio assoluto",
+          "example": "Finito il lavoro, siamo usciti.",
+          "exampleMeaning": "Once the work was finished, we went out.",
+          "cloze": "[Finito] il lavoro, siamo usciti.",
+          "clozeOptions": [
+            "Finendo",
+            "Finire"
+          ],
+          "clozeMeaning": "Once the work was finished, we went out."
+        },
+        {
+          "id": "frm_avendo_letto",
+          "prompt": "having read",
+          "answer": "avendo letto",
+          "audio": "avendo letto",
+          "meaning": "gerundio passato",
+          "example": "Avendo letto il libro, conosco la storia.",
+          "exampleMeaning": "Having read the book, I know the story.",
+          "cloze": "[Avendo] letto il libro, conosco la storia.",
+          "clozeOptions": [
+            "Essendo",
+            "Avere"
+          ],
+          "clozeMeaning": "Having read the book, I know the story."
+        },
+        {
+          "id": "frm_essendo_arrivato",
+          "prompt": "having arrived",
+          "answer": "essendo arrivato",
+          "audio": "essendo arrivato",
+          "example": "Essendo arrivato tardi, ha perso il treno.",
+          "exampleMeaning": "Having arrived late, he missed the train.",
+          "cloze": "[Essendo] arrivato tardi, ha perso il treno.",
+          "clozeOptions": [
+            "Avendo",
+            "Stando"
+          ],
+          "clozeMeaning": "Having arrived late, he missed the train."
+        },
+        {
+          "id": "frm_dopo_essere",
+          "prompt": "after going out",
+          "answer": "dopo essere uscito",
+          "audio": "dopo essere uscito",
+          "meaning": "dopo + past infinitive",
+          "example": "Dopo essere uscito, ha chiamato Anna.",
+          "exampleMeaning": "After going out, he called Anna.",
+          "cloze": "Dopo [essere] uscito, ha chiamato Anna.",
+          "clozeOptions": [
+            "avere",
+            "stato"
+          ],
+          "clozeMeaning": "After going out, he called Anna."
+        },
+        {
+          "id": "frm_pur_essendo",
+          "prompt": "despite being",
+          "answer": "pur essendo",
+          "audio": "pur essendo",
+          "meaning": "pur + gerund: concession",
+          "example": "Pur essendo stanco, ha continuato.",
+          "exampleMeaning": "Despite being tired, he carried on.",
+          "cloze": "[Pur] essendo stanco, ha continuato.",
+          "clozeOptions": [
+            "Per",
+            "Pure"
+          ],
+          "clozeMeaning": "Despite being tired, he carried on."
+        },
+        {
+          "id": "frm_una_volta",
+          "prompt": "once (finished)",
+          "answer": "una volta",
+          "audio": "una volta",
+          "example": "Una volta arrivati, vi chiameremo.",
+          "exampleMeaning": "Once we've arrived, we'll call you.",
+          "cloze": "Una [volta] arrivati, vi chiameremo.",
+          "clozeOptions": [
+            "vota",
+            "tanto"
+          ],
+          "clozeMeaning": "Once we've arrived, we'll call you."
+        }
+      ]
+    },
+    {
+      "id": "frm_letters",
+      "title": "Formal Letters",
+      "description": "Gentile, Distinti saluti. (C1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "frm_gentile",
+          "prompt": "Dear Dr (formal opening)",
+          "answer": "Gentile Dottoressa",
+          "audio": "Gentile Dottoressa",
+          "example": "Gentile Dottoressa Rossi,",
+          "exampleMeaning": "Dear Dr Rossi,",
+          "cloze": "[Gentile] Dottoressa Rossi,",
+          "clozeOptions": [
+            "Cara",
+            "Ciao"
+          ],
+          "clozeMeaning": "Dear Dr Rossi,"
+        },
+        {
+          "id": "frm_con_la_presente",
+          "prompt": "with this letter; hereby",
+          "answer": "con la presente",
+          "audio": "con la presente",
+          "example": "Con la presente Le comunico la mia decisione.",
+          "exampleMeaning": "With this letter I inform you of my decision.",
+          "cloze": "Con la [presente] Le comunico la mia decisione.",
+          "clozeOptions": [
+            "lettera",
+            "mail"
+          ],
+          "clozeMeaning": "With this letter I inform you of my decision."
+        },
+        {
+          "id": "frm_in_allegato",
+          "prompt": "attached",
+          "answer": "in allegato",
+          "audio": "in allegato",
+          "example": "In allegato trova il mio curriculum.",
+          "exampleMeaning": "Please find my CV attached.",
+          "cloze": "In [allegato] trova il mio curriculum.",
+          "clozeOptions": [
+            "aggiunta",
+            "busta"
+          ],
+          "clozeMeaning": "Please find my CV attached."
+        },
+        {
+          "id": "frm_resto_a",
+          "prompt": "I remain at your disposal",
+          "answer": "resto a disposizione",
+          "audio": "resto a disposizione",
+          "example": "Resto a disposizione per ulteriori informazioni.",
+          "exampleMeaning": "I remain at your disposal for further information.",
+          "cloze": "Resto a [disposizione] per ulteriori informazioni.",
+          "clozeOptions": [
+            "posizione",
+            "proposito"
+          ],
+          "clozeMeaning": "I remain at your disposal for further information."
+        },
+        {
+          "id": "frm_distinti",
+          "prompt": "Yours faithfully",
+          "answer": "Distinti saluti",
+          "audio": "Distinti saluti",
+          "example": "Distinti saluti, Marco Bianchi",
+          "exampleMeaning": "Yours faithfully, Marco Bianchi",
+          "cloze": "[Distinti] saluti, Marco Bianchi",
+          "clozeOptions": [
+            "Tanti",
+            "Baci"
+          ],
+          "clozeMeaning": "Yours faithfully, Marco Bianchi"
+        },
+        {
+          "id": "frm_la_ringrazio",
+          "prompt": "I thank you (formal)",
+          "answer": "La ringrazio",
+          "audio": "La ringrazio",
+          "meaning": "La: formal you, object",
+          "example": "La ringrazio per la Sua attenzione.",
+          "exampleMeaning": "Thank you for your attention.",
+          "cloze": "[La] ringrazio per la Sua attenzione.",
+          "clozeOptions": [
+            "Ti",
+            "Gli"
+          ],
+          "clozeMeaning": "Thank you for your attention."
+        }
+      ]
+    },
+    {
+      "id": "frm_register",
+      "title": "Formal Words",
+      "description": "pertanto, qualora, nonché. (C1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "frm_qualora",
+          "prompt": "should; in case (formal if)",
+          "answer": "qualora",
+          "audio": "qualora",
+          "meaning": "qualora + subjunctive",
+          "example": "Qualora ci fossero problemi, ci contatti.",
+          "exampleMeaning": "Should there be any problems, contact us.",
+          "cloze": "[Qualora] ci fossero problemi, ci contatti.",
+          "clozeOptions": [
+            "Quando",
+            "Siccome"
+          ],
+          "clozeMeaning": "Should there be any problems, contact us."
+        },
+        {
+          "id": "frm_nonche",
+          "prompt": "as well as",
+          "answer": "nonché",
+          "audio": "nonché",
+          "example": "Il corso comprende lezioni nonché esercitazioni.",
+          "exampleMeaning": "The course includes lectures as well as exercises.",
+          "cloze": "Il corso comprende lezioni [nonché] esercitazioni.",
+          "clozeOptions": [
+            "benché",
+            "purché"
+          ],
+          "clozeMeaning": "The course includes lectures as well as exercises."
+        },
+        {
+          "id": "frm_in_merito",
+          "prompt": "regarding",
+          "answer": "in merito a",
+          "audio": "in merito a",
+          "example": "In merito alla Sua richiesta, Le rispondo subito.",
+          "exampleMeaning": "Regarding your request, I'll reply at once.",
+          "cloze": "In [merito] alla Sua richiesta, Le rispondo subito.",
+          "clozeOptions": [
+            "modo",
+            "base"
+          ],
+          "clozeMeaning": "Regarding your request, I'll reply at once."
+        },
+        {
+          "id": "frm_ai_sensi",
+          "prompt": "in accordance with (legal)",
+          "answer": "ai sensi di",
+          "audio": "ai sensi di",
+          "example": "Ai sensi della legge, il contratto è valido.",
+          "exampleMeaning": "In accordance with the law, the contract is valid.",
+          "cloze": "Ai [sensi] della legge, il contratto è valido.",
+          "clozeOptions": [
+            "modi",
+            "termini"
+          ],
+          "clozeMeaning": "In accordance with the law, the contract is valid."
+        },
+        {
+          "id": "frm_alquanto",
+          "prompt": "rather; somewhat",
+          "answer": "alquanto",
+          "audio": "alquanto",
+          "example": "La situazione è alquanto complessa.",
+          "exampleMeaning": "The situation is rather complex.",
+          "cloze": "La situazione è [alquanto] complessa.",
+          "clozeOptions": [
+            "tanto",
+            "troppo"
+          ],
+          "clozeMeaning": "The situation is rather complex."
+        },
+        {
+          "id": "frm_ovvero",
+          "prompt": "that is; or rather",
+          "answer": "ovvero",
+          "audio": "ovvero",
+          "example": "Il termine scade domani, ovvero venerdì.",
+          "exampleMeaning": "The deadline is tomorrow, that is Friday.",
+          "cloze": "Il termine scade domani, [ovvero] venerdì.",
+          "clozeOptions": [
+            "oppure",
+            "quindi"
+          ],
+          "clozeMeaning": "The deadline is tomorrow, that is Friday."
+        }
+      ]
+    }
+  ]
+}

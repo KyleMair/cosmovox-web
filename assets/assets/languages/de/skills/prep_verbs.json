@@ -1,0 +1,281 @@
+{
+  "id": "prep_verbs",
+  "name": "Verbs and Prepositions",
+  "concept": "warten auf, denken an, darauf, worauf",
+  "description": "Many verbs come with a fixed preposition. Replace the thing with da(r)- + preposition, and ask with wo(r)-.",
+  "icon": "link",
+  "color": "#3A86FF",
+  "requires": {
+    "dative": 15
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Connector",
+      "label": "Title: Connector"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Pair Finder",
+      "label": "Title: Pair Finder"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Pairs",
+      "label": "Title: Master of Pairs"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pv_pairs",
+      "title": "Fixed Pairs",
+      "description": "Verb + preposition. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pv_warten_auf",
+          "prompt": "to wait for",
+          "answer": "warten auf",
+          "audio": "warten auf",
+          "example": "Ich warte auf den Bus.",
+          "exampleMeaning": "I'm waiting for the bus.",
+          "cloze": "Ich warte [auf] den Bus.",
+          "clozeOptions": [
+            "für",
+            "an"
+          ],
+          "clozeMeaning": "I'm waiting for the bus."
+        },
+        {
+          "id": "pv_denken_an",
+          "prompt": "to think of",
+          "answer": "denken an",
+          "audio": "denken an",
+          "example": "Ich denke oft an dich.",
+          "exampleMeaning": "I often think of you.",
+          "cloze": "Ich denke oft [an] dich.",
+          "clozeOptions": [
+            "über",
+            "von"
+          ],
+          "clozeMeaning": "I often think of you."
+        },
+        {
+          "id": "pv_interessieren",
+          "prompt": "to be interested in",
+          "answer": "sich interessieren für",
+          "audio": "sich interessieren für",
+          "example": "Sie interessiert sich für Kunst.",
+          "exampleMeaning": "She's interested in art.",
+          "cloze": "Sie interessiert sich [für] Kunst.",
+          "clozeOptions": [
+            "an",
+            "in"
+          ],
+          "clozeMeaning": "She's interested in art."
+        },
+        {
+          "id": "pv_angst_vor",
+          "prompt": "to be afraid of",
+          "answer": "Angst haben vor",
+          "audio": "Angst haben vor",
+          "example": "Er hat Angst vor Hunden.",
+          "exampleMeaning": "He's afraid of dogs.",
+          "cloze": "Er hat Angst [vor] Hunden.",
+          "clozeOptions": [
+            "von",
+            "für"
+          ],
+          "clozeMeaning": "He's afraid of dogs."
+        },
+        {
+          "id": "pv_teilnehmen",
+          "prompt": "to take part in",
+          "answer": "teilnehmen an",
+          "audio": "teilnehmen an",
+          "example": "Wir nehmen an dem Kurs teil.",
+          "exampleMeaning": "We're taking part in the course.",
+          "cloze": "Wir nehmen [an] dem Kurs teil.",
+          "clozeOptions": [
+            "in",
+            "bei"
+          ],
+          "clozeMeaning": "We're taking part in the course."
+        },
+        {
+          "id": "pv_sich_kuemmern",
+          "prompt": "to look after",
+          "answer": "sich kümmern um",
+          "audio": "sich kümmern um",
+          "example": "Wer kümmert sich um die Katze?",
+          "exampleMeaning": "Who is looking after the cat?",
+          "cloze": "Wer kümmert sich [um] die Katze?",
+          "clozeOptions": [
+            "für",
+            "an"
+          ],
+          "clozeMeaning": "Who is looking after the cat?"
+        }
+      ]
+    },
+    {
+      "id": "pv_da_wo",
+      "title": "darauf and worauf",
+      "description": "Pronoun forms. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "pv_darauf",
+          "prompt": "for it; on it",
+          "answer": "darauf",
+          "audio": "darauf",
+          "meaning": "da + r + auf",
+          "example": "Ich freue mich darauf.",
+          "exampleMeaning": "I'm looking forward to it.",
+          "cloze": "Ich freue mich [darauf].",
+          "clozeOptions": [
+            "worauf",
+            "dafür"
+          ],
+          "clozeMeaning": "I'm looking forward to it."
+        },
+        {
+          "id": "pv_worauf",
+          "prompt": "what … for",
+          "answer": "worauf",
+          "audio": "worauf",
+          "meaning": "questions: wo + r + auf",
+          "example": "Worauf wartest du?",
+          "exampleMeaning": "What are you waiting for?",
+          "cloze": "[Worauf] wartest du?",
+          "clozeOptions": [
+            "Darauf",
+            "Wofür"
+          ],
+          "clozeMeaning": "What are you waiting for?"
+        },
+        {
+          "id": "pv_daran",
+          "prompt": "of it; about it",
+          "answer": "daran",
+          "audio": "daran",
+          "example": "Ich habe nicht daran gedacht.",
+          "exampleMeaning": "I didn't think of it.",
+          "cloze": "Ich habe nicht [daran] gedacht.",
+          "clozeOptions": [
+            "woran",
+            "darüber"
+          ],
+          "clozeMeaning": "I didn't think of it."
+        },
+        {
+          "id": "pv_wofuer",
+          "prompt": "what … for (interest)",
+          "answer": "wofür",
+          "audio": "wofür",
+          "example": "Wofür interessierst du dich?",
+          "exampleMeaning": "What are you interested in?",
+          "cloze": "[Wofür] interessierst du dich?",
+          "clozeOptions": [
+            "Dafür",
+            "Worauf"
+          ],
+          "clozeMeaning": "What are you interested in?"
+        },
+        {
+          "id": "pv_auf_wen",
+          "prompt": "for whom",
+          "answer": "auf wen",
+          "audio": "auf wen",
+          "meaning": "people: preposition + wen/wem",
+          "example": "Auf wen wartest du?",
+          "exampleMeaning": "Who are you waiting for?",
+          "cloze": "Auf [wen] wartest du?",
+          "clozeOptions": [
+            "wem",
+            "was"
+          ],
+          "clozeMeaning": "Who are you waiting for?"
+        },
+        {
+          "id": "pv_darueber",
+          "prompt": "about it",
+          "answer": "darüber",
+          "audio": "darüber",
+          "example": "Lass uns darüber reden.",
+          "exampleMeaning": "Let's talk about it.",
+          "cloze": "Lass uns [darüber] reden.",
+          "clozeOptions": [
+            "worüber",
+            "daran"
+          ],
+          "clozeMeaning": "Let's talk about it."
+        }
+      ]
+    }
+  ]
+}

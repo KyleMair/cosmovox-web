@@ -1,0 +1,603 @@
+{
+  "id": "vocab_c1",
+  "name": "Advanced Vocabulary",
+  "concept": "Abstract and expressive words (C1)",
+  "description": "The words of essays, debates and sharp conversation: тенденция, порождать, неизбежный, попасть в точку.",
+  "icon": "book",
+  "color": "#355070",
+  "requires": {
+    "vocab_b2": 15
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Erudite",
+      "label": "Title: Erudite"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Polyglot",
+      "label": "Title: Polyglot"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Lexicon",
+      "label": "Title: Master of the Lexicon"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "rc1_nouns",
+      "title": "Abstract Nouns",
+      "description": "Тенденция, оттенок, подход. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rc1_tendentsiya",
+          "prompt": "тенденция",
+          "answer": "trend; tendency"
+        },
+        {
+          "id": "rc1_ottenok",
+          "prompt": "оттенок",
+          "answer": "shade; nuance"
+        },
+        {
+          "id": "rc1_podyom",
+          "prompt": "подъём",
+          "answer": "rise; upturn"
+        },
+        {
+          "id": "rc1_vyzov",
+          "prompt": "вызов",
+          "answer": "challenge"
+        },
+        {
+          "id": "rc1_razryv",
+          "prompt": "разрыв",
+          "answer": "gap; rupture"
+        },
+        {
+          "id": "rc1_effektivnost",
+          "prompt": "эффективность",
+          "answer": "efficiency"
+        },
+        {
+          "id": "rc1_podkhod",
+          "prompt": "подход",
+          "answer": "approach"
+        },
+        {
+          "id": "rc1_okhvat",
+          "prompt": "охват",
+          "answer": "scope; coverage"
+        },
+        {
+          "id": "rc1_sushchnost",
+          "prompt": "сущность",
+          "answer": "essence"
+        },
+        {
+          "id": "rc1_predposylka",
+          "prompt": "предпосылка",
+          "answer": "precondition"
+        }
+      ]
+    },
+    {
+      "id": "rc1_verbs",
+      "title": "Precise Verbs",
+      "description": "Порождать, способствовать. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "rc1_porozhdat",
+          "prompt": "порождать",
+          "answer": "to give rise to"
+        },
+        {
+          "id": "rc1_sposobstvovat",
+          "prompt": "способствовать",
+          "answer": "to contribute to; to promote"
+        },
+        {
+          "id": "rc1_smyagchit",
+          "prompt": "смягчить",
+          "answer": "to soften; to ease"
+        },
+        {
+          "id": "rc1_okhvatyvat",
+          "prompt": "охватывать",
+          "answer": "to cover; to span"
+        },
+        {
+          "id": "rc1_usugubit",
+          "prompt": "усугубить",
+          "answer": "to aggravate"
+        },
+        {
+          "id": "rc1_vlech_za",
+          "prompt": "повлечь за собой",
+          "answer": "to entail"
+        },
+        {
+          "id": "rc1_vyzyvat",
+          "prompt": "вызывать",
+          "answer": "to provoke; to cause"
+        },
+        {
+          "id": "rc1_preodolet",
+          "prompt": "преодолеть",
+          "answer": "to overcome"
+        },
+        {
+          "id": "rc1_postavit_pod",
+          "prompt": "поставить под сомнение",
+          "answer": "to call into question"
+        },
+        {
+          "id": "rc1_predvidet",
+          "prompt": "предвидеть",
+          "answer": "to foresee"
+        }
+      ]
+    },
+    {
+      "id": "rc1_adjectives",
+      "title": "Sharp Adjectives",
+      "description": "Неизбежный, мимолётный. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rc1_neizbezhny",
+          "prompt": "неизбежный",
+          "answer": "inevitable"
+        },
+        {
+          "id": "rc1_neobkhodimy",
+          "prompt": "необходимый",
+          "answer": "necessary"
+        },
+        {
+          "id": "rc1_ubeditelny",
+          "prompt": "убедительный",
+          "answer": "convincing"
+        },
+        {
+          "id": "rc1_spornyy",
+          "prompt": "спорный",
+          "answer": "controversial; debatable"
+        },
+        {
+          "id": "rc1_predvzyaty",
+          "prompt": "предвзятый",
+          "answer": "biased"
+        },
+        {
+          "id": "rc1_pravdopodobny",
+          "prompt": "правдоподобный",
+          "answer": "plausible"
+        },
+        {
+          "id": "rc1_mimolyotny",
+          "prompt": "мимолётный",
+          "answer": "fleeting"
+        },
+        {
+          "id": "rc1_umestny",
+          "prompt": "уместный",
+          "answer": "appropriate"
+        },
+        {
+          "id": "rc1_dotoshny",
+          "prompt": "дотошный",
+          "answer": "meticulous; pedantic"
+        },
+        {
+          "id": "rc1_lakonichny",
+          "prompt": "лаконичный",
+          "answer": "concise"
+        }
+      ]
+    },
+    {
+      "id": "rc1_idioms",
+      "title": "Expressive Idioms",
+      "description": "Попасть в точку. (C1)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rc1_v_tochku",
+          "prompt": "попасть в точку",
+          "answer": "to hit the nail on the head"
+        },
+        {
+          "id": "rc1_vokrug",
+          "prompt": "ходить вокруг да около",
+          "answer": "to beat around the bush"
+        },
+        {
+          "id": "rc1_za_slovom",
+          "prompt": "за словом в карман не лезет",
+          "answer": "never at a loss for words"
+        },
+        {
+          "id": "rc1_s_grekhom",
+          "prompt": "с грехом пополам",
+          "answer": "just barely; somehow"
+        },
+        {
+          "id": "rc1_skrepya",
+          "prompt": "скрепя сердце",
+          "answer": "reluctantly"
+        },
+        {
+          "id": "rc1_mukha",
+          "prompt": "делать из мухи слона",
+          "answer": "to make a mountain out of a molehill"
+        },
+        {
+          "id": "rc1_dusha_v_pyatki",
+          "prompt": "душа ушла в пятки",
+          "answer": "heart in your mouth"
+        },
+        {
+          "id": "rc1_syt_po_gorlo",
+          "prompt": "сыт по горло",
+          "answer": "fed up to the back teeth"
+        },
+        {
+          "id": "rc1_ni_s_togo",
+          "prompt": "ни с того ни с сего",
+          "answer": "out of the blue"
+        },
+        {
+          "id": "rc1_gora_s_plech",
+          "prompt": "гора с плеч",
+          "answer": "a weight off your shoulders"
+        }
+      ]
+    },
+    {
+      "id": "rc1_society",
+      "title": "Law and Politics",
+      "description": "Реформа, суд, депутат. (C1)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rc1_reforma",
+          "prompt": "реформа",
+          "answer": "reform"
+        },
+        {
+          "id": "rc1_golosovanie",
+          "prompt": "голосование",
+          "answer": "vote; ballot"
+        },
+        {
+          "id": "rc1_sud",
+          "prompt": "судебный процесс",
+          "answer": "trial"
+        },
+        {
+          "id": "rc1_prokuror",
+          "prompt": "прокурор",
+          "answer": "prosecutor"
+        },
+        {
+          "id": "rc1_prigovor",
+          "prompt": "приговор",
+          "answer": "sentence; verdict"
+        },
+        {
+          "id": "rc1_otmenit_zakon",
+          "prompt": "отменить закон",
+          "answer": "to repeal a law"
+        },
+        {
+          "id": "rc1_vstupit_v_silu",
+          "prompt": "вступить в силу",
+          "answer": "to come into force"
+        },
+        {
+          "id": "rc1_koalitsiya",
+          "prompt": "коалиция",
+          "answer": "coalition"
+        },
+        {
+          "id": "rc1_deputat",
+          "prompt": "депутат",
+          "answer": "member of parliament"
+        },
+        {
+          "id": "rc1_suverenitet",
+          "prompt": "суверенитет",
+          "answer": "sovereignty"
+        }
+      ]
+    },
+    {
+      "id": "rc1_feelings",
+      "title": "Shades of Feeling",
+      "description": "Тоска, тревога, облегчение. (C1)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rc1_toska",
+          "prompt": "тоска",
+          "answer": "yearning; melancholy"
+        },
+        {
+          "id": "rc1_trevoga",
+          "prompt": "тревога",
+          "answer": "anxiety; alarm"
+        },
+        {
+          "id": "rc1_oblegchenie",
+          "prompt": "облегчение",
+          "answer": "relief"
+        },
+        {
+          "id": "rc1_obida",
+          "prompt": "обида",
+          "answer": "resentment; hurt"
+        },
+        {
+          "id": "rc1_razocharovanie",
+          "prompt": "разочарование",
+          "answer": "disappointment"
+        },
+        {
+          "id": "rc1_vostorg",
+          "prompt": "восторг",
+          "answer": "delight"
+        },
+        {
+          "id": "rc1_ispansky_styd",
+          "prompt": "испанский стыд",
+          "answer": "second-hand embarrassment"
+        },
+        {
+          "id": "rc1_ustalost",
+          "prompt": "усталость",
+          "answer": "tiredness"
+        },
+        {
+          "id": "rc1_umilenie",
+          "prompt": "умиление",
+          "answer": "tender emotion"
+        },
+        {
+          "id": "rc1_ravnodushie",
+          "prompt": "равнодушие",
+          "answer": "indifference"
+        }
+      ]
+    },
+    {
+      "id": "rc1_collocations",
+      "title": "Collocations",
+      "description": "Набирать обороты, принимать меры. (C1)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rc1_oboroty",
+          "prompt": "набирать обороты",
+          "answer": "to gain momentum"
+        },
+        {
+          "id": "rc1_podnyat_vopros",
+          "prompt": "поднять вопрос",
+          "answer": "to raise a question"
+        },
+        {
+          "id": "rc1_predat_oglaske",
+          "prompt": "предать огласке",
+          "answer": "to make public"
+        },
+        {
+          "id": "rc1_brosit_ten",
+          "prompt": "бросить тень на",
+          "answer": "to cast a shadow on"
+        },
+        {
+          "id": "rc1_vyyti_iz",
+          "prompt": "выйти из положения",
+          "answer": "to find a way out"
+        },
+        {
+          "id": "rc1_dovesti",
+          "prompt": "довести до сведения",
+          "answer": "to bring to someone's attention"
+        },
+        {
+          "id": "rc1_svalit_vinu",
+          "prompt": "свалить вину",
+          "answer": "to shift the blame"
+        },
+        {
+          "id": "rc1_stolknutsya",
+          "prompt": "столкнуться с",
+          "answer": "to be faced with"
+        },
+        {
+          "id": "rc1_izvlech_polzu",
+          "prompt": "извлечь пользу",
+          "answer": "to benefit from"
+        },
+        {
+          "id": "rc1_prinyat_mery",
+          "prompt": "принять меры",
+          "answer": "to take measures"
+        }
+      ]
+    },
+    {
+      "id": "rc1_formal",
+      "title": "Formal Words",
+      "description": "Ввиду, вследствие, отныне. (C1)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "rc1_vvidu",
+          "prompt": "ввиду",
+          "answer": "in view of"
+        },
+        {
+          "id": "rc1_vsledstvie",
+          "prompt": "вследствие",
+          "answer": "as a result of"
+        },
+        {
+          "id": "rc1_otnyne",
+          "prompt": "отныне",
+          "answer": "from now on; henceforth"
+        },
+        {
+          "id": "rc1_ranee",
+          "prompt": "ранее",
+          "answer": "previously"
+        },
+        {
+          "id": "rc1_vprochem_c1",
+          "prompt": "тем самым",
+          "answer": "thereby"
+        },
+        {
+          "id": "rc1_ibo",
+          "prompt": "ибо",
+          "answer": "for; because (bookish)"
+        },
+        {
+          "id": "rc1_daby",
+          "prompt": "дабы",
+          "answer": "in order to (bookish)"
+        },
+        {
+          "id": "rc1_vpred",
+          "prompt": "впредь",
+          "answer": "in future"
+        },
+        {
+          "id": "rc1_vprave",
+          "prompt": "вправе",
+          "answer": "entitled to"
+        },
+        {
+          "id": "rc1_nadlezhashchiy",
+          "prompt": "надлежащий",
+          "answer": "proper; due"
+        },
+        {
+          "id": "rc1_bezuslovno",
+          "prompt": "безусловно",
+          "answer": "undoubtedly"
+        },
+        {
+          "id": "rc1_po_mere",
+          "prompt": "по мере того как",
+          "answer": "as (gradually)"
+        }
+      ]
+    }
+  ]
+}

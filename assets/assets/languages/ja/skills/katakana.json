@@ -1,0 +1,380 @@
+{
+  "id": "katakana",
+  "name": "Katakana",
+  "concept": "The alphabet for foreign words",
+  "description": "Katakana spells the same sounds as hiragana, mostly for words from other languages. Many are English in disguise: コーヒー is coffee.",
+  "icon": "alphabet",
+  "color": "#8FBCE0",
+  "requires": {
+    "hiragana": 8
+  },
+  "instructions": {
+    "choice": "How is this read?",
+    "reverse_choice": "Which kana is this?",
+    "listen_choice": "Which kana did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Loanword Scout",
+      "label": "Title: Loanword Scout"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Katakana Captain",
+      "label": "Title: Katakana Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Katakana",
+      "label": "Title: Master of Katakana"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "kat_letters",
+      "title": "First Katakana",
+      "description": "アイウエオ, カ, キ, ク, コ, サ. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "kat_a",
+          "prompt": "ア",
+          "answer": "a",
+          "example": "アイス",
+          "exampleMeaning": "ice cream"
+        },
+        {
+          "id": "kat_i",
+          "prompt": "イ",
+          "answer": "i",
+          "example": "イギリス",
+          "exampleMeaning": "Britain"
+        },
+        {
+          "id": "kat_u",
+          "prompt": "ウ",
+          "answer": "u",
+          "meaning": "ー makes the vowel before it long",
+          "example": "ウール",
+          "exampleMeaning": "wool"
+        },
+        {
+          "id": "kat_e",
+          "prompt": "エ",
+          "answer": "e",
+          "example": "エアコン",
+          "exampleMeaning": "air conditioner"
+        },
+        {
+          "id": "kat_o",
+          "prompt": "オ",
+          "answer": "o",
+          "example": "オレンジ",
+          "exampleMeaning": "orange"
+        },
+        {
+          "id": "kat_ka",
+          "prompt": "カ",
+          "answer": "ka",
+          "example": "カメラ",
+          "exampleMeaning": "camera"
+        },
+        {
+          "id": "kat_ki",
+          "prompt": "キ",
+          "answer": "ki",
+          "example": "キロ",
+          "exampleMeaning": "kilo"
+        },
+        {
+          "id": "kat_ku",
+          "prompt": "ク",
+          "answer": "ku",
+          "example": "クラス",
+          "exampleMeaning": "class"
+        },
+        {
+          "id": "kat_ko",
+          "prompt": "コ",
+          "answer": "ko",
+          "example": "コーヒー",
+          "exampleMeaning": "coffee"
+        },
+        {
+          "id": "kat_sa",
+          "prompt": "サ",
+          "answer": "sa",
+          "example": "サラダ",
+          "exampleMeaning": "salad"
+        }
+      ]
+    },
+    {
+      "id": "kat_lookalikes",
+      "title": "Look-alikes",
+      "description": "シ or ツ, ソ or ン: the stroke direction tells them apart. (A1)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "kat_shi",
+          "prompt": "シ",
+          "answer": "shi",
+          "meaning": "strokes point up from the left side",
+          "example": "タクシー",
+          "exampleMeaning": "taxi"
+        },
+        {
+          "id": "kat_tsu",
+          "prompt": "ツ",
+          "answer": "tsu",
+          "meaning": "strokes come down from the top",
+          "example": "ツアー",
+          "exampleMeaning": "tour"
+        },
+        {
+          "id": "kat_so",
+          "prompt": "ソ",
+          "answer": "so",
+          "meaning": "the long stroke comes down from the top",
+          "example": "ソファー",
+          "exampleMeaning": "sofa"
+        },
+        {
+          "id": "kat_n",
+          "prompt": "ン",
+          "answer": "n",
+          "meaning": "the long stroke sweeps up from the bottom",
+          "example": "パン",
+          "exampleMeaning": "bread"
+        },
+        {
+          "id": "kat_no",
+          "prompt": "ノ",
+          "answer": "no",
+          "example": "ノート",
+          "exampleMeaning": "notebook"
+        },
+        {
+          "id": "kat_me",
+          "prompt": "メ",
+          "answer": "me",
+          "example": "メール",
+          "exampleMeaning": "email"
+        },
+        {
+          "id": "kat_su",
+          "prompt": "ス",
+          "answer": "su",
+          "example": "スープ",
+          "exampleMeaning": "soup"
+        },
+        {
+          "id": "kat_te",
+          "prompt": "テ",
+          "answer": "te",
+          "example": "テレビ",
+          "exampleMeaning": "TV"
+        },
+        {
+          "id": "kat_to",
+          "prompt": "ト",
+          "answer": "to",
+          "example": "トマト",
+          "exampleMeaning": "tomato"
+        },
+        {
+          "id": "kat_ro",
+          "prompt": "ロ",
+          "answer": "ro",
+          "example": "ロボット",
+          "exampleMeaning": "robot"
+        }
+      ]
+    },
+    {
+      "id": "kat_food",
+      "title": "Loanwords: Food",
+      "description": "ビール, ケーキ, ピザ: English in disguise. (A1)",
+      "xpPerCard": 11,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "kat_biiru",
+          "prompt": "ビール",
+          "answer": "beer"
+        },
+        {
+          "id": "kat_juusu",
+          "prompt": "ジュース",
+          "answer": "juice",
+          "meaning": "any soft drink, not only fruit juice"
+        },
+        {
+          "id": "kat_pan",
+          "prompt": "パンをください",
+          "answer": "bread, please",
+          "meaning": "パン comes from Portuguese \"pão\", not English"
+        },
+        {
+          "id": "kat_keeki",
+          "prompt": "ケーキ",
+          "answer": "cake"
+        },
+        {
+          "id": "kat_aisukuriimu",
+          "prompt": "アイスクリーム",
+          "answer": "ice cream"
+        },
+        {
+          "id": "kat_hanbaagaa",
+          "prompt": "ハンバーガー",
+          "answer": "hamburger"
+        },
+        {
+          "id": "kat_piza",
+          "prompt": "ピザ",
+          "answer": "pizza"
+        },
+        {
+          "id": "kat_chiizu",
+          "prompt": "チーズ",
+          "answer": "cheese"
+        },
+        {
+          "id": "kat_miruku",
+          "prompt": "ミルク",
+          "answer": "milk"
+        },
+        {
+          "id": "kat_resutoran",
+          "prompt": "レストラン",
+          "answer": "restaurant"
+        }
+      ]
+    },
+    {
+      "id": "kat_life",
+      "title": "Loanwords: Daily Life",
+      "description": "スマホ, コンビニ, マンション. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "kat_terebi",
+          "prompt": "テレビ",
+          "answer": "television"
+        },
+        {
+          "id": "kat_sumaho",
+          "prompt": "スマホ",
+          "answer": "smartphone",
+          "meaning": "short for \"sumaato fon\""
+        },
+        {
+          "id": "kat_pasokon",
+          "prompt": "パソコン",
+          "answer": "computer",
+          "meaning": "short for \"personal computer\""
+        },
+        {
+          "id": "kat_konbini",
+          "prompt": "コンビニ",
+          "answer": "convenience store"
+        },
+        {
+          "id": "kat_hoteru",
+          "prompt": "ホテル",
+          "answer": "hotel"
+        },
+        {
+          "id": "kat_basu",
+          "prompt": "バス",
+          "answer": "bus"
+        },
+        {
+          "id": "kat_takushii",
+          "prompt": "タクシーでいきます",
+          "answer": "I go by taxi"
+        },
+        {
+          "id": "kat_erebeetaa",
+          "prompt": "エレベーター",
+          "answer": "elevator"
+        },
+        {
+          "id": "kat_arubaito",
+          "prompt": "アルバイト",
+          "answer": "part-time job",
+          "meaning": "from German \"Arbeit\""
+        },
+        {
+          "id": "kat_manshon",
+          "prompt": "マンション",
+          "answer": "apartment building",
+          "meaning": "a false friend: not a mansion"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "id": "por_para",
+  "name": "Por & Para",
+  "concept": "Two words for \"for\"",
+  "description": "Para points at a goal: a purpose, a person, a deadline. Por is the path: a cause, a price, a route, a time of day.",
+  "icon": "cases",
+  "color": "#C46BD9",
+  "requires": {
+    "pronouns": 6
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which Spanish matches?",
+    "typed": "Type it in Spanish",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Por or para?"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Pathfinder",
+      "label": "Title: Pathfinder"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Goal Setter",
+      "label": "Title: Goal Setter"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2,500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Por and Para",
+      "label": "Title: Master of Por and Para"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pp_para",
+      "title": "Para: the Goal",
+      "description": "In order to, for someone, by a deadline, towards. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pp_para_aprender",
+          "prompt": "in order to learn",
+          "answer": "para aprender",
+          "meaning": "purpose",
+          "example": "Estudio para aprender.",
+          "exampleMeaning": "I study in order to learn.",
+          "audio": "para aprender",
+          "cloze": "Estudio [para] aprender.",
+          "clozeOptions": [
+            "por",
+            "a"
+          ],
+          "clozeMeaning": "I study in order to learn."
+        },
+        {
+          "id": "pp_para_ti",
+          "prompt": "for you",
+          "answer": "para ti",
+          "meaning": "who it is meant for",
+          "example": "Este regalo es para ti.",
+          "exampleMeaning": "This present is for you.",
+          "audio": "para ti",
+          "cloze": "Este regalo es [para] ti.",
+          "clozeOptions": [
+            "por",
+            "de"
+          ],
+          "clozeMeaning": "This present is for you."
+        },
+        {
+          "id": "pp_para_lunes",
+          "prompt": "by Monday",
+          "answer": "para el lunes",
+          "meaning": "a deadline",
+          "example": "Lo necesito para el lunes.",
+          "exampleMeaning": "I need it by Monday.",
+          "audio": "para el lunes",
+          "cloze": "Lo necesito [para] el lunes.",
+          "clozeOptions": [
+            "por",
+            "en"
+          ],
+          "clozeMeaning": "I need it by Monday."
+        },
+        {
+          "id": "pp_para_lima",
+          "prompt": "leaving for Lima",
+          "answer": "sale para Lima",
+          "meaning": "a destination",
+          "example": "El tren sale para Lima.",
+          "exampleMeaning": "The train leaves for Lima.",
+          "audio": "sale para Lima",
+          "cloze": "El tren sale [para] Lima.",
+          "clozeOptions": [
+            "por",
+            "de"
+          ],
+          "clozeMeaning": "The train leaves for Lima."
+        },
+        {
+          "id": "pp_para_mi",
+          "prompt": "in my opinion",
+          "answer": "para mí",
+          "example": "Para mí, es fácil.",
+          "exampleMeaning": "For me, it's easy.",
+          "audio": "para mí",
+          "cloze": "[Para] mí, es fácil.",
+          "clozeOptions": [
+            "Por",
+            "A"
+          ],
+          "clozeMeaning": "For me, it's easy."
+        },
+        {
+          "id": "pp_para_que",
+          "prompt": "what is it for?",
+          "answer": "¿para qué sirve?",
+          "meaning": "asking about purpose",
+          "example": "¿Para qué sirve esto?",
+          "exampleMeaning": "What is this for?",
+          "audio": "¿para qué sirve?",
+          "cloze": "¿[Para] qué sirve esto?",
+          "clozeOptions": [
+            "Por",
+            "De"
+          ],
+          "clozeMeaning": "What is this for?"
+        }
+      ]
+    },
+    {
+      "id": "pp_por",
+      "title": "Por: the Path",
+      "description": "Because of, in exchange for, through, during. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "pp_por_lluvia",
+          "prompt": "because of the rain",
+          "answer": "por la lluvia",
+          "meaning": "a cause",
+          "example": "No salimos por la lluvia.",
+          "exampleMeaning": "We didn't go out because of the rain.",
+          "audio": "por la lluvia",
+          "cloze": "No salimos [por] la lluvia.",
+          "clozeOptions": [
+            "para",
+            "de"
+          ],
+          "clozeMeaning": "We didn't go out because of the rain."
+        },
+        {
+          "id": "pp_por_diez",
+          "prompt": "for ten dollars",
+          "answer": "por diez dólares",
+          "meaning": "a price or exchange",
+          "example": "Lo compré por diez dólares.",
+          "exampleMeaning": "I bought it for ten dollars.",
+          "audio": "por diez dólares",
+          "cloze": "Lo compré [por] diez dólares.",
+          "clozeOptions": [
+            "para",
+            "en"
+          ],
+          "clozeMeaning": "I bought it for ten dollars."
+        },
+        {
+          "id": "pp_por_parque",
+          "prompt": "through the park",
+          "answer": "por el parque",
+          "meaning": "a route",
+          "example": "Caminamos por el parque.",
+          "exampleMeaning": "We walked through the park.",
+          "audio": "por el parque",
+          "cloze": "Caminamos [por] el parque.",
+          "clozeOptions": [
+            "para",
+            "en"
+          ],
+          "clozeMeaning": "We walked through the park."
+        },
+        {
+          "id": "pp_por_manana",
+          "prompt": "in the morning",
+          "answer": "por la mañana",
+          "meaning": "a time of day",
+          "example": "Trabajo por la mañana.",
+          "exampleMeaning": "I work in the morning.",
+          "audio": "por la mañana",
+          "cloze": "Trabajo [por] la mañana.",
+          "clozeOptions": [
+            "para",
+            "a"
+          ],
+          "clozeMeaning": "I work in the morning."
+        },
+        {
+          "id": "pp_por_que",
+          "prompt": "why?",
+          "answer": "¿por qué?",
+          "meaning": "asking about the cause",
+          "example": "¿Por qué no vienes?",
+          "exampleMeaning": "Why aren't you coming?",
+          "audio": "¿por qué?",
+          "cloze": "¿[Por] qué no vienes?",
+          "clozeOptions": [
+            "Para",
+            "De"
+          ],
+          "clozeMeaning": "Why aren't you coming?"
+        },
+        {
+          "id": "pp_gracias_por",
+          "prompt": "thanks for everything",
+          "answer": "gracias por todo",
+          "meaning": "thanks: always por",
+          "example": "Gracias por todo.",
+          "exampleMeaning": "Thanks for everything.",
+          "audio": "gracias por todo",
+          "cloze": "Gracias [por] todo.",
+          "clozeOptions": [
+            "para",
+            "de"
+          ],
+          "clozeMeaning": "Thanks for everything."
+        },
+        {
+          "id": "pp_por_telefono",
+          "prompt": "by phone",
+          "answer": "por teléfono",
+          "meaning": "the means",
+          "example": "Hablamos por teléfono.",
+          "exampleMeaning": "We talked by phone.",
+          "audio": "por teléfono",
+          "cloze": "Hablamos [por] teléfono.",
+          "clozeOptions": [
+            "para",
+            "en"
+          ],
+          "clozeMeaning": "We talked by phone."
+        }
+      ]
+    },
+    {
+      "id": "pp_mixed",
+      "title": "Por or Para?",
+      "description": "Same verb, different meaning. (B1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pp_m_trabajo_para",
+          "prompt": "I work for a company",
+          "answer": "trabajo para una empresa",
+          "meaning": "your employer: para",
+          "example": "Trabajo para una empresa grande.",
+          "exampleMeaning": "I work for a big company.",
+          "audio": "trabajo para una empresa",
+          "cloze": "Trabajo [para] una empresa grande.",
+          "clozeOptions": [
+            "por",
+            "de"
+          ],
+          "clozeMeaning": "I work for a big company."
+        },
+        {
+          "id": "pp_m_trabajo_por",
+          "prompt": "I'm working instead of Ana",
+          "answer": "trabajo por Ana",
+          "meaning": "in place of someone: por",
+          "example": "Hoy trabajo por Ana.",
+          "exampleMeaning": "Today I'm working instead of Ana.",
+          "audio": "trabajo por Ana",
+          "cloze": "Hoy trabajo [por] Ana.",
+          "clozeOptions": [
+            "para",
+            "de"
+          ],
+          "clozeMeaning": "Today I'm working instead of Ana."
+        },
+        {
+          "id": "pp_m_dos_semanas",
+          "prompt": "for two weeks",
+          "answer": "por dos semanas",
+          "meaning": "how long: por",
+          "example": "Viajé por dos semanas.",
+          "exampleMeaning": "I travelled for two weeks.",
+          "audio": "por dos semanas",
+          "cloze": "Viajé [por] dos semanas.",
+          "clozeOptions": [
+            "para",
+            "en"
+          ],
+          "clozeMeaning": "I travelled for two weeks."
+        },
+        {
+          "id": "pp_m_vez",
+          "prompt": "for the first time",
+          "answer": "por primera vez",
+          "meaning": "a fixed phrase",
+          "example": "Vi el mar por primera vez.",
+          "exampleMeaning": "I saw the sea for the first time.",
+          "audio": "por primera vez",
+          "cloze": "Vi el mar [por] primera vez.",
+          "clozeOptions": [
+            "para",
+            "en"
+          ],
+          "clozeMeaning": "I saw the sea for the first time."
+        },
+        {
+          "id": "pp_m_estar_para",
+          "prompt": "about to leave",
+          "answer": "está para salir",
+          "meaning": "estar para: about to happen",
+          "example": "El tren está para salir.",
+          "exampleMeaning": "The train is about to leave.",
+          "audio": "está para salir",
+          "cloze": "El tren está [para] salir.",
+          "clozeOptions": [
+            "por",
+            "de"
+          ],
+          "clozeMeaning": "The train is about to leave."
+        },
+        {
+          "id": "pp_m_por_fin",
+          "prompt": "at last",
+          "answer": "por fin",
+          "meaning": "a fixed phrase",
+          "example": "¡Por fin llegaste!",
+          "exampleMeaning": "You're here at last!",
+          "audio": "por fin",
+          "cloze": "¡[Por] fin llegaste!",
+          "clozeOptions": [
+            "Para",
+            "En"
+          ],
+          "clozeMeaning": "You're here at last!"
+        }
+      ]
+    }
+  ]
+}

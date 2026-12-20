@@ -1,0 +1,280 @@
+{
+  "id": "compare",
+  "name": "Comparing",
+  "concept": "più … di, il più, -issimo",
+  "description": "più and meno compare, il più means the most, and -issimo means very: bellissimo.",
+  "icon": "star",
+  "color": "#F4A261",
+  "requires": {
+    "essere_avere": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Measurer",
+      "label": "Title: Measurer"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Judge",
+      "label": "Title: Judge"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Degrees",
+      "label": "Title: Master of Degrees"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "cmp_piu",
+      "title": "More and Less",
+      "description": "più, meno, di, che. (A2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "cmp_piu_grande",
+          "prompt": "bigger",
+          "answer": "più grande",
+          "audio": "più grande",
+          "example": "Roma è più grande di Firenze.",
+          "exampleMeaning": "Rome is bigger than Florence.",
+          "cloze": "Roma è [più] grande di Firenze.",
+          "clozeOptions": [
+            "meno",
+            "molto"
+          ],
+          "clozeMeaning": "Rome is bigger than Florence."
+        },
+        {
+          "id": "cmp_meno_caro",
+          "prompt": "less expensive",
+          "answer": "meno caro",
+          "audio": "meno caro",
+          "example": "Questo è meno caro.",
+          "exampleMeaning": "This one is less expensive.",
+          "cloze": "Questo è [meno] caro.",
+          "clozeOptions": [
+            "più",
+            "tanto"
+          ],
+          "clozeMeaning": "This one is less expensive."
+        },
+        {
+          "id": "cmp_di",
+          "prompt": "than (with nouns)",
+          "answer": "di",
+          "audio": "di",
+          "example": "Marco è più alto di me.",
+          "exampleMeaning": "Marco is taller than me.",
+          "cloze": "Marco è più alto [di] me.",
+          "clozeOptions": [
+            "che",
+            "come"
+          ],
+          "clozeMeaning": "Marco is taller than me."
+        },
+        {
+          "id": "cmp_migliore",
+          "prompt": "better",
+          "answer": "migliore",
+          "audio": "migliore",
+          "meaning": "buono → migliore",
+          "example": "Questo vino è migliore.",
+          "exampleMeaning": "This wine is better.",
+          "cloze": "Questo vino è [migliore].",
+          "clozeOptions": [
+            "più buono",
+            "meglio"
+          ],
+          "clozeMeaning": "This wine is better."
+        },
+        {
+          "id": "cmp_meglio",
+          "prompt": "better (adverb)",
+          "answer": "meglio",
+          "audio": "meglio",
+          "meaning": "bene → meglio",
+          "example": "Oggi sto meglio.",
+          "exampleMeaning": "I'm feeling better today.",
+          "cloze": "Oggi sto [meglio].",
+          "clozeOptions": [
+            "migliore",
+            "bene"
+          ],
+          "clozeMeaning": "I'm feeling better today."
+        },
+        {
+          "id": "cmp_come",
+          "prompt": "as tall as",
+          "answer": "alto come",
+          "audio": "alto come",
+          "meaning": "come: as",
+          "example": "Sei alto come tuo padre.",
+          "exampleMeaning": "You're as tall as your father.",
+          "cloze": "Sei alto [come] tuo padre.",
+          "clozeOptions": [
+            "di",
+            "che"
+          ],
+          "clozeMeaning": "You're as tall as your father."
+        }
+      ]
+    },
+    {
+      "id": "cmp_issimo",
+      "title": "The Most and Very",
+      "description": "il più, -issimo. (A2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "cmp_il_piu",
+          "prompt": "the most beautiful",
+          "answer": "il più bello",
+          "audio": "il più bello",
+          "example": "È il più bel giorno della mia vita.",
+          "exampleMeaning": "It's the most beautiful day of my life.",
+          "cloze": "È il [più] bel giorno della mia vita.",
+          "clozeOptions": [
+            "meno",
+            "molto"
+          ],
+          "clozeMeaning": "It's the most beautiful day of my life."
+        },
+        {
+          "id": "cmp_bellissimo",
+          "prompt": "very beautiful",
+          "answer": "bellissimo",
+          "audio": "bellissimo",
+          "meaning": "-issimo: very",
+          "example": "Il panorama è bellissimo.",
+          "exampleMeaning": "The view is gorgeous.",
+          "cloze": "Il panorama è [bellissimo].",
+          "clozeOptions": [
+            "bello",
+            "più bello"
+          ],
+          "clozeMeaning": "The view is gorgeous."
+        },
+        {
+          "id": "cmp_buonissima",
+          "prompt": "delicious (very good)",
+          "answer": "buonissima",
+          "audio": "buonissima",
+          "example": "La pasta è buonissima!",
+          "exampleMeaning": "The pasta is delicious!",
+          "cloze": "La pasta è [buonissima]!",
+          "clozeOptions": [
+            "buona",
+            "migliore"
+          ],
+          "clozeMeaning": "The pasta is delicious!"
+        },
+        {
+          "id": "cmp_il_migliore",
+          "prompt": "the best",
+          "answer": "il migliore",
+          "audio": "il migliore",
+          "example": "È il migliore ristorante della città.",
+          "exampleMeaning": "It's the best restaurant in town.",
+          "cloze": "È il [migliore] ristorante della città.",
+          "clozeOptions": [
+            "meglio",
+            "buono"
+          ],
+          "clozeMeaning": "It's the best restaurant in town."
+        },
+        {
+          "id": "cmp_sempre_piu",
+          "prompt": "more and more",
+          "answer": "sempre più",
+          "audio": "sempre più",
+          "example": "Fa sempre più caldo.",
+          "exampleMeaning": "It's getting hotter and hotter.",
+          "cloze": "Fa [sempre] più caldo.",
+          "clozeOptions": [
+            "molto",
+            "tanto"
+          ],
+          "clozeMeaning": "It's getting hotter and hotter."
+        },
+        {
+          "id": "cmp_tantissimo",
+          "prompt": "very much; loads",
+          "answer": "tantissimo",
+          "audio": "tantissimo",
+          "example": "Mi è piaciuto tantissimo.",
+          "exampleMeaning": "I liked it very much.",
+          "cloze": "Mi è piaciuto [tantissimo].",
+          "clozeOptions": [
+            "tanto",
+            "troppo"
+          ],
+          "clozeMeaning": "I liked it very much."
+        }
+      ]
+    }
+  ]
+}

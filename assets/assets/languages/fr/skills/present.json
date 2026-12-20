@@ -1,0 +1,315 @@
+{
+  "id": "present",
+  "name": "Present Tense",
+  "concept": "Regular -er verbs",
+  "description": "Most French verbs end in -er and follow one pattern. Four of the six forms sound the same: parle, parles, parle, parlent.",
+  "icon": "verb",
+  "color": "#F28F3B",
+  "requires": {
+    "etre_avoir": 6
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which French matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it in French",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Apprentice",
+      "label": "Title: Apprentice"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Conjugator",
+      "label": "Title: Conjugator"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Present",
+      "label": "Title: Master of the Present"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pres_er",
+      "title": "The -er Pattern",
+      "description": "parler: je parle, nous parlons. (A1)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pres_je_parle",
+          "prompt": "I speak",
+          "answer": "je parle",
+          "audio": "je parle",
+          "meaning": "the -e is silent",
+          "example": "Je parle français.",
+          "exampleMeaning": "I speak French.",
+          "cloze": "Je [parle] français.",
+          "clozeOptions": [
+            "parles",
+            "parlons"
+          ],
+          "clozeMeaning": "I speak French."
+        },
+        {
+          "id": "pres_tu_parles",
+          "prompt": "you speak",
+          "answer": "tu parles",
+          "audio": "tu parles",
+          "meaning": "the -s is silent: same sound as parle",
+          "example": "Tu parles anglais ?",
+          "exampleMeaning": "Do you speak English?",
+          "cloze": "Tu [parles] anglais ?",
+          "clozeOptions": [
+            "parle",
+            "parlez"
+          ],
+          "clozeMeaning": "Do you speak English?"
+        },
+        {
+          "id": "pres_nous_parlons",
+          "prompt": "we speak",
+          "answer": "nous parlons",
+          "audio": "nous parlons",
+          "example": "Nous parlons ensemble.",
+          "exampleMeaning": "We talk together.",
+          "cloze": "Nous [parlons] ensemble.",
+          "clozeOptions": [
+            "parlez",
+            "parlent"
+          ],
+          "clozeMeaning": "We talk together."
+        },
+        {
+          "id": "pres_vous_parlez",
+          "prompt": "you speak (polite or plural)",
+          "answer": "vous parlez",
+          "audio": "vous parlez",
+          "meaning": "sounds like parler",
+          "example": "Vous parlez trop vite.",
+          "exampleMeaning": "You speak too fast.",
+          "cloze": "Vous [parlez] trop vite.",
+          "clozeOptions": [
+            "parlons",
+            "parlent"
+          ],
+          "clozeMeaning": "You speak too fast."
+        },
+        {
+          "id": "pres_ils_parlent",
+          "prompt": "they speak",
+          "answer": "ils parlent",
+          "audio": "ils parlent",
+          "meaning": "the -ent is silent",
+          "example": "Ils parlent beaucoup.",
+          "exampleMeaning": "They talk a lot.",
+          "cloze": "Ils [parlent] beaucoup.",
+          "clozeOptions": [
+            "parlez",
+            "parlons"
+          ],
+          "clozeMeaning": "They talk a lot."
+        },
+        {
+          "id": "pres_on_parle",
+          "prompt": "we speak; people speak",
+          "answer": "on parle",
+          "audio": "on parle",
+          "meaning": "on is everyday \"we\"",
+          "example": "On parle de toi.",
+          "exampleMeaning": "We're talking about you.",
+          "cloze": "On [parle] de toi.",
+          "clozeOptions": [
+            "parlons",
+            "parlez"
+          ],
+          "clozeMeaning": "We're talking about you."
+        }
+      ]
+    },
+    {
+      "id": "pres_verbs",
+      "title": "Everyday -er Verbs",
+      "description": "aimer, manger, habiter, travailler. (A1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "pres_j_aime",
+          "prompt": "I like; I love",
+          "answer": "j'aime",
+          "audio": "j'aime",
+          "example": "J'aime le chocolat.",
+          "exampleMeaning": "I love chocolate.",
+          "cloze": "J'[aime] le chocolat.",
+          "clozeOptions": [
+            "aimes",
+            "aimons"
+          ],
+          "clozeMeaning": "I love chocolate."
+        },
+        {
+          "id": "pres_je_mange",
+          "prompt": "I eat",
+          "answer": "je mange",
+          "audio": "je mange",
+          "example": "Je mange une pomme.",
+          "exampleMeaning": "I'm eating an apple.",
+          "cloze": "Je [mange] une pomme.",
+          "clozeOptions": [
+            "manges",
+            "mangeons"
+          ],
+          "clozeMeaning": "I'm eating an apple."
+        },
+        {
+          "id": "pres_j_habite",
+          "prompt": "I live",
+          "answer": "j'habite",
+          "audio": "j'habite",
+          "meaning": "habiter: to live somewhere",
+          "example": "J'habite à Paris.",
+          "exampleMeaning": "I live in Paris.",
+          "cloze": "J'[habite] à Paris.",
+          "clozeOptions": [
+            "habites",
+            "habitons"
+          ],
+          "clozeMeaning": "I live in Paris."
+        },
+        {
+          "id": "pres_je_travaille",
+          "prompt": "I work",
+          "answer": "je travaille",
+          "audio": "je travaille",
+          "example": "Je travaille le lundi.",
+          "exampleMeaning": "I work on Mondays.",
+          "cloze": "Je [travaille] le lundi.",
+          "clozeOptions": [
+            "travailles",
+            "travaillez"
+          ],
+          "clozeMeaning": "I work on Mondays."
+        },
+        {
+          "id": "pres_je_regarde",
+          "prompt": "I watch; I look at",
+          "answer": "je regarde",
+          "audio": "je regarde",
+          "meaning": "no word for \"at\"",
+          "example": "Je regarde la télé.",
+          "exampleMeaning": "I'm watching TV.",
+          "cloze": "Je [regarde] la télé.",
+          "clozeOptions": [
+            "regardes",
+            "regardez"
+          ],
+          "clozeMeaning": "I'm watching TV."
+        },
+        {
+          "id": "pres_j_ecoute",
+          "prompt": "I listen to",
+          "answer": "j'écoute",
+          "audio": "j'écoute",
+          "meaning": "no word for \"to\"",
+          "example": "J'écoute de la musique.",
+          "exampleMeaning": "I'm listening to music.",
+          "cloze": "J'[écoute] de la musique.",
+          "clozeOptions": [
+            "écoutes",
+            "écoutez"
+          ],
+          "clozeMeaning": "I'm listening to music."
+        },
+        {
+          "id": "pres_je_cherche",
+          "prompt": "I'm looking for",
+          "answer": "je cherche",
+          "audio": "je cherche",
+          "meaning": "no word for \"for\"",
+          "example": "Je cherche la gare.",
+          "exampleMeaning": "I'm looking for the station.",
+          "cloze": "Je [cherche] la gare.",
+          "clozeOptions": [
+            "cherches",
+            "cherchons"
+          ],
+          "clozeMeaning": "I'm looking for the station."
+        },
+        {
+          "id": "pres_je_joue",
+          "prompt": "I play",
+          "answer": "je joue",
+          "audio": "je joue",
+          "example": "Je joue au foot.",
+          "exampleMeaning": "I play football.",
+          "cloze": "Je [joue] au foot.",
+          "clozeOptions": [
+            "joues",
+            "jouons"
+          ],
+          "clozeMeaning": "I play football."
+        }
+      ]
+    }
+  ]
+}

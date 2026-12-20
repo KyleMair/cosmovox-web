@@ -1,0 +1,285 @@
+{
+  "id": "pronouns",
+  "name": "Pronouns",
+  "concept": "me, te, o, a, lhe and Brazilian speech",
+  "description": "Object pronouns: me, te, o, a, lhe. In Brazil they usually go before the verb, and people often say \"vi ele\" in speech.",
+  "icon": "link",
+  "color": "#2A9D8F",
+  "requires": {
+    "present": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Replacer",
+      "label": "Title: Replacer"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Shortcut Taker",
+      "label": "Title: Shortcut Taker"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Pronouns",
+      "label": "Title: Master of Pronouns"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pro_object",
+      "title": "me, te, o, a",
+      "description": "Object pronouns. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pro_me_ajuda",
+          "prompt": "help me",
+          "answer": "me ajuda",
+          "audio": "me ajuda",
+          "meaning": "Brazil: pronoun before the verb",
+          "example": "Você me ajuda?",
+          "exampleMeaning": "Will you help me?",
+          "cloze": "Você [me] ajuda?",
+          "clozeOptions": [
+            "te",
+            "lhe"
+          ],
+          "clozeMeaning": "Will you help me?"
+        },
+        {
+          "id": "pro_te_amo",
+          "prompt": "I love you",
+          "answer": "te amo",
+          "audio": "te amo",
+          "example": "Te amo muito.",
+          "exampleMeaning": "I love you very much.",
+          "cloze": "[Te] amo muito.",
+          "clozeOptions": [
+            "Me",
+            "Lhe"
+          ],
+          "clozeMeaning": "I love you very much."
+        },
+        {
+          "id": "pro_o_conheco",
+          "prompt": "I know him (formal)",
+          "answer": "o conheço",
+          "audio": "o conheço",
+          "meaning": "o, a: him, her, it (written)",
+          "example": "Eu o conheço bem.",
+          "exampleMeaning": "I know him well.",
+          "cloze": "Eu [o] conheço bem.",
+          "clozeOptions": [
+            "lhe",
+            "me"
+          ],
+          "clozeMeaning": "I know him well."
+        },
+        {
+          "id": "pro_vi_ele",
+          "prompt": "I saw him (spoken Brazil)",
+          "answer": "vi ele",
+          "audio": "vi ele",
+          "meaning": "everyday speech uses ele as object",
+          "example": "Vi ele ontem na rua.",
+          "exampleMeaning": "I saw him yesterday in the street.",
+          "cloze": "Vi [ele] ontem na rua.",
+          "clozeOptions": [
+            "lhe",
+            "eu"
+          ],
+          "clozeMeaning": "I saw him yesterday in the street."
+        },
+        {
+          "id": "pro_lhe",
+          "prompt": "I gave him; I gave you",
+          "answer": "lhe dei",
+          "audio": "lhe dei",
+          "meaning": "lhe: to him, to her, to you",
+          "example": "Lhe dei um presente.",
+          "exampleMeaning": "I gave him a present.",
+          "cloze": "[Lhe] dei um presente.",
+          "clozeOptions": [
+            "O",
+            "Me"
+          ],
+          "clozeMeaning": "I gave him a present."
+        },
+        {
+          "id": "pro_para_mim",
+          "prompt": "for me",
+          "answer": "para mim",
+          "audio": "para mim",
+          "meaning": "after a preposition: mim, ti",
+          "example": "Isso é para mim?",
+          "exampleMeaning": "Is this for me?",
+          "cloze": "Isso é para [mim]?",
+          "clozeOptions": [
+            "me",
+            "eu"
+          ],
+          "clozeMeaning": "Is this for me?"
+        }
+      ]
+    },
+    {
+      "id": "pro_reflexive",
+      "title": "Reflexive Verbs",
+      "description": "me levanto, se chama. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pro_me_levanto",
+          "prompt": "I get up",
+          "answer": "me levanto",
+          "audio": "me levanto",
+          "meaning": "levantar-se",
+          "example": "Me levanto às seis.",
+          "exampleMeaning": "I get up at six.",
+          "cloze": "[Me] levanto às seis.",
+          "clozeOptions": [
+            "Se",
+            "Te"
+          ],
+          "clozeMeaning": "I get up at six."
+        },
+        {
+          "id": "pro_se_chama",
+          "prompt": "is called",
+          "answer": "se chama",
+          "audio": "se chama",
+          "example": "Como se chama isso?",
+          "exampleMeaning": "What's this called?",
+          "cloze": "Como [se] chama isso?",
+          "clozeOptions": [
+            "me",
+            "lhe"
+          ],
+          "clozeMeaning": "What's this called?"
+        },
+        {
+          "id": "pro_nos_vemos",
+          "prompt": "see you; we'll see each other",
+          "answer": "a gente se vê",
+          "audio": "a gente se vê",
+          "meaning": "with a gente: se",
+          "example": "A gente se vê amanhã!",
+          "exampleMeaning": "See you tomorrow!",
+          "cloze": "A gente [se] vê amanhã!",
+          "clozeOptions": [
+            "nos",
+            "me"
+          ],
+          "clozeMeaning": "See you tomorrow!"
+        },
+        {
+          "id": "pro_se_sentir",
+          "prompt": "I feel",
+          "answer": "me sinto",
+          "audio": "me sinto",
+          "meaning": "sentir-se",
+          "example": "Hoje me sinto melhor.",
+          "exampleMeaning": "Today I feel better.",
+          "cloze": "Hoje [me] sinto melhor.",
+          "clozeOptions": [
+            "se",
+            "lhe"
+          ],
+          "clozeMeaning": "Today I feel better."
+        },
+        {
+          "id": "pro_se_lembra",
+          "prompt": "do you remember",
+          "answer": "você se lembra",
+          "audio": "você se lembra",
+          "meaning": "lembrar-se de",
+          "example": "Você se lembra de mim?",
+          "exampleMeaning": "Do you remember me?",
+          "cloze": "Você [se] lembra de mim?",
+          "clozeOptions": [
+            "me",
+            "lhe"
+          ],
+          "clozeMeaning": "Do you remember me?"
+        },
+        {
+          "id": "pro_diverti",
+          "prompt": "I had fun",
+          "answer": "me diverti",
+          "audio": "me diverti",
+          "example": "Me diverti muito na festa.",
+          "exampleMeaning": "I had a lot of fun at the party.",
+          "cloze": "[Me] diverti muito na festa.",
+          "clozeOptions": [
+            "Se",
+            "Lhe"
+          ],
+          "clozeMeaning": "I had a lot of fun at the party."
+        }
+      ]
+    }
+  ]
+}

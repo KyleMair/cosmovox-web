@@ -1,0 +1,287 @@
+{
+  "id": "imperfetto",
+  "name": "Imperfetto",
+  "concept": "Used to, was doing",
+  "description": "The imperfetto paints the background: habits, descriptions and what was going on. Da bambino giocavo sempre.",
+  "icon": "clock",
+  "color": "#BC6C25",
+  "requires": {
+    "passato": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Painter",
+      "label": "Title: Painter"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Rememberer",
+      "label": "Title: Rememberer"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Memories",
+      "label": "Title: Master of Memories"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "imp_forms",
+      "title": "Forms",
+      "description": "-avo, -evo, -ivo. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "imp_giocavo",
+          "prompt": "I used to play",
+          "answer": "giocavo",
+          "audio": "giocavo",
+          "meaning": "-are → -avo",
+          "example": "Da bambino giocavo a calcio.",
+          "exampleMeaning": "As a child I used to play football.",
+          "cloze": "Da bambino [giocavo] a calcio.",
+          "clozeOptions": [
+            "giocato",
+            "gioco"
+          ],
+          "clozeMeaning": "As a child I used to play football."
+        },
+        {
+          "id": "imp_avevi",
+          "prompt": "you had (tu, back then)",
+          "answer": "avevi",
+          "audio": "avevi",
+          "meaning": "-ere → -evo, -evi",
+          "example": "Avevi un cane?",
+          "exampleMeaning": "Did you have a dog?",
+          "cloze": "[Avevi] un cane?",
+          "clozeOptions": [
+            "Hai avuto",
+            "Avevo"
+          ],
+          "clozeMeaning": "Did you have a dog?"
+        },
+        {
+          "id": "imp_dormiva",
+          "prompt": "he was sleeping",
+          "answer": "dormiva",
+          "audio": "dormiva",
+          "meaning": "-ire → -ivo, -iva",
+          "example": "Quando sono arrivato, dormiva.",
+          "exampleMeaning": "When I arrived, he was sleeping.",
+          "cloze": "Quando sono arrivato, [dormiva].",
+          "clozeOptions": [
+            "ha dormito",
+            "dorme"
+          ],
+          "clozeMeaning": "When I arrived, he was sleeping."
+        },
+        {
+          "id": "imp_ero",
+          "prompt": "I was",
+          "answer": "ero",
+          "audio": "ero",
+          "meaning": "essere: ero, eri, era",
+          "example": "Ero stanco.",
+          "exampleMeaning": "I was tired.",
+          "cloze": "[Ero] stanco.",
+          "clozeOptions": [
+            "Sono stato",
+            "Era"
+          ],
+          "clozeMeaning": "I was tired."
+        },
+        {
+          "id": "imp_era",
+          "prompt": "it was; she was",
+          "answer": "era",
+          "audio": "era",
+          "example": "Era una bella giornata.",
+          "exampleMeaning": "It was a lovely day.",
+          "cloze": "[Era] una bella giornata.",
+          "clozeOptions": [
+            "È stata",
+            "Ero"
+          ],
+          "clozeMeaning": "It was a lovely day."
+        },
+        {
+          "id": "imp_facevamo",
+          "prompt": "we used to do",
+          "answer": "facevamo",
+          "audio": "facevamo",
+          "meaning": "fare: facevo",
+          "example": "Facevamo sempre una passeggiata.",
+          "exampleMeaning": "We always used to go for a walk.",
+          "cloze": "[Facevamo] sempre una passeggiata.",
+          "clozeOptions": [
+            "Abbiamo fatto",
+            "Facciamo"
+          ],
+          "clozeMeaning": "We always used to go for a walk."
+        }
+      ]
+    },
+    {
+      "id": "imp_vs_pp",
+      "title": "Background or Event",
+      "description": "imperfetto vs passato prossimo. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "imp_mentre",
+          "prompt": "while",
+          "answer": "mentre",
+          "audio": "mentre",
+          "meaning": "mentre + imperfetto",
+          "example": "Mentre mangiavo, è squillato il telefono.",
+          "exampleMeaning": "While I was eating, the phone rang.",
+          "cloze": "[Mentre] mangiavo, è squillato il telefono.",
+          "clozeOptions": [
+            "Quando",
+            "Perché"
+          ],
+          "clozeMeaning": "While I was eating, the phone rang."
+        },
+        {
+          "id": "imp_pioveva",
+          "prompt": "it was raining",
+          "answer": "pioveva",
+          "audio": "pioveva",
+          "example": "Pioveva, quindi siamo rimasti a casa.",
+          "exampleMeaning": "It was raining, so we stayed home.",
+          "cloze": "[Pioveva], quindi siamo rimasti a casa.",
+          "clozeOptions": [
+            "Ha piovuto",
+            "Piove"
+          ],
+          "clozeMeaning": "It was raining, so we stayed home."
+        },
+        {
+          "id": "imp_volevo",
+          "prompt": "I wanted (softer request)",
+          "answer": "volevo",
+          "audio": "volevo",
+          "meaning": "volevo: a polite want",
+          "example": "Volevo un'informazione.",
+          "exampleMeaning": "I wanted some information.",
+          "cloze": "[Volevo] un'informazione.",
+          "clozeOptions": [
+            "Voglio",
+            "Ho voluto"
+          ],
+          "clozeMeaning": "I wanted some information."
+        },
+        {
+          "id": "imp_ce_era",
+          "prompt": "once upon a time",
+          "answer": "c'era una volta",
+          "audio": "c'era una volta",
+          "example": "C'era una volta un re.",
+          "exampleMeaning": "Once upon a time there was a king.",
+          "cloze": "C'era una [volta] un re.",
+          "clozeOptions": [
+            "tempo",
+            "giorno"
+          ],
+          "clozeMeaning": "Once upon a time there was a king."
+        },
+        {
+          "id": "imp_sempre",
+          "prompt": "usually",
+          "answer": "di solito",
+          "audio": "di solito",
+          "meaning": "habits take the imperfetto",
+          "example": "Di solito andavamo al mare.",
+          "exampleMeaning": "We usually went to the seaside.",
+          "cloze": "Di [solito] andavamo al mare.",
+          "clozeOptions": [
+            "sempre",
+            "spesso"
+          ],
+          "clozeMeaning": "We usually went to the seaside."
+        },
+        {
+          "id": "imp_ieri_sono",
+          "prompt": "yesterday I went out",
+          "answer": "ieri sono uscito",
+          "audio": "ieri sono uscito",
+          "meaning": "a single event: passato prossimo",
+          "example": "Ieri sono uscito con Anna.",
+          "exampleMeaning": "Yesterday I went out with Anna.",
+          "cloze": "Ieri [sono uscito] con Anna.",
+          "clozeOptions": [
+            "uscivo",
+            "esco"
+          ],
+          "clozeMeaning": "Yesterday I went out with Anna."
+        }
+      ]
+    }
+  ]
+}

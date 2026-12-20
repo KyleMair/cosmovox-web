@@ -1,0 +1,385 @@
+{
+  "id": "nuances",
+  "name": "Fine Shades",
+  "concept": "Particles, whoever, impersonal sentences",
+  "description": "What makes Russian sound native: the particles же, ведь, -то and неужели; кто бы ни, где бы ни; and impersonal sentences like мне не спится.",
+  "icon": "verb",
+  "color": "#6D597A",
+  "requires": {
+    "syntax": 15,
+    "aspect": 15
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Mood Reader",
+      "label": "Title: Mood Reader"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Subtle Speaker",
+      "label": "Title: Subtle Speaker"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Shades",
+      "label": "Title: Master of Shades"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "rc1_particles",
+      "title": "Particles",
+      "description": "Же, ведь, разве, неужели. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rc1_zhe",
+          "prompt": "after all; really (emphasis)",
+          "answer": "же",
+          "audio": "же",
+          "example": "Я же тебе говорил!",
+          "exampleMeaning": "I told you, didn't I!",
+          "cloze": "Я [же] тебе говорил!",
+          "clozeOptions": [
+            "ли",
+            "бы"
+          ],
+          "clozeMeaning": "I told you, didn't I!"
+        },
+        {
+          "id": "rc1_ved",
+          "prompt": "after all; you know",
+          "answer": "ведь",
+          "audio": "ведь",
+          "example": "Ведь ты сам это предложил.",
+          "exampleMeaning": "After all, it was you who suggested it.",
+          "cloze": "[Ведь] ты сам это предложил.",
+          "clozeOptions": [
+            "Разве",
+            "Даже"
+          ],
+          "clozeMeaning": "After all, it was you who suggested it."
+        },
+        {
+          "id": "rc1_razve",
+          "prompt": "really? surely not?",
+          "answer": "разве",
+          "audio": "разве",
+          "meaning": "doubt or surprise",
+          "example": "Разве ты не знал?",
+          "exampleMeaning": "Didn't you know?",
+          "cloze": "[Разве] ты не знал?",
+          "clozeOptions": [
+            "Ведь",
+            "Же"
+          ],
+          "clozeMeaning": "Didn't you know?"
+        },
+        {
+          "id": "rc1_neuzheli",
+          "prompt": "can it really be that",
+          "answer": "неужели",
+          "audio": "неужели",
+          "meaning": "strong surprise",
+          "example": "Неужели ты всё съел?",
+          "exampleMeaning": "Did you really eat it all?",
+          "cloze": "[Неужели] ты всё съел?",
+          "clozeOptions": [
+            "Ведь",
+            "Даже"
+          ],
+          "clozeMeaning": "Did you really eat it all?"
+        },
+        {
+          "id": "rc1_vsyo_taki",
+          "prompt": "all the same; after all",
+          "answer": "всё-таки",
+          "audio": "всё-таки",
+          "example": "Он всё-таки пришёл.",
+          "exampleMeaning": "He came after all.",
+          "cloze": "Он [всё-таки] пришёл.",
+          "clozeOptions": [
+            "же",
+            "ведь"
+          ],
+          "clozeMeaning": "He came after all."
+        },
+        {
+          "id": "rc1_to",
+          "prompt": "that very thing",
+          "answer": "вот это-то",
+          "audio": "вот это-то",
+          "meaning": "-то picks out a topic",
+          "example": "Вот это-то меня и беспокоит.",
+          "exampleMeaning": "That's exactly what worries me.",
+          "cloze": "Вот это[-то] меня и беспокоит.",
+          "clozeOptions": [
+            "-же",
+            "-ли"
+          ],
+          "clozeMeaning": "That's exactly what worries me."
+        }
+      ]
+    },
+    {
+      "id": "rc1_whoever",
+      "title": "Whoever, Wherever",
+      "description": "Кто бы ни, где бы ни. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "rc1_kto_by_ni",
+          "prompt": "whoever",
+          "answer": "кто бы ни",
+          "audio": "кто бы ни",
+          "example": "Кто бы ни звонил, меня нет дома.",
+          "exampleMeaning": "Whoever calls, I'm not at home.",
+          "cloze": "Кто бы [ни] звонил, меня нет дома.",
+          "clozeOptions": [
+            "не",
+            "ли"
+          ],
+          "clozeMeaning": "Whoever calls, I'm not at home."
+        },
+        {
+          "id": "rc1_gde_by_ni",
+          "prompt": "wherever you are",
+          "answer": "где бы ты ни был",
+          "audio": "где бы ты ни был",
+          "example": "Где бы ты ни был, позвони мне.",
+          "exampleMeaning": "Wherever you are, call me.",
+          "cloze": "Где бы ты [ни] был, позвони мне.",
+          "clozeOptions": [
+            "не",
+            "ли"
+          ],
+          "clozeMeaning": "Wherever you are, call me."
+        },
+        {
+          "id": "rc1_kuda_by_ni",
+          "prompt": "wherever we go",
+          "answer": "куда бы мы ни поехали",
+          "audio": "куда бы мы ни поехали",
+          "example": "Куда бы мы ни поехали, везде дождь.",
+          "exampleMeaning": "Wherever we go, it's raining.",
+          "cloze": "Куда бы мы ни [поехали], везде дождь.",
+          "clozeOptions": [
+            "поедем",
+            "едем"
+          ],
+          "clozeMeaning": "Wherever we go, it's raining."
+        },
+        {
+          "id": "rc1_skolko_ni",
+          "prompt": "no matter how much",
+          "answer": "сколько ни",
+          "audio": "сколько ни",
+          "example": "Сколько ни объясняй, он не понимает.",
+          "exampleMeaning": "No matter how much you explain, he doesn't understand.",
+          "cloze": "Сколько [ни] объясняй, он не понимает.",
+          "clozeOptions": [
+            "не",
+            "бы"
+          ],
+          "clozeMeaning": "No matter how much you explain, he doesn't understand."
+        },
+        {
+          "id": "rc1_kogda_by_ni",
+          "prompt": "whenever",
+          "answer": "когда бы ни",
+          "audio": "когда бы ни",
+          "example": "Когда бы я ни пришёл, его нет.",
+          "exampleMeaning": "Whenever I come, he's not there.",
+          "cloze": "Когда бы я [ни] пришёл, его нет.",
+          "clozeOptions": [
+            "не",
+            "ли"
+          ],
+          "clozeMeaning": "Whenever I come, he's not there."
+        },
+        {
+          "id": "rc1_kakoy_by_ni",
+          "prompt": "whatever (kind)",
+          "answer": "какой бы ни",
+          "audio": "какой бы ни",
+          "example": "Какой бы ни был результат, мы гордимся тобой.",
+          "exampleMeaning": "Whatever the result, we are proud of you.",
+          "cloze": "Какой бы [ни] был результат, мы гордимся тобой.",
+          "clozeOptions": [
+            "не",
+            "ли"
+          ],
+          "clozeMeaning": "Whatever the result, we are proud of you."
+        }
+      ]
+    },
+    {
+      "id": "rc1_impersonal",
+      "title": "Impersonal Sentences",
+      "description": "Мне не спится, приходится. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rc1_ne_spitsya",
+          "prompt": "I can't get to sleep",
+          "answer": "мне не спится",
+          "audio": "мне не спится",
+          "meaning": "dative + verb in -ся: it doesn't happen for me",
+          "example": "Что-то мне не спится.",
+          "exampleMeaning": "Somehow I can't sleep.",
+          "cloze": "Что-то мне не [спится].",
+          "clozeOptions": [
+            "сплю",
+            "спит"
+          ],
+          "clozeMeaning": "Somehow I can't sleep."
+        },
+        {
+          "id": "rc1_khochetsya",
+          "prompt": "I feel like",
+          "answer": "мне хочется",
+          "audio": "мне хочется",
+          "example": "Мне хочется чего-нибудь сладкого.",
+          "exampleMeaning": "I feel like something sweet.",
+          "cloze": "Мне [хочется] чего-нибудь сладкого.",
+          "clozeOptions": [
+            "хочу",
+            "хочет"
+          ],
+          "clozeMeaning": "I feel like something sweet."
+        },
+        {
+          "id": "rc1_prikhoditsya",
+          "prompt": "have to (unwillingly)",
+          "answer": "приходится",
+          "audio": "приходится",
+          "example": "Мне приходится вставать в пять.",
+          "exampleMeaning": "I have to get up at five.",
+          "cloze": "Мне [приходится] вставать в пять.",
+          "clozeOptions": [
+            "надо бы",
+            "хочется"
+          ],
+          "clozeMeaning": "I have to get up at five."
+        },
+        {
+          "id": "rc1_okazalos",
+          "prompt": "it turned out",
+          "answer": "оказалось",
+          "audio": "оказалось",
+          "example": "Оказалось, что он был прав.",
+          "exampleMeaning": "It turned out that he was right.",
+          "cloze": "[Оказалось], что он был прав.",
+          "clozeOptions": [
+            "Казалось",
+            "Показалось"
+          ],
+          "clozeMeaning": "It turned out that he was right."
+        },
+        {
+          "id": "rc1_ne_do_togo",
+          "prompt": "I'm in no mood for that",
+          "answer": "мне не до того",
+          "audio": "мне не до того",
+          "example": "Извини, мне сейчас не до того.",
+          "exampleMeaning": "Sorry, I've got other things on my mind right now.",
+          "cloze": "Извини, мне сейчас [не до того].",
+          "clozeOptions": [
+            "не то",
+            "не за то"
+          ],
+          "clozeMeaning": "Sorry, I've got other things on my mind right now."
+        },
+        {
+          "id": "rc1_temneet",
+          "prompt": "it's getting dark",
+          "answer": "темнеет",
+          "audio": "темнеет",
+          "example": "Зимой рано темнеет.",
+          "exampleMeaning": "In winter it gets dark early.",
+          "cloze": "Зимой рано [темнеет].",
+          "clozeOptions": [
+            "темно",
+            "темнота"
+          ],
+          "clozeMeaning": "In winter it gets dark early."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,410 @@
+{
+  "stories": [
+    {
+      "id": "lore_hikari",
+      "planet": "hikari",
+      "title": "はじめまして",
+      "titleMeaning": "Nice to Meet You",
+      "sentences": [
+        [
+          "わたしはレーダーです。",
+          "I'm Radar."
+        ],
+        [
+          "パイロットです。",
+          "I'm a pilot."
+        ],
+        [
+          "これはわたしのふねです。",
+          "This is my ship."
+        ],
+        [
+          "ちいさいですが、はやいです。",
+          "It's small, but it's fast."
+        ],
+        [
+          "ヒカリはあかるいほしです。",
+          "Hikari is a bright planet."
+        ],
+        [
+          "どうぞよろしくおねがいします。",
+          "Nice to meet you."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What is the pilot's ship like?",
+          "options": [
+            "Small but fast",
+            "Big and slow",
+            "Old",
+            "New and expensive"
+          ],
+          "answer": "Small but fast"
+        },
+        {
+          "q": "What is Hikari like?",
+          "options": [
+            "A bright planet",
+            "A dark planet",
+            "A cold planet",
+            "A tiny moon"
+          ],
+          "answer": "A bright planet"
+        }
+      ],
+      "requires": {
+        "skill": "lexicon",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_kotoba",
+      "planet": "kotoba",
+      "title": "いちば",
+      "titleMeaning": "The Market",
+      "sentences": [
+        [
+          "コトバにはおおきいいちばがあります。",
+          "There is a big market on Kotoba."
+        ],
+        [
+          "おばあさんがさかなとやさいをうっています。",
+          "An old woman is selling fish and vegetables."
+        ],
+        [
+          "「これはいくらですか。」",
+          "\"How much is this?\""
+        ],
+        [
+          "「ひゃくえんです。」",
+          "\"It's a hundred yen.\""
+        ],
+        [
+          "さかなとたまごをかいました。",
+          "I bought fish and eggs."
+        ],
+        [
+          "「ありがとうございました！」",
+          "\"Thank you very much!\""
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What is the old woman selling?",
+          "options": [
+            "Fish and vegetables",
+            "Books",
+            "Ships",
+            "Tea"
+          ],
+          "answer": "Fish and vegetables"
+        },
+        {
+          "q": "How much is it?",
+          "options": [
+            "A hundred yen",
+            "Ten yen",
+            "A thousand yen",
+            "It's free"
+          ],
+          "answer": "A hundred yen"
+        }
+      ],
+      "requires": {
+        "skill": "lexicon",
+        "stages": 4
+      }
+    },
+    {
+      "id": "lore_doushi",
+      "planet": "doushi",
+      "title": "いちにち",
+      "titleMeaning": "One Day",
+      "sentences": [
+        [
+          "あさ、ソルとコーヒーをのみました。",
+          "In the morning I drank coffee with Sol."
+        ],
+        [
+          "それから、ふねをなおしました。",
+          "Then we fixed the ship."
+        ],
+        [
+          "ひるごはんはすしでした。",
+          "Lunch was sushi."
+        ],
+        [
+          "ごご、まちにいきました。",
+          "In the afternoon we went to town."
+        ],
+        [
+          "よる、ほしをみました。",
+          "At night we looked at the stars."
+        ],
+        [
+          "「あしたもいっしょにいきましょう。」",
+          "\"Let's go together tomorrow too.\""
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What was lunch?",
+          "options": [
+            "Sushi",
+            "Bread",
+            "Noodles",
+            "Nothing"
+          ],
+          "answer": "Sushi"
+        },
+        {
+          "q": "What did they do at night?",
+          "options": [
+            "Looked at the stars",
+            "Slept",
+            "Went to town",
+            "Fixed the ship"
+          ],
+          "answer": "Looked at the stars"
+        }
+      ],
+      "requires": {
+        "skill": "verbs",
+        "stages": 3
+      }
+    },
+    {
+      "id": "lore_tsunagi",
+      "planet": "tsunagi",
+      "title": "ほしをみていたロボット",
+      "titleMeaning": "The Robot Who Watched the Stars",
+      "sentences": [
+        [
+          "むかし、ちいさなほしにロボットがすんでいました。",
+          "Long ago, a robot lived on a small planet."
+        ],
+        [
+          "ロボットはまいにちほしをみていました。",
+          "Every day the robot watched the stars."
+        ],
+        [
+          "「いつかうちゅうにいきたい」とおもっていました。",
+          "\"Someday I want to go to space,\" it thought."
+        ],
+        [
+          "あるひ、ちいさなふねがおりてきました。",
+          "One day, a small ship came down."
+        ],
+        [
+          "パイロットは「いっしょにきてもいいよ」といいました。",
+          "The pilot said, \"You can come with us.\""
+        ],
+        [
+          "ロボットはうれしくて、なきました。",
+          "The robot was so happy it cried."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What did the robot watch every day?",
+          "options": [
+            "The stars",
+            "The sea",
+            "The ships",
+            "The sun"
+          ],
+          "answer": "The stars"
+        },
+        {
+          "q": "What did the pilot say?",
+          "options": [
+            "It could come along",
+            "It had to stay",
+            "It was too small",
+            "It should go home"
+          ],
+          "answer": "It could come along"
+        }
+      ],
+      "requires": {
+        "skill": "te_form",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_sekai",
+      "planet": "sekai",
+      "title": "まいごのおとこのこ",
+      "titleMeaning": "The Lost Boy",
+      "sentences": [
+        [
+          "セカイには、いろいろなくにのひとがすんでいます。",
+          "People from many countries live on Sekai."
+        ],
+        [
+          "あるひ、ちいさなおとこのこがみちにまよいました。",
+          "One day, a little boy got lost."
+        ],
+        [
+          "かれはことばがはなせなかったので、ないていました。",
+          "He couldn't speak the language, so he was crying."
+        ],
+        [
+          "するとロボットがきて、「どうしたの？」とききました。",
+          "Then a robot came and asked, \"What's wrong?\""
+        ],
+        [
+          "ロボットはおとこのこをいえまでつれていってくれました。",
+          "The robot kindly took the boy home."
+        ],
+        [
+          "ことばがわかれば、だれとでもともだちになれます。",
+          "If you understand the language, you can make friends with anyone."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "Why was the boy crying?",
+          "options": [
+            "He couldn't speak the language",
+            "He was hungry",
+            "He lost his toy",
+            "He was tired"
+          ],
+          "answer": "He couldn't speak the language"
+        },
+        {
+          "q": "Who helped him?",
+          "options": [
+            "A robot",
+            "His mother",
+            "A teacher",
+            "A pilot"
+          ],
+          "answer": "A robot"
+        }
+      ],
+      "requires": {
+        "skill": "voice",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_keii",
+      "planet": "keii",
+      "title": "けいごのほし",
+      "titleMeaning": "The Planet of Keigo",
+      "sentences": [
+        [
+          "ケイイのほしでは、だれもがていねいにはなします。",
+          "On planet Keii, everyone speaks politely."
+        ],
+        [
+          "ロボットのレーダーは、さいしょ、けいごがわかりませんでした。",
+          "At first, Radar the robot didn't understand keigo."
+        ],
+        [
+          "「なにをめしあがりますか」ときかれて、こまりました。",
+          "When asked \"What would you like to eat?\", he was lost."
+        ],
+        [
+          "すると、おじいさんがやさしくおしえてくださいました。",
+          "Then an old man kindly taught him."
+        ],
+        [
+          "いまでは、レーダーもけいごがはなせるようになりました。",
+          "Now Radar can speak keigo too."
+        ],
+        [
+          "「おせわになりました」と、レーダーはおじぎをしました。",
+          "\"Thank you for everything,\" said Radar, bowing."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What did Radar not understand at first?",
+          "options": [
+            "Keigo",
+            "Kanji",
+            "The map",
+            "The food"
+          ],
+          "answer": "Keigo"
+        },
+        {
+          "q": "Who taught him?",
+          "options": [
+            "An old man",
+            "A child",
+            "Another robot",
+            "A shopkeeper"
+          ],
+          "answer": "An old man"
+        }
+      ],
+      "requires": {
+        "skill": "keigo",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_chouten",
+      "planet": "chouten",
+      "title": "ちょうてんのかいぎ",
+      "titleMeaning": "The Summit Congress",
+      "sentences": [
+        [
+          "ちょうてんのほしでは、ひゃくねんにいちど、すべてのことばのかいぎがひらかれる。",
+          "On planet Chouten, once a century, a congress of all languages is held."
+        ],
+        [
+          "ことしのかいぎは、よあけとともにはじまった。",
+          "This year the congress began at dawn."
+        ],
+        [
+          "ぎちょうは、どのことばもびょうどうであるとのべた。",
+          "The chair stated that all languages are equal."
+        ],
+        [
+          "にもかかわらず、はんたいするだいひょうもいた。",
+          "Nevertheless, some delegates objected."
+        ],
+        [
+          "ながいぎろんのすえ、かれらはしぶしぶごういした。",
+          "After a long debate, they reluctantly agreed."
+        ],
+        [
+          "「なにがあっても、まなびつづける」とレーダーはいった。",
+          "\"Whatever happens, I will keep learning,\" said Radar."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "How often is the congress held?",
+          "options": [
+            "Once a century",
+            "Every year",
+            "Every decade",
+            "Every month"
+          ],
+          "answer": "Once a century"
+        },
+        {
+          "q": "How did the delegates agree?",
+          "options": [
+            "Reluctantly",
+            "Immediately",
+            "Happily",
+            "They never did"
+          ],
+          "answer": "Reluctantly"
+        }
+      ],
+      "requires": {
+        "skill": "written",
+        "stages": 2
+      }
+    }
+  ]
+}

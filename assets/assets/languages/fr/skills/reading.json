@@ -1,0 +1,392 @@
+{
+  "id": "reading",
+  "name": "Reading",
+  "concept": "Emails, notices and articles",
+  "description": "Read real-world French: formal emails, notices and short articles, then rebuild their sentences.",
+  "icon": "reading",
+  "color": "#355070",
+  "requires": {
+    "vocab_b1": 6
+  },
+  "instructions": {
+    "choice": "What does this sentence mean?",
+    "reverse_choice": "Which sentence says this?",
+    "listen_choice": "Which sentence did you hear?",
+    "speak": "Read the sentence aloud",
+    "word_order": "Put the words in order"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Reader",
+      "label": "Title: Reader"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Bookworm",
+      "label": "Title: Bookworm"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Reading",
+      "label": "Title: Master of Reading"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "rea_email",
+      "title": "A Formal Email",
+      "description": "Madame, Monsieur… (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rea_madame",
+          "prompt": "Madame, Monsieur,",
+          "answer": "Dear Sir or Madam,",
+          "exampleMeaning": "Dear Sir or Madam,"
+        },
+        {
+          "id": "rea_je_vous_ecris",
+          "prompt": "Je vous écris pour demander des informations sur le cours.",
+          "answer": "I am writing to ask for information about the course.",
+          "exampleMeaning": "I am writing to ask for information about the course."
+        },
+        {
+          "id": "rea_je_voudrais_savoir",
+          "prompt": "Je voudrais savoir combien coûte l'inscription.",
+          "answer": "I would like to know how much registration costs.",
+          "exampleMeaning": "I would like to know how much registration costs.",
+          "order": "Je voudrais savoir combien coûte l'inscription."
+        },
+        {
+          "id": "rea_ci_joint",
+          "prompt": "Vous trouverez ci-joint mon CV.",
+          "answer": "Please find my CV attached.",
+          "exampleMeaning": "Please find my CV attached.",
+          "order": "Vous trouverez ci-joint mon CV."
+        },
+        {
+          "id": "rea_dans_l_attente",
+          "prompt": "Dans l'attente de votre réponse, je vous prie d'agréer mes salutations distinguées.",
+          "answer": "I look forward to your reply. Yours faithfully.",
+          "exampleMeaning": "I look forward to your reply. Yours faithfully."
+        },
+        {
+          "id": "rea_cordialement",
+          "prompt": "Cordialement, Claire Martin",
+          "answer": "Kind regards, Claire Martin",
+          "exampleMeaning": "Kind regards, Claire Martin",
+          "order": "Cordialement, Claire Martin"
+        }
+      ]
+    },
+    {
+      "id": "rea_notice",
+      "title": "Notices and Ads",
+      "description": "Avis, annonces. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "rea_avis_travaux",
+          "prompt": "En raison de travaux, la gare sera fermée ce week-end.",
+          "answer": "Due to works, the station will be closed this weekend.",
+          "exampleMeaning": "Due to works, the station will be closed this weekend."
+        },
+        {
+          "id": "rea_a_louer",
+          "prompt": "À louer : appartement lumineux proche du centre.",
+          "answer": "For rent: bright apartment near the centre.",
+          "exampleMeaning": "For rent: bright apartment near the centre.",
+          "order": "À louer : appartement lumineux proche du centre."
+        },
+        {
+          "id": "rea_interdit",
+          "prompt": "Il est interdit de fumer dans les locaux.",
+          "answer": "Smoking is forbidden on the premises.",
+          "exampleMeaning": "Smoking is forbidden on the premises."
+        },
+        {
+          "id": "rea_recherche",
+          "prompt": "Recherchons serveur motivé pour la saison d'été.",
+          "answer": "Looking for a motivated waiter for the summer season.",
+          "exampleMeaning": "Looking for a motivated waiter for the summer season.",
+          "order": "Recherchons serveur motivé pour la saison d'été."
+        },
+        {
+          "id": "rea_horaires",
+          "prompt": "Le magasin est ouvert du lundi au samedi.",
+          "answer": "The shop is open Monday to Saturday.",
+          "exampleMeaning": "The shop is open Monday to Saturday."
+        },
+        {
+          "id": "rea_merci_de",
+          "prompt": "Merci de ne pas déranger.",
+          "answer": "Please do not disturb.",
+          "exampleMeaning": "Please do not disturb.",
+          "order": "Merci de ne pas déranger."
+        }
+      ]
+    },
+    {
+      "id": "frea_b2_news",
+      "title": "A News Report",
+      "description": "Reading the news. (B2)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "frea_b2_selon",
+          "prompt": "Selon des sources officielles, le chômage a baissé de deux pour cent.",
+          "answer": "According to official sources, unemployment has fallen by two percent.",
+          "exampleMeaning": "According to official sources, unemployment has fallen by two percent."
+        },
+        {
+          "id": "frea_b2_mesure",
+          "prompt": "La mesure a été adoptée par le Parlement la semaine dernière.",
+          "answer": "The measure was adopted by Parliament last week.",
+          "exampleMeaning": "The measure was adopted by Parliament last week."
+        },
+        {
+          "id": "frea_b2_experts",
+          "prompt": "Selon les experts, la reprise sera lente.",
+          "answer": "According to the experts, the recovery will be slow.",
+          "exampleMeaning": "According to the experts, the recovery will be slow.",
+          "order": "Selon les experts, la reprise sera lente."
+        },
+        {
+          "id": "frea_b2_toutefois",
+          "prompt": "Toutefois, les syndicats réclament des hausses de salaire.",
+          "answer": "However, the unions are demanding pay rises.",
+          "exampleMeaning": "However, the unions are demanding pay rises."
+        },
+        {
+          "id": "frea_b2_on_s_attend",
+          "prompt": "On s'attend à ce que le gouvernement annonce de nouvelles aides.",
+          "answer": "The government is expected to announce new aid.",
+          "exampleMeaning": "The government is expected to announce new aid."
+        },
+        {
+          "id": "frea_b2_porte_parole",
+          "prompt": "Le porte-parole a refusé de commenter.",
+          "answer": "The spokesperson declined to comment.",
+          "exampleMeaning": "The spokesperson declined to comment.",
+          "order": "Le porte-parole a refusé de commenter."
+        }
+      ]
+    },
+    {
+      "id": "frea_b2_column",
+      "title": "An Opinion Column",
+      "description": "Reading an argument. (B2)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "frea_b2_de_plus_en_plus",
+          "prompt": "De plus en plus de jeunes restent chez leurs parents.",
+          "answer": "More and more young people stay at their parents' home.",
+          "exampleMeaning": "More and more young people stay at their parents' home."
+        },
+        {
+          "id": "frea_b2_ce_n_est_pas",
+          "prompt": "Ce n'est pas qu'ils ne veulent pas partir, c'est qu'ils ne peuvent pas.",
+          "answer": "It's not that they don't want to leave, it's that they can't.",
+          "exampleMeaning": "It's not that they don't want to leave, it's that they can't."
+        },
+        {
+          "id": "frea_b2_loyers",
+          "prompt": "Les loyers ont augmenté bien plus vite que les salaires.",
+          "answer": "Rents have risen much faster than salaries.",
+          "exampleMeaning": "Rents have risen much faster than salaries."
+        },
+        {
+          "id": "frea_b2_il_faudrait",
+          "prompt": "Il faudrait construire davantage de logements sociaux.",
+          "answer": "More social housing ought to be built.",
+          "exampleMeaning": "More social housing ought to be built.",
+          "order": "Il faudrait construire davantage de logements sociaux."
+        },
+        {
+          "id": "frea_b2_en_attendant",
+          "prompt": "En attendant, beaucoup sont obligés de vivre en colocation.",
+          "answer": "Meanwhile, many are forced to flat-share.",
+          "exampleMeaning": "Meanwhile, many are forced to flat-share."
+        },
+        {
+          "id": "frea_b2_bref",
+          "prompt": "Bref, c'est un problème qui nous concerne tous.",
+          "answer": "In short, it's a problem that concerns us all.",
+          "exampleMeaning": "In short, it's a problem that concerns us all."
+        }
+      ]
+    },
+    {
+      "id": "frea_c1_essay",
+      "title": "An Essay",
+      "description": "Academic argument. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "frea_c1_on_peut",
+          "prompt": "On peut se demander si le progrès technique entraîne nécessairement un progrès social.",
+          "answer": "One may ask whether technical progress necessarily leads to social progress.",
+          "exampleMeaning": "One may ask whether technical progress necessarily leads to social progress."
+        },
+        {
+          "id": "frea_c1_certes",
+          "prompt": "Certes, la technologie a amélioré notre qualité de vie ; elle a toutefois creusé certaines inégalités.",
+          "answer": "Admittedly, technology has improved our quality of life; however, it has widened certain inequalities.",
+          "exampleMeaning": "Admittedly, technology has improved our quality of life; however, it has widened certain inequalities."
+        },
+        {
+          "id": "frea_c1_il_serait",
+          "prompt": "Il serait néanmoins injuste de lui imputer tous les maux de notre époque.",
+          "answer": "It would nevertheless be unfair to blame it for all the ills of our time.",
+          "exampleMeaning": "It would nevertheless be unfair to blame it for all the ills of our time."
+        },
+        {
+          "id": "frea_c1_il_convient",
+          "prompt": "Il convient donc d'examiner chaque cas avec attention.",
+          "answer": "It is therefore advisable to examine each case carefully.",
+          "exampleMeaning": "It is therefore advisable to examine each case carefully."
+        },
+        {
+          "id": "frea_c1_en_definitive",
+          "prompt": "En définitive, tout dépend de l'usage qu'on en fait.",
+          "answer": "Ultimately, it all depends on how it is used.",
+          "exampleMeaning": "Ultimately, it all depends on how it is used."
+        },
+        {
+          "id": "frea_c1_pour_conclure",
+          "prompt": "Pour conclure, le débat reste ouvert.",
+          "answer": "To conclude, the debate remains open.",
+          "exampleMeaning": "To conclude, the debate remains open.",
+          "order": "Pour conclure, le débat reste ouvert."
+        }
+      ]
+    },
+    {
+      "id": "frea_c1_literary",
+      "title": "A Literary Passage",
+      "description": "Narrative style. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "frea_c1_ce_soir_la",
+          "prompt": "Ce soir-là, le village semblait suspendu dans le temps.",
+          "answer": "That evening, the village seemed suspended in time.",
+          "exampleMeaning": "That evening, the village seemed suspended in time."
+        },
+        {
+          "id": "frea_c1_personne",
+          "prompt": "Personne ne parlait, comme si chacun craignait de rompre le silence.",
+          "answer": "Nobody spoke, as if each feared breaking the silence.",
+          "exampleMeaning": "Nobody spoke, as if each feared breaking the silence."
+        },
+        {
+          "id": "frea_c1_grand_mere",
+          "prompt": "Ma grand-mère, qui avait connu deux guerres, ne broncha pas.",
+          "answer": "My grandmother, who had lived through two wars, did not flinch.",
+          "exampleMeaning": "My grandmother, who had lived through two wars, did not flinch."
+        },
+        {
+          "id": "frea_c1_tricotait",
+          "prompt": "Elle continuait de tricoter près de la fenêtre, indifférente à tout.",
+          "answer": "She kept knitting by the window, indifferent to everything.",
+          "exampleMeaning": "She kept knitting by the window, indifferent to everything."
+        },
+        {
+          "id": "frea_c1_soudain",
+          "prompt": "Soudain, elle leva les yeux et sourit.",
+          "answer": "Suddenly, she looked up and smiled.",
+          "exampleMeaning": "Suddenly, she looked up and smiled.",
+          "order": "Soudain, elle leva les yeux et sourit."
+        },
+        {
+          "id": "frea_c1_jamais",
+          "prompt": "Qu'avait-elle vu ? Je ne l'ai jamais su.",
+          "answer": "What had she seen? I never found out.",
+          "exampleMeaning": "What had she seen? I never found out.",
+          "order": "Qu'avait-elle vu ? Je ne l'ai jamais su."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "default": "ru",
+  "languages": [
+    {
+      "id": "ru",
+      "name": "Russian",
+      "nativeName": "Русский"
+    },
+    {
+      "id": "es",
+      "name": "Spanish",
+      "nativeName": "Español"
+    },
+    {
+      "id": "ja",
+      "name": "Japanese",
+      "nativeName": "日本語"
+    },
+    {
+      "id": "fr",
+      "name": "French",
+      "nativeName": "Français"
+    },
+    {
+      "id": "de",
+      "name": "German",
+      "nativeName": "Deutsch"
+    },
+    {
+      "id": "it",
+      "name": "Italian",
+      "nativeName": "Italiano"
+    },
+    {
+      "id": "pt",
+      "name": "Portuguese",
+      "nativeName": "Português"
+    },
+    {
+      "id": "en_es",
+      "name": "English",
+      "nativeName": "Inglés para hispanohablantes",
+      "from": "es"
+    }
+  ]
+}

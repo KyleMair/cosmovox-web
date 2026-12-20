@@ -1,0 +1,647 @@
+{
+  "id": "hiragana",
+  "name": "Hiragana",
+  "concept": "The first Japanese alphabet",
+  "description": "Hiragana spells every sound in Japanese. 46 letters, each one syllable, and each always says the same thing.",
+  "icon": "alphabet",
+  "color": "#F2A7B8",
+  "requires": {},
+  "instructions": {
+    "choice": "How is this read?",
+    "reverse_choice": "Which kana is this?",
+    "listen_choice": "Which kana did you hear?"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Kana Cadet",
+      "label": "Title: Kana Cadet"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Brush Pilot",
+      "label": "Title: Brush Pilot"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Hiragana",
+      "label": "Title: Master of Hiragana"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "hir_vowels_k",
+      "title": "Vowels and K",
+      "description": "あいうえお, かきくけこ. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "hir_a",
+          "prompt": "あ",
+          "answer": "a",
+          "example": "あめ",
+          "exampleMeaning": "rain"
+        },
+        {
+          "id": "hir_i",
+          "prompt": "い",
+          "answer": "i",
+          "example": "いぬ",
+          "exampleMeaning": "dog"
+        },
+        {
+          "id": "hir_u",
+          "prompt": "う",
+          "answer": "u",
+          "example": "うみ",
+          "exampleMeaning": "sea"
+        },
+        {
+          "id": "hir_e",
+          "prompt": "え",
+          "answer": "e",
+          "example": "えき",
+          "exampleMeaning": "station"
+        },
+        {
+          "id": "hir_o",
+          "prompt": "お",
+          "answer": "o",
+          "example": "おちゃ",
+          "exampleMeaning": "green tea"
+        },
+        {
+          "id": "hir_ka",
+          "prompt": "か",
+          "answer": "ka",
+          "example": "かさ",
+          "exampleMeaning": "umbrella"
+        },
+        {
+          "id": "hir_ki",
+          "prompt": "き",
+          "answer": "ki",
+          "example": "きた",
+          "exampleMeaning": "north"
+        },
+        {
+          "id": "hir_ku",
+          "prompt": "く",
+          "answer": "ku",
+          "example": "くつ",
+          "exampleMeaning": "shoes"
+        },
+        {
+          "id": "hir_ke",
+          "prompt": "け",
+          "answer": "ke",
+          "example": "けさ",
+          "exampleMeaning": "this morning"
+        },
+        {
+          "id": "hir_ko",
+          "prompt": "こ",
+          "answer": "ko",
+          "example": "ここ",
+          "exampleMeaning": "here"
+        }
+      ]
+    },
+    {
+      "id": "hir_s_t",
+      "title": "S and T",
+      "description": "さしすせそ, たちつてと. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "hir_sa",
+          "prompt": "さ",
+          "answer": "sa",
+          "example": "さかな",
+          "exampleMeaning": "fish"
+        },
+        {
+          "id": "hir_shi",
+          "prompt": "し",
+          "answer": "shi",
+          "meaning": "shi, not \"si\"",
+          "example": "しお",
+          "exampleMeaning": "salt"
+        },
+        {
+          "id": "hir_su",
+          "prompt": "す",
+          "answer": "su",
+          "meaning": "the u is often whispered: \"s(u)shi\"",
+          "example": "すし",
+          "exampleMeaning": "sushi"
+        },
+        {
+          "id": "hir_se",
+          "prompt": "せ",
+          "answer": "se",
+          "example": "せかい",
+          "exampleMeaning": "world"
+        },
+        {
+          "id": "hir_so",
+          "prompt": "そ",
+          "answer": "so",
+          "example": "そら",
+          "exampleMeaning": "sky"
+        },
+        {
+          "id": "hir_ta",
+          "prompt": "た",
+          "answer": "ta",
+          "example": "たまご",
+          "exampleMeaning": "egg"
+        },
+        {
+          "id": "hir_chi",
+          "prompt": "ち",
+          "answer": "chi",
+          "meaning": "chi, not \"ti\"",
+          "example": "ちず",
+          "exampleMeaning": "map"
+        },
+        {
+          "id": "hir_tsu",
+          "prompt": "つ",
+          "answer": "tsu",
+          "meaning": "one sound: \"ts\" as in \"cats\", then u",
+          "example": "つくえ",
+          "exampleMeaning": "desk"
+        },
+        {
+          "id": "hir_te",
+          "prompt": "て",
+          "answer": "te",
+          "example": "て",
+          "exampleMeaning": "hand"
+        },
+        {
+          "id": "hir_to",
+          "prompt": "と",
+          "answer": "to",
+          "example": "とけい",
+          "exampleMeaning": "clock"
+        }
+      ]
+    },
+    {
+      "id": "hir_n_h",
+      "title": "N and H",
+      "description": "なにぬねの, はひふへほ. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "hir_na",
+          "prompt": "な",
+          "answer": "na",
+          "example": "なつ",
+          "exampleMeaning": "summer"
+        },
+        {
+          "id": "hir_ni",
+          "prompt": "に",
+          "answer": "ni",
+          "example": "にく",
+          "exampleMeaning": "meat"
+        },
+        {
+          "id": "hir_nu",
+          "prompt": "ぬ",
+          "answer": "nu",
+          "example": "いぬ",
+          "exampleMeaning": "dog"
+        },
+        {
+          "id": "hir_ne",
+          "prompt": "ね",
+          "answer": "ne",
+          "example": "ねこ",
+          "exampleMeaning": "cat"
+        },
+        {
+          "id": "hir_no",
+          "prompt": "の",
+          "answer": "no",
+          "example": "のみもの",
+          "exampleMeaning": "drink"
+        },
+        {
+          "id": "hir_ha",
+          "prompt": "は",
+          "answer": "ha",
+          "meaning": "as the topic particle it says \"wa\"",
+          "example": "はな",
+          "exampleMeaning": "flower"
+        },
+        {
+          "id": "hir_hi",
+          "prompt": "ひ",
+          "answer": "hi",
+          "example": "ひと",
+          "exampleMeaning": "person"
+        },
+        {
+          "id": "hir_fu",
+          "prompt": "ふ",
+          "answer": "fu",
+          "meaning": "between h and f: blow softly, lips apart",
+          "example": "ふね",
+          "exampleMeaning": "boat"
+        },
+        {
+          "id": "hir_he",
+          "prompt": "へ",
+          "answer": "he",
+          "meaning": "as the particle \"toward\" it says \"e\"",
+          "example": "へや",
+          "exampleMeaning": "room"
+        },
+        {
+          "id": "hir_ho",
+          "prompt": "ほ",
+          "answer": "ho",
+          "example": "ほん",
+          "exampleMeaning": "book"
+        }
+      ]
+    },
+    {
+      "id": "hir_m_y",
+      "title": "M and Y",
+      "description": "まみむめも, やゆよ. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "hir_ma",
+          "prompt": "ま",
+          "answer": "ma",
+          "example": "まど",
+          "exampleMeaning": "window"
+        },
+        {
+          "id": "hir_mi",
+          "prompt": "み",
+          "answer": "mi",
+          "example": "みず",
+          "exampleMeaning": "water"
+        },
+        {
+          "id": "hir_mu",
+          "prompt": "む",
+          "answer": "mu",
+          "example": "むし",
+          "exampleMeaning": "insect"
+        },
+        {
+          "id": "hir_me",
+          "prompt": "め",
+          "answer": "me",
+          "example": "め",
+          "exampleMeaning": "eye"
+        },
+        {
+          "id": "hir_mo",
+          "prompt": "も",
+          "answer": "mo",
+          "example": "もり",
+          "exampleMeaning": "forest"
+        },
+        {
+          "id": "hir_ya",
+          "prompt": "や",
+          "answer": "ya",
+          "example": "やま",
+          "exampleMeaning": "mountain"
+        },
+        {
+          "id": "hir_yu",
+          "prompt": "ゆ",
+          "answer": "yu",
+          "example": "ゆき",
+          "exampleMeaning": "snow"
+        },
+        {
+          "id": "hir_yo",
+          "prompt": "よ",
+          "answer": "yo",
+          "example": "よる",
+          "exampleMeaning": "night"
+        }
+      ]
+    },
+    {
+      "id": "hir_r_w_n",
+      "title": "R, W and N",
+      "description": "らりるれろ, わ, を, ん. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "hir_ra",
+          "prompt": "ら",
+          "answer": "ra",
+          "meaning": "a light tap of the tongue, between r, l and d",
+          "example": "らいねん",
+          "exampleMeaning": "next year"
+        },
+        {
+          "id": "hir_ri",
+          "prompt": "り",
+          "answer": "ri",
+          "example": "りんご",
+          "exampleMeaning": "apple"
+        },
+        {
+          "id": "hir_ru",
+          "prompt": "る",
+          "answer": "ru",
+          "example": "くるま",
+          "exampleMeaning": "car"
+        },
+        {
+          "id": "hir_re",
+          "prompt": "れ",
+          "answer": "re",
+          "example": "れきし",
+          "exampleMeaning": "history"
+        },
+        {
+          "id": "hir_ro",
+          "prompt": "ろ",
+          "answer": "ro",
+          "example": "ろく",
+          "exampleMeaning": "six"
+        },
+        {
+          "id": "hir_wa",
+          "prompt": "わ",
+          "answer": "wa",
+          "example": "わたし",
+          "exampleMeaning": "I, me"
+        },
+        {
+          "id": "hir_wo",
+          "prompt": "を",
+          "answer": "wo",
+          "meaning": "only used as the object particle, and said \"o\"",
+          "example": "パンをたべます",
+          "exampleMeaning": "I eat bread"
+        },
+        {
+          "id": "hir_n",
+          "prompt": "ん",
+          "answer": "n",
+          "meaning": "the only letter that is a consonant on its own",
+          "example": "ほん",
+          "exampleMeaning": "book"
+        }
+      ]
+    },
+    {
+      "id": "hir_dakuten",
+      "title": "Two Dots and a Circle",
+      "description": "が, ざ, だ, ば, ぱ: marks that change the sound. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "hir_ga",
+          "prompt": "が",
+          "answer": "ga",
+          "meaning": "two dots: k becomes g",
+          "example": "がっこう",
+          "exampleMeaning": "school"
+        },
+        {
+          "id": "hir_gi",
+          "prompt": "ぎ",
+          "answer": "gi",
+          "example": "ぎんこう",
+          "exampleMeaning": "bank"
+        },
+        {
+          "id": "hir_go",
+          "prompt": "ご",
+          "answer": "go",
+          "example": "ごはん",
+          "exampleMeaning": "rice; a meal"
+        },
+        {
+          "id": "hir_ji",
+          "prompt": "じ",
+          "answer": "ji",
+          "meaning": "two dots: shi becomes ji",
+          "example": "じしょ",
+          "exampleMeaning": "dictionary"
+        },
+        {
+          "id": "hir_zu",
+          "prompt": "ず",
+          "answer": "zu",
+          "example": "みず",
+          "exampleMeaning": "water"
+        },
+        {
+          "id": "hir_da",
+          "prompt": "だ",
+          "answer": "da",
+          "meaning": "two dots: t becomes d",
+          "example": "だいがく",
+          "exampleMeaning": "university"
+        },
+        {
+          "id": "hir_de",
+          "prompt": "で",
+          "answer": "de",
+          "example": "でんわ",
+          "exampleMeaning": "telephone"
+        },
+        {
+          "id": "hir_do",
+          "prompt": "ど",
+          "answer": "do",
+          "example": "どこ",
+          "exampleMeaning": "where"
+        },
+        {
+          "id": "hir_ba",
+          "prompt": "ば",
+          "answer": "ba",
+          "meaning": "two dots: h becomes b",
+          "example": "ばんごはん",
+          "exampleMeaning": "dinner"
+        },
+        {
+          "id": "hir_bi",
+          "prompt": "び",
+          "answer": "bi",
+          "example": "びょういん",
+          "exampleMeaning": "hospital"
+        },
+        {
+          "id": "hir_pa",
+          "prompt": "ぱ",
+          "answer": "pa",
+          "meaning": "a circle: h becomes p",
+          "example": "かんぱい",
+          "exampleMeaning": "cheers!"
+        },
+        {
+          "id": "hir_po",
+          "prompt": "ぽ",
+          "answer": "po",
+          "example": "さんぽ",
+          "exampleMeaning": "a walk"
+        }
+      ]
+    },
+    {
+      "id": "hir_combos",
+      "title": "Small Letters",
+      "description": "きゃ, しゅ, ちょ and the small っ. (A1)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "hir_kya",
+          "prompt": "きゃ",
+          "answer": "kya",
+          "meaning": "a small ゃ glides into the letter before it",
+          "example": "きゃく",
+          "exampleMeaning": "guest"
+        },
+        {
+          "id": "hir_sha",
+          "prompt": "しゃ",
+          "answer": "sha",
+          "example": "しゃしん",
+          "exampleMeaning": "photo"
+        },
+        {
+          "id": "hir_shu",
+          "prompt": "しゅ",
+          "answer": "shu",
+          "example": "しゅくだい",
+          "exampleMeaning": "homework"
+        },
+        {
+          "id": "hir_sho",
+          "prompt": "しょ",
+          "answer": "sho",
+          "example": "としょかん",
+          "exampleMeaning": "library"
+        },
+        {
+          "id": "hir_cha",
+          "prompt": "ちゃ",
+          "answer": "cha",
+          "example": "おちゃ",
+          "exampleMeaning": "green tea"
+        },
+        {
+          "id": "hir_cho",
+          "prompt": "ちょ",
+          "answer": "cho",
+          "example": "ちょっと",
+          "exampleMeaning": "a little"
+        },
+        {
+          "id": "hir_ryo",
+          "prompt": "りょ",
+          "answer": "ryo",
+          "example": "りょこう",
+          "exampleMeaning": "a trip"
+        },
+        {
+          "id": "hir_small_tsu",
+          "prompt": "っ",
+          "answer": "a pause (double consonant)",
+          "meaning": "a small つ holds the next consonant for a beat: ki-t-te",
+          "example": "きって",
+          "exampleMeaning": "stamp"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,543 @@
+{
+  "id": "vocab_b1",
+  "name": "Ideas & Opinions",
+  "concept": "Society, media and the environment (B1)",
+  "description": "Words for discussing the news, technology, the environment and your opinions.",
+  "icon": "book",
+  "color": "#3B86C4",
+  "requires": {
+    "vocab_a2": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Commentator",
+      "label": "Title: Commentator"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Columnist",
+      "label": "Title: Columnist"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Ideas",
+      "label": "Title: Master of Ideas"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b1v_opinion",
+      "title": "Giving Opinions",
+      "description": "Creo que, en mi opinión. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "b1v_creo_que",
+          "prompt": "creo que",
+          "answer": "I think that"
+        },
+        {
+          "id": "b1v_en_mi_opinion",
+          "prompt": "en mi opinión",
+          "answer": "in my opinion"
+        },
+        {
+          "id": "b1v_estoy_de_acuerdo",
+          "prompt": "estoy de acuerdo",
+          "answer": "I agree"
+        },
+        {
+          "id": "b1v_no_estoy_seguro",
+          "prompt": "no estoy seguro",
+          "answer": "I'm not sure"
+        },
+        {
+          "id": "b1v_depende",
+          "prompt": "depende",
+          "answer": "it depends"
+        },
+        {
+          "id": "b1v_por_un_lado",
+          "prompt": "por un lado",
+          "answer": "on the one hand"
+        },
+        {
+          "id": "b1v_por_otro_lado",
+          "prompt": "por otro lado",
+          "answer": "on the other hand"
+        },
+        {
+          "id": "b1v_a_mi_parecer",
+          "prompt": "a mi parecer",
+          "answer": "as I see it"
+        },
+        {
+          "id": "b1v_tienes_razon",
+          "prompt": "tienes razón",
+          "answer": "you're right"
+        },
+        {
+          "id": "b1v_no_me_parece",
+          "prompt": "no me parece bien",
+          "answer": "I don't think it's right"
+        }
+      ]
+    },
+    {
+      "id": "b1v_media",
+      "title": "News and Technology",
+      "description": "Las noticias, la red. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "b1v_noticias",
+          "prompt": "las noticias",
+          "answer": "the news"
+        },
+        {
+          "id": "b1v_periodico",
+          "prompt": "el periódico",
+          "answer": "the newspaper"
+        },
+        {
+          "id": "b1v_redes",
+          "prompt": "las redes sociales",
+          "answer": "social media"
+        },
+        {
+          "id": "b1v_aplicacion",
+          "prompt": "la aplicación",
+          "answer": "the app"
+        },
+        {
+          "id": "b1v_descargar",
+          "prompt": "descargar",
+          "answer": "to download"
+        },
+        {
+          "id": "b1v_contrasena",
+          "prompt": "la contraseña",
+          "answer": "the password"
+        },
+        {
+          "id": "b1v_pantalla",
+          "prompt": "la pantalla",
+          "answer": "the screen"
+        },
+        {
+          "id": "b1v_enlace",
+          "prompt": "el enlace",
+          "answer": "the link"
+        },
+        {
+          "id": "b1v_publicar",
+          "prompt": "publicar",
+          "answer": "to post; to publish"
+        },
+        {
+          "id": "b1v_encuesta",
+          "prompt": "la encuesta",
+          "answer": "the survey; the poll"
+        }
+      ]
+    },
+    {
+      "id": "b1v_environment",
+      "title": "The Environment",
+      "description": "Reciclar, el cambio climático. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "b1v_medio_ambiente",
+          "prompt": "el medio ambiente",
+          "answer": "the environment"
+        },
+        {
+          "id": "b1v_cambio_climatico",
+          "prompt": "el cambio climático",
+          "answer": "climate change"
+        },
+        {
+          "id": "b1v_contaminacion",
+          "prompt": "la contaminación",
+          "answer": "pollution"
+        },
+        {
+          "id": "b1v_reciclar",
+          "prompt": "reciclar",
+          "answer": "to recycle"
+        },
+        {
+          "id": "b1v_basura",
+          "prompt": "la basura",
+          "answer": "the trash"
+        },
+        {
+          "id": "b1v_energia",
+          "prompt": "la energía",
+          "answer": "energy"
+        },
+        {
+          "id": "b1v_ahorrar",
+          "prompt": "ahorrar",
+          "answer": "to save (money, energy)"
+        },
+        {
+          "id": "b1v_recursos",
+          "prompt": "los recursos",
+          "answer": "resources"
+        },
+        {
+          "id": "b1v_sequia",
+          "prompt": "la sequía",
+          "answer": "the drought"
+        },
+        {
+          "id": "b1v_proteger",
+          "prompt": "proteger",
+          "answer": "to protect"
+        }
+      ]
+    },
+    {
+      "id": "b1v_society",
+      "title": "Society",
+      "description": "El gobierno, los derechos. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "b1v_gobierno",
+          "prompt": "el gobierno",
+          "answer": "the government"
+        },
+        {
+          "id": "b1v_ley",
+          "prompt": "la ley",
+          "answer": "the law"
+        },
+        {
+          "id": "b1v_derechos",
+          "prompt": "los derechos",
+          "answer": "rights"
+        },
+        {
+          "id": "b1v_elecciones",
+          "prompt": "las elecciones",
+          "answer": "the elections"
+        },
+        {
+          "id": "b1v_ciudadano",
+          "prompt": "el ciudadano",
+          "answer": "the citizen"
+        },
+        {
+          "id": "b1v_desempleo",
+          "prompt": "el desempleo",
+          "answer": "unemployment"
+        },
+        {
+          "id": "b1v_vivienda",
+          "prompt": "la vivienda",
+          "answer": "housing"
+        },
+        {
+          "id": "b1v_pobreza",
+          "prompt": "la pobreza",
+          "answer": "poverty"
+        },
+        {
+          "id": "b1v_salud_publica",
+          "prompt": "la salud pública",
+          "answer": "public health"
+        },
+        {
+          "id": "b1v_impuestos",
+          "prompt": "los impuestos",
+          "answer": "taxes"
+        }
+      ]
+    },
+    {
+      "id": "b1v_work",
+      "title": "Work and Study",
+      "description": "Careers, courses and plans. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "b1v_carrera",
+          "prompt": "la carrera",
+          "answer": "the degree; the career"
+        },
+        {
+          "id": "b1v_licenciatura",
+          "prompt": "el título",
+          "answer": "the qualification"
+        },
+        {
+          "id": "b1v_beca",
+          "prompt": "la beca",
+          "answer": "the scholarship"
+        },
+        {
+          "id": "b1v_practicas",
+          "prompt": "las prácticas",
+          "answer": "the internship"
+        },
+        {
+          "id": "b1v_experiencia",
+          "prompt": "la experiencia laboral",
+          "answer": "work experience"
+        },
+        {
+          "id": "b1v_jubilarse",
+          "prompt": "jubilarse",
+          "answer": "to retire"
+        },
+        {
+          "id": "b1v_ascenso",
+          "prompt": "el ascenso",
+          "answer": "the promotion"
+        },
+        {
+          "id": "b1v_despedir",
+          "prompt": "despedir",
+          "answer": "to fire; to say goodbye to"
+        },
+        {
+          "id": "b1v_horario",
+          "prompt": "el horario",
+          "answer": "the schedule"
+        },
+        {
+          "id": "b1v_plazo",
+          "prompt": "el plazo",
+          "answer": "the deadline"
+        }
+      ]
+    },
+    {
+      "id": "b1v_verbs",
+      "title": "Useful B1 Verbs",
+      "description": "Conseguir, lograr, soler. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "b1v_conseguir",
+          "prompt": "conseguir",
+          "answer": "to get; to manage to"
+        },
+        {
+          "id": "b1v_lograr",
+          "prompt": "lograr",
+          "answer": "to achieve"
+        },
+        {
+          "id": "b1v_soler",
+          "prompt": "suelo levantarme temprano",
+          "answer": "I usually get up early",
+          "meaning": "soler + infinitive: usually"
+        },
+        {
+          "id": "b1v_acabar_de",
+          "prompt": "acabo de llegar",
+          "answer": "I've just arrived",
+          "meaning": "acabar de: to have just"
+        },
+        {
+          "id": "b1v_volver_a",
+          "prompt": "volví a llamar",
+          "answer": "I called again",
+          "meaning": "volver a: to do again"
+        },
+        {
+          "id": "b1v_dejar_de",
+          "prompt": "dejé de fumar",
+          "answer": "I stopped smoking"
+        },
+        {
+          "id": "b1v_darse_cuenta",
+          "prompt": "darse cuenta",
+          "answer": "to realize"
+        },
+        {
+          "id": "b1v_echar_de_menos",
+          "prompt": "te echo de menos",
+          "answer": "I miss you",
+          "meaning": "te extraño in Latin America"
+        },
+        {
+          "id": "b1v_tardar",
+          "prompt": "¿cuánto tardas?",
+          "answer": "how long does it take you?"
+        },
+        {
+          "id": "b1v_quedar",
+          "prompt": "quedamos a las ocho",
+          "answer": "let's meet at eight"
+        },
+        {
+          "id": "b1v_aprovechar",
+          "prompt": "aprovechar",
+          "answer": "to make the most of"
+        },
+        {
+          "id": "b1v_soportar",
+          "prompt": "no lo soporto",
+          "answer": "I can't stand it"
+        }
+      ]
+    },
+    {
+      "id": "b1v_home",
+      "title": "Renting a Home",
+      "description": "Flats, bills and neighbours. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "b1v_alquilar",
+          "prompt": "alquilar",
+          "answer": "to rent"
+        },
+        {
+          "id": "b1v_piso",
+          "prompt": "el piso",
+          "answer": "the apartment; the floor",
+          "meaning": "el departamento in much of Latin America"
+        },
+        {
+          "id": "b1v_mudarse",
+          "prompt": "mudarse",
+          "answer": "to move (house)"
+        },
+        {
+          "id": "b1v_vecino",
+          "prompt": "el vecino",
+          "answer": "the neighbour"
+        },
+        {
+          "id": "b1v_factura",
+          "prompt": "la factura",
+          "answer": "the bill; the invoice"
+        },
+        {
+          "id": "b1v_contrato",
+          "prompt": "el contrato",
+          "answer": "the contract"
+        },
+        {
+          "id": "b1v_calefaccion",
+          "prompt": "la calefacción",
+          "answer": "the heating"
+        },
+        {
+          "id": "b1v_ascensor",
+          "prompt": "el ascensor",
+          "answer": "the elevator"
+        },
+        {
+          "id": "b1v_fianza",
+          "prompt": "la fianza",
+          "answer": "the deposit"
+        },
+        {
+          "id": "b1v_casero",
+          "prompt": "el casero",
+          "answer": "the landlord"
+        }
+      ]
+    }
+  ]
+}

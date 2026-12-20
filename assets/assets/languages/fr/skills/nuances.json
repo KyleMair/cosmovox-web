@@ -1,0 +1,385 @@
+{
+  "id": "nuances",
+  "name": "Fine Grammar",
+  "concept": "Past subjunctive, participles, concession",
+  "description": "The subtle end of French grammar: bien qu'il soit parti, ayant terminé, quoi qu'il arrive, aussi… que.",
+  "icon": "verb",
+  "color": "#6D597A",
+  "requires": {
+    "hypothese": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Mood Reader",
+      "label": "Title: Mood Reader"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Subtle Speaker",
+      "label": "Title: Subtle Speaker"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Nuance",
+      "label": "Title: Master of Nuance"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fnu_subj_passe",
+      "title": "The Past Subjunctive",
+      "description": "Bien qu'il soit parti. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fnu_soit_parti",
+          "prompt": "although he has left",
+          "answer": "bien qu'il soit parti",
+          "audio": "bien qu'il soit parti",
+          "meaning": "subjunctive of avoir/être + participle",
+          "example": "Bien qu'il soit parti tôt, il est arrivé en retard.",
+          "exampleMeaning": "Although he left early, he arrived late.",
+          "cloze": "Bien qu'il [soit] parti tôt, il est arrivé en retard.",
+          "clozeOptions": [
+            "est",
+            "était"
+          ],
+          "clozeMeaning": "Although he left early, he arrived late."
+        },
+        {
+          "id": "fnu_aies_fini",
+          "prompt": "that you have finished",
+          "answer": "que tu aies fini",
+          "audio": "que tu aies fini",
+          "example": "Je suis content que tu aies fini.",
+          "exampleMeaning": "I'm glad you've finished.",
+          "cloze": "Je suis content que tu [aies] fini.",
+          "clozeOptions": [
+            "as",
+            "avais"
+          ],
+          "clozeMeaning": "I'm glad you've finished."
+        },
+        {
+          "id": "fnu_ait_compris",
+          "prompt": "that he understood",
+          "answer": "qu'il ait compris",
+          "audio": "qu'il ait compris",
+          "example": "Je doute qu'il ait compris.",
+          "exampleMeaning": "I doubt he understood.",
+          "cloze": "Je doute qu'il [ait] compris.",
+          "clozeOptions": [
+            "a",
+            "avait"
+          ],
+          "clozeMeaning": "I doubt he understood."
+        },
+        {
+          "id": "fnu_premier_qui",
+          "prompt": "the first who has",
+          "answer": "le premier qui ait",
+          "audio": "le premier qui ait",
+          "meaning": "superlatives often take the subjunctive",
+          "example": "C'est le seul qui ait répondu.",
+          "exampleMeaning": "He's the only one who has replied.",
+          "cloze": "C'est le seul qui [ait] répondu.",
+          "clozeOptions": [
+            "a",
+            "avait"
+          ],
+          "clozeMeaning": "He's the only one who has replied."
+        },
+        {
+          "id": "fnu_avant_que_soit",
+          "prompt": "before we have left",
+          "answer": "avant que nous soyons partis",
+          "audio": "avant que nous soyons partis",
+          "example": "Il faut tout ranger avant que nous soyons partis.",
+          "exampleMeaning": "Everything must be tidied before we have left.",
+          "cloze": "Il faut tout ranger avant que nous [soyons] partis.",
+          "clozeOptions": [
+            "sommes",
+            "serons"
+          ],
+          "clozeMeaning": "Everything must be tidied before we have left."
+        },
+        {
+          "id": "fnu_regrette_que",
+          "prompt": "I'm sorry you had to wait",
+          "answer": "je regrette que vous ayez attendu",
+          "audio": "je regrette que vous ayez attendu",
+          "example": "Je regrette que vous ayez attendu.",
+          "exampleMeaning": "I'm sorry you had to wait.",
+          "cloze": "Je regrette que vous [ayez] attendu.",
+          "clozeOptions": [
+            "avez",
+            "aviez"
+          ],
+          "clozeMeaning": "I'm sorry you had to wait."
+        }
+      ]
+    },
+    {
+      "id": "fnu_participes",
+      "title": "Participles",
+      "description": "Ayant terminé, étant donné. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "fnu_ayant_termine",
+          "prompt": "having finished",
+          "answer": "ayant terminé",
+          "audio": "ayant terminé",
+          "meaning": "ayant/étant + participle: an earlier action",
+          "example": "Ayant terminé son travail, il est sorti.",
+          "exampleMeaning": "Having finished his work, he went out.",
+          "cloze": "[Ayant] terminé son travail, il est sorti.",
+          "clozeOptions": [
+            "Étant",
+            "Avant"
+          ],
+          "clozeMeaning": "Having finished his work, he went out."
+        },
+        {
+          "id": "fnu_etant_arrivee",
+          "prompt": "having arrived late",
+          "answer": "étant arrivée en retard",
+          "audio": "étant arrivée en retard",
+          "example": "Étant arrivée en retard, elle a manqué le début.",
+          "exampleMeaning": "Having arrived late, she missed the start.",
+          "cloze": "[Étant] arrivée en retard, elle a manqué le début.",
+          "clozeOptions": [
+            "Ayant",
+            "En"
+          ],
+          "clozeMeaning": "Having arrived late, she missed the start."
+        },
+        {
+          "id": "fnu_etant_donne",
+          "prompt": "given that",
+          "answer": "étant donné que",
+          "audio": "étant donné que",
+          "example": "Étant donné que personne n'est venu, on annule.",
+          "exampleMeaning": "Given that nobody came, we're cancelling.",
+          "cloze": "[Étant donné que] personne n'est venu, on annule.",
+          "clozeOptions": [
+            "Bien que",
+            "Pourvu que"
+          ],
+          "clozeMeaning": "Given that nobody came, we're cancelling."
+        },
+        {
+          "id": "fnu_une_fois",
+          "prompt": "once the work is done",
+          "answer": "une fois le travail fini",
+          "audio": "une fois le travail fini",
+          "example": "Une fois le travail fini, on pourra partir.",
+          "exampleMeaning": "Once the work is done, we can leave.",
+          "cloze": "[Une fois] le travail fini, on pourra partir.",
+          "clozeOptions": [
+            "Dès",
+            "Après"
+          ],
+          "clozeMeaning": "Once the work is done, we can leave."
+        },
+        {
+          "id": "fnu_cela_dit",
+          "prompt": "that said",
+          "answer": "cela dit",
+          "audio": "cela dit",
+          "example": "C'est cher. Cela dit, c'est de bonne qualité.",
+          "exampleMeaning": "It's expensive. That said, it's good quality.",
+          "cloze": "C'est cher. [Cela dit], c'est de bonne qualité.",
+          "clozeOptions": [
+            "Ainsi",
+            "Bref"
+          ],
+          "clozeMeaning": "It's expensive. That said, it's good quality."
+        },
+        {
+          "id": "fnu_vu",
+          "prompt": "given the circumstances",
+          "answer": "vu les circonstances",
+          "audio": "vu les circonstances",
+          "example": "Vu les circonstances, il a bien réagi.",
+          "exampleMeaning": "Given the circumstances, he reacted well.",
+          "cloze": "[Vu] les circonstances, il a bien réagi.",
+          "clozeOptions": [
+            "Malgré",
+            "Selon"
+          ],
+          "clozeMeaning": "Given the circumstances, he reacted well."
+        }
+      ]
+    },
+    {
+      "id": "fnu_concession",
+      "title": "However, Whatever",
+      "description": "Quoi que, où que, aussi… que. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fnu_quoi_que",
+          "prompt": "whatever you do",
+          "answer": "quoi que tu fasses",
+          "audio": "quoi que tu fasses",
+          "meaning": "quoi que (two words): whatever",
+          "example": "Quoi que tu fasses, fais-le bien.",
+          "exampleMeaning": "Whatever you do, do it well.",
+          "cloze": "[Quoi que] tu fasses, fais-le bien.",
+          "clozeOptions": [
+            "Quoique",
+            "Ce que"
+          ],
+          "clozeMeaning": "Whatever you do, do it well."
+        },
+        {
+          "id": "fnu_quoi_qu_il_arrive",
+          "prompt": "whatever happens",
+          "answer": "quoi qu'il arrive",
+          "audio": "quoi qu'il arrive",
+          "example": "Quoi qu'il arrive, je serai là.",
+          "exampleMeaning": "Whatever happens, I'll be there.",
+          "cloze": "Quoi qu'il [arrive], je serai là.",
+          "clozeOptions": [
+            "arrivera",
+            "arrivait"
+          ],
+          "clozeMeaning": "Whatever happens, I'll be there."
+        },
+        {
+          "id": "fnu_ou_que",
+          "prompt": "wherever you go",
+          "answer": "où que tu ailles",
+          "audio": "où que tu ailles",
+          "example": "Où que tu ailles, je te suivrai.",
+          "exampleMeaning": "Wherever you go, I'll follow you.",
+          "cloze": "Où que tu [ailles], je te suivrai.",
+          "clozeOptions": [
+            "vas",
+            "iras"
+          ],
+          "clozeMeaning": "Wherever you go, I'll follow you."
+        },
+        {
+          "id": "fnu_aussi_que",
+          "prompt": "however rich he may be",
+          "answer": "aussi riche soit-il",
+          "audio": "aussi riche soit-il",
+          "example": "Aussi riche soit-il, il n'est pas heureux.",
+          "exampleMeaning": "However rich he may be, he isn't happy.",
+          "cloze": "Aussi riche [soit-il], il n'est pas heureux.",
+          "clozeOptions": [
+            "est-il",
+            "il est"
+          ],
+          "clozeMeaning": "However rich he may be, he isn't happy."
+        },
+        {
+          "id": "fnu_avoir_beau",
+          "prompt": "however hard I try",
+          "answer": "j'ai beau essayer",
+          "audio": "j'ai beau essayer",
+          "meaning": "avoir beau + infinitive: in vain",
+          "example": "J'ai beau essayer, je n'y arrive pas.",
+          "exampleMeaning": "However hard I try, I can't do it.",
+          "cloze": "J'ai [beau] essayer, je n'y arrive pas.",
+          "clozeOptions": [
+            "bien",
+            "bon"
+          ],
+          "clozeMeaning": "However hard I try, I can't do it."
+        },
+        {
+          "id": "fnu_quitte_a",
+          "prompt": "even if it means",
+          "answer": "quitte à",
+          "audio": "quitte à",
+          "example": "Je le dirai, quitte à le vexer.",
+          "exampleMeaning": "I'll say it, even if it means offending him.",
+          "cloze": "Je le dirai, [quitte à] le vexer.",
+          "clozeOptions": [
+            "afin de",
+            "au lieu de"
+          ],
+          "clozeMeaning": "I'll say it, even if it means offending him."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,388 @@
+{
+  "id": "ser_estar",
+  "name": "Ser, Estar, Ter",
+  "concept": "Two ways to be, and to have",
+  "description": "ser for what something is, estar for how or where it is right now, and ter for having.",
+  "icon": "verb",
+  "color": "#9B7EDE",
+  "requires": {
+    "articles": 6
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Existent",
+      "label": "Title: Existent"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Owner",
+      "label": "Title: Owner"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Being",
+      "label": "Title: Master of Being"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "se_ser",
+      "title": "ser",
+      "description": "Who and what. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "se_sou",
+          "prompt": "I am (identity)",
+          "answer": "eu sou",
+          "audio": "eu sou",
+          "example": "Eu sou professor.",
+          "exampleMeaning": "I'm a teacher.",
+          "cloze": "Eu [sou] professor.",
+          "clozeOptions": [
+            "estou",
+            "é"
+          ],
+          "clozeMeaning": "I'm a teacher."
+        },
+        {
+          "id": "se_voce_e",
+          "prompt": "you are (identity)",
+          "answer": "você é",
+          "audio": "você é",
+          "meaning": "você takes the ele/ela form",
+          "example": "Você é muito simpático.",
+          "exampleMeaning": "You're very nice.",
+          "cloze": "Você [é] muito simpático.",
+          "clozeOptions": [
+            "está",
+            "são"
+          ],
+          "clozeMeaning": "You're very nice."
+        },
+        {
+          "id": "se_somos",
+          "prompt": "we are (identity)",
+          "answer": "nós somos",
+          "audio": "nós somos",
+          "example": "Nós somos amigos.",
+          "exampleMeaning": "We're friends.",
+          "cloze": "Nós [somos] amigos.",
+          "clozeOptions": [
+            "estamos",
+            "são"
+          ],
+          "clozeMeaning": "We're friends."
+        },
+        {
+          "id": "se_sao",
+          "prompt": "they are (identity)",
+          "answer": "eles são",
+          "audio": "eles são",
+          "example": "Eles são de Lisboa.",
+          "exampleMeaning": "They're from Lisbon.",
+          "cloze": "Eles [são] de Lisboa.",
+          "clozeOptions": [
+            "estão",
+            "somos"
+          ],
+          "clozeMeaning": "They're from Lisbon."
+        },
+        {
+          "id": "se_que_horas_sao",
+          "prompt": "What time is it?",
+          "answer": "Que horas são",
+          "audio": "Que horas são",
+          "meaning": "time uses ser",
+          "example": "Que horas são?",
+          "exampleMeaning": "What time is it?",
+          "cloze": "Que horas [são]?",
+          "clozeOptions": [
+            "estão",
+            "tem"
+          ],
+          "clozeMeaning": "What time is it?"
+        },
+        {
+          "id": "se_e_caro",
+          "prompt": "it's expensive",
+          "answer": "é caro",
+          "audio": "é caro",
+          "example": "Este restaurante é caro.",
+          "exampleMeaning": "This restaurant is expensive.",
+          "cloze": "Este restaurante [é] caro.",
+          "clozeOptions": [
+            "está",
+            "tem"
+          ],
+          "clozeMeaning": "This restaurant is expensive."
+        }
+      ]
+    },
+    {
+      "id": "se_estar",
+      "title": "estar",
+      "description": "How and where. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "se_estou",
+          "prompt": "I am (state)",
+          "answer": "eu estou",
+          "audio": "eu estou",
+          "example": "Estou cansado.",
+          "exampleMeaning": "I'm tired.",
+          "cloze": "[Estou] cansado.",
+          "clozeOptions": [
+            "Sou",
+            "Tenho"
+          ],
+          "clozeMeaning": "I'm tired."
+        },
+        {
+          "id": "se_esta",
+          "prompt": "she is (state, place)",
+          "answer": "ela está",
+          "audio": "ela está",
+          "example": "Ela está em casa.",
+          "exampleMeaning": "She's at home.",
+          "cloze": "Ela [está] em casa.",
+          "clozeOptions": [
+            "é",
+            "tem"
+          ],
+          "clozeMeaning": "She's at home."
+        },
+        {
+          "id": "se_estamos",
+          "prompt": "we are (state)",
+          "answer": "estamos",
+          "audio": "estamos",
+          "example": "Estamos atrasados.",
+          "exampleMeaning": "We're late.",
+          "cloze": "[Estamos] atrasados.",
+          "clozeOptions": [
+            "Somos",
+            "Temos"
+          ],
+          "clozeMeaning": "We're late."
+        },
+        {
+          "id": "se_onde_esta",
+          "prompt": "where is",
+          "answer": "onde está",
+          "audio": "onde está",
+          "meaning": "location: estar",
+          "example": "Onde está a chave?",
+          "exampleMeaning": "Where is the key?",
+          "cloze": "Onde [está] a chave?",
+          "clozeOptions": [
+            "é",
+            "tem"
+          ],
+          "clozeMeaning": "Where is the key?"
+        },
+        {
+          "id": "se_esta_frio",
+          "prompt": "it's cold",
+          "answer": "está frio",
+          "audio": "está frio",
+          "meaning": "weather: estar",
+          "example": "Hoje está frio.",
+          "exampleMeaning": "It's cold today.",
+          "cloze": "Hoje [está] frio.",
+          "clozeOptions": [
+            "é",
+            "faz"
+          ],
+          "clozeMeaning": "It's cold today."
+        },
+        {
+          "id": "se_estou_com_fome",
+          "prompt": "I'm hungry",
+          "answer": "estou com fome",
+          "audio": "estou com fome",
+          "meaning": "estar com: hunger, thirst, cold",
+          "example": "Estou com fome.",
+          "exampleMeaning": "I'm hungry.",
+          "cloze": "Estou [com] fome.",
+          "clozeOptions": [
+            "de",
+            "em"
+          ],
+          "clozeMeaning": "I'm hungry."
+        }
+      ]
+    },
+    {
+      "id": "se_ter",
+      "title": "ter",
+      "description": "To have. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "se_tenho",
+          "prompt": "I have",
+          "answer": "eu tenho",
+          "audio": "eu tenho",
+          "example": "Tenho dois irmãos.",
+          "exampleMeaning": "I have two brothers.",
+          "cloze": "[Tenho] dois irmãos.",
+          "clozeOptions": [
+            "Tem",
+            "Temos"
+          ],
+          "clozeMeaning": "I have two brothers."
+        },
+        {
+          "id": "se_tem",
+          "prompt": "you have",
+          "answer": "você tem",
+          "audio": "você tem",
+          "example": "Você tem tempo?",
+          "exampleMeaning": "Do you have time?",
+          "cloze": "Você [tem] tempo?",
+          "clozeOptions": [
+            "tenho",
+            "têm"
+          ],
+          "clozeMeaning": "Do you have time?"
+        },
+        {
+          "id": "se_temos",
+          "prompt": "we have",
+          "answer": "nós temos",
+          "audio": "nós temos",
+          "example": "Temos uma reunião.",
+          "exampleMeaning": "We have a meeting.",
+          "cloze": "[Temos] uma reunião.",
+          "clozeOptions": [
+            "Tenho",
+            "Têm"
+          ],
+          "clozeMeaning": "We have a meeting."
+        },
+        {
+          "id": "se_tem_que",
+          "prompt": "I have to",
+          "answer": "tenho que",
+          "audio": "tenho que",
+          "meaning": "ter que: must",
+          "example": "Tenho que trabalhar.",
+          "exampleMeaning": "I have to work.",
+          "cloze": "Tenho [que] trabalhar.",
+          "clozeOptions": [
+            "de",
+            "a"
+          ],
+          "clozeMeaning": "I have to work."
+        },
+        {
+          "id": "se_tem_there",
+          "prompt": "there is (Brazil)",
+          "answer": "tem",
+          "audio": "tem",
+          "meaning": "in Brazil tem also means \"there is\"",
+          "example": "Tem um café aqui perto.",
+          "exampleMeaning": "There's a café near here.",
+          "cloze": "[Tem] um café aqui perto.",
+          "clozeOptions": [
+            "Está",
+            "É"
+          ],
+          "clozeMeaning": "There's a café near here."
+        },
+        {
+          "id": "se_anos",
+          "prompt": "I'm … years old",
+          "answer": "tenho … anos",
+          "audio": "tenho … anos",
+          "meaning": "Portuguese \"has\" years",
+          "example": "Tenho trinta anos.",
+          "exampleMeaning": "I'm thirty.",
+          "cloze": "[Tenho] trinta anos.",
+          "clozeOptions": [
+            "Sou",
+            "Estou"
+          ],
+          "clozeMeaning": "I'm thirty."
+        }
+      ]
+    }
+  ]
+}

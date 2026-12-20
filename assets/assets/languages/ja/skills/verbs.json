@@ -1,0 +1,611 @@
+{
+  "id": "verbs",
+  "name": "Verbs",
+  "concept": "The polite ます form",
+  "description": "Verbs come last and do not change for I, you or they. ます is now or later, ません is not, ました is past.",
+  "icon": "verb",
+  "color": "#E0C84F",
+  "requires": {
+    "particles": 6
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which Japanese matches?",
+    "tiles": "Build it from kana",
+    "typed": "Type it in Japanese (romaji works)",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Forge Hand",
+      "label": "Title: Forge Hand"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Verb Smith",
+      "label": "Title: Verb Smith"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Verbs",
+      "label": "Title: Master of Verbs"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "verb_masu",
+      "title": "ます: Now and Later",
+      "description": "たべます, いきます, します. (A1)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "verb_tabemasu",
+          "prompt": "eat; will eat",
+          "answer": "たべます",
+          "audio": "たべます",
+          "meaning": "the same form for I, you, she and they",
+          "example": "すしをたべます。",
+          "exampleMeaning": "I eat sushi.",
+          "cloze": "すしを[たべます]。",
+          "clozeOptions": [
+            "のみます",
+            "みます"
+          ],
+          "clozeMeaning": "I eat sushi.",
+          "written": [
+            "食べます"
+          ]
+        },
+        {
+          "id": "verb_nomimasu",
+          "prompt": "drink",
+          "answer": "のみます",
+          "audio": "のみます",
+          "example": "おちゃをのみます。",
+          "exampleMeaning": "I drink green tea.",
+          "cloze": "おちゃを[のみます]。",
+          "clozeOptions": [
+            "たべます",
+            "よみます"
+          ],
+          "clozeMeaning": "I drink green tea.",
+          "written": [
+            "飲みます"
+          ]
+        },
+        {
+          "id": "verb_ikimasu",
+          "prompt": "go",
+          "answer": "いきます",
+          "audio": "いきます",
+          "example": "がっこうにいきます。",
+          "exampleMeaning": "I go to school.",
+          "cloze": "がっこうに[いきます]。",
+          "clozeOptions": [
+            "きます",
+            "かえります"
+          ],
+          "clozeMeaning": "I go to school.",
+          "written": [
+            "行きます"
+          ]
+        },
+        {
+          "id": "verb_kimasu",
+          "prompt": "come",
+          "answer": "きます",
+          "audio": "きます",
+          "example": "ともだちがきます。",
+          "exampleMeaning": "A friend is coming.",
+          "cloze": "ともだちが[きます]。",
+          "clozeOptions": [
+            "いきます",
+            "します"
+          ],
+          "clozeMeaning": "A friend is coming.",
+          "written": [
+            "来ます"
+          ]
+        },
+        {
+          "id": "verb_mimasu",
+          "prompt": "watch; see",
+          "answer": "みます",
+          "audio": "みます",
+          "example": "テレビをみます。",
+          "exampleMeaning": "I watch TV.",
+          "cloze": "テレビを[みます]。",
+          "clozeOptions": [
+            "ききます",
+            "よみます"
+          ],
+          "clozeMeaning": "I watch TV.",
+          "written": [
+            "見ます"
+          ]
+        },
+        {
+          "id": "verb_shimasu",
+          "prompt": "do",
+          "answer": "します",
+          "audio": "します",
+          "example": "しゅくだいをします。",
+          "exampleMeaning": "I do homework.",
+          "cloze": "しゅくだいを[します]。",
+          "clozeOptions": [
+            "きます",
+            "みます"
+          ],
+          "clozeMeaning": "I do homework."
+        },
+        {
+          "id": "verb_kaimasu",
+          "prompt": "buy",
+          "answer": "かいます",
+          "audio": "かいます",
+          "example": "パンをかいます。",
+          "exampleMeaning": "I buy bread.",
+          "cloze": "パンを[かいます]。",
+          "clozeOptions": [
+            "かえります",
+            "のみます"
+          ],
+          "clozeMeaning": "I buy bread.",
+          "written": [
+            "買います"
+          ]
+        },
+        {
+          "id": "verb_yomimasu",
+          "prompt": "read",
+          "answer": "よみます",
+          "audio": "よみます",
+          "example": "ほんをよみます。",
+          "exampleMeaning": "I read a book.",
+          "cloze": "ほんを[よみます]。",
+          "clozeOptions": [
+            "みます",
+            "のみます"
+          ],
+          "clozeMeaning": "I read a book.",
+          "written": [
+            "読みます"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verb_masen_mashita",
+      "title": "ません and ました",
+      "description": "Don't, did, didn't. (A1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "verb_tabemasen",
+          "prompt": "don't eat; won't eat",
+          "answer": "たべません",
+          "audio": "たべません",
+          "meaning": "ます becomes ません",
+          "example": "にくをたべません。",
+          "exampleMeaning": "I don't eat meat.",
+          "cloze": "にくを[たべません]。",
+          "clozeOptions": [
+            "たべます",
+            "たべました"
+          ],
+          "clozeMeaning": "I don't eat meat.",
+          "written": [
+            "食べません"
+          ]
+        },
+        {
+          "id": "verb_ikimasen",
+          "prompt": "don't go; won't go",
+          "answer": "いきません",
+          "audio": "いきません",
+          "example": "あしたはいきません。",
+          "exampleMeaning": "I won't go tomorrow.",
+          "cloze": "あしたは[いきません]。",
+          "clozeOptions": [
+            "いきます",
+            "いきました"
+          ],
+          "clozeMeaning": "I won't go tomorrow.",
+          "written": [
+            "行きません"
+          ]
+        },
+        {
+          "id": "verb_tabemashita",
+          "prompt": "ate",
+          "answer": "たべました",
+          "audio": "たべました",
+          "meaning": "ます becomes ました",
+          "example": "すしをたべました。",
+          "exampleMeaning": "I ate sushi.",
+          "cloze": "すしを[たべました]。",
+          "clozeOptions": [
+            "たべます",
+            "たべません"
+          ],
+          "clozeMeaning": "I ate sushi.",
+          "written": [
+            "食べました"
+          ]
+        },
+        {
+          "id": "verb_ikimashita",
+          "prompt": "went",
+          "answer": "いきました",
+          "audio": "いきました",
+          "example": "きのうえきにいきました。",
+          "exampleMeaning": "I went to the station yesterday.",
+          "cloze": "きのうえきに[いきました]。",
+          "clozeOptions": [
+            "いきます",
+            "いきません"
+          ],
+          "clozeMeaning": "I went to the station yesterday.",
+          "written": [
+            "行きました"
+          ]
+        },
+        {
+          "id": "verb_mimashita",
+          "prompt": "saw; watched",
+          "answer": "みました",
+          "audio": "みました",
+          "example": "えいがをみました。",
+          "exampleMeaning": "I watched a movie.",
+          "cloze": "えいがを[みました]。",
+          "clozeOptions": [
+            "みます",
+            "みません"
+          ],
+          "clozeMeaning": "I watched a movie.",
+          "written": [
+            "見ました"
+          ]
+        },
+        {
+          "id": "verb_shimashita",
+          "prompt": "did",
+          "answer": "しました",
+          "audio": "しました",
+          "example": "しゅくだいをしました。",
+          "exampleMeaning": "I did my homework.",
+          "cloze": "しゅくだいを[しました]。",
+          "clozeOptions": [
+            "します",
+            "しません"
+          ],
+          "clozeMeaning": "I did my homework."
+        },
+        {
+          "id": "verb_masendeshita",
+          "prompt": "didn't eat",
+          "answer": "たべませんでした",
+          "audio": "たべませんでした",
+          "meaning": "ません + でした",
+          "example": "あさごはんをたべませんでした。",
+          "exampleMeaning": "I didn't eat breakfast.",
+          "cloze": "あさごはんを[たべませんでした]。",
+          "clozeOptions": [
+            "たべません",
+            "たべました"
+          ],
+          "clozeMeaning": "I didn't eat breakfast.",
+          "written": [
+            "食べませんでした"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verb_invite",
+      "title": "Let's…",
+      "description": "いきましょう, いきませんか. (A1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "verb_ikimashou",
+          "prompt": "let's go",
+          "answer": "いきましょう",
+          "audio": "いきましょう",
+          "meaning": "ます becomes ましょう",
+          "example": "いっしょにいきましょう。",
+          "exampleMeaning": "Let's go together.",
+          "cloze": "いっしょに[いきましょう]。",
+          "clozeOptions": [
+            "いきます",
+            "いきました"
+          ],
+          "clozeMeaning": "Let's go together.",
+          "written": [
+            "行きましょう"
+          ]
+        },
+        {
+          "id": "verb_tabemashou",
+          "prompt": "let's eat",
+          "answer": "たべましょう",
+          "audio": "たべましょう",
+          "example": "ひるごはんをたべましょう。",
+          "exampleMeaning": "Let's eat lunch.",
+          "cloze": "ひるごはんを[たべましょう]。",
+          "clozeOptions": [
+            "たべます",
+            "たべません"
+          ],
+          "clozeMeaning": "Let's eat lunch.",
+          "written": [
+            "食べましょう"
+          ]
+        },
+        {
+          "id": "verb_ikimasenka",
+          "prompt": "would you like to go?",
+          "answer": "いきませんか",
+          "audio": "いきませんか",
+          "meaning": "a polite invitation: \"won't you go?\"",
+          "example": "えいがにいきませんか。",
+          "exampleMeaning": "Would you like to go to a movie?",
+          "cloze": "えいがに[いきませんか]。",
+          "clozeOptions": [
+            "いきます",
+            "いきましょう"
+          ],
+          "clozeMeaning": "Would you like to go to a movie?",
+          "written": [
+            "行きませんか"
+          ]
+        },
+        {
+          "id": "verb_machimasu",
+          "prompt": "wait",
+          "answer": "まちます",
+          "audio": "まちます",
+          "example": "ここでまちます。",
+          "exampleMeaning": "I'll wait here.",
+          "cloze": "ここで[まちます]。",
+          "clozeOptions": [
+            "みます",
+            "のみます"
+          ],
+          "clozeMeaning": "I'll wait here.",
+          "written": [
+            "待ちます"
+          ]
+        },
+        {
+          "id": "verb_kaerimasu",
+          "prompt": "go home; return",
+          "answer": "かえります",
+          "audio": "かえります",
+          "example": "うちにかえります。",
+          "exampleMeaning": "I'm going home.",
+          "cloze": "うちに[かえります]。",
+          "clozeOptions": [
+            "いきます",
+            "かいます"
+          ],
+          "clozeMeaning": "I'm going home.",
+          "written": [
+            "帰ります"
+          ]
+        },
+        {
+          "id": "verb_wakarimasu",
+          "prompt": "understand",
+          "answer": "わかります",
+          "audio": "わかります",
+          "meaning": "what you understand takes が",
+          "example": "にほんごがわかります。",
+          "exampleMeaning": "I understand Japanese.",
+          "cloze": "にほんごが[わかります]。",
+          "clozeOptions": [
+            "わかりません",
+            "あります"
+          ],
+          "clozeMeaning": "I understand Japanese.",
+          "written": [
+            "分かります"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vb_tai",
+      "title": "Want To",
+      "description": "たい, ほしい, に行く, ながら. (A2)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "vb_tabetai",
+          "prompt": "want to eat",
+          "answer": "たべたいです",
+          "audio": "たべたいです",
+          "meaning": "ます-stem + たい: want to",
+          "example": "すしがたべたいです。",
+          "exampleMeaning": "I want to eat sushi.",
+          "cloze": "すしが[たべたい]です。",
+          "clozeOptions": [
+            "たべます",
+            "たべて"
+          ],
+          "clozeMeaning": "I want to eat sushi.",
+          "written": [
+            "食べたいです"
+          ]
+        },
+        {
+          "id": "vb_ikitai",
+          "prompt": "want to go",
+          "answer": "いきたいです",
+          "audio": "いきたいです",
+          "example": "にほんにいきたいです。",
+          "exampleMeaning": "I want to go to Japan.",
+          "cloze": "にほんに[いきたい]です。",
+          "clozeOptions": [
+            "いきます",
+            "いって"
+          ],
+          "clozeMeaning": "I want to go to Japan.",
+          "written": [
+            "行きたいです"
+          ]
+        },
+        {
+          "id": "vb_mitakunai",
+          "prompt": "don't want to see",
+          "answer": "みたくないです",
+          "audio": "みたくないです",
+          "meaning": "たい → たくない",
+          "example": "こわいえいがはみたくないです。",
+          "exampleMeaning": "I don't want to see horror films.",
+          "cloze": "こわいえいがは[みたくない]です。",
+          "clozeOptions": [
+            "みたい",
+            "みない"
+          ],
+          "clozeMeaning": "I don't want to see horror films.",
+          "written": [
+            "見たくないです"
+          ]
+        },
+        {
+          "id": "vb_hoshii",
+          "prompt": "want (a thing)",
+          "answer": "ほしいです",
+          "audio": "ほしいです",
+          "meaning": "thing + がほしい",
+          "example": "あたらしいくるまがほしいです。",
+          "exampleMeaning": "I want a new car.",
+          "cloze": "あたらしいくるまが[ほしい]です。",
+          "clozeOptions": [
+            "たい",
+            "すき"
+          ],
+          "clozeMeaning": "I want a new car.",
+          "written": [
+            "欲しいです"
+          ]
+        },
+        {
+          "id": "vb_kaini",
+          "prompt": "go to buy",
+          "answer": "かいにいきます",
+          "audio": "かいにいきます",
+          "meaning": "ます-stem + にいく: go to do",
+          "example": "パンをかいにいきます。",
+          "exampleMeaning": "I'm going to buy bread.",
+          "cloze": "パンを[かいに]いきます。",
+          "clozeOptions": [
+            "かって",
+            "かう"
+          ],
+          "clozeMeaning": "I'm going to buy bread.",
+          "written": [
+            "買いに行きます"
+          ]
+        },
+        {
+          "id": "vb_nagara",
+          "prompt": "while listening",
+          "answer": "ききながら",
+          "audio": "ききながら",
+          "meaning": "ます-stem + ながら: while",
+          "example": "おんがくをききながらべんきょうします。",
+          "exampleMeaning": "I study while listening to music.",
+          "cloze": "おんがくを[ききながら]べんきょうします。",
+          "clozeOptions": [
+            "きいて",
+            "きく"
+          ],
+          "clozeMeaning": "I study while listening to music.",
+          "written": [
+            "聞きながら"
+          ]
+        }
+      ]
+    }
+  ]
+}

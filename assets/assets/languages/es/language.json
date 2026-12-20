@@ -1,0 +1,473 @@
+{
+  "id": "es",
+  "name": "Spanish",
+  "nativeName": "Español",
+  "from": "en",
+  "skills": [
+    "skills/sounds.json",
+    "skills/lexicon.json",
+    "skills/gender.json",
+    "skills/ser_estar.json",
+    "skills/present.json",
+    "skills/numbers.json",
+    "skills/listening.json",
+    "skills/sentences.json",
+    "skills/past.json",
+    "skills/pronouns.json",
+    "skills/por_para.json",
+    "skills/reading.json",
+    "skills/subjunctive.json",
+    "skills/vocab_a2.json",
+    "skills/future.json",
+    "skills/commands.json",
+    "skills/perfect.json",
+    "skills/vocab_b1.json",
+    "skills/relatives.json",
+    "skills/pluperfect.json",
+    "skills/hypothetical.json",
+    "skills/passive.json",
+    "skills/reported.json",
+    "skills/vocab_b2.json",
+    "skills/register.json",
+    "skills/subj_c1.json",
+    "skills/periphrasis.json",
+    "skills/vocab_c1.json"
+  ],
+  "speech": {
+    "locale": "es-US",
+    "locales": [
+      "es-US",
+      "es-MX",
+      "es-419",
+      "es-ES"
+    ]
+  },
+  "planets": [
+    {
+      "id": "sonora",
+      "name": "Sonora",
+      "skills": [
+        "sounds"
+      ],
+      "palette": {
+        "base": "#E39B4E",
+        "shade": "#8F4F23",
+        "highlight": "#F8D29A",
+        "accent": "#F2B866"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {},
+      "subtitle": "Singing desert of sounds"
+    },
+    {
+      "id": "palabra",
+      "name": "Palabra",
+      "skills": [
+        "lexicon"
+      ],
+      "palette": {
+        "base": "#3E9E5C",
+        "shade": "#1D5230",
+        "highlight": "#8FDB9F",
+        "accent": "#6FBF73"
+      },
+      "features": {
+        "rings": false,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "sounds": 12
+        }
+      },
+      "subtitle": "Jungle world of words"
+    },
+    {
+      "id": "genera",
+      "name": "Genera",
+      "skills": [
+        "gender"
+      ],
+      "palette": {
+        "base": "#C9628A",
+        "shade": "#6E2C49",
+        "highlight": "#F0A8C4",
+        "accent": "#E07A9B"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "lexicon": 15
+        }
+      },
+      "subtitle": "Twin-ringed world of el and la"
+    },
+    {
+      "id": "dualis",
+      "name": "Dualis",
+      "skills": [
+        "ser_estar"
+      ],
+      "palette": {
+        "base": "#3B86C4",
+        "shade": "#1B4468",
+        "highlight": "#8CCBF0",
+        "accent": "#5BC0EB"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "gender": 15
+        }
+      },
+      "subtitle": "Tidal world of being and staying"
+    },
+    {
+      "id": "presente",
+      "name": "Presente",
+      "skills": [
+        "present"
+      ],
+      "palette": {
+        "base": "#C9A13B",
+        "shade": "#6B521B",
+        "highlight": "#F0D98A",
+        "accent": "#E0C84F"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "ser_estar": 15
+        }
+      },
+      "subtitle": "Forge world of verbs"
+    },
+    {
+      "id": "numeria",
+      "name": "Numeria",
+      "skills": [
+        "numbers",
+        "listening"
+      ],
+      "palette": {
+        "base": "#D9773A",
+        "shade": "#73381A",
+        "highlight": "#F6B784",
+        "accent": "#F28F3B"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "present": 15
+        }
+      },
+      "subtitle": "Clockwork moon of numbers"
+    },
+    {
+      "id": "frase",
+      "name": "Frase",
+      "skills": [
+        "sentences"
+      ],
+      "palette": {
+        "base": "#7E64C9",
+        "shade": "#3D2B70",
+        "highlight": "#C4B2F2",
+        "accent": "#9B7FE0"
+      },
+      "features": {
+        "rings": true,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "numbers": 15,
+          "listening": 12
+        }
+      },
+      "subtitle": "Crystal world of sentences"
+    },
+    {
+      "id": "pasado",
+      "name": "Pasado",
+      "skills": [
+        "past"
+      ],
+      "palette": {
+        "base": "#B85A45",
+        "shade": "#5E2A1F",
+        "highlight": "#E8A08C",
+        "accent": "#D96C4F"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "sentences": 12
+        }
+      },
+      "subtitle": "Ruin world of past tenses"
+    },
+    {
+      "id": "persona",
+      "name": "Persona",
+      "skills": [
+        "pronouns"
+      ],
+      "palette": {
+        "base": "#3FA88E",
+        "shade": "#1C5446",
+        "highlight": "#93E0C9",
+        "accent": "#4FC1A6"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "past": 18
+        }
+      },
+      "subtitle": "Twin-moon world of who and whose"
+    },
+    {
+      "id": "camino",
+      "name": "Camino",
+      "skills": [
+        "por_para"
+      ],
+      "palette": {
+        "base": "#A65BC4",
+        "shade": "#512A63",
+        "highlight": "#DDA8F0",
+        "accent": "#C46BD9"
+      },
+      "features": {
+        "rings": false,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "pronouns": 15
+        }
+      },
+      "subtitle": "Crossroads world of por and para"
+    },
+    {
+      "id": "lectura",
+      "name": "Lectura",
+      "skills": [
+        "reading"
+      ],
+      "palette": {
+        "base": "#7FA347",
+        "shade": "#3D5221",
+        "highlight": "#C4E08F",
+        "accent": "#8FB84F"
+      },
+      "features": {
+        "rings": true,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "sentences": 15
+        }
+      },
+      "subtitle": "Library moon of signs and stories"
+    },
+    {
+      "id": "deseo",
+      "name": "Deseo",
+      "skills": [
+        "subjunctive"
+      ],
+      "palette": {
+        "base": "#C9486E",
+        "shade": "#651F35",
+        "highlight": "#F29BB5",
+        "accent": "#E05B7F"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "por_para": 12,
+          "reading": 12
+        }
+      },
+      "subtitle": "Nebula world of wishes and doubts"
+    },
+    {
+      "id": "rutina",
+      "name": "Rutina",
+      "skills": [
+        "vocab_a2"
+      ],
+      "palette": {
+        "base": "#4FA36B",
+        "shade": "#22512F",
+        "highlight": "#9ED9AE",
+        "accent": "#4FA36B"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "lexicon": 15,
+          "present": 12
+        }
+      },
+      "subtitle": "Bustling world of everyday life"
+    },
+    {
+      "id": "manana",
+      "name": "Mañana",
+      "skills": [
+        "future",
+        "commands",
+        "perfect"
+      ],
+      "palette": {
+        "base": "#5B8DEF",
+        "shade": "#2A4580",
+        "highlight": "#A9C4F7",
+        "accent": "#5B8DEF"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "past": 12
+        }
+      },
+      "subtitle": "Dawn-lit world of plans and orders"
+    },
+    {
+      "id": "foro",
+      "name": "Foro",
+      "skills": [
+        "vocab_b1",
+        "relatives",
+        "pluperfect"
+      ],
+      "palette": {
+        "base": "#3B86C4",
+        "shade": "#1B4468",
+        "highlight": "#8CCBF0",
+        "accent": "#3B86C4"
+      },
+      "features": {
+        "rings": true,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "subjunctive": 8,
+          "vocab_a2": 15
+        }
+      },
+      "subtitle": "Amphitheatre world of debate"
+    },
+    {
+      "id": "quimera",
+      "name": "Quimera",
+      "skills": [
+        "hypothetical",
+        "reported"
+      ],
+      "palette": {
+        "base": "#C97B5B",
+        "shade": "#6B3A22",
+        "highlight": "#F0B89A",
+        "accent": "#C97B5B"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "subjunctive": 15,
+          "vocab_b1": 12
+        }
+      },
+      "subtitle": "Shifting world of what might have been"
+    },
+    {
+      "id": "archivo",
+      "name": "Archivo",
+      "skills": [
+        "passive",
+        "vocab_b2"
+      ],
+      "palette": {
+        "base": "#7E64C9",
+        "shade": "#3D2B70",
+        "highlight": "#C4B2F2",
+        "accent": "#7E64C9"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "relatives": 10
+        }
+      },
+      "subtitle": "Library world of records and precise words"
+    },
+    {
+      "id": "cumbre",
+      "name": "Cumbre",
+      "skills": [
+        "register",
+        "subj_c1",
+        "periphrasis",
+        "vocab_c1"
+      ],
+      "palette": {
+        "base": "#355070",
+        "shade": "#1A2738",
+        "highlight": "#8FA9C9",
+        "accent": "#B5838D"
+      },
+      "features": {
+        "rings": true,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "hypothetical": 15,
+          "vocab_b2": 15
+        }
+      },
+      "subtitle": "Summit world of eloquence"
+    }
+  ]
+}

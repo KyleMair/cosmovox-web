@@ -1,0 +1,530 @@
+{
+  "id": "passato",
+  "name": "Passato Prossimo",
+  "concept": "The past: avere or essere + participle",
+  "description": "Ho mangiato, sono andato: most verbs use avere, verbs of movement and change use essere and agree like adjectives.",
+  "icon": "clock",
+  "color": "#E76F51",
+  "requires": {
+    "irregular": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Storyteller",
+      "label": "Title: Storyteller"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Chronicler",
+      "label": "Title: Chronicler"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Past",
+      "label": "Title: Master of the Past"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pp_avere",
+      "title": "With avere",
+      "description": "-ato, -uto, -ito. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pp_ho_mangiato",
+          "prompt": "I ate; I have eaten",
+          "answer": "ho mangiato",
+          "audio": "ho mangiato",
+          "meaning": "-are → -ato",
+          "example": "Ho mangiato una pizza.",
+          "exampleMeaning": "I ate a pizza.",
+          "cloze": "Ho [mangiato] una pizza.",
+          "clozeOptions": [
+            "mangiare",
+            "mangiuto"
+          ],
+          "clozeMeaning": "I ate a pizza."
+        },
+        {
+          "id": "pp_hai_parlato",
+          "prompt": "you spoke (tu)",
+          "answer": "hai parlato",
+          "audio": "hai parlato",
+          "example": "Hai parlato con Marco?",
+          "exampleMeaning": "Did you speak to Marco?",
+          "cloze": "Hai [parlato] con Marco?",
+          "clozeOptions": [
+            "parlito",
+            "parli"
+          ],
+          "clozeMeaning": "Did you speak to Marco?"
+        },
+        {
+          "id": "pp_ha_venduto",
+          "prompt": "he sold",
+          "answer": "ha venduto",
+          "audio": "ha venduto",
+          "meaning": "-ere → -uto",
+          "example": "Ha venduto la macchina.",
+          "exampleMeaning": "He sold the car.",
+          "cloze": "Ha [venduto] la macchina.",
+          "clozeOptions": [
+            "vendato",
+            "vendito"
+          ],
+          "clozeMeaning": "He sold the car."
+        },
+        {
+          "id": "pp_abbiamo_dormito",
+          "prompt": "we slept",
+          "answer": "abbiamo dormito",
+          "audio": "abbiamo dormito",
+          "meaning": "-ire → -ito",
+          "example": "Abbiamo dormito bene.",
+          "exampleMeaning": "We slept well.",
+          "cloze": "Abbiamo [dormito] bene.",
+          "clozeOptions": [
+            "dormuto",
+            "dormato"
+          ],
+          "clozeMeaning": "We slept well."
+        },
+        {
+          "id": "pp_avete_capito",
+          "prompt": "did you understand (you all)",
+          "answer": "avete capito",
+          "audio": "avete capito",
+          "example": "Avete capito tutto?",
+          "exampleMeaning": "Did you understand everything?",
+          "cloze": "Avete [capito] tutto?",
+          "clozeOptions": [
+            "capato",
+            "capuito"
+          ],
+          "clozeMeaning": "Did you understand everything?"
+        },
+        {
+          "id": "pp_hanno_lavorato",
+          "prompt": "they worked",
+          "answer": "hanno lavorato",
+          "audio": "hanno lavorato",
+          "example": "Hanno lavorato tutto il giorno.",
+          "exampleMeaning": "They worked all day.",
+          "cloze": "Hanno [lavorato] tutto il giorno.",
+          "clozeOptions": [
+            "lavoruto",
+            "lavorano"
+          ],
+          "clozeMeaning": "They worked all day."
+        }
+      ]
+    },
+    {
+      "id": "pp_irregular",
+      "title": "Irregular Participles",
+      "description": "fatto, detto, visto. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "pp_fatto",
+          "prompt": "I did; I made",
+          "answer": "ho fatto",
+          "audio": "ho fatto",
+          "meaning": "fare → fatto",
+          "example": "Cosa hai fatto ieri?",
+          "exampleMeaning": "What did you do yesterday?",
+          "cloze": "Cosa hai [fatto] ieri?",
+          "clozeOptions": [
+            "fato",
+            "fareto"
+          ],
+          "clozeMeaning": "What did you do yesterday?"
+        },
+        {
+          "id": "pp_detto",
+          "prompt": "he said",
+          "answer": "ha detto",
+          "audio": "ha detto",
+          "meaning": "dire → detto",
+          "example": "Cosa ha detto?",
+          "exampleMeaning": "What did he say?",
+          "cloze": "Cosa ha [detto]?",
+          "clozeOptions": [
+            "dito",
+            "diceto"
+          ],
+          "clozeMeaning": "What did he say?"
+        },
+        {
+          "id": "pp_visto",
+          "prompt": "we saw",
+          "answer": "abbiamo visto",
+          "audio": "abbiamo visto",
+          "meaning": "vedere → visto",
+          "example": "Abbiamo visto un bel film.",
+          "exampleMeaning": "We saw a good film.",
+          "cloze": "Abbiamo [visto] un bel film.",
+          "clozeOptions": [
+            "veduto",
+            "vedito"
+          ],
+          "clozeMeaning": "We saw a good film."
+        },
+        {
+          "id": "pp_letto",
+          "prompt": "you read (tu, past)",
+          "answer": "hai letto",
+          "audio": "hai letto",
+          "meaning": "leggere → letto",
+          "example": "Hai letto il libro?",
+          "exampleMeaning": "Have you read the book?",
+          "cloze": "Hai [letto] il libro?",
+          "clozeOptions": [
+            "leggiuto",
+            "leggito"
+          ],
+          "clozeMeaning": "Have you read the book?"
+        },
+        {
+          "id": "pp_scritto",
+          "prompt": "she wrote",
+          "answer": "ha scritto",
+          "audio": "ha scritto",
+          "meaning": "scrivere → scritto",
+          "example": "Mi ha scritto una lettera.",
+          "exampleMeaning": "She wrote me a letter.",
+          "cloze": "Mi ha [scritto] una lettera.",
+          "clozeOptions": [
+            "scriveto",
+            "scrivuto"
+          ],
+          "clozeMeaning": "She wrote me a letter."
+        },
+        {
+          "id": "pp_preso",
+          "prompt": "I took",
+          "answer": "ho preso",
+          "audio": "ho preso",
+          "meaning": "prendere → preso",
+          "example": "Ho preso il treno.",
+          "exampleMeaning": "I took the train.",
+          "cloze": "Ho [preso] il treno.",
+          "clozeOptions": [
+            "prenduto",
+            "presto"
+          ],
+          "clozeMeaning": "I took the train."
+        },
+        {
+          "id": "pp_aperto",
+          "prompt": "they opened",
+          "answer": "hanno aperto",
+          "audio": "hanno aperto",
+          "meaning": "aprire → aperto",
+          "example": "Hanno aperto un nuovo ristorante.",
+          "exampleMeaning": "They opened a new restaurant.",
+          "cloze": "Hanno [aperto] un nuovo ristorante.",
+          "clozeOptions": [
+            "aprito",
+            "apruto"
+          ],
+          "clozeMeaning": "They opened a new restaurant."
+        }
+      ]
+    },
+    {
+      "id": "pp_essere",
+      "title": "With essere",
+      "description": "Movement and change; the participle agrees. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pp_sono_andato",
+          "prompt": "I went (male speaker)",
+          "answer": "sono andato",
+          "audio": "sono andato",
+          "meaning": "essere: the participle agrees",
+          "example": "Sono andato a Firenze.",
+          "exampleMeaning": "I went to Florence.",
+          "cloze": "[Sono] andato a Firenze.",
+          "clozeOptions": [
+            "Ho",
+            "Ha"
+          ],
+          "clozeMeaning": "I went to Florence."
+        },
+        {
+          "id": "pp_e_arrivata",
+          "prompt": "she arrived",
+          "answer": "è arrivata",
+          "audio": "è arrivata",
+          "meaning": "feminine: -a",
+          "example": "Maria è arrivata tardi.",
+          "exampleMeaning": "Maria arrived late.",
+          "cloze": "Maria è [arrivata] tardi.",
+          "clozeOptions": [
+            "arrivato",
+            "arrivati"
+          ],
+          "clozeMeaning": "Maria arrived late."
+        },
+        {
+          "id": "pp_siamo_partiti",
+          "prompt": "we left",
+          "answer": "siamo partiti",
+          "audio": "siamo partiti",
+          "meaning": "plural: -i",
+          "example": "Siamo partiti alle otto.",
+          "exampleMeaning": "We left at eight.",
+          "cloze": "Siamo [partiti] alle otto.",
+          "clozeOptions": [
+            "partito",
+            "partite"
+          ],
+          "clozeMeaning": "We left at eight."
+        },
+        {
+          "id": "pp_e_nato",
+          "prompt": "he was born",
+          "answer": "è nato",
+          "audio": "è nato",
+          "meaning": "nascere → nato",
+          "example": "Mio figlio è nato a maggio.",
+          "exampleMeaning": "My son was born in May.",
+          "cloze": "Mio figlio è [nato] a maggio.",
+          "clozeOptions": [
+            "nasciuto",
+            "nata"
+          ],
+          "clozeMeaning": "My son was born in May."
+        },
+        {
+          "id": "pp_e_stato",
+          "prompt": "it was; it has been",
+          "answer": "è stato",
+          "audio": "è stato",
+          "meaning": "essere → stato",
+          "example": "È stato bellissimo!",
+          "exampleMeaning": "It was wonderful!",
+          "cloze": "È [stato] bellissimo!",
+          "clozeOptions": [
+            "essuto",
+            "stata"
+          ],
+          "clozeMeaning": "It was wonderful!"
+        },
+        {
+          "id": "pp_sono_rimaste",
+          "prompt": "they stayed (women)",
+          "answer": "sono rimaste",
+          "audio": "sono rimaste",
+          "meaning": "rimanere → rimasto",
+          "example": "Le ragazze sono rimaste a casa.",
+          "exampleMeaning": "The girls stayed at home.",
+          "cloze": "Le ragazze sono [rimaste] a casa.",
+          "clozeOptions": [
+            "rimasti",
+            "rimanute"
+          ],
+          "clozeMeaning": "The girls stayed at home."
+        },
+        {
+          "id": "pp_e_successo",
+          "prompt": "happened",
+          "answer": "è successo",
+          "audio": "è successo",
+          "meaning": "succedere → successo",
+          "example": "Cosa è successo?",
+          "exampleMeaning": "What happened?",
+          "cloze": "Cosa è [successo]?",
+          "clozeOptions": [
+            "succeduto",
+            "successa"
+          ],
+          "clozeMeaning": "What happened?"
+        }
+      ]
+    },
+    {
+      "id": "pp_trapassato",
+      "title": "Had Done",
+      "description": "The trapassato prossimo. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pp_avevo_mangiato",
+          "prompt": "I had already eaten",
+          "answer": "avevo già mangiato",
+          "audio": "avevo già mangiato",
+          "meaning": "imperfetto of avere + participle",
+          "example": "Quando è arrivato, avevo già mangiato.",
+          "exampleMeaning": "When he arrived, I had already eaten.",
+          "cloze": "Quando è arrivato, [avevo] già mangiato.",
+          "clozeOptions": [
+            "ho",
+            "avrò"
+          ],
+          "clozeMeaning": "When he arrived, I had already eaten."
+        },
+        {
+          "id": "pp_era_partito",
+          "prompt": "he had left",
+          "answer": "era partito",
+          "audio": "era partito",
+          "meaning": "imperfetto of essere + participle",
+          "example": "Il treno era già partito.",
+          "exampleMeaning": "The train had already left.",
+          "cloze": "Il treno [era] già partito.",
+          "clozeOptions": [
+            "è",
+            "aveva"
+          ],
+          "clozeMeaning": "The train had already left."
+        },
+        {
+          "id": "pp_non_avevo_mai",
+          "prompt": "I had never seen",
+          "answer": "non avevo mai visto",
+          "audio": "non avevo mai visto",
+          "example": "Non avevo mai visto il mare.",
+          "exampleMeaning": "I had never seen the sea.",
+          "cloze": "Non avevo mai [visto] il mare.",
+          "clozeOptions": [
+            "vedevo",
+            "vedere"
+          ],
+          "clozeMeaning": "I had never seen the sea."
+        },
+        {
+          "id": "pp_appena",
+          "prompt": "just; as soon as",
+          "answer": "appena",
+          "audio": "appena",
+          "example": "Era appena uscito.",
+          "exampleMeaning": "He had just gone out.",
+          "cloze": "Era [appena] uscito.",
+          "clozeOptions": [
+            "ancora",
+            "sempre"
+          ],
+          "clozeMeaning": "He had just gone out."
+        },
+        {
+          "id": "pp_dopo_aver",
+          "prompt": "after eating",
+          "answer": "dopo aver mangiato",
+          "audio": "dopo aver mangiato",
+          "meaning": "dopo + aver + participle",
+          "example": "Dopo aver mangiato, siamo usciti.",
+          "exampleMeaning": "After eating, we went out.",
+          "cloze": "Dopo [aver] mangiato, siamo usciti.",
+          "clozeOptions": [
+            "avere",
+            "avuto"
+          ],
+          "clozeMeaning": "After eating, we went out."
+        },
+        {
+          "id": "pp_gia",
+          "prompt": "already",
+          "answer": "già",
+          "audio": "già",
+          "example": "Hai già finito?",
+          "exampleMeaning": "Have you already finished?",
+          "cloze": "Hai [già] finito?",
+          "clozeOptions": [
+            "ancora",
+            "appena"
+          ],
+          "clozeMeaning": "Have you already finished?"
+        }
+      ]
+    }
+  ]
+}

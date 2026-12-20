@@ -1,0 +1,402 @@
+{
+  "id": "vocab_a2",
+  "name": "Everyday Life",
+  "concept": "Work, health, travel and home (A2)",
+  "description": "The words for daily routines, jobs, the body, trips and the weather.",
+  "icon": "book",
+  "color": "#4FA36B",
+  "requires": {
+    "lexicon": 12,
+    "present": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Commuter",
+      "label": "Title: Commuter"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Local",
+      "label": "Title: Local"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Daily Life",
+      "label": "Title: Master of Daily Life"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a2v_work",
+      "title": "At Work",
+      "description": "Jobs and the office. (A2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "a2v_trabajo",
+          "prompt": "el trabajo",
+          "answer": "work; the job"
+        },
+        {
+          "id": "a2v_oficina",
+          "prompt": "la oficina",
+          "answer": "the office"
+        },
+        {
+          "id": "a2v_jefe",
+          "prompt": "el jefe",
+          "answer": "the boss",
+          "meaning": "la jefa for a woman"
+        },
+        {
+          "id": "a2v_reunion",
+          "prompt": "la reunión",
+          "answer": "the meeting"
+        },
+        {
+          "id": "a2v_sueldo",
+          "prompt": "el sueldo",
+          "answer": "the salary"
+        },
+        {
+          "id": "a2v_companero",
+          "prompt": "el compañero de trabajo",
+          "answer": "the coworker"
+        },
+        {
+          "id": "a2v_empresa",
+          "prompt": "la empresa",
+          "answer": "the company"
+        },
+        {
+          "id": "a2v_entrevista",
+          "prompt": "la entrevista",
+          "answer": "the interview"
+        },
+        {
+          "id": "a2v_medico",
+          "prompt": "el médico",
+          "answer": "the doctor"
+        },
+        {
+          "id": "a2v_abogado",
+          "prompt": "el abogado",
+          "answer": "the lawyer"
+        }
+      ]
+    },
+    {
+      "id": "a2v_health",
+      "title": "Health and the Body",
+      "description": "Saying what hurts. (A2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "a2v_cabeza",
+          "prompt": "la cabeza",
+          "answer": "the head"
+        },
+        {
+          "id": "a2v_estomago",
+          "prompt": "el estómago",
+          "answer": "the stomach"
+        },
+        {
+          "id": "a2v_espalda",
+          "prompt": "la espalda",
+          "answer": "the back"
+        },
+        {
+          "id": "a2v_garganta",
+          "prompt": "la garganta",
+          "answer": "the throat"
+        },
+        {
+          "id": "a2v_me_duele",
+          "prompt": "me duele la cabeza",
+          "answer": "my head hurts",
+          "meaning": "doler works like gustar"
+        },
+        {
+          "id": "a2v_resfriado",
+          "prompt": "estoy resfriado",
+          "answer": "I have a cold"
+        },
+        {
+          "id": "a2v_fiebre",
+          "prompt": "tengo fiebre",
+          "answer": "I have a fever"
+        },
+        {
+          "id": "a2v_farmacia",
+          "prompt": "la farmacia",
+          "answer": "the pharmacy"
+        },
+        {
+          "id": "a2v_receta",
+          "prompt": "la receta",
+          "answer": "the prescription; the recipe"
+        },
+        {
+          "id": "a2v_cita",
+          "prompt": "la cita",
+          "answer": "the appointment; the date"
+        }
+      ]
+    },
+    {
+      "id": "a2v_travel",
+      "title": "Travel",
+      "description": "Tickets, luggage and hotels. (A2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "a2v_viaje",
+          "prompt": "el viaje",
+          "answer": "the trip"
+        },
+        {
+          "id": "a2v_maleta",
+          "prompt": "la maleta",
+          "answer": "the suitcase"
+        },
+        {
+          "id": "a2v_pasaporte",
+          "prompt": "el pasaporte",
+          "answer": "the passport"
+        },
+        {
+          "id": "a2v_vuelo",
+          "prompt": "el vuelo",
+          "answer": "the flight"
+        },
+        {
+          "id": "a2v_aeropuerto",
+          "prompt": "el aeropuerto",
+          "answer": "the airport"
+        },
+        {
+          "id": "a2v_billete",
+          "prompt": "el boleto",
+          "answer": "the ticket",
+          "meaning": "el billete in Spain"
+        },
+        {
+          "id": "a2v_ida_vuelta",
+          "prompt": "de ida y vuelta",
+          "answer": "round trip"
+        },
+        {
+          "id": "a2v_reserva",
+          "prompt": "la reserva",
+          "answer": "the reservation"
+        },
+        {
+          "id": "a2v_habitacion",
+          "prompt": "la habitación",
+          "answer": "the room"
+        },
+        {
+          "id": "a2v_equipaje",
+          "prompt": "el equipaje",
+          "answer": "the luggage"
+        }
+      ]
+    },
+    {
+      "id": "a2v_weather",
+      "title": "Weather and Seasons",
+      "description": "Hace calor, llueve. (A2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "a2v_hace_calor",
+          "prompt": "hace calor",
+          "answer": "it's hot"
+        },
+        {
+          "id": "a2v_hace_frio",
+          "prompt": "hace frío",
+          "answer": "it's cold"
+        },
+        {
+          "id": "a2v_llueve",
+          "prompt": "llueve",
+          "answer": "it's raining"
+        },
+        {
+          "id": "a2v_nieva",
+          "prompt": "nieva",
+          "answer": "it's snowing"
+        },
+        {
+          "id": "a2v_hace_sol",
+          "prompt": "hace sol",
+          "answer": "it's sunny"
+        },
+        {
+          "id": "a2v_nublado",
+          "prompt": "está nublado",
+          "answer": "it's cloudy"
+        },
+        {
+          "id": "a2v_primavera",
+          "prompt": "la primavera",
+          "answer": "spring"
+        },
+        {
+          "id": "a2v_verano",
+          "prompt": "el verano",
+          "answer": "summer"
+        },
+        {
+          "id": "a2v_otono",
+          "prompt": "el otoño",
+          "answer": "autumn"
+        },
+        {
+          "id": "a2v_invierno",
+          "prompt": "el invierno",
+          "answer": "winter"
+        }
+      ]
+    },
+    {
+      "id": "a2v_feelings",
+      "title": "Feelings",
+      "description": "Happy, worried, bored. (A2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "a2v_contento",
+          "prompt": "contento",
+          "answer": "happy; pleased"
+        },
+        {
+          "id": "a2v_preocupado",
+          "prompt": "preocupado",
+          "answer": "worried"
+        },
+        {
+          "id": "a2v_aburrido",
+          "prompt": "aburrido",
+          "answer": "bored; boring",
+          "meaning": "estar aburrido: bored. ser aburrido: boring"
+        },
+        {
+          "id": "a2v_enojado",
+          "prompt": "enojado",
+          "answer": "angry",
+          "meaning": "enfadado in Spain"
+        },
+        {
+          "id": "a2v_nervioso",
+          "prompt": "nervioso",
+          "answer": "nervous"
+        },
+        {
+          "id": "a2v_triste",
+          "prompt": "triste",
+          "answer": "sad"
+        },
+        {
+          "id": "a2v_orgulloso",
+          "prompt": "orgulloso",
+          "answer": "proud"
+        },
+        {
+          "id": "a2v_sorprendido",
+          "prompt": "sorprendido",
+          "answer": "surprised"
+        },
+        {
+          "id": "a2v_cansado",
+          "prompt": "cansado",
+          "answer": "tired"
+        },
+        {
+          "id": "a2v_tranquilo",
+          "prompt": "tranquilo",
+          "answer": "calm"
+        }
+      ]
+    }
+  ]
+}

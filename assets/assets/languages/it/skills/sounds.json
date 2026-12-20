@@ -1,0 +1,250 @@
+{
+  "id": "sounds",
+  "name": "Sounds",
+  "concept": "c and g, gn and gli, double consonants",
+  "description": "Italian is spelled as it sounds: ci says \"chee\", chi says \"kee\", gn is like \"ny\", and double consonants are held longer.",
+  "icon": "ear",
+  "color": "#E0A84F",
+  "requires": {
+    "basics": 4
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word is it?",
+    "listen_choice": "Which word did you hear? Listen closely",
+    "speak": "Say it the Italian way"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Sound Scout",
+      "label": "Title: Sound Scout"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Echo",
+      "label": "Title: Echo"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Sounds",
+      "label": "Title: Master of Sounds"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "snd_c_g",
+      "title": "c and g",
+      "description": "ci/chi, gi/ghi. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "snd_cena",
+          "prompt": "cena",
+          "answer": "dinner",
+          "meaning": "c before e, i: \"ch\""
+        },
+        {
+          "id": "snd_cibo",
+          "prompt": "cibo",
+          "answer": "food",
+          "meaning": "said \"chee-bo\""
+        },
+        {
+          "id": "snd_chiave",
+          "prompt": "chiave",
+          "answer": "key",
+          "meaning": "ch: a hard \"k\""
+        },
+        {
+          "id": "snd_amiche",
+          "prompt": "amiche",
+          "answer": "(female) friends",
+          "meaning": "said \"a-mee-ke\""
+        },
+        {
+          "id": "snd_gelato",
+          "prompt": "gelato",
+          "answer": "ice cream",
+          "meaning": "g before e, i: like \"j\""
+        },
+        {
+          "id": "snd_giorno",
+          "prompt": "giorno",
+          "answer": "day",
+          "meaning": "said \"jor-no\""
+        },
+        {
+          "id": "snd_spaghetti",
+          "prompt": "spaghetti",
+          "answer": "spaghetti",
+          "meaning": "gh: a hard \"g\""
+        },
+        {
+          "id": "snd_lunghi",
+          "prompt": "lunghi",
+          "answer": "long (plural)"
+        }
+      ]
+    },
+    {
+      "id": "snd_gn_gli",
+      "title": "gn, gli, sc",
+      "description": "Sounds English lacks. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "snd_bagno",
+          "prompt": "bagno",
+          "answer": "bathroom",
+          "meaning": "gn: like the ny in \"canyon\""
+        },
+        {
+          "id": "snd_sogno",
+          "prompt": "sogno",
+          "answer": "dream"
+        },
+        {
+          "id": "snd_famiglia",
+          "prompt": "famiglia",
+          "answer": "family",
+          "meaning": "gli: like the lli in \"million\""
+        },
+        {
+          "id": "snd_figlio",
+          "prompt": "figlio",
+          "answer": "son"
+        },
+        {
+          "id": "snd_pesce",
+          "prompt": "pesce",
+          "answer": "fish",
+          "meaning": "sc before e, i: \"sh\""
+        },
+        {
+          "id": "snd_uscita",
+          "prompt": "uscita",
+          "answer": "exit"
+        },
+        {
+          "id": "snd_scuola",
+          "prompt": "scuola",
+          "answer": "school",
+          "meaning": "sc before o, u: \"sk\""
+        },
+        {
+          "id": "snd_schermo",
+          "prompt": "schermo",
+          "answer": "screen",
+          "meaning": "sch: \"sk\""
+        }
+      ]
+    },
+    {
+      "id": "snd_double",
+      "title": "Double Consonants",
+      "description": "Hold them longer. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "snd_pala",
+          "prompt": "pala",
+          "answer": "shovel",
+          "meaning": "one l: short"
+        },
+        {
+          "id": "snd_palla",
+          "prompt": "palla",
+          "answer": "ball",
+          "meaning": "double l: hold it"
+        },
+        {
+          "id": "snd_caro",
+          "prompt": "caro",
+          "answer": "dear; expensive"
+        },
+        {
+          "id": "snd_carro",
+          "prompt": "carro",
+          "answer": "cart; wagon"
+        },
+        {
+          "id": "snd_nono",
+          "prompt": "nono",
+          "answer": "ninth"
+        },
+        {
+          "id": "snd_nonno",
+          "prompt": "nonno",
+          "answer": "grandfather"
+        },
+        {
+          "id": "snd_sete",
+          "prompt": "sete",
+          "answer": "thirst"
+        },
+        {
+          "id": "snd_sette",
+          "prompt": "sette",
+          "answer": "seven"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "id": "false_friends",
+  "name": "Falsos amigos",
+  "concept": "Palabras que engañan",
+  "description": "Palabras que se parecen al español pero significan otra cosa: embarrassed no es embarazada.",
+  "icon": "cases",
+  "color": "#E07A9B",
+  "requires": {
+    "lexicon": 6
+  },
+  "instructions": {
+    "choice": "¿Qué significa?",
+    "reverse_choice": "¿Qué palabra en inglés corresponde?",
+    "typed": "Escríbelo en español",
+    "listen_choice": "¿Qué palabra escuchaste?",
+    "speak": "Léelo en voz alta"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "Primer golpe: 25 fragmentos"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 fragmentos"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Detector de trampas",
+      "label": "Título: Detector de trampas"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 fragmentos"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 fragmentos"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Cazador de espejismos",
+      "label": "Título: Cazador de espejismos"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 fragmentos"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Maestro de los falsos amigos",
+      "label": "Título: Maestro de los falsos amigos"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "ff_classic",
+      "title": "Los clásicos",
+      "description": "Embarrassed, actually, library, exit. (A2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "ff_embarrassed",
+          "prompt": "embarrassed",
+          "answer": "avergonzado",
+          "meaning": "embarazada es pregnant",
+          "example": "I'm so embarrassed!",
+          "exampleMeaning": "¡Qué vergüenza!"
+        },
+        {
+          "id": "ff_pregnant",
+          "prompt": "pregnant",
+          "answer": "embarazada",
+          "example": "She's pregnant.",
+          "exampleMeaning": "Está embarazada."
+        },
+        {
+          "id": "ff_actually",
+          "prompt": "actually",
+          "answer": "en realidad",
+          "meaning": "actualmente es currently",
+          "example": "Actually, I'm from Chile.",
+          "exampleMeaning": "En realidad, soy de Chile."
+        },
+        {
+          "id": "ff_currently",
+          "prompt": "currently",
+          "answer": "actualmente",
+          "example": "I currently live in Texas.",
+          "exampleMeaning": "Actualmente vivo en Texas."
+        },
+        {
+          "id": "ff_library",
+          "prompt": "library",
+          "answer": "biblioteca",
+          "meaning": "librería es bookstore",
+          "example": "The library is quiet.",
+          "exampleMeaning": "La biblioteca está tranquila."
+        },
+        {
+          "id": "ff_bookstore",
+          "prompt": "bookstore",
+          "answer": "librería",
+          "example": "I bought it at a bookstore.",
+          "exampleMeaning": "Lo compré en una librería."
+        },
+        {
+          "id": "ff_exit",
+          "prompt": "exit",
+          "answer": "salida",
+          "meaning": "éxito es success",
+          "example": "The exit is on the left.",
+          "exampleMeaning": "La salida está a la izquierda."
+        },
+        {
+          "id": "ff_success",
+          "prompt": "success",
+          "answer": "éxito",
+          "example": "The party was a success.",
+          "exampleMeaning": "La fiesta fue un éxito."
+        }
+      ]
+    },
+    {
+      "id": "ff_verbs",
+      "title": "Verbos engañosos",
+      "description": "Realize, assist, attend, pretend. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "ff_realize",
+          "prompt": "realize",
+          "answer": "darse cuenta",
+          "meaning": "realizar es carry out o do",
+          "example": "I realized I was late.",
+          "exampleMeaning": "Me di cuenta de que llegaba tarde."
+        },
+        {
+          "id": "ff_assist",
+          "prompt": "assist",
+          "answer": "ayudar",
+          "meaning": "asistir (ir) es attend",
+          "example": "Can I assist you?",
+          "exampleMeaning": "¿Puedo ayudarle?"
+        },
+        {
+          "id": "ff_attend",
+          "prompt": "attend",
+          "answer": "asistir (ir a)",
+          "example": "I attend class every day.",
+          "exampleMeaning": "Asisto a clase todos los días."
+        },
+        {
+          "id": "ff_pretend",
+          "prompt": "pretend",
+          "answer": "fingir",
+          "meaning": "pretender es intend o try",
+          "example": "He's pretending to sleep.",
+          "exampleMeaning": "Finge que duerme."
+        },
+        {
+          "id": "ff_intend",
+          "prompt": "intend",
+          "answer": "pretender, tener la intención",
+          "example": "I intend to finish today.",
+          "exampleMeaning": "Pretendo terminar hoy."
+        },
+        {
+          "id": "ff_remove",
+          "prompt": "remove",
+          "answer": "quitar",
+          "meaning": "remover es stir",
+          "example": "Remove your shoes, please.",
+          "exampleMeaning": "Quítate los zapatos, por favor."
+        },
+        {
+          "id": "ff_record",
+          "prompt": "record",
+          "answer": "grabar",
+          "meaning": "recordar es remember",
+          "example": "We recorded a song.",
+          "exampleMeaning": "Grabamos una canción."
+        },
+        {
+          "id": "ff_remember",
+          "prompt": "remember",
+          "answer": "recordar",
+          "example": "I remember you.",
+          "exampleMeaning": "Te recuerdo."
+        }
+      ]
+    },
+    {
+      "id": "ff_things",
+      "title": "Cosas que no son lo que parecen",
+      "description": "Carpet, rope, fabric, sensible. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "ff_carpet",
+          "prompt": "carpet",
+          "answer": "alfombra",
+          "meaning": "carpeta es folder",
+          "example": "A red carpet.",
+          "exampleMeaning": "Una alfombra roja."
+        },
+        {
+          "id": "ff_folder",
+          "prompt": "folder",
+          "answer": "carpeta",
+          "example": "The file is in the folder.",
+          "exampleMeaning": "El archivo está en la carpeta."
+        },
+        {
+          "id": "ff_rope",
+          "prompt": "rope",
+          "answer": "cuerda",
+          "meaning": "ropa es clothes",
+          "example": "Hold the rope.",
+          "exampleMeaning": "Agarra la cuerda."
+        },
+        {
+          "id": "ff_clothes",
+          "prompt": "clothes",
+          "answer": "ropa",
+          "meaning": "se dice \"clouz\"",
+          "example": "New clothes.",
+          "exampleMeaning": "Ropa nueva."
+        },
+        {
+          "id": "ff_fabric",
+          "prompt": "fabric",
+          "answer": "tela",
+          "meaning": "fábrica es factory",
+          "example": "Soft fabric.",
+          "exampleMeaning": "Una tela suave."
+        },
+        {
+          "id": "ff_factory",
+          "prompt": "factory",
+          "answer": "fábrica",
+          "example": "He works in a factory.",
+          "exampleMeaning": "Trabaja en una fábrica."
+        },
+        {
+          "id": "ff_sensible",
+          "prompt": "sensible",
+          "answer": "sensato",
+          "meaning": "sensible es sensitive",
+          "example": "That's a sensible idea.",
+          "exampleMeaning": "Es una idea sensata."
+        },
+        {
+          "id": "ff_sensitive",
+          "prompt": "sensitive",
+          "answer": "sensible",
+          "example": "Sensitive skin.",
+          "exampleMeaning": "Piel sensible."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,453 @@
+{
+  "id": "sentences",
+  "name": "Sentences",
+  "concept": "Questions and word order",
+  "description": "Put it together: ask questions, say no, and build sentences word by word.",
+  "icon": "speech",
+  "color": "#9B7FE0",
+  "requires": {
+    "present": 6
+  },
+  "instructions": {
+    "choice": "What does this sentence mean?",
+    "reverse_choice": "Which Spanish sentence says this?",
+    "listen_choice": "Which sentence did you hear?",
+    "speak": "Read the sentence aloud",
+    "word_order": "Put the words in order"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Phrase Builder",
+      "label": "Title: Phrase Builder"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Sentence Captain",
+      "label": "Title: Sentence Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2,500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Sentences",
+      "label": "Title: Master of Sentences"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "sen_questions",
+      "title": "Question Words",
+      "description": "Qué, quién, dónde, cuándo, por qué, cómo. (A1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sen_que_quieres",
+          "prompt": "¿Qué quieres comer?",
+          "answer": "What do you want to eat?",
+          "exampleMeaning": "What do you want to eat?",
+          "order": "¿Qué quieres comer?"
+        },
+        {
+          "id": "sen_quien_es",
+          "prompt": "¿Quién es tu profesor?",
+          "answer": "Who is your teacher?",
+          "exampleMeaning": "Who is your teacher?",
+          "order": "¿Quién es tu profesor?"
+        },
+        {
+          "id": "sen_donde_vives",
+          "prompt": "¿Dónde vives ahora?",
+          "answer": "Where do you live now?",
+          "exampleMeaning": "Where do you live now?",
+          "order": "¿Dónde vives ahora?",
+          "orderAccept": [
+            "¿Dónde vives tú ahora?"
+          ]
+        },
+        {
+          "id": "sen_cuando_llegas",
+          "prompt": "¿Cuándo llegas a casa?",
+          "answer": "When do you get home?",
+          "exampleMeaning": "When do you get home?",
+          "order": "¿Cuándo llegas a casa?"
+        },
+        {
+          "id": "sen_por_que",
+          "prompt": "¿Por qué estudias español?",
+          "answer": "Why are you studying Spanish?",
+          "exampleMeaning": "Why are you studying Spanish?",
+          "order": "¿Por qué estudias español?"
+        },
+        {
+          "id": "sen_como_te_llamas",
+          "prompt": "¿Cómo te llamas?",
+          "answer": "What's your name?",
+          "meaning": "literally \"how do you call yourself?\"",
+          "exampleMeaning": "What's your name?",
+          "order": "¿Cómo te llamas?"
+        },
+        {
+          "id": "sen_cuantos_anos",
+          "prompt": "¿Cuántos años tienes?",
+          "answer": "How old are you?",
+          "meaning": "literally \"how many years do you have?\"",
+          "exampleMeaning": "How old are you?",
+          "order": "¿Cuántos años tienes?"
+        }
+      ]
+    },
+    {
+      "id": "sen_negation",
+      "title": "Saying No",
+      "description": "No goes before the verb: no hablo, no hay, nunca. (A1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "sen_no_hablo",
+          "prompt": "No hablo francés.",
+          "answer": "I don't speak French.",
+          "exampleMeaning": "I don't speak French.",
+          "order": "No hablo francés."
+        },
+        {
+          "id": "sen_no_tengo",
+          "prompt": "No tengo tiempo hoy.",
+          "answer": "I don't have time today.",
+          "exampleMeaning": "I don't have time today.",
+          "order": "No tengo tiempo hoy.",
+          "orderAccept": [
+            "Hoy no tengo tiempo."
+          ]
+        },
+        {
+          "id": "sen_nunca",
+          "prompt": "Nunca como carne.",
+          "answer": "I never eat meat.",
+          "exampleMeaning": "I never eat meat.",
+          "order": "Nunca como carne.",
+          "orderAccept": [
+            "No como carne nunca."
+          ]
+        },
+        {
+          "id": "sen_nada",
+          "prompt": "No quiero nada.",
+          "answer": "I don't want anything.",
+          "meaning": "double negatives are normal",
+          "exampleMeaning": "I don't want anything.",
+          "order": "No quiero nada."
+        },
+        {
+          "id": "sen_nadie",
+          "prompt": "No hay nadie en casa.",
+          "answer": "There's nobody at home.",
+          "exampleMeaning": "There's nobody at home.",
+          "order": "No hay nadie en casa."
+        },
+        {
+          "id": "sen_tampoco",
+          "prompt": "Yo tampoco.",
+          "answer": "Me neither.",
+          "exampleMeaning": "Me neither."
+        }
+      ]
+    },
+    {
+      "id": "sen_likes",
+      "title": "Me Gusta",
+      "description": "Gustar works backwards: \"it pleases me\". (A1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sen_me_gusta",
+          "prompt": "Me gusta el café.",
+          "answer": "I like coffee.",
+          "meaning": "the coffee pleases me",
+          "exampleMeaning": "I like coffee.",
+          "order": "Me gusta el café."
+        },
+        {
+          "id": "sen_me_gustan",
+          "prompt": "Me gustan los perros.",
+          "answer": "I like dogs.",
+          "meaning": "plural thing: gustan",
+          "exampleMeaning": "I like dogs.",
+          "order": "Me gustan los perros."
+        },
+        {
+          "id": "sen_te_gusta",
+          "prompt": "¿Te gusta bailar?",
+          "answer": "Do you like dancing?",
+          "exampleMeaning": "Do you like dancing?",
+          "order": "¿Te gusta bailar?"
+        },
+        {
+          "id": "sen_no_me_gusta",
+          "prompt": "No me gusta el frío.",
+          "answer": "I don't like the cold.",
+          "exampleMeaning": "I don't like the cold.",
+          "order": "No me gusta el frío."
+        },
+        {
+          "id": "sen_le_gusta",
+          "prompt": "A Ana le gusta leer.",
+          "answer": "Ana likes reading.",
+          "exampleMeaning": "Ana likes reading.",
+          "order": "A Ana le gusta leer."
+        },
+        {
+          "id": "sen_nos_gusta",
+          "prompt": "Nos gusta mucho la playa.",
+          "answer": "We really like the beach.",
+          "exampleMeaning": "We really like the beach.",
+          "order": "Nos gusta mucho la playa.",
+          "orderAccept": [
+            "Nos gusta la playa mucho."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sen_b1_complex",
+      "title": "Longer Sentences",
+      "description": "Opinions with reasons. (B1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sen_b1_creo",
+          "prompt": "Creo que deberíamos usar más el transporte público.",
+          "answer": "I think we should use public transport more.",
+          "exampleMeaning": "I think we should use public transport more."
+        },
+        {
+          "id": "sen_b1_no_creo",
+          "prompt": "No creo que el problema sea tan grave.",
+          "answer": "I don't think the problem is that serious.",
+          "exampleMeaning": "I don't think the problem is that serious."
+        },
+        {
+          "id": "sen_b1_aunque",
+          "prompt": "Aunque estaba cansada, terminó el proyecto.",
+          "answer": "Although she was tired, she finished the project.",
+          "exampleMeaning": "Although she was tired, she finished the project.",
+          "order": "Aunque estaba cansada, terminó el proyecto.",
+          "orderAccept": [
+            "Terminó el proyecto aunque estaba cansada."
+          ]
+        },
+        {
+          "id": "sen_b1_habia",
+          "prompt": "Cuando llegamos, la película ya había empezado.",
+          "answer": "When we arrived, the film had already started.",
+          "exampleMeaning": "When we arrived, the film had already started.",
+          "order": "Cuando llegamos, la película ya había empezado.",
+          "orderAccept": [
+            "La película ya había empezado cuando llegamos."
+          ]
+        },
+        {
+          "id": "sen_b1_lo_que",
+          "prompt": "Lo que más me gusta es viajar sola.",
+          "answer": "What I like most is travelling alone.",
+          "exampleMeaning": "What I like most is travelling alone."
+        },
+        {
+          "id": "sen_b1_es_importante",
+          "prompt": "Es importante que todos reciclemos.",
+          "answer": "It's important that we all recycle.",
+          "exampleMeaning": "It's important that we all recycle.",
+          "order": "Es importante que todos reciclemos."
+        }
+      ]
+    },
+    {
+      "id": "sen_b2_complex",
+      "title": "Complex Sentences",
+      "description": "Hypotheses and reports. (B2)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sen_b2_si_tuviera",
+          "prompt": "Si tuviera más tiempo, aprendería a tocar la guitarra.",
+          "answer": "If I had more time, I'd learn to play the guitar.",
+          "exampleMeaning": "If I had more time, I'd learn to play the guitar."
+        },
+        {
+          "id": "sen_b2_si_hubiera",
+          "prompt": "Si me hubieras avisado, te habría esperado.",
+          "answer": "If you had told me, I would have waited for you.",
+          "exampleMeaning": "If you had told me, I would have waited for you.",
+          "order": "Si me hubieras avisado, te habría esperado.",
+          "orderAccept": [
+            "Te habría esperado si me hubieras avisado."
+          ]
+        },
+        {
+          "id": "sen_b2_me_dijo",
+          "prompt": "Me dijo que no podía venir porque estaba enfermo.",
+          "answer": "He told me he couldn't come because he was sick.",
+          "exampleMeaning": "He told me he couldn't come because he was sick."
+        },
+        {
+          "id": "sen_b2_se_dice",
+          "prompt": "Se dice que el museo será reformado el próximo año.",
+          "answer": "They say the museum will be renovated next year.",
+          "exampleMeaning": "They say the museum will be renovated next year."
+        },
+        {
+          "id": "sen_b2_como_si",
+          "prompt": "Me habló como si no me conociera.",
+          "answer": "He spoke to me as if he didn't know me.",
+          "exampleMeaning": "He spoke to me as if he didn't know me.",
+          "order": "Me habló como si no me conociera."
+        },
+        {
+          "id": "sen_b2_aunque",
+          "prompt": "Aunque me lo hubieras pedido, no lo habría hecho.",
+          "answer": "Even if you had asked me, I wouldn't have done it.",
+          "exampleMeaning": "Even if you had asked me, I wouldn't have done it."
+        }
+      ]
+    },
+    {
+      "id": "sen_c1_advanced",
+      "title": "Advanced Sentences",
+      "description": "Everything together. (C1)",
+      "xpPerCard": 24,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sen_c1_pase",
+          "prompt": "Pase lo que pase, no pienso rendirme.",
+          "answer": "Whatever happens, I don't intend to give up.",
+          "exampleMeaning": "Whatever happens, I don't intend to give up.",
+          "order": "Pase lo que pase, no pienso rendirme."
+        },
+        {
+          "id": "sen_c1_llevo",
+          "prompt": "Llevo meses dándole vueltas al asunto.",
+          "answer": "I've been mulling the matter over for months.",
+          "exampleMeaning": "I've been mulling the matter over for months.",
+          "order": "Llevo meses dándole vueltas al asunto."
+        },
+        {
+          "id": "sen_c1_no_es_que",
+          "prompt": "No es que me moleste, sino que me sorprende.",
+          "answer": "It's not that it bothers me, but that it surprises me.",
+          "exampleMeaning": "It's not that it bothers me, but that it surprises me."
+        },
+        {
+          "id": "sen_c1_de_haber",
+          "prompt": "De haberlo sabido, habría actuado de otra manera.",
+          "answer": "Had I known, I would have acted differently.",
+          "exampleMeaning": "Had I known, I would have acted differently."
+        },
+        {
+          "id": "sen_c1_el_hecho",
+          "prompt": "El hecho de que no haya respondido dice mucho.",
+          "answer": "The fact that he hasn't replied says a lot.",
+          "exampleMeaning": "The fact that he hasn't replied says a lot."
+        },
+        {
+          "id": "sen_c1_busco",
+          "prompt": "Necesitamos a alguien que tenga experiencia en el sector.",
+          "answer": "We need someone who has experience in the sector.",
+          "exampleMeaning": "We need someone who has experience in the sector."
+        },
+        {
+          "id": "sen_c1_estuve",
+          "prompt": "Estuve a punto de perder el vuelo por culpa del tráfico.",
+          "answer": "I almost missed the flight because of the traffic.",
+          "exampleMeaning": "I almost missed the flight because of the traffic."
+        },
+        {
+          "id": "sen_c1_por_mucho",
+          "prompt": "Por mucho que insistas, no voy a cambiar de opinión.",
+          "answer": "However much you insist, I'm not going to change my mind.",
+          "exampleMeaning": "However much you insist, I'm not going to change my mind."
+        }
+      ]
+    }
+  ]
+}

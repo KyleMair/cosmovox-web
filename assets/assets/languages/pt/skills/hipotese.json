@@ -1,0 +1,389 @@
+{
+  "id": "hipotese",
+  "name": "If Clauses",
+  "concept": "se eu tivesse, teria; se tivesse sabido",
+  "description": "The imperfect subjunctive for unreal ifs, and the compound forms for what could have been.",
+  "icon": "star",
+  "color": "#B5838D",
+  "requires": {
+    "subjuntivo": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Supposer",
+      "label": "Title: Supposer"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Theorist",
+      "label": "Title: Theorist"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of If",
+      "label": "Title: Master of If"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "hip_imperfect",
+      "title": "Imperfect Subjunctive",
+      "description": "se eu fosse, se eu tivesse. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "hip_fosse",
+          "prompt": "if I were",
+          "answer": "se eu fosse",
+          "audio": "se eu fosse",
+          "meaning": "ser/ir → fosse",
+          "example": "Se eu fosse rico, compraria um barco.",
+          "exampleMeaning": "If I were rich, I'd buy a boat.",
+          "cloze": "Se eu [fosse] rico, compraria um barco.",
+          "clozeOptions": [
+            "for",
+            "sou"
+          ],
+          "clozeMeaning": "If I were rich, I'd buy a boat."
+        },
+        {
+          "id": "hip_tivesse",
+          "prompt": "if I had",
+          "answer": "se eu tivesse",
+          "audio": "se eu tivesse",
+          "meaning": "ter → tivesse",
+          "example": "Se eu tivesse tempo, iria.",
+          "exampleMeaning": "If I had time, I'd go.",
+          "cloze": "Se eu [tivesse] tempo, iria.",
+          "clozeOptions": [
+            "tiver",
+            "tenho"
+          ],
+          "clozeMeaning": "If I had time, I'd go."
+        },
+        {
+          "id": "hip_pudesse",
+          "prompt": "if I could",
+          "answer": "se pudesse",
+          "audio": "se pudesse",
+          "example": "Se pudesse, moraria em Lisboa.",
+          "exampleMeaning": "If I could, I'd live in Lisbon.",
+          "cloze": "Se [pudesse], moraria em Lisboa.",
+          "clozeOptions": [
+            "puder",
+            "posso"
+          ],
+          "clozeMeaning": "If I could, I'd live in Lisbon."
+        },
+        {
+          "id": "hip_fizesse",
+          "prompt": "if it were (weather)",
+          "answer": "se fizesse",
+          "audio": "se fizesse",
+          "meaning": "fazer → fizesse",
+          "example": "Se fizesse sol, iríamos à praia.",
+          "exampleMeaning": "If it were sunny, we'd go to the beach.",
+          "cloze": "Se [fizesse] sol, iríamos à praia.",
+          "clozeOptions": [
+            "fizer",
+            "faz"
+          ],
+          "clozeMeaning": "If it were sunny, we'd go to the beach."
+        },
+        {
+          "id": "hip_quem_dera",
+          "prompt": "if only; I wish",
+          "answer": "quem dera",
+          "audio": "quem dera",
+          "example": "Quem dera fosse verdade!",
+          "exampleMeaning": "If only it were true!",
+          "cloze": "Quem [dera] fosse verdade!",
+          "clozeOptions": [
+            "sabe",
+            "diria"
+          ],
+          "clozeMeaning": "If only it were true!"
+        },
+        {
+          "id": "hip_como_se",
+          "prompt": "as if",
+          "answer": "como se",
+          "audio": "como se",
+          "example": "Ele fala como se soubesse tudo.",
+          "exampleMeaning": "He talks as if he knew everything.",
+          "cloze": "Ele fala [como se] soubesse tudo.",
+          "clozeOptions": [
+            "mesmo se",
+            "porque"
+          ],
+          "clozeMeaning": "He talks as if he knew everything."
+        }
+      ]
+    },
+    {
+      "id": "hip_past",
+      "title": "What Could Have Been",
+      "description": "tivesse feito, teria feito. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "hip_tivesse_sabido",
+          "prompt": "if I had known",
+          "answer": "se eu tivesse sabido",
+          "audio": "se eu tivesse sabido",
+          "meaning": "tivesse + participle",
+          "example": "Se eu tivesse sabido, teria vindo.",
+          "exampleMeaning": "If I had known, I would have come.",
+          "cloze": "Se eu tivesse [sabido], teria vindo.",
+          "clozeOptions": [
+            "soubesse",
+            "sabia"
+          ],
+          "clozeMeaning": "If I had known, I would have come."
+        },
+        {
+          "id": "hip_teria_feito",
+          "prompt": "would have done",
+          "answer": "teria feito",
+          "audio": "teria feito",
+          "meaning": "teria + participle",
+          "example": "No seu lugar, teria feito o mesmo.",
+          "exampleMeaning": "In your place, I would have done the same.",
+          "cloze": "No seu lugar, [teria] feito o mesmo.",
+          "clozeOptions": [
+            "tinha",
+            "tivesse"
+          ],
+          "clozeMeaning": "In your place, I would have done the same."
+        },
+        {
+          "id": "hip_teria_ido",
+          "prompt": "would have gone",
+          "answer": "teria ido",
+          "audio": "teria ido",
+          "example": "Eu teria ido com prazer.",
+          "exampleMeaning": "I would gladly have gone.",
+          "cloze": "Eu [teria] ido com prazer.",
+          "clozeOptions": [
+            "tenho",
+            "tivesse"
+          ],
+          "clozeMeaning": "I would gladly have gone."
+        },
+        {
+          "id": "hip_tenha_feito",
+          "prompt": "has done (subjunctive)",
+          "answer": "tenha feito",
+          "audio": "tenha feito",
+          "meaning": "tenha + participle",
+          "example": "Espero que ele tenha feito a lição.",
+          "exampleMeaning": "I hope he has done the homework.",
+          "cloze": "Espero que ele [tenha] feito a lição.",
+          "clozeOptions": [
+            "tem",
+            "tivesse"
+          ],
+          "clozeMeaning": "I hope he has done the homework."
+        },
+        {
+          "id": "hip_tiver_terminado",
+          "prompt": "when (I) have finished",
+          "answer": "quando tiver terminado",
+          "audio": "quando tiver terminado",
+          "meaning": "tiver + participle",
+          "example": "Me ligue quando tiver terminado.",
+          "exampleMeaning": "Call me when you have finished.",
+          "cloze": "Me ligue quando [tiver] terminado.",
+          "clozeOptions": [
+            "tem",
+            "tenha"
+          ],
+          "clozeMeaning": "Call me when you have finished."
+        },
+        {
+          "id": "hip_devia_ter",
+          "prompt": "should have",
+          "answer": "devia ter",
+          "audio": "devia ter",
+          "meaning": "devia ter + participle",
+          "example": "Eu devia ter estudado mais.",
+          "exampleMeaning": "I should have studied more.",
+          "cloze": "Eu devia [ter] estudado mais.",
+          "clozeOptions": [
+            "tido",
+            "tinha"
+          ],
+          "clozeMeaning": "I should have studied more."
+        }
+      ]
+    },
+    {
+      "id": "hip_sequence",
+      "title": "Sequence of Tenses",
+      "description": "queria que, pedi que. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "hip_queria_que",
+          "prompt": "I wanted you to come",
+          "answer": "queria que você viesse",
+          "audio": "queria que você viesse",
+          "meaning": "past main verb → imperfect subjunctive",
+          "example": "Queria que você viesse.",
+          "exampleMeaning": "I wanted you to come.",
+          "cloze": "Queria que você [viesse].",
+          "clozeOptions": [
+            "venha",
+            "vem"
+          ],
+          "clozeMeaning": "I wanted you to come."
+        },
+        {
+          "id": "hip_pedi_que",
+          "prompt": "I asked (someone) to",
+          "answer": "pedi que",
+          "audio": "pedi que",
+          "example": "Pedi que ele esperasse.",
+          "exampleMeaning": "I asked him to wait.",
+          "cloze": "Pedi que ele [esperasse].",
+          "clozeOptions": [
+            "espere",
+            "esperava"
+          ],
+          "clozeMeaning": "I asked him to wait."
+        },
+        {
+          "id": "hip_era_preciso",
+          "prompt": "it was necessary that",
+          "answer": "era preciso que",
+          "audio": "era preciso que",
+          "example": "Era preciso que alguém falasse.",
+          "exampleMeaning": "Someone needed to speak.",
+          "cloze": "Era preciso que alguém [falasse].",
+          "clozeOptions": [
+            "fale",
+            "falava"
+          ],
+          "clozeMeaning": "Someone needed to speak."
+        },
+        {
+          "id": "hip_mesmo_que",
+          "prompt": "even if",
+          "answer": "mesmo que",
+          "audio": "mesmo que",
+          "example": "Mesmo que chovesse, iríamos.",
+          "exampleMeaning": "Even if it rained, we would go.",
+          "cloze": "Mesmo que [chovesse], iríamos.",
+          "clozeOptions": [
+            "chova",
+            "chover"
+          ],
+          "clozeMeaning": "Even if it rained, we would go."
+        },
+        {
+          "id": "hip_achava_que",
+          "prompt": "didn't think that",
+          "answer": "não achava que",
+          "audio": "não achava que",
+          "example": "Não achava que fosse tão difícil.",
+          "exampleMeaning": "I didn't think it was so hard.",
+          "cloze": "Não achava que [fosse] tão difícil.",
+          "clozeOptions": [
+            "seja",
+            "era"
+          ],
+          "clozeMeaning": "I didn't think it was so hard."
+        },
+        {
+          "id": "hip_ainda_que",
+          "prompt": "even though",
+          "answer": "ainda que",
+          "audio": "ainda que",
+          "example": "Ainda que estivesse cansado, continuou.",
+          "exampleMeaning": "Even though he was tired, he carried on.",
+          "cloze": "Ainda que [estivesse] cansado, continuou.",
+          "clozeOptions": [
+            "esteja",
+            "estava"
+          ],
+          "clozeMeaning": "Even though he was tired, he carried on."
+        }
+      ]
+    }
+  ]
+}

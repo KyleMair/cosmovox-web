@@ -1,0 +1,559 @@
+{
+  "id": "keigo",
+  "name": "Keigo",
+  "concept": "Honorific, humble and service language",
+  "description": "Respect language: raise the other person (いらっしゃる, めしあがる), lower yourself (まいる, いたす), and the polished speech of shops and offices (でございます).",
+  "icon": "speech",
+  "color": "#B5838D",
+  "requires": {
+    "giving": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Courteous",
+      "label": "Title: Courteous"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Diplomat",
+      "label": "Title: Diplomat"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Keigo",
+      "label": "Title: Master of Keigo"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "kei_sonkei",
+      "title": "Raising Others",
+      "description": "Honorific verbs. (B2)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jb2_irassharu",
+          "prompt": "is; comes; goes (honorific)",
+          "answer": "いらっしゃいます",
+          "audio": "いらっしゃいます",
+          "meaning": "いる, くる, いく → いらっしゃる",
+          "example": "しゃちょうはいまかいぎしつにいらっしゃいます。",
+          "exampleMeaning": "The president is in the meeting room now.",
+          "cloze": "しゃちょうはいまかいぎしつに[いらっしゃい]ます。",
+          "clozeOptions": [
+            "まいり",
+            "おり"
+          ],
+          "clozeMeaning": "The president is in the meeting room now."
+        },
+        {
+          "id": "jb2_meshiagaru",
+          "prompt": "eat; drink (honorific)",
+          "answer": "めしあがります",
+          "audio": "めしあがります",
+          "meaning": "たべる, のむ → めしあがる",
+          "example": "なにをめしあがりますか。",
+          "exampleMeaning": "What would you like to eat?",
+          "cloze": "なにを[めしあがり]ますか。",
+          "clozeOptions": [
+            "いただき",
+            "たべ"
+          ],
+          "clozeMeaning": "What would you like to eat?",
+          "written": [
+            "召し上がります"
+          ]
+        },
+        {
+          "id": "jb2_ossharu",
+          "prompt": "said (honorific)",
+          "answer": "おっしゃいました",
+          "audio": "おっしゃいました",
+          "meaning": "いう → おっしゃる",
+          "example": "せんせいがそうおっしゃいました。",
+          "exampleMeaning": "The teacher said so.",
+          "cloze": "せんせいがそう[おっしゃい]ました。",
+          "clozeOptions": [
+            "もうし",
+            "いい"
+          ],
+          "clozeMeaning": "The teacher said so."
+        },
+        {
+          "id": "jb2_goran",
+          "prompt": "looked at (honorific)",
+          "answer": "ごらんになりました",
+          "audio": "ごらんになりました",
+          "meaning": "みる → ごらんになる",
+          "example": "もうこのしりょうをごらんになりましたか。",
+          "exampleMeaning": "Have you already looked at this document?",
+          "cloze": "もうこのしりょうを[ごらんに]なりましたか。",
+          "clozeOptions": [
+            "はいけん",
+            "み"
+          ],
+          "clozeMeaning": "Have you already looked at this document?",
+          "written": [
+            "ご覧になりました"
+          ]
+        },
+        {
+          "id": "jb2_nasaru",
+          "prompt": "do (honorific)",
+          "answer": "なさいます",
+          "audio": "なさいます",
+          "meaning": "する → なさる",
+          "example": "しゅうまつはなにをなさいますか。",
+          "exampleMeaning": "What will you do at the weekend?",
+          "cloze": "しゅうまつはなにを[なさい]ますか。",
+          "clozeOptions": [
+            "いたし",
+            "し"
+          ],
+          "clozeMeaning": "What will you do at the weekend?"
+        },
+        {
+          "id": "jb2_okaerini",
+          "prompt": "went home (honorific)",
+          "answer": "おかえりになりました",
+          "audio": "おかえりになりました",
+          "meaning": "お + ます-stem + になる: the regular honorific",
+          "example": "ぶちょうはもうおかえりになりました。",
+          "exampleMeaning": "The department head has already gone home.",
+          "cloze": "ぶちょうはもう[おかえりに]なりました。",
+          "clozeOptions": [
+            "おかえりし",
+            "かえり"
+          ],
+          "clozeMeaning": "The department head has already gone home.",
+          "written": [
+            "お帰りになりました"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kei_kenjou",
+      "title": "Lowering Yourself",
+      "description": "Humble verbs. (B2)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "jb2_mairu",
+          "prompt": "go; come (humble)",
+          "answer": "まいります",
+          "audio": "まいります",
+          "meaning": "いく, くる → まいる",
+          "example": "あしたそちらにまいります。",
+          "exampleMeaning": "I'll come to your office tomorrow.",
+          "cloze": "あしたそちらに[まいり]ます。",
+          "clozeOptions": [
+            "いらっしゃい",
+            "いき"
+          ],
+          "clozeMeaning": "I'll come to your office tomorrow.",
+          "written": [
+            "参ります"
+          ]
+        },
+        {
+          "id": "jb2_itasu",
+          "prompt": "do (humble)",
+          "answer": "いたします",
+          "audio": "いたします",
+          "meaning": "する → いたす",
+          "example": "のちほどごれんらくいたします。",
+          "exampleMeaning": "I'll contact you later.",
+          "cloze": "のちほどごれんらく[いたし]ます。",
+          "clozeOptions": [
+            "なさい",
+            "し"
+          ],
+          "clozeMeaning": "I'll contact you later.",
+          "written": [
+            "致します"
+          ]
+        },
+        {
+          "id": "jb2_mousu",
+          "prompt": "am called (humble)",
+          "answer": "もうします",
+          "audio": "もうします",
+          "meaning": "いう → もうす",
+          "example": "たなかともうします。",
+          "exampleMeaning": "My name is Tanaka.",
+          "cloze": "たなかと[もうし]ます。",
+          "clozeOptions": [
+            "おっしゃい",
+            "いい"
+          ],
+          "clozeMeaning": "My name is Tanaka.",
+          "written": [
+            "申します"
+          ]
+        },
+        {
+          "id": "jb2_itadaku",
+          "prompt": "receive; eat (humble)",
+          "answer": "いただきます",
+          "audio": "いただきます",
+          "meaning": "もらう, たべる → いただく",
+          "example": "では、えんりょなくいただきます。",
+          "exampleMeaning": "Then I'll gladly accept.",
+          "cloze": "では、えんりょなく[いただき]ます。",
+          "clozeOptions": [
+            "めしあがり",
+            "くださり"
+          ],
+          "clozeMeaning": "Then I'll gladly accept.",
+          "written": [
+            "頂きます"
+          ]
+        },
+        {
+          "id": "jb2_haiken",
+          "prompt": "have seen; have read (humble)",
+          "answer": "はいけんしました",
+          "audio": "はいけんしました",
+          "meaning": "みる → はいけんする",
+          "example": "メールをはいけんしました。",
+          "exampleMeaning": "I have read your email.",
+          "cloze": "メールを[はいけん]しました。",
+          "clozeOptions": [
+            "ごらん",
+            "み"
+          ],
+          "clozeMeaning": "I have read your email.",
+          "written": [
+            "拝見しました"
+          ]
+        },
+        {
+          "id": "jb2_omochi",
+          "prompt": "I'll carry it for you",
+          "answer": "おもちします",
+          "audio": "おもちします",
+          "meaning": "お + ます-stem + する: the regular humble",
+          "example": "おにもつをおもちします。",
+          "exampleMeaning": "Let me carry your luggage.",
+          "cloze": "おにもつを[おもち]します。",
+          "clozeOptions": [
+            "もち",
+            "おもちに"
+          ],
+          "clozeMeaning": "Let me carry your luggage.",
+          "written": [
+            "お持ちします"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kei_service",
+      "title": "Service Language",
+      "description": "でございます, よろしいでしょうか. (B2)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jb2_gozaimasu",
+          "prompt": "is (very polite)",
+          "answer": "でございます",
+          "audio": "でございます",
+          "meaning": "です → でございます",
+          "example": "こちらがメニューでございます。",
+          "exampleMeaning": "Here is the menu.",
+          "cloze": "こちらがメニュー[でございます]。",
+          "clozeOptions": [
+            "でいらっしゃいます",
+            "だ"
+          ],
+          "clozeMeaning": "Here is the menu."
+        },
+        {
+          "id": "jb2_omachi",
+          "prompt": "please wait (in a shop)",
+          "answer": "おまちくださいませ",
+          "audio": "おまちくださいませ",
+          "example": "しょうしょうおまちくださいませ。",
+          "exampleMeaning": "Please wait a moment.",
+          "cloze": "しょうしょう[おまち]くださいませ。",
+          "clozeOptions": [
+            "まって",
+            "おまたせ"
+          ],
+          "clozeMeaning": "Please wait a moment.",
+          "written": [
+            "お待ちくださいませ"
+          ]
+        },
+        {
+          "id": "jb2_yoroshii",
+          "prompt": "would it be all right",
+          "answer": "よろしいでしょうか",
+          "audio": "よろしいでしょうか",
+          "meaning": "いいですか → よろしいでしょうか",
+          "example": "すこしおじかんよろしいでしょうか。",
+          "exampleMeaning": "Could I have a moment of your time?",
+          "cloze": "すこしおじかん[よろしい]でしょうか。",
+          "clozeOptions": [
+            "いい",
+            "よい"
+          ],
+          "clozeMeaning": "Could I have a moment of your time?"
+        },
+        {
+          "id": "jb2_shouchi",
+          "prompt": "understood (formal)",
+          "answer": "しょうちしました",
+          "audio": "しょうちしました",
+          "meaning": "わかりました → しょうちしました",
+          "example": "はい、しょうちしました。",
+          "exampleMeaning": "Yes, understood.",
+          "cloze": "はい、[しょうち]しました。",
+          "clozeOptions": [
+            "わかり",
+            "ごらん"
+          ],
+          "clozeMeaning": "Yes, understood.",
+          "written": [
+            "承知しました"
+          ]
+        },
+        {
+          "id": "jb2_osoreirimasu",
+          "prompt": "excuse me, but (formal)",
+          "answer": "おそれいりますが",
+          "audio": "おそれいりますが",
+          "meaning": "a polite opener",
+          "example": "おそれいりますが、おなまえをおねがいします。",
+          "exampleMeaning": "Excuse me, may I have your name?",
+          "cloze": "[おそれいります]が、おなまえをおねがいします。",
+          "clozeOptions": [
+            "すみません",
+            "ごめん"
+          ],
+          "clozeMeaning": "Excuse me, may I have your name?",
+          "written": [
+            "恐れ入りますが"
+          ]
+        },
+        {
+          "id": "jb2_kochira",
+          "prompt": "this way; this (polite)",
+          "answer": "こちら",
+          "audio": "こちら",
+          "meaning": "ここ → こちら",
+          "example": "こちらへどうぞ。",
+          "exampleMeaning": "This way, please.",
+          "cloze": "[こちら]へどうぞ。",
+          "clozeOptions": [
+            "ここ",
+            "これ"
+          ],
+          "clozeMeaning": "This way, please."
+        }
+      ]
+    },
+    {
+      "id": "kei_business",
+      "title": "Business Japanese",
+      "description": "Emails and requests. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jc1_osewa",
+          "prompt": "thank you for your continued support",
+          "answer": "いつもおせわになっております",
+          "audio": "いつもおせわになっております",
+          "meaning": "how a business email opens",
+          "example": "いつもおせわになっております。やまだです。",
+          "exampleMeaning": "Thank you for your continued support. This is Yamada.",
+          "cloze": "いつも[おせわに]なっております。やまだです。",
+          "clozeOptions": [
+            "おまたせ",
+            "おつかれ"
+          ],
+          "clozeMeaning": "Thank you for your continued support. This is Yamada.",
+          "written": [
+            "いつもお世話になっております"
+          ]
+        },
+        {
+          "id": "jc1_oisogashii",
+          "prompt": "while you are busy",
+          "answer": "おいそがしいところ",
+          "audio": "おいそがしいところ",
+          "meaning": "おいそがしいところすみません: sorry to trouble you",
+          "example": "おいそがしいところ、もうしわけございません。",
+          "exampleMeaning": "I'm sorry to trouble you while you're busy.",
+          "cloze": "[おいそがしい]ところ、もうしわけございません。",
+          "clozeOptions": [
+            "いそがしい",
+            "おひま"
+          ],
+          "clozeMeaning": "I'm sorry to trouble you while you're busy.",
+          "written": [
+            "お忙しいところ"
+          ]
+        },
+        {
+          "id": "jc1_gokakunin",
+          "prompt": "please confirm",
+          "answer": "ごかくにんください",
+          "audio": "ごかくにんください",
+          "meaning": "ご + noun + ください",
+          "example": "しりょうをおおくりしましたので、ごかくにんください。",
+          "exampleMeaning": "I've sent the documents, so please check them.",
+          "cloze": "しりょうをおおくりしましたので、[ごかくにん]ください。",
+          "clozeOptions": [
+            "かくにん",
+            "おかくにん"
+          ],
+          "clozeMeaning": "I've sent the documents, so please check them.",
+          "written": [
+            "ご確認ください"
+          ]
+        },
+        {
+          "id": "jc1_otesuu",
+          "prompt": "sorry for the trouble, but",
+          "answer": "おてすうですが",
+          "audio": "おてすうですが",
+          "meaning": "a cushion before a request",
+          "example": "おてすうですが、ごへんしんください。",
+          "exampleMeaning": "Sorry for the trouble, but please reply.",
+          "cloze": "[おてすう]ですが、ごへんしんください。",
+          "clozeOptions": [
+            "おまたせ",
+            "おつかれ"
+          ],
+          "clozeMeaning": "Sorry for the trouble, but please reply.",
+          "written": [
+            "お手数ですが"
+          ]
+        },
+        {
+          "id": "jc1_gokentou",
+          "prompt": "could you kindly consider it",
+          "answer": "ごけんとういただけますでしょうか",
+          "audio": "ごけんとういただけますでしょうか",
+          "meaning": "いただけますでしょうか: a very polite request",
+          "example": "このあんを、ごけんとういただけますでしょうか。",
+          "exampleMeaning": "Could you kindly consider this proposal?",
+          "cloze": "このあんを、ごけんとう[いただけます]でしょうか。",
+          "clozeOptions": [
+            "さしあげます",
+            "まいります"
+          ],
+          "clozeMeaning": "Could you kindly consider this proposal?",
+          "written": [
+            "ご検討いただけますでしょうか"
+          ]
+        },
+        {
+          "id": "jc1_yoroshiku",
+          "prompt": "thank you in advance (formal)",
+          "answer": "よろしくおねがいいたします",
+          "audio": "よろしくおねがいいたします",
+          "meaning": "how a business email closes",
+          "example": "ひきつづき、よろしくおねがいいたします。",
+          "exampleMeaning": "Thank you for your continued cooperation.",
+          "cloze": "ひきつづき、よろしくおねがい[いたします]。",
+          "clozeOptions": [
+            "なさいます",
+            "くださいます"
+          ],
+          "clozeMeaning": "Thank you for your continued cooperation.",
+          "written": [
+            "よろしくお願い致します"
+          ]
+        }
+      ]
+    }
+  ]
+}

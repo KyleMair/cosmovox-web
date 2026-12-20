@@ -1,0 +1,593 @@
+{
+  "id": "vocab_b2",
+  "name": "Precise Words",
+  "concept": "Economy, science, character and idioms (B2)",
+  "description": "Vocabulary for nuance: the economy, science and health, character, debate, the city, and the idioms everyone uses.",
+  "icon": "book",
+  "color": "#7E64C9",
+  "requires": {
+    "vocab_b1": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Wordsmith",
+      "label": "Title: Wordsmith"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Lexicographer",
+      "label": "Title: Lexicographer"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Nuance",
+      "label": "Title: Master of Nuance"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "rb2_economy",
+      "title": "The Economy",
+      "description": "Рост, инвестиции, долг. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rb2_rost",
+          "prompt": "экономический рост",
+          "answer": "economic growth"
+        },
+        {
+          "id": "rb2_investitsii",
+          "prompt": "инвестиции",
+          "answer": "investment"
+        },
+        {
+          "id": "rb2_dolg",
+          "prompt": "долг",
+          "answer": "debt"
+        },
+        {
+          "id": "rb2_byudzhet",
+          "prompt": "бюджет",
+          "answer": "budget"
+        },
+        {
+          "id": "rb2_pribyl",
+          "prompt": "прибыль",
+          "answer": "profit"
+        },
+        {
+          "id": "rb2_ubytki",
+          "prompt": "убытки",
+          "answer": "losses"
+        },
+        {
+          "id": "rb2_rynok_truda",
+          "prompt": "рынок труда",
+          "answer": "job market"
+        },
+        {
+          "id": "rb2_inflyatsiya",
+          "prompt": "инфляция",
+          "answer": "inflation"
+        },
+        {
+          "id": "rb2_potrebitel",
+          "prompt": "потребитель",
+          "answer": "consumer"
+        },
+        {
+          "id": "rb2_konkurentsiya",
+          "prompt": "конкуренция",
+          "answer": "competition"
+        }
+      ]
+    },
+    {
+      "id": "rb2_science",
+      "title": "Science and Health",
+      "description": "Исследование, лечение. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "rb2_issledovanie",
+          "prompt": "исследование",
+          "answer": "research; a study"
+        },
+        {
+          "id": "rb2_otkrytie",
+          "prompt": "открытие",
+          "answer": "discovery"
+        },
+        {
+          "id": "rb2_lechenie",
+          "prompt": "лечение",
+          "answer": "treatment"
+        },
+        {
+          "id": "rb2_privivka",
+          "prompt": "прививка",
+          "answer": "vaccination"
+        },
+        {
+          "id": "rb2_simptomy",
+          "prompt": "симптомы",
+          "answer": "symptoms"
+        },
+        {
+          "id": "rb2_issledovatel",
+          "prompt": "исследователь",
+          "answer": "researcher"
+        },
+        {
+          "id": "rb2_obrazets",
+          "prompt": "образец",
+          "answer": "sample"
+        },
+        {
+          "id": "rb2_dannye",
+          "prompt": "данные",
+          "answer": "data"
+        },
+        {
+          "id": "rb2_dostizhenie",
+          "prompt": "достижение",
+          "answer": "achievement"
+        },
+        {
+          "id": "rb2_opyt_eksperiment",
+          "prompt": "эксперимент",
+          "answer": "experiment"
+        }
+      ]
+    },
+    {
+      "id": "rb2_character",
+      "title": "Character",
+      "description": "Упрямый, наивный, жадный. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rb2_upryamy",
+          "prompt": "упрямый",
+          "answer": "stubborn"
+        },
+        {
+          "id": "rb2_naivny",
+          "prompt": "наивный",
+          "answer": "naive"
+        },
+        {
+          "id": "rb2_zhadny",
+          "prompt": "жадный",
+          "answer": "greedy; stingy"
+        },
+        {
+          "id": "rb2_smely",
+          "prompt": "смелый",
+          "answer": "brave"
+        },
+        {
+          "id": "rb2_revnivy",
+          "prompt": "ревнивый",
+          "answer": "jealous"
+        },
+        {
+          "id": "rb2_blagodarny",
+          "prompt": "благодарный",
+          "answer": "grateful"
+        },
+        {
+          "id": "rb2_trebovatelny",
+          "prompt": "требовательный",
+          "answer": "demanding"
+        },
+        {
+          "id": "rb2_rasseyanny",
+          "prompt": "рассеянный",
+          "answer": "absent-minded"
+        },
+        {
+          "id": "rb2_razumny",
+          "prompt": "разумный",
+          "answer": "sensible"
+        },
+        {
+          "id": "rb2_obidchivy",
+          "prompt": "обидчивый",
+          "answer": "touchy"
+        }
+      ]
+    },
+    {
+      "id": "rb2_idioms",
+      "title": "Everyday Idioms",
+      "description": "Вешать лапшу на уши. (B2)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rb2_lapsha",
+          "prompt": "вешать лапшу на уши",
+          "answer": "to pull someone's leg; to tell tall tales"
+        },
+        {
+          "id": "rb2_vitat",
+          "prompt": "витать в облаках",
+          "answer": "to have your head in the clouds"
+        },
+        {
+          "id": "rb2_raz_plyunut",
+          "prompt": "раз плюнуть",
+          "answer": "it's a piece of cake"
+        },
+        {
+          "id": "rb2_ne_v_svoey",
+          "prompt": "не в своей тарелке",
+          "answer": "out of sorts; out of place"
+        },
+        {
+          "id": "rb2_bit_baklushi",
+          "prompt": "бить баклуши",
+          "answer": "to laze about"
+        },
+        {
+          "id": "rb2_kak_ryba",
+          "prompt": "как рыба в воде",
+          "answer": "like a fish in water"
+        },
+        {
+          "id": "rb2_sesh_v_luzhu",
+          "prompt": "сесть в лужу",
+          "answer": "to make a fool of yourself"
+        },
+        {
+          "id": "rb2_ni_pukha",
+          "prompt": "ни пуха ни пера!",
+          "answer": "good luck! (break a leg)"
+        },
+        {
+          "id": "rb2_kogda_rak",
+          "prompt": "когда рак на горе свистнет",
+          "answer": "when pigs fly"
+        },
+        {
+          "id": "rb2_valit_s_nog",
+          "prompt": "валиться с ног",
+          "answer": "to be dead on your feet"
+        }
+      ]
+    },
+    {
+      "id": "rb2_debate",
+      "title": "Arguing a Point",
+      "description": "Подчеркнуть, отрицать. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rb2_podcherknut",
+          "prompt": "подчеркнуть",
+          "answer": "to emphasise"
+        },
+        {
+          "id": "rb2_otmetit",
+          "prompt": "отметить",
+          "answer": "to note; to point out"
+        },
+        {
+          "id": "rb2_otvergnut",
+          "prompt": "отвергнуть",
+          "answer": "to reject"
+        },
+        {
+          "id": "rb2_priznat",
+          "prompt": "признать",
+          "answer": "to admit; to recognise"
+        },
+        {
+          "id": "rb2_osporit",
+          "prompt": "оспорить",
+          "answer": "to dispute"
+        },
+        {
+          "id": "rb2_otstaivat",
+          "prompt": "отстаивать",
+          "answer": "to stand up for"
+        },
+        {
+          "id": "rb2_utverzhdat",
+          "prompt": "утверждать",
+          "answer": "to claim"
+        },
+        {
+          "id": "rb2_otritsat",
+          "prompt": "отрицать",
+          "answer": "to deny"
+        },
+        {
+          "id": "rb2_ubedit",
+          "prompt": "убедить",
+          "answer": "to convince"
+        },
+        {
+          "id": "rb2_vozrazit",
+          "prompt": "возразить",
+          "answer": "to object"
+        }
+      ]
+    },
+    {
+      "id": "rb2_city",
+      "title": "City Life",
+      "description": "Пробка, район, ЖКХ. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rb2_probka",
+          "prompt": "пробка",
+          "answer": "traffic jam"
+        },
+        {
+          "id": "rb2_rayon",
+          "prompt": "район",
+          "answer": "district"
+        },
+        {
+          "id": "rb2_prigorod",
+          "prompt": "пригород",
+          "answer": "suburb"
+        },
+        {
+          "id": "rb2_obshchestvenny",
+          "prompt": "общественный транспорт",
+          "answer": "public transport"
+        },
+        {
+          "id": "rb2_trotuar",
+          "prompt": "тротуар",
+          "answer": "pavement; sidewalk"
+        },
+        {
+          "id": "rb2_stroyka",
+          "prompt": "стройка",
+          "answer": "building site"
+        },
+        {
+          "id": "rb2_mnogoetazhka",
+          "prompt": "многоэтажка",
+          "answer": "high-rise block"
+        },
+        {
+          "id": "rb2_kvartplata",
+          "prompt": "квартплата",
+          "answer": "rent and utility bills"
+        },
+        {
+          "id": "rb2_sosedi",
+          "prompt": "соседи",
+          "answer": "neighbours"
+        },
+        {
+          "id": "rb2_merya",
+          "prompt": "мэрия",
+          "answer": "city hall"
+        }
+      ]
+    },
+    {
+      "id": "rb2_problems",
+      "title": "When Things Go Wrong",
+      "description": "Жалоба, поломка. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "rb2_zhaloba",
+          "prompt": "жалоба",
+          "answer": "complaint"
+        },
+        {
+          "id": "rb2_polomka",
+          "prompt": "поломка",
+          "answer": "breakdown"
+        },
+        {
+          "id": "rb2_zaderzhka",
+          "prompt": "задержка",
+          "answer": "delay"
+        },
+        {
+          "id": "rb2_vozvrat",
+          "prompt": "возврат денег",
+          "answer": "refund"
+        },
+        {
+          "id": "rb2_slomalsya",
+          "prompt": "сломался",
+          "answer": "broke down; broke"
+        },
+        {
+          "id": "rb2_nedorazumenie",
+          "prompt": "недоразумение",
+          "answer": "misunderstanding"
+        },
+        {
+          "id": "rb2_otmenit",
+          "prompt": "отменить",
+          "answer": "to cancel"
+        },
+        {
+          "id": "rb2_kompensatsiya",
+          "prompt": "компенсация",
+          "answer": "compensation"
+        },
+        {
+          "id": "rb2_poteryat",
+          "prompt": "потерять",
+          "answer": "to lose"
+        },
+        {
+          "id": "rb2_opozdat",
+          "prompt": "опоздать",
+          "answer": "to be late"
+        }
+      ]
+    },
+    {
+      "id": "rb2_feelings",
+      "title": "Becoming and Feeling",
+      "description": "Злиться, волноваться, привыкнуть. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rb2_zlitsya",
+          "prompt": "злиться",
+          "answer": "to be angry"
+        },
+        {
+          "id": "rb2_krasnet",
+          "prompt": "краснеть",
+          "answer": "to blush"
+        },
+        {
+          "id": "rb2_volnovatsya",
+          "prompt": "волноваться",
+          "answer": "to worry; to be nervous"
+        },
+        {
+          "id": "rb2_obizhatsya",
+          "prompt": "обижаться",
+          "answer": "to take offence"
+        },
+        {
+          "id": "rb2_privyknut",
+          "prompt": "привыкнуть",
+          "answer": "to get used to"
+        },
+        {
+          "id": "rb2_rasslabitsya",
+          "prompt": "расслабиться",
+          "answer": "to relax"
+        },
+        {
+          "id": "rb2_zasnut",
+          "prompt": "заснуть",
+          "answer": "to fall asleep"
+        },
+        {
+          "id": "rb2_vyrasti",
+          "prompt": "вырасти",
+          "answer": "to grow up"
+        },
+        {
+          "id": "rb2_stat",
+          "prompt": "стать",
+          "answer": "to become"
+        },
+        {
+          "id": "rb2_skuchat",
+          "prompt": "скучать",
+          "answer": "to be bored; to miss"
+        }
+      ]
+    }
+  ]
+}

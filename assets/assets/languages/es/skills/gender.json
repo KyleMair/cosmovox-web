@@ -1,0 +1,626 @@
+{
+  "id": "gender",
+  "name": "Gender",
+  "concept": "Articles, gender and plurals",
+  "description": "Every Spanish noun is masculine or feminine. Learn el and la, un and una, plurals, and how adjectives agree.",
+  "icon": "verb",
+  "color": "#E07A9B",
+  "requires": {
+    "sounds": 8,
+    "lexicon": 5
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which Spanish matches?",
+    "typed": "Type it in Spanish",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Pick the right word"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Article Ace",
+      "label": "Title: Article Ace"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Agreement Smith",
+      "label": "Title: Agreement Smith"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2,500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Gender",
+      "label": "Title: Master of Gender"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "gen_el_la",
+      "title": "El and La",
+      "description": "Masculine el, feminine la. Most -o words are masculine, most -a words feminine. (A1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "gen_el_libro",
+          "prompt": "the book",
+          "answer": "el libro",
+          "meaning": "-o: masculine",
+          "example": "El libro es interesante.",
+          "exampleMeaning": "The book is interesting.",
+          "audio": "el libro",
+          "cloze": "Me gusta [el] libro.",
+          "clozeOptions": [
+            "la",
+            "los"
+          ],
+          "clozeMeaning": "The book is interesting."
+        },
+        {
+          "id": "gen_la_mesa",
+          "prompt": "the table",
+          "answer": "la mesa",
+          "meaning": "-a: feminine",
+          "example": "La mesa es grande.",
+          "exampleMeaning": "The table is big.",
+          "audio": "la mesa",
+          "cloze": "Pon el pan en [la] mesa.",
+          "clozeOptions": [
+            "el",
+            "las"
+          ],
+          "clozeMeaning": "The table is big."
+        },
+        {
+          "id": "gen_el_perro",
+          "prompt": "the dog",
+          "answer": "el perro",
+          "example": "El perro duerme.",
+          "exampleMeaning": "The dog is sleeping.",
+          "audio": "el perro",
+          "cloze": "[El] perro duerme.",
+          "clozeOptions": [
+            "La",
+            "Los"
+          ],
+          "clozeMeaning": "The dog is sleeping."
+        },
+        {
+          "id": "gen_la_casa",
+          "prompt": "the house",
+          "answer": "la casa",
+          "example": "La casa es blanca.",
+          "exampleMeaning": "The house is white.",
+          "audio": "la casa",
+          "cloze": "[La] casa es blanca.",
+          "clozeOptions": [
+            "El",
+            "Las"
+          ],
+          "clozeMeaning": "The house is white."
+        },
+        {
+          "id": "gen_el_dia",
+          "prompt": "the day",
+          "answer": "el día",
+          "meaning": "masculine though it ends in -a",
+          "example": "El día es largo.",
+          "exampleMeaning": "The day is long.",
+          "audio": "el día",
+          "cloze": "[El] día es largo.",
+          "clozeOptions": [
+            "La",
+            "Los"
+          ],
+          "clozeMeaning": "The day is long."
+        },
+        {
+          "id": "gen_la_mano",
+          "prompt": "the hand",
+          "answer": "la mano",
+          "meaning": "feminine though it ends in -o",
+          "example": "La mano derecha.",
+          "exampleMeaning": "The right hand.",
+          "audio": "la mano",
+          "cloze": "Dame [la] mano.",
+          "clozeOptions": [
+            "el",
+            "los"
+          ],
+          "clozeMeaning": "The right hand."
+        },
+        {
+          "id": "gen_el_problema",
+          "prompt": "the problem",
+          "answer": "el problema",
+          "meaning": "-ma words from Greek are masculine",
+          "example": "El problema es serio.",
+          "exampleMeaning": "The problem is serious.",
+          "audio": "el problema",
+          "cloze": "[El] problema es serio.",
+          "clozeOptions": [
+            "La",
+            "Las"
+          ],
+          "clozeMeaning": "The problem is serious."
+        },
+        {
+          "id": "gen_la_ciudad",
+          "prompt": "the city",
+          "answer": "la ciudad",
+          "meaning": "-dad, -ción, -tud: feminine",
+          "example": "La ciudad es bonita.",
+          "exampleMeaning": "The city is pretty.",
+          "audio": "la ciudad",
+          "cloze": "[La] ciudad es bonita.",
+          "clozeOptions": [
+            "El",
+            "Los"
+          ],
+          "clozeMeaning": "The city is pretty."
+        },
+        {
+          "id": "gen_la_cancion",
+          "prompt": "the song",
+          "answer": "la canción",
+          "meaning": "-ción: feminine",
+          "example": "La canción es nueva.",
+          "exampleMeaning": "The song is new.",
+          "audio": "la canción",
+          "cloze": "[La] canción es nueva.",
+          "clozeOptions": [
+            "El",
+            "Los"
+          ],
+          "clozeMeaning": "The song is new."
+        }
+      ]
+    },
+    {
+      "id": "gen_un_una",
+      "title": "Un and Una",
+      "description": "\"A\" or \"an\": un for masculine, una for feminine. (A1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "gen_un_libro",
+          "prompt": "a book",
+          "answer": "un libro",
+          "example": "Tengo un libro.",
+          "exampleMeaning": "I have a book.",
+          "audio": "un libro",
+          "cloze": "Tengo [un] libro.",
+          "clozeOptions": [
+            "una",
+            "unos"
+          ],
+          "clozeMeaning": "I have a book."
+        },
+        {
+          "id": "gen_una_casa",
+          "prompt": "a house",
+          "answer": "una casa",
+          "example": "Vivo en una casa.",
+          "exampleMeaning": "I live in a house.",
+          "audio": "una casa",
+          "cloze": "Vivo en [una] casa.",
+          "clozeOptions": [
+            "un",
+            "unas"
+          ],
+          "clozeMeaning": "I live in a house."
+        },
+        {
+          "id": "gen_un_amigo",
+          "prompt": "a friend (male)",
+          "answer": "un amigo",
+          "example": "Es un amigo.",
+          "exampleMeaning": "He's a friend.",
+          "audio": "un amigo",
+          "cloze": "Es [un] amigo.",
+          "clozeOptions": [
+            "una",
+            "unos"
+          ],
+          "clozeMeaning": "He's a friend."
+        },
+        {
+          "id": "gen_una_amiga",
+          "prompt": "a friend (female)",
+          "answer": "una amiga",
+          "example": "Es una amiga.",
+          "exampleMeaning": "She's a friend.",
+          "audio": "una amiga",
+          "cloze": "Es [una] amiga.",
+          "clozeOptions": [
+            "un",
+            "unas"
+          ],
+          "clozeMeaning": "She's a friend."
+        },
+        {
+          "id": "gen_un_cafe",
+          "prompt": "a coffee",
+          "answer": "un café",
+          "example": "Un café, por favor.",
+          "exampleMeaning": "A coffee, please.",
+          "audio": "un café",
+          "cloze": "[Un] café, por favor.",
+          "clozeOptions": [
+            "Una",
+            "Unos"
+          ],
+          "clozeMeaning": "A coffee, please."
+        },
+        {
+          "id": "gen_una_manzana",
+          "prompt": "an apple",
+          "answer": "una manzana",
+          "example": "Como una manzana.",
+          "exampleMeaning": "I eat an apple.",
+          "audio": "una manzana",
+          "cloze": "Como [una] manzana.",
+          "clozeOptions": [
+            "un",
+            "unas"
+          ],
+          "clozeMeaning": "I eat an apple."
+        },
+        {
+          "id": "gen_un_problema",
+          "prompt": "a problem",
+          "answer": "un problema",
+          "example": "Hay un problema.",
+          "exampleMeaning": "There's a problem.",
+          "audio": "un problema",
+          "cloze": "Hay [un] problema.",
+          "clozeOptions": [
+            "una",
+            "unas"
+          ],
+          "clozeMeaning": "There's a problem."
+        },
+        {
+          "id": "gen_una_ciudad",
+          "prompt": "a city",
+          "answer": "una ciudad",
+          "example": "Es una ciudad grande.",
+          "exampleMeaning": "It's a big city.",
+          "audio": "una ciudad",
+          "cloze": "Es [una] ciudad grande.",
+          "clozeOptions": [
+            "un",
+            "unos"
+          ],
+          "clozeMeaning": "It's a big city."
+        }
+      ]
+    },
+    {
+      "id": "gen_plurals",
+      "title": "Plurals",
+      "description": "Add -s after a vowel, -es after a consonant: los, las. (A1)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "gen_los_libros",
+          "prompt": "the books",
+          "answer": "los libros",
+          "meaning": "el → los",
+          "example": "Los libros están aquí.",
+          "exampleMeaning": "The books are here.",
+          "audio": "los libros",
+          "cloze": "[Los] libros están aquí.",
+          "clozeOptions": [
+            "Las",
+            "El"
+          ],
+          "clozeMeaning": "The books are here."
+        },
+        {
+          "id": "gen_las_mesas",
+          "prompt": "the tables",
+          "answer": "las mesas",
+          "meaning": "la → las",
+          "example": "Las mesas son nuevas.",
+          "exampleMeaning": "The tables are new.",
+          "audio": "las mesas",
+          "cloze": "[Las] mesas son nuevas.",
+          "clozeOptions": [
+            "Los",
+            "La"
+          ],
+          "clozeMeaning": "The tables are new."
+        },
+        {
+          "id": "gen_las_ciudades",
+          "prompt": "the cities",
+          "answer": "las ciudades",
+          "meaning": "consonant: add -es",
+          "example": "Las ciudades son grandes.",
+          "exampleMeaning": "The cities are big.",
+          "audio": "las ciudades",
+          "cloze": "Las [ciudades] son grandes.",
+          "clozeOptions": [
+            "ciudads",
+            "ciudad"
+          ],
+          "clozeMeaning": "The cities are big."
+        },
+        {
+          "id": "gen_los_arboles",
+          "prompt": "the trees",
+          "answer": "los árboles",
+          "meaning": "consonant: add -es",
+          "example": "Los árboles son altos.",
+          "exampleMeaning": "The trees are tall.",
+          "audio": "los árboles",
+          "cloze": "Los [árboles] son altos.",
+          "clozeOptions": [
+            "árbols",
+            "árbol"
+          ],
+          "clozeMeaning": "The trees are tall."
+        },
+        {
+          "id": "gen_unos_amigos",
+          "prompt": "some friends",
+          "answer": "unos amigos",
+          "meaning": "un → unos: some",
+          "example": "Tengo unos amigos aquí.",
+          "exampleMeaning": "I have some friends here.",
+          "audio": "unos amigos",
+          "cloze": "Tengo [unos] amigos aquí.",
+          "clozeOptions": [
+            "unas",
+            "un"
+          ],
+          "clozeMeaning": "I have some friends here."
+        },
+        {
+          "id": "gen_unas_casas",
+          "prompt": "some houses",
+          "answer": "unas casas",
+          "meaning": "una → unas",
+          "example": "Hay unas casas viejas.",
+          "exampleMeaning": "There are some old houses.",
+          "audio": "unas casas",
+          "cloze": "Hay [unas] casas viejas.",
+          "clozeOptions": [
+            "unos",
+            "una"
+          ],
+          "clozeMeaning": "There are some old houses."
+        },
+        {
+          "id": "gen_los_lapices",
+          "prompt": "the pencils",
+          "answer": "los lápices",
+          "meaning": "z → c before -es",
+          "example": "Los lápices son rojos.",
+          "exampleMeaning": "The pencils are red.",
+          "audio": "los lápices",
+          "cloze": "Los [lápices] son rojos.",
+          "clozeOptions": [
+            "lápizes",
+            "lápiz"
+          ],
+          "clozeMeaning": "The pencils are red."
+        },
+        {
+          "id": "gen_las_canciones",
+          "prompt": "the songs",
+          "answer": "las canciones",
+          "meaning": "the accent drops: canción → canciones",
+          "example": "Me gustan las canciones.",
+          "exampleMeaning": "I like the songs.",
+          "audio": "las canciones",
+          "cloze": "Me gustan las [canciones].",
+          "clozeOptions": [
+            "cancións",
+            "canciónes"
+          ],
+          "clozeMeaning": "I like the songs."
+        }
+      ]
+    },
+    {
+      "id": "gen_agreement",
+      "title": "Adjectives Agree",
+      "description": "Adjectives match the noun: un gato negro, una casa blanca. (A1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "gen_gato_negro",
+          "prompt": "a black cat",
+          "answer": "un gato negro",
+          "meaning": "adjective after the noun",
+          "example": "Tengo un gato negro.",
+          "exampleMeaning": "I have a black cat.",
+          "audio": "un gato negro",
+          "cloze": "Tengo un gato [negro].",
+          "clozeOptions": [
+            "negra",
+            "negros"
+          ],
+          "clozeMeaning": "I have a black cat."
+        },
+        {
+          "id": "gen_casa_blanca",
+          "prompt": "a white house",
+          "answer": "una casa blanca",
+          "meaning": "-o → -a for feminine",
+          "example": "Vivo en una casa blanca.",
+          "exampleMeaning": "I live in a white house.",
+          "audio": "una casa blanca",
+          "cloze": "Vivo en una casa [blanca].",
+          "clozeOptions": [
+            "blanco",
+            "blancas"
+          ],
+          "clozeMeaning": "I live in a white house."
+        },
+        {
+          "id": "gen_libros_nuevos",
+          "prompt": "new books",
+          "answer": "libros nuevos",
+          "meaning": "plural adjective too",
+          "example": "Compro libros nuevos.",
+          "exampleMeaning": "I'm buying new books.",
+          "audio": "libros nuevos",
+          "cloze": "Compro libros [nuevos].",
+          "clozeOptions": [
+            "nuevo",
+            "nuevas"
+          ],
+          "clozeMeaning": "I'm buying new books."
+        },
+        {
+          "id": "gen_flores_rojas",
+          "prompt": "red flowers",
+          "answer": "flores rojas",
+          "meaning": "feminine plural",
+          "example": "Me gustan las flores rojas.",
+          "exampleMeaning": "I like red flowers.",
+          "audio": "flores rojas",
+          "cloze": "Me gustan las flores [rojas].",
+          "clozeOptions": [
+            "rojos",
+            "roja"
+          ],
+          "clozeMeaning": "I like red flowers."
+        },
+        {
+          "id": "gen_coche_verde",
+          "prompt": "a green car",
+          "answer": "un coche verde",
+          "meaning": "-e adjectives don't change for gender",
+          "example": "Su coche es verde.",
+          "exampleMeaning": "His car is green.",
+          "audio": "un coche verde",
+          "cloze": "Un coche [verde].",
+          "clozeOptions": [
+            "verdo",
+            "verda"
+          ],
+          "clozeMeaning": "His car is green."
+        },
+        {
+          "id": "gen_chica_alta",
+          "prompt": "a tall girl",
+          "answer": "una chica alta",
+          "example": "Es una chica alta.",
+          "exampleMeaning": "She's a tall girl.",
+          "audio": "una chica alta",
+          "cloze": "Es una chica [alta].",
+          "clozeOptions": [
+            "alto",
+            "altos"
+          ],
+          "clozeMeaning": "She's a tall girl."
+        },
+        {
+          "id": "gen_buen_dia",
+          "prompt": "a good day",
+          "answer": "un buen día",
+          "meaning": "bueno → buen before a masculine noun",
+          "example": "¡Que tengas un buen día!",
+          "exampleMeaning": "Have a good day!",
+          "audio": "un buen día",
+          "cloze": "Un [buen] día.",
+          "clozeOptions": [
+            "bueno",
+            "buena"
+          ],
+          "clozeMeaning": "Have a good day!"
+        },
+        {
+          "id": "gen_ciudad_grande",
+          "prompt": "a big city",
+          "answer": "una ciudad grande",
+          "meaning": "-e adjectives: same for both",
+          "example": "Madrid es una ciudad grande.",
+          "exampleMeaning": "Madrid is a big city.",
+          "audio": "una ciudad grande",
+          "cloze": "Una ciudad [grande].",
+          "clozeOptions": [
+            "granda",
+            "grando"
+          ],
+          "clozeMeaning": "Madrid is a big city."
+        }
+      ]
+    }
+  ]
+}

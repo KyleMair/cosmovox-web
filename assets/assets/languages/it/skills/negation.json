@@ -1,0 +1,296 @@
+{
+  "id": "negation",
+  "name": "Not and Questions",
+  "concept": "non, mai, niente and the question words",
+  "description": "Put non before the verb. Questions often keep the same order, with a rising voice, or start with chi, che cosa, dove.",
+  "icon": "shield",
+  "color": "#C9184A",
+  "requires": {
+    "present": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Questioner",
+      "label": "Title: Questioner"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Contrarian",
+      "label": "Title: Contrarian"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of No",
+      "label": "Title: Master of No"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "neg_non",
+      "title": "non",
+      "description": "Saying no. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "neg_non_capisco",
+          "prompt": "I don't understand",
+          "answer": "non capisco",
+          "audio": "non capisco",
+          "meaning": "non before the verb",
+          "example": "Scusi, non capisco.",
+          "exampleMeaning": "Sorry, I don't understand.",
+          "cloze": "Scusi, [non] capisco.",
+          "clozeOptions": [
+            "no",
+            "niente"
+          ],
+          "clozeMeaning": "Sorry, I don't understand."
+        },
+        {
+          "id": "neg_non_lo_so",
+          "prompt": "I don't know",
+          "answer": "non lo so",
+          "audio": "non lo so",
+          "example": "Non lo so.",
+          "exampleMeaning": "I don't know.",
+          "cloze": "[Non] lo so.",
+          "clozeOptions": [
+            "No",
+            "Mai"
+          ],
+          "clozeMeaning": "I don't know."
+        },
+        {
+          "id": "neg_non_mai",
+          "prompt": "never",
+          "answer": "non … mai",
+          "audio": "non … mai",
+          "meaning": "double negative: non … mai",
+          "example": "Non mangio mai la carne.",
+          "exampleMeaning": "I never eat meat.",
+          "cloze": "Non mangio [mai] la carne.",
+          "clozeOptions": [
+            "niente",
+            "nessuno"
+          ],
+          "clozeMeaning": "I never eat meat."
+        },
+        {
+          "id": "neg_niente",
+          "prompt": "nothing",
+          "answer": "non … niente",
+          "audio": "non … niente",
+          "example": "Non vedo niente.",
+          "exampleMeaning": "I can't see anything.",
+          "cloze": "Non vedo [niente].",
+          "clozeOptions": [
+            "mai",
+            "nessuno"
+          ],
+          "clozeMeaning": "I can't see anything."
+        },
+        {
+          "id": "neg_nessuno",
+          "prompt": "nobody",
+          "answer": "non … nessuno",
+          "audio": "non … nessuno",
+          "example": "Non c'è nessuno.",
+          "exampleMeaning": "There's nobody here.",
+          "cloze": "Non c'è [nessuno].",
+          "clozeOptions": [
+            "niente",
+            "mai"
+          ],
+          "clozeMeaning": "There's nobody here."
+        },
+        {
+          "id": "neg_non_piu",
+          "prompt": "no longer",
+          "answer": "non … più",
+          "audio": "non … più",
+          "example": "Non fumo più.",
+          "exampleMeaning": "I don't smoke any more.",
+          "cloze": "Non fumo [più].",
+          "clozeOptions": [
+            "mai",
+            "niente"
+          ],
+          "clozeMeaning": "I don't smoke any more."
+        }
+      ]
+    },
+    {
+      "id": "neg_q",
+      "title": "Question Words",
+      "description": "chi, cosa, dove, quando, perché. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "neg_chi",
+          "prompt": "who",
+          "answer": "chi",
+          "audio": "chi",
+          "example": "Chi è?",
+          "exampleMeaning": "Who is it?",
+          "cloze": "[Chi] è?",
+          "clozeOptions": [
+            "Che",
+            "Dove"
+          ],
+          "clozeMeaning": "Who is it?"
+        },
+        {
+          "id": "neg_cosa",
+          "prompt": "what",
+          "answer": "che cosa",
+          "audio": "che cosa",
+          "meaning": "che cosa, che or cosa",
+          "example": "Che cosa fai?",
+          "exampleMeaning": "What are you doing?",
+          "cloze": "Che [cosa] fai?",
+          "clozeOptions": [
+            "chi",
+            "come"
+          ],
+          "clozeMeaning": "What are you doing?"
+        },
+        {
+          "id": "neg_dove",
+          "prompt": "where",
+          "answer": "dove",
+          "audio": "dove",
+          "example": "Dove sono le chiavi?",
+          "exampleMeaning": "Where are the keys?",
+          "cloze": "[Dove] sono le chiavi?",
+          "clozeOptions": [
+            "Quando",
+            "Come"
+          ],
+          "clozeMeaning": "Where are the keys?"
+        },
+        {
+          "id": "neg_quando",
+          "prompt": "when",
+          "answer": "quando",
+          "audio": "quando",
+          "example": "Quando arrivi?",
+          "exampleMeaning": "When are you arriving?",
+          "cloze": "[Quando] arrivi?",
+          "clozeOptions": [
+            "Dove",
+            "Quanto"
+          ],
+          "clozeMeaning": "When are you arriving?"
+        },
+        {
+          "id": "neg_perche",
+          "prompt": "why; because",
+          "answer": "perché",
+          "audio": "perché",
+          "meaning": "perché answers itself: because",
+          "example": "Perché studi l'italiano?",
+          "exampleMeaning": "Why are you studying Italian?",
+          "cloze": "[Perché] studi l'italiano?",
+          "clozeOptions": [
+            "Quando",
+            "Come"
+          ],
+          "clozeMeaning": "Why are you studying Italian?"
+        },
+        {
+          "id": "neg_quanto",
+          "prompt": "how much does it cost",
+          "answer": "quanto costa",
+          "audio": "quanto costa",
+          "example": "Quanto costa questo?",
+          "exampleMeaning": "How much does this cost?",
+          "cloze": "[Quanto] costa questo?",
+          "clozeOptions": [
+            "Come",
+            "Quale"
+          ],
+          "clozeMeaning": "How much does this cost?"
+        },
+        {
+          "id": "neg_quale",
+          "prompt": "which",
+          "answer": "quale",
+          "audio": "quale",
+          "example": "Quale preferisci?",
+          "exampleMeaning": "Which do you prefer?",
+          "cloze": "[Quale] preferisci?",
+          "clozeOptions": [
+            "Chi",
+            "Quanto"
+          ],
+          "clozeMeaning": "Which do you prefer?"
+        }
+      ]
+    }
+  ]
+}

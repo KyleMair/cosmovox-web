@@ -1,0 +1,846 @@
+{
+  "id": "plain",
+  "name": "Plain Forms",
+  "concept": "Dictionary, ない and た forms",
+  "description": "Friends, diaries and most grammar use the plain forms: たべる (eat), たべない (don't eat), たべた (ate). ます is the polite layer on top.",
+  "icon": "speech",
+  "color": "#5B8DEF",
+  "requires": {
+    "te_form": 6
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Casual Talker",
+      "label": "Title: Casual Talker"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Diary Keeper",
+      "label": "Title: Diary Keeper"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Plain Speech",
+      "label": "Title: Master of Plain Speech"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "plf_dictionary",
+      "title": "The Dictionary Form",
+      "description": "たべる, のむ, する, くる. (A2)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "plf_taberu",
+          "prompt": "to eat (plain)",
+          "answer": "たべる",
+          "audio": "たべる",
+          "meaning": "る-verbs: drop ます, add る",
+          "example": "まいにちやさいをたべる。",
+          "exampleMeaning": "I eat vegetables every day.",
+          "cloze": "まいにちやさいを[たべる]。",
+          "clozeOptions": [
+            "たべます",
+            "たべた"
+          ],
+          "clozeMeaning": "I eat vegetables every day.",
+          "written": [
+            "食べる"
+          ]
+        },
+        {
+          "id": "plf_nomu",
+          "prompt": "to drink (plain)",
+          "answer": "のむ",
+          "audio": "のむ",
+          "meaning": "う-verbs: のみます → のむ",
+          "example": "あさコーヒーをのむ。",
+          "exampleMeaning": "I drink coffee in the morning.",
+          "cloze": "あさコーヒーを[のむ]。",
+          "clozeOptions": [
+            "のみ",
+            "のんだ"
+          ],
+          "clozeMeaning": "I drink coffee in the morning.",
+          "written": [
+            "飲む"
+          ]
+        },
+        {
+          "id": "plf_iku",
+          "prompt": "to go (plain)",
+          "answer": "いく",
+          "audio": "いく",
+          "example": "あしたがっこうにいく。",
+          "exampleMeaning": "I'm going to school tomorrow.",
+          "cloze": "あしたがっこうに[いく]。",
+          "clozeOptions": [
+            "いき",
+            "いった"
+          ],
+          "clozeMeaning": "I'm going to school tomorrow.",
+          "written": [
+            "行く"
+          ]
+        },
+        {
+          "id": "plf_suru",
+          "prompt": "to do (plain)",
+          "answer": "する",
+          "audio": "する",
+          "meaning": "irregular: します → する",
+          "example": "しゅうまつにテニスをする。",
+          "exampleMeaning": "I play tennis at the weekend.",
+          "cloze": "しゅうまつにテニスを[する]。",
+          "clozeOptions": [
+            "し",
+            "した"
+          ],
+          "clozeMeaning": "I play tennis at the weekend."
+        },
+        {
+          "id": "plf_kuru",
+          "prompt": "to come (plain)",
+          "answer": "くる",
+          "audio": "くる",
+          "meaning": "irregular: きます → くる",
+          "example": "ともだちがうちにくる。",
+          "exampleMeaning": "A friend is coming to my house.",
+          "cloze": "ともだちがうちに[くる]。",
+          "clozeOptions": [
+            "き",
+            "きた"
+          ],
+          "clozeMeaning": "A friend is coming to my house.",
+          "written": [
+            "来る"
+          ]
+        },
+        {
+          "id": "plf_dekiru",
+          "prompt": "can swim",
+          "answer": "およぐことができる",
+          "audio": "およぐことができる",
+          "meaning": "dictionary form + ことができる: can",
+          "example": "わたしはおよぐことができる。",
+          "exampleMeaning": "I can swim.",
+          "cloze": "わたしは[およぐ]ことができる。",
+          "clozeOptions": [
+            "およぎ",
+            "およいで"
+          ],
+          "clozeMeaning": "I can swim.",
+          "written": [
+            "泳ぐことができる"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plf_nai",
+      "title": "Not: ない",
+      "description": "たべない, いかない, なければ. (A2)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "plf_tabenai",
+          "prompt": "don't eat (plain)",
+          "answer": "たべない",
+          "audio": "たべない",
+          "meaning": "る-verbs: る → ない",
+          "example": "にくはたべない。",
+          "exampleMeaning": "I don't eat meat.",
+          "cloze": "にくは[たべない]。",
+          "clozeOptions": [
+            "たべる",
+            "たべた"
+          ],
+          "clozeMeaning": "I don't eat meat.",
+          "written": [
+            "食べない"
+          ]
+        },
+        {
+          "id": "plf_ikanai",
+          "prompt": "don't go (plain)",
+          "answer": "いかない",
+          "audio": "いかない",
+          "meaning": "う-verbs: u → a + ない",
+          "example": "きょうはいかない。",
+          "exampleMeaning": "I'm not going today.",
+          "cloze": "きょうは[いかない]。",
+          "clozeOptions": [
+            "いく",
+            "いった"
+          ],
+          "clozeMeaning": "I'm not going today.",
+          "written": [
+            "行かない"
+          ]
+        },
+        {
+          "id": "plf_nomanai",
+          "prompt": "don't drink (plain)",
+          "answer": "のまない",
+          "audio": "のまない",
+          "example": "おさけはのまない。",
+          "exampleMeaning": "I don't drink alcohol.",
+          "cloze": "おさけは[のまない]。",
+          "clozeOptions": [
+            "のむ",
+            "のんだ"
+          ],
+          "clozeMeaning": "I don't drink alcohol.",
+          "written": [
+            "飲まない"
+          ]
+        },
+        {
+          "id": "plf_shinai",
+          "prompt": "don't do (plain)",
+          "answer": "しない",
+          "audio": "しない",
+          "example": "ゲームはしない。",
+          "exampleMeaning": "I don't play games.",
+          "cloze": "ゲームは[しない]。",
+          "clozeOptions": [
+            "する",
+            "した"
+          ],
+          "clozeMeaning": "I don't play games."
+        },
+        {
+          "id": "plf_konai",
+          "prompt": "doesn't come (plain)",
+          "answer": "こない",
+          "audio": "こない",
+          "meaning": "くる → こない",
+          "example": "かれはこない。",
+          "exampleMeaning": "He isn't coming.",
+          "cloze": "かれは[こない]。",
+          "clozeOptions": [
+            "くる",
+            "きた"
+          ],
+          "clozeMeaning": "He isn't coming.",
+          "written": [
+            "来ない"
+          ]
+        },
+        {
+          "id": "plf_wasurenaide",
+          "prompt": "please don't forget",
+          "answer": "わすれないでください",
+          "audio": "わすれないでください",
+          "meaning": "ない + でください: please don't",
+          "example": "かさをわすれないでください。",
+          "exampleMeaning": "Please don't forget your umbrella.",
+          "cloze": "かさを[わすれないで]ください。",
+          "clozeOptions": [
+            "わすれて",
+            "わすれる"
+          ],
+          "clozeMeaning": "Please don't forget your umbrella.",
+          "written": [
+            "忘れないでください"
+          ]
+        },
+        {
+          "id": "plf_nakereba",
+          "prompt": "must go",
+          "answer": "いかなければなりません",
+          "audio": "いかなければなりません",
+          "meaning": "ない → なければなりません: must",
+          "example": "もういかなければなりません。",
+          "exampleMeaning": "I must go now.",
+          "cloze": "もう[いかなければ]なりません。",
+          "clozeOptions": [
+            "いかないで",
+            "いって"
+          ],
+          "clozeMeaning": "I must go now.",
+          "written": [
+            "行かなければなりません"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plf_ta",
+      "title": "Past: た",
+      "description": "たべた, いった, ことがある. (A2)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "plf_tabeta",
+          "prompt": "ate (plain)",
+          "answer": "たべた",
+          "audio": "たべた",
+          "meaning": "the た-form is the て-form with a",
+          "example": "もうたべた。",
+          "exampleMeaning": "I've already eaten.",
+          "cloze": "もう[たべた]。",
+          "clozeOptions": [
+            "たべる",
+            "たべない"
+          ],
+          "clozeMeaning": "I've already eaten.",
+          "written": [
+            "食べた"
+          ]
+        },
+        {
+          "id": "plf_itta",
+          "prompt": "went (plain)",
+          "answer": "いった",
+          "audio": "いった",
+          "meaning": "いく → いった",
+          "example": "きのうきょうとにいった。",
+          "exampleMeaning": "I went to Kyoto yesterday.",
+          "cloze": "きのうきょうとに[いった]。",
+          "clozeOptions": [
+            "いく",
+            "いかない"
+          ],
+          "clozeMeaning": "I went to Kyoto yesterday.",
+          "written": [
+            "行った"
+          ]
+        },
+        {
+          "id": "plf_mita",
+          "prompt": "saw; watched (plain)",
+          "answer": "みた",
+          "audio": "みた",
+          "example": "そのえいがをみた。",
+          "exampleMeaning": "I saw that film.",
+          "cloze": "そのえいがを[みた]。",
+          "clozeOptions": [
+            "みる",
+            "みない"
+          ],
+          "clozeMeaning": "I saw that film.",
+          "written": [
+            "見た"
+          ]
+        },
+        {
+          "id": "plf_koto_ga_aru",
+          "prompt": "have been (there) before",
+          "answer": "いったことがある",
+          "audio": "いったことがある",
+          "meaning": "た + ことがある: have done before",
+          "example": "にほんにいったことがある。",
+          "exampleMeaning": "I've been to Japan.",
+          "cloze": "にほんに[いった]ことがある。",
+          "clozeOptions": [
+            "いく",
+            "いって"
+          ],
+          "clozeMeaning": "I've been to Japan.",
+          "written": [
+            "行ったことがある"
+          ]
+        },
+        {
+          "id": "plf_tari",
+          "prompt": "eat, drink and so on",
+          "answer": "たべたりのんだりする",
+          "audio": "たべたりのんだりする",
+          "meaning": "たり…たりする: things like",
+          "example": "パーティーでたべたりのんだりした。",
+          "exampleMeaning": "At the party we ate, drank and so on.",
+          "cloze": "パーティーで[たべたり]のんだりした。",
+          "clozeOptions": [
+            "たべて",
+            "たべた"
+          ],
+          "clozeMeaning": "At the party we ate, drank and so on.",
+          "written": [
+            "食べたり飲んだりする"
+          ]
+        },
+        {
+          "id": "plf_hou_ga_ii",
+          "prompt": "you'd better rest",
+          "answer": "やすんだほうがいい",
+          "audio": "やすんだほうがいい",
+          "meaning": "た + ほうがいい: advice",
+          "example": "きょうはやすんだほうがいいよ。",
+          "exampleMeaning": "You'd better rest today.",
+          "cloze": "きょうは[やすんだ]ほうがいいよ。",
+          "clozeOptions": [
+            "やすむ",
+            "やすんで"
+          ],
+          "clozeMeaning": "You'd better rest today.",
+          "written": [
+            "休んだほうがいい"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plf_b1_thoughts",
+      "title": "Thinking, Saying, Planning",
+      "description": "とおもう, つもり, はず, よう. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jb1_to_omou",
+          "prompt": "I think (that)",
+          "answer": "とおもいます",
+          "audio": "とおもいます",
+          "meaning": "plain form + とおもう",
+          "example": "あしたははれるとおもいます。",
+          "exampleMeaning": "I think it will be sunny tomorrow.",
+          "cloze": "あしたははれる[と]おもいます。",
+          "clozeOptions": [
+            "を",
+            "が"
+          ],
+          "clozeMeaning": "I think it will be sunny tomorrow.",
+          "written": [
+            "と思います"
+          ]
+        },
+        {
+          "id": "jb1_to_itte",
+          "prompt": "said (that)",
+          "answer": "といっていました",
+          "audio": "といっていました",
+          "meaning": "plain form + といっていた: passing on what was said",
+          "example": "たなかさんはこないといっていました。",
+          "exampleMeaning": "Mr Tanaka said he wasn't coming.",
+          "cloze": "たなかさんはこない[と]いっていました。",
+          "clozeOptions": [
+            "を",
+            "に"
+          ],
+          "clozeMeaning": "Mr Tanaka said he wasn't coming.",
+          "written": [
+            "と言っていました"
+          ]
+        },
+        {
+          "id": "jb1_tsumori",
+          "prompt": "intend to",
+          "answer": "つもりです",
+          "audio": "つもりです",
+          "meaning": "dictionary form + つもり",
+          "example": "らいねんにほんにいくつもりです。",
+          "exampleMeaning": "I intend to go to Japan next year.",
+          "cloze": "らいねんにほんにいく[つもり]です。",
+          "clozeOptions": [
+            "ところ",
+            "はず"
+          ],
+          "clozeMeaning": "I intend to go to Japan next year."
+        },
+        {
+          "id": "jb1_ikou",
+          "prompt": "let's go (casual)",
+          "answer": "いこう",
+          "audio": "いこう",
+          "meaning": "volitional: う-verbs u → ō",
+          "example": "いっしょにいこう。",
+          "exampleMeaning": "Let's go together.",
+          "cloze": "いっしょに[いこう]。",
+          "clozeOptions": [
+            "いく",
+            "いった"
+          ],
+          "clozeMeaning": "Let's go together.",
+          "written": [
+            "行こう"
+          ]
+        },
+        {
+          "id": "jb1_yameyou",
+          "prompt": "am thinking of quitting",
+          "answer": "やめようとおもっています",
+          "audio": "やめようとおもっています",
+          "meaning": "volitional + とおもっている: a plan",
+          "example": "たばこをやめようとおもっています。",
+          "exampleMeaning": "I'm thinking of quitting smoking.",
+          "cloze": "たばこを[やめよう]とおもっています。",
+          "clozeOptions": [
+            "やめる",
+            "やめて"
+          ],
+          "clozeMeaning": "I'm thinking of quitting smoking.",
+          "written": [
+            "止めようと思っています"
+          ]
+        },
+        {
+          "id": "jb1_hazu",
+          "prompt": "should be (as expected)",
+          "answer": "はずです",
+          "audio": "はずです",
+          "meaning": "はず: what logically should be",
+          "example": "かれはもうついたはずです。",
+          "exampleMeaning": "He should have arrived by now.",
+          "cloze": "かれはもうついた[はず]です。",
+          "clozeOptions": [
+            "つもり",
+            "ところ"
+          ],
+          "clozeMeaning": "He should have arrived by now."
+        },
+        {
+          "id": "jb1_kamoshirenai",
+          "prompt": "might",
+          "answer": "かもしれません",
+          "audio": "かもしれません",
+          "meaning": "plain form + かもしれない",
+          "example": "あしたはゆきがふるかもしれません。",
+          "exampleMeaning": "It might snow tomorrow.",
+          "cloze": "あしたはゆきがふる[かもしれません]。",
+          "clozeOptions": [
+            "でしょうか",
+            "つもりです"
+          ],
+          "clozeMeaning": "It might snow tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "plf_b2_decide",
+      "title": "Decisions and Habits",
+      "description": "ことにする, ようになる, べき. (B2)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "jb2_koto_ni_suru",
+          "prompt": "decided to quit",
+          "answer": "やめることにしました",
+          "audio": "やめることにしました",
+          "meaning": "dictionary form + ことにする: I decide",
+          "example": "かいしゃをやめることにしました。",
+          "exampleMeaning": "I decided to quit my company.",
+          "cloze": "かいしゃをやめる[ことに]しました。",
+          "clozeOptions": [
+            "ように",
+            "ために"
+          ],
+          "clozeMeaning": "I decided to quit my company.",
+          "written": [
+            "辞めることにしました"
+          ]
+        },
+        {
+          "id": "jb2_koto_ni_naru",
+          "prompt": "it's been decided I'll transfer",
+          "answer": "てんきんすることになりました",
+          "audio": "てんきんすることになりました",
+          "meaning": "ことになる: decided for me",
+          "example": "おおさかにてんきんすることになりました。",
+          "exampleMeaning": "It's been decided that I'll transfer to Osaka.",
+          "cloze": "おおさかにてんきんする[ことに]なりました。",
+          "clozeOptions": [
+            "ように",
+            "ために"
+          ],
+          "clozeMeaning": "It's been decided that I'll transfer to Osaka.",
+          "written": [
+            "転勤することになりました"
+          ]
+        },
+        {
+          "id": "jb2_you_ni_suru",
+          "prompt": "I make a point of walking",
+          "answer": "あるくようにしています",
+          "audio": "あるくようにしています",
+          "meaning": "ようにする: make a habit of",
+          "example": "まいにちあるくようにしています。",
+          "exampleMeaning": "I make a point of walking every day.",
+          "cloze": "まいにちあるく[ように]しています。",
+          "clozeOptions": [
+            "ことに",
+            "ために"
+          ],
+          "clozeMeaning": "I make a point of walking every day.",
+          "written": [
+            "歩くようにしています"
+          ]
+        },
+        {
+          "id": "jb2_you_ni_naru",
+          "prompt": "have become able to read",
+          "answer": "よめるようになりました",
+          "audio": "よめるようになりました",
+          "meaning": "ようになる: a change in ability or habit",
+          "example": "かんじがよめるようになりました。",
+          "exampleMeaning": "I've become able to read kanji.",
+          "cloze": "かんじがよめる[ように]なりました。",
+          "clozeOptions": [
+            "ことに",
+            "ために"
+          ],
+          "clozeMeaning": "I've become able to read kanji.",
+          "written": [
+            "読めるようになりました"
+          ]
+        },
+        {
+          "id": "jb2_beki",
+          "prompt": "should go",
+          "answer": "いくべきです",
+          "audio": "いくべきです",
+          "meaning": "dictionary form + べき: ought to",
+          "example": "はやくびょういんにいくべきです。",
+          "exampleMeaning": "You should go to the hospital soon.",
+          "cloze": "はやくびょういんにいく[べき]です。",
+          "clozeOptions": [
+            "はず",
+            "つもり"
+          ],
+          "clozeMeaning": "You should go to the hospital soon.",
+          "written": [
+            "行くべきです"
+          ]
+        },
+        {
+          "id": "jb2_te_hoshii",
+          "prompt": "I want you to come",
+          "answer": "きてほしい",
+          "audio": "きてほしい",
+          "meaning": "て-form + ほしい: want someone to",
+          "example": "あしたのパーティーにきてほしい。",
+          "exampleMeaning": "I want you to come to tomorrow's party.",
+          "cloze": "あしたのパーティーに[きて]ほしい。",
+          "clozeOptions": [
+            "き",
+            "くる"
+          ],
+          "clozeMeaning": "I want you to come to tomorrow's party.",
+          "written": [
+            "来てほしい"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plf_b2_wake",
+      "title": "Logic and Certainty",
+      "description": "わけ, はずがない, にちがいない. (B2)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jb2_wake",
+          "prompt": "no wonder (he) is good",
+          "answer": "じょうずなわけです",
+          "audio": "じょうずなわけです",
+          "meaning": "わけ: the logical conclusion",
+          "example": "ごねんすんでいたから、じょうずなわけです。",
+          "exampleMeaning": "He lived there five years, so no wonder he's good.",
+          "cloze": "ごねんすんでいたから、じょうずな[わけ]です。",
+          "clozeOptions": [
+            "はず",
+            "つもり"
+          ],
+          "clozeMeaning": "He lived there five years, so no wonder he's good.",
+          "written": [
+            "上手なわけです"
+          ]
+        },
+        {
+          "id": "jb2_wake_ga_nai",
+          "prompt": "there's no way (it exists)",
+          "answer": "あるわけがない",
+          "audio": "あるわけがない",
+          "meaning": "わけがない: impossible",
+          "example": "そんなことがあるわけがない。",
+          "exampleMeaning": "There's no way that could happen.",
+          "cloze": "そんなことがある[わけが]ない。",
+          "clozeOptions": [
+            "つもりが",
+            "ためが"
+          ],
+          "clozeMeaning": "There's no way that could happen."
+        },
+        {
+          "id": "jb2_wake_dewa",
+          "prompt": "it's not that I dislike it",
+          "answer": "きらいなわけではない",
+          "audio": "きらいなわけではない",
+          "meaning": "わけではない: not exactly",
+          "example": "きらいなわけではないです。",
+          "exampleMeaning": "It's not that I dislike it.",
+          "cloze": "きらいな[わけでは]ないです。",
+          "clozeOptions": [
+            "はずでは",
+            "つもりでは"
+          ],
+          "clozeMeaning": "It's not that I dislike it.",
+          "written": [
+            "嫌いなわけではない"
+          ]
+        },
+        {
+          "id": "jb2_hazu_ga_nai",
+          "prompt": "can't possibly be lying",
+          "answer": "うそをつくはずがない",
+          "audio": "うそをつくはずがない",
+          "meaning": "はずがない: logically impossible",
+          "example": "かれがうそをつくはずがない。",
+          "exampleMeaning": "He can't possibly be lying.",
+          "cloze": "かれがうそをつく[はずが]ない。",
+          "clozeOptions": [
+            "つもりが",
+            "ためが"
+          ],
+          "clozeMeaning": "He can't possibly be lying.",
+          "written": [
+            "嘘をつくはずがない"
+          ]
+        },
+        {
+          "id": "jb2_ni_chigainai",
+          "prompt": "must be (I am sure)",
+          "answer": "にちがいない",
+          "audio": "にちがいない",
+          "meaning": "に違いない: strong certainty",
+          "example": "かれがはんにんにちがいない。",
+          "exampleMeaning": "He must be the culprit.",
+          "cloze": "かれがはんにん[にちがいない]。",
+          "clozeOptions": [
+            "かもしれない",
+            "らしい"
+          ],
+          "clozeMeaning": "He must be the culprit.",
+          "written": [
+            "に違いない"
+          ]
+        },
+        {
+          "id": "jb2_shika_nai",
+          "prompt": "have no choice but to wait",
+          "answer": "まつしかない",
+          "audio": "まつしかない",
+          "meaning": "dictionary form + しかない",
+          "example": "いまはまつしかない。",
+          "exampleMeaning": "All we can do now is wait.",
+          "cloze": "いまはまつ[しか]ない。",
+          "clozeOptions": [
+            "だけ",
+            "ばかり"
+          ],
+          "clozeMeaning": "All we can do now is wait.",
+          "written": [
+            "待つしかない"
+          ]
+        }
+      ]
+    }
+  ]
+}

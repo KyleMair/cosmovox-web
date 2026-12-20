@@ -1,0 +1,718 @@
+{
+  "id": "vocab_a2",
+  "name": "Everyday Life",
+  "concept": "Work, health, travel, weather and home (A2)",
+  "description": "The words for routines, jobs, the body, trips, the seasons, shopping and the home.",
+  "icon": "book",
+  "color": "#4FA36B",
+  "requires": {
+    "lexicon": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Commuter",
+      "label": "Title: Commuter"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Local",
+      "label": "Title: Local"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Daily Life",
+      "label": "Title: Master of Daily Life"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "jv2_work",
+      "title": "Work and School",
+      "description": "かいしゃ, しごと, しけん. (A2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jv2_kaisha",
+          "prompt": "かいしゃ",
+          "answer": "company; office",
+          "written": [
+            "会社"
+          ]
+        },
+        {
+          "id": "jv2_shigoto",
+          "prompt": "しごと",
+          "answer": "work; job",
+          "written": [
+            "仕事"
+          ]
+        },
+        {
+          "id": "jv2_kaigi",
+          "prompt": "かいぎ",
+          "answer": "meeting",
+          "written": [
+            "会議"
+          ]
+        },
+        {
+          "id": "jv2_kyuuryou",
+          "prompt": "きゅうりょう",
+          "answer": "salary",
+          "written": [
+            "給料"
+          ]
+        },
+        {
+          "id": "jv2_douryou",
+          "prompt": "どうりょう",
+          "answer": "colleague",
+          "written": [
+            "同僚"
+          ]
+        },
+        {
+          "id": "jv2_joushi",
+          "prompt": "じょうし",
+          "answer": "boss",
+          "written": [
+            "上司"
+          ]
+        },
+        {
+          "id": "jv2_shiken",
+          "prompt": "しけん",
+          "answer": "exam",
+          "written": [
+            "試験"
+          ]
+        },
+        {
+          "id": "jv2_shukudai",
+          "prompt": "しゅくだい",
+          "answer": "homework",
+          "written": [
+            "宿題"
+          ]
+        },
+        {
+          "id": "jv2_jugyou",
+          "prompt": "じゅぎょう",
+          "answer": "class; lesson",
+          "written": [
+            "授業"
+          ]
+        },
+        {
+          "id": "jv2_yasumi",
+          "prompt": "やすみ",
+          "answer": "day off; holiday",
+          "written": [
+            "休み"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv2_health",
+      "title": "Health and the Body",
+      "description": "あたま, かぜ, くすり. (A2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "jv2_atama",
+          "prompt": "あたま",
+          "answer": "head",
+          "written": [
+            "頭"
+          ]
+        },
+        {
+          "id": "jv2_me",
+          "prompt": "め",
+          "answer": "eye",
+          "written": [
+            "目"
+          ]
+        },
+        {
+          "id": "jv2_onaka",
+          "prompt": "おなか",
+          "answer": "stomach; belly"
+        },
+        {
+          "id": "jv2_nodo",
+          "prompt": "のど",
+          "answer": "throat",
+          "written": [
+            "喉"
+          ]
+        },
+        {
+          "id": "jv2_kaze",
+          "prompt": "かぜ",
+          "answer": "a cold",
+          "meaning": "also wind (かぜ, 風)",
+          "written": [
+            "風邪"
+          ]
+        },
+        {
+          "id": "jv2_netsu",
+          "prompt": "ねつ",
+          "answer": "fever",
+          "written": [
+            "熱"
+          ]
+        },
+        {
+          "id": "jv2_kusuri",
+          "prompt": "くすり",
+          "answer": "medicine",
+          "written": [
+            "薬"
+          ]
+        },
+        {
+          "id": "jv2_byouin",
+          "prompt": "びょういん",
+          "answer": "hospital",
+          "written": [
+            "病院"
+          ]
+        },
+        {
+          "id": "jv2_isha",
+          "prompt": "いしゃ",
+          "answer": "doctor",
+          "written": [
+            "医者"
+          ]
+        },
+        {
+          "id": "jv2_atama_itai",
+          "prompt": "あたまがいたいです",
+          "answer": "I have a headache",
+          "written": [
+            "頭が痛いです"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv2_travel",
+      "title": "Travel",
+      "description": "りょこう, ひこうき, おみやげ. (A2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jv2_ryokou",
+          "prompt": "りょこう",
+          "answer": "trip; travel",
+          "written": [
+            "旅行"
+          ]
+        },
+        {
+          "id": "jv2_nimotsu",
+          "prompt": "にもつ",
+          "answer": "luggage",
+          "written": [
+            "荷物"
+          ]
+        },
+        {
+          "id": "jv2_hikouki",
+          "prompt": "ひこうき",
+          "answer": "aeroplane",
+          "written": [
+            "飛行機"
+          ]
+        },
+        {
+          "id": "jv2_kuukou",
+          "prompt": "くうこう",
+          "answer": "airport",
+          "written": [
+            "空港"
+          ]
+        },
+        {
+          "id": "jv2_shinkansen",
+          "prompt": "しんかんせん",
+          "answer": "bullet train",
+          "written": [
+            "新幹線"
+          ]
+        },
+        {
+          "id": "jv2_kippu",
+          "prompt": "きっぷ",
+          "answer": "ticket",
+          "written": [
+            "切符"
+          ]
+        },
+        {
+          "id": "jv2_yoyaku",
+          "prompt": "よやく",
+          "answer": "booking; reservation",
+          "written": [
+            "予約"
+          ]
+        },
+        {
+          "id": "jv2_chizu",
+          "prompt": "ちず",
+          "answer": "map",
+          "written": [
+            "地図"
+          ]
+        },
+        {
+          "id": "jv2_kankou",
+          "prompt": "かんこう",
+          "answer": "sightseeing",
+          "written": [
+            "観光"
+          ]
+        },
+        {
+          "id": "jv2_omiyage",
+          "prompt": "おみやげ",
+          "answer": "souvenir",
+          "written": [
+            "お土産"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv2_weather",
+      "title": "Weather and Seasons",
+      "description": "てんき, あめ, ふゆ. (A2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jv2_tenki",
+          "prompt": "てんき",
+          "answer": "weather",
+          "written": [
+            "天気"
+          ]
+        },
+        {
+          "id": "jv2_ame",
+          "prompt": "あめ",
+          "answer": "rain",
+          "written": [
+            "雨"
+          ]
+        },
+        {
+          "id": "jv2_yuki",
+          "prompt": "ゆき",
+          "answer": "snow",
+          "written": [
+            "雪"
+          ]
+        },
+        {
+          "id": "jv2_kumori",
+          "prompt": "くもり",
+          "answer": "cloudy",
+          "written": [
+            "曇り"
+          ]
+        },
+        {
+          "id": "jv2_hare",
+          "prompt": "はれ",
+          "answer": "sunny; clear",
+          "written": [
+            "晴れ"
+          ]
+        },
+        {
+          "id": "jv2_haru",
+          "prompt": "はる",
+          "answer": "spring",
+          "written": [
+            "春"
+          ]
+        },
+        {
+          "id": "jv2_natsu",
+          "prompt": "なつ",
+          "answer": "summer",
+          "written": [
+            "夏"
+          ]
+        },
+        {
+          "id": "jv2_aki",
+          "prompt": "あき",
+          "answer": "autumn",
+          "written": [
+            "秋"
+          ]
+        },
+        {
+          "id": "jv2_fuyu",
+          "prompt": "ふゆ",
+          "answer": "winter",
+          "written": [
+            "冬"
+          ]
+        },
+        {
+          "id": "jv2_atsui",
+          "prompt": "あつい",
+          "answer": "hot (weather)",
+          "written": [
+            "暑い"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv2_home",
+      "title": "At Home",
+      "description": "へや, だいどころ, そうじ. (A2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jv2_heya",
+          "prompt": "へや",
+          "answer": "room",
+          "written": [
+            "部屋"
+          ]
+        },
+        {
+          "id": "jv2_daidokoro",
+          "prompt": "だいどころ",
+          "answer": "kitchen",
+          "written": [
+            "台所"
+          ]
+        },
+        {
+          "id": "jv2_ofuro",
+          "prompt": "おふろ",
+          "answer": "bath",
+          "written": [
+            "お風呂"
+          ]
+        },
+        {
+          "id": "jv2_toire",
+          "prompt": "トイレ",
+          "answer": "toilet"
+        },
+        {
+          "id": "jv2_mado",
+          "prompt": "まど",
+          "answer": "window",
+          "written": [
+            "窓"
+          ]
+        },
+        {
+          "id": "jv2_reizouko",
+          "prompt": "れいぞうこ",
+          "answer": "fridge",
+          "written": [
+            "冷蔵庫"
+          ]
+        },
+        {
+          "id": "jv2_sentaku",
+          "prompt": "せんたく",
+          "answer": "laundry",
+          "written": [
+            "洗濯"
+          ]
+        },
+        {
+          "id": "jv2_souji",
+          "prompt": "そうじ",
+          "answer": "cleaning",
+          "written": [
+            "掃除"
+          ]
+        },
+        {
+          "id": "jv2_yachin",
+          "prompt": "やちん",
+          "answer": "rent",
+          "written": [
+            "家賃"
+          ]
+        },
+        {
+          "id": "jv2_tonari",
+          "prompt": "となりのひと",
+          "answer": "neighbour",
+          "written": [
+            "隣の人"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv2_time",
+      "title": "Time Words",
+      "description": "まいあさ, らいねん, さいきん. (A2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jv2_maiasa",
+          "prompt": "まいあさ",
+          "answer": "every morning",
+          "written": [
+            "毎朝"
+          ]
+        },
+        {
+          "id": "jv2_maiban",
+          "prompt": "まいばん",
+          "answer": "every evening",
+          "written": [
+            "毎晩"
+          ]
+        },
+        {
+          "id": "jv2_senshuu",
+          "prompt": "せんしゅう",
+          "answer": "last week",
+          "written": [
+            "先週"
+          ]
+        },
+        {
+          "id": "jv2_raishuu",
+          "prompt": "らいしゅう",
+          "answer": "next week",
+          "written": [
+            "来週"
+          ]
+        },
+        {
+          "id": "jv2_kyonen",
+          "prompt": "きょねん",
+          "answer": "last year",
+          "written": [
+            "去年"
+          ]
+        },
+        {
+          "id": "jv2_rainen",
+          "prompt": "らいねん",
+          "answer": "next year",
+          "written": [
+            "来年"
+          ]
+        },
+        {
+          "id": "jv2_saikin",
+          "prompt": "さいきん",
+          "answer": "recently",
+          "written": [
+            "最近"
+          ]
+        },
+        {
+          "id": "jv2_mousugu",
+          "prompt": "もうすぐ",
+          "answer": "soon"
+        },
+        {
+          "id": "jv2_tokidoki",
+          "prompt": "ときどき",
+          "answer": "sometimes",
+          "written": [
+            "時々"
+          ]
+        },
+        {
+          "id": "jv2_itsumo",
+          "prompt": "いつも",
+          "answer": "always"
+        }
+      ]
+    },
+    {
+      "id": "jv2_shopping",
+      "title": "Shopping",
+      "description": "かいもの, ねだん, おつり. (A2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "jv2_kaimono",
+          "prompt": "かいもの",
+          "answer": "shopping",
+          "written": [
+            "買い物"
+          ]
+        },
+        {
+          "id": "jv2_nedan",
+          "prompt": "ねだん",
+          "answer": "price",
+          "written": [
+            "値段"
+          ]
+        },
+        {
+          "id": "jv2_yasui",
+          "prompt": "やすい",
+          "answer": "cheap",
+          "written": [
+            "安い"
+          ]
+        },
+        {
+          "id": "jv2_takai",
+          "prompt": "たかい",
+          "answer": "expensive; tall",
+          "written": [
+            "高い"
+          ]
+        },
+        {
+          "id": "jv2_seeru",
+          "prompt": "セール",
+          "answer": "sale"
+        },
+        {
+          "id": "jv2_reshiito",
+          "prompt": "レシート",
+          "answer": "receipt"
+        },
+        {
+          "id": "jv2_otsuri",
+          "prompt": "おつり",
+          "answer": "change (money)",
+          "written": [
+            "お釣り"
+          ]
+        },
+        {
+          "id": "jv2_saizu",
+          "prompt": "サイズ",
+          "answer": "size"
+        },
+        {
+          "id": "jv2_shichaku",
+          "prompt": "しちゃく",
+          "answer": "trying on (clothes)",
+          "written": [
+            "試着"
+          ]
+        },
+        {
+          "id": "jv2_fukuro",
+          "prompt": "ふくろ",
+          "answer": "bag (plastic or paper)",
+          "written": [
+            "袋"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,569 @@
+{
+  "id": "sentences",
+  "name": "Sentences",
+  "concept": "The verb comes second",
+  "description": "In a German statement the verb is always the second element, whatever comes first.",
+  "icon": "scroll",
+  "color": "#6A4C93",
+  "requires": {
+    "present": 10,
+    "negation": 6
+  },
+  "instructions": {
+    "choice": "What does this sentence mean?",
+    "reverse_choice": "Which sentence says this?",
+    "listen_choice": "Which sentence did you hear?",
+    "speak": "Read the sentence aloud",
+    "word_order": "Put the words in order"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Builder",
+      "label": "Title: Builder"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Architect",
+      "label": "Title: Architect"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Sentences",
+      "label": "Title: Master of Sentences"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "sen_v2",
+      "title": "Verb Second",
+      "description": "Whatever comes first, the verb is next. (A1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sen_ich_wohne",
+          "prompt": "Ich wohne in Berlin.",
+          "answer": "I live in Berlin.",
+          "exampleMeaning": "I live in Berlin.",
+          "order": "Ich wohne in Berlin."
+        },
+        {
+          "id": "sen_heute_arbeite",
+          "prompt": "Heute arbeite ich nicht.",
+          "answer": "I'm not working today.",
+          "exampleMeaning": "I'm not working today.",
+          "order": "Heute arbeite ich nicht.",
+          "meaning": "time first, then the verb, then ich",
+          "orderAccept": [
+            "Ich arbeite heute nicht"
+          ]
+        },
+        {
+          "id": "sen_morgen_fahren",
+          "prompt": "Morgen fahren wir nach Hamburg.",
+          "answer": "Tomorrow we're going to Hamburg.",
+          "exampleMeaning": "Tomorrow we're going to Hamburg.",
+          "order": "Morgen fahren wir nach Hamburg.",
+          "orderAccept": [
+            "Wir fahren morgen nach Hamburg"
+          ]
+        },
+        {
+          "id": "sen_das_buch",
+          "prompt": "Das Buch ist sehr gut.",
+          "answer": "The book is very good.",
+          "exampleMeaning": "The book is very good.",
+          "order": "Das Buch ist sehr gut."
+        },
+        {
+          "id": "sen_ich_trinke_kaffee",
+          "prompt": "Ich trinke gern Kaffee.",
+          "answer": "I like drinking coffee.",
+          "exampleMeaning": "I like drinking coffee.",
+          "order": "Ich trinke gern Kaffee."
+        },
+        {
+          "id": "sen_hast_du_zeit",
+          "prompt": "Hast du heute Zeit?",
+          "answer": "Do you have time today?",
+          "exampleMeaning": "Do you have time today?",
+          "order": "Hast du heute Zeit?"
+        }
+      ]
+    },
+    {
+      "id": "sen_end",
+      "title": "Verb at the End",
+      "description": "Modals and the infinitive at the end. (A1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "sen_kann_schwimmen",
+          "prompt": "Ich kann gut schwimmen.",
+          "answer": "I can swim well.",
+          "exampleMeaning": "I can swim well.",
+          "order": "Ich kann gut schwimmen."
+        },
+        {
+          "id": "sen_muss_arbeiten",
+          "prompt": "Wir müssen heute arbeiten.",
+          "answer": "We have to work today.",
+          "exampleMeaning": "We have to work today.",
+          "order": "Wir müssen heute arbeiten.",
+          "orderAccept": [
+            "Heute müssen wir arbeiten"
+          ]
+        },
+        {
+          "id": "sen_will_kaufen",
+          "prompt": "Er will ein Auto kaufen.",
+          "answer": "He wants to buy a car.",
+          "exampleMeaning": "He wants to buy a car.",
+          "order": "Er will ein Auto kaufen."
+        },
+        {
+          "id": "sen_moechte_bezahlen",
+          "prompt": "Ich möchte bitte bezahlen.",
+          "answer": "I'd like to pay, please.",
+          "exampleMeaning": "I'd like to pay, please.",
+          "order": "Ich möchte bitte bezahlen."
+        },
+        {
+          "id": "sen_kannst_helfen",
+          "prompt": "Kannst du mir helfen?",
+          "answer": "Can you help me?",
+          "exampleMeaning": "Can you help me?",
+          "order": "Kannst du mir helfen?"
+        },
+        {
+          "id": "sen_wo_ist",
+          "prompt": "Wo ist die nächste Bank?",
+          "answer": "Where is the nearest bank?",
+          "exampleMeaning": "Where is the nearest bank?",
+          "order": "Wo ist die nächste Bank?"
+        }
+      ]
+    },
+    {
+      "id": "sen_daily",
+      "title": "A Day",
+      "description": "Daily life. (A1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sen_ich_stehe_auf",
+          "prompt": "Ich stehe um sieben Uhr auf.",
+          "answer": "I get up at seven.",
+          "exampleMeaning": "I get up at seven.",
+          "order": "Ich stehe um sieben Uhr auf.",
+          "meaning": "aufstehen: the auf goes to the end"
+        },
+        {
+          "id": "sen_fruehstueck",
+          "prompt": "Zum Frühstück esse ich Brot.",
+          "answer": "I have bread for breakfast.",
+          "exampleMeaning": "I have bread for breakfast.",
+          "order": "Zum Frühstück esse ich Brot.",
+          "orderAccept": [
+            "Ich esse Brot zum Frühstück"
+          ]
+        },
+        {
+          "id": "sen_mit_dem_bus",
+          "prompt": "Ich fahre mit dem Bus.",
+          "answer": "I go by bus.",
+          "exampleMeaning": "I go by bus.",
+          "order": "Ich fahre mit dem Bus."
+        },
+        {
+          "id": "sen_abends",
+          "prompt": "Abends sehe ich fern.",
+          "answer": "In the evening I watch TV.",
+          "exampleMeaning": "In the evening I watch TV.",
+          "order": "Abends sehe ich fern."
+        },
+        {
+          "id": "sen_wochenende",
+          "prompt": "Am Wochenende schlafe ich lange.",
+          "answer": "At the weekend I sleep in.",
+          "exampleMeaning": "At the weekend I sleep in.",
+          "order": "Am Wochenende schlafe ich lange.",
+          "orderAccept": [
+            "Ich schlafe am Wochenende lange"
+          ]
+        },
+        {
+          "id": "sen_gute_nacht",
+          "prompt": "Ich gehe jetzt ins Bett.",
+          "answer": "I'm going to bed now.",
+          "exampleMeaning": "I'm going to bed now.",
+          "order": "Ich gehe jetzt ins Bett.",
+          "orderAccept": [
+            "Jetzt gehe ich ins Bett"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sen_a2",
+      "title": "Telling What Happened",
+      "description": "Past and reasons. (A2)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sen_a2_gestern",
+          "prompt": "Gestern bin ich ins Kino gegangen.",
+          "answer": "Yesterday I went to the cinema.",
+          "exampleMeaning": "Yesterday I went to the cinema.",
+          "order": "Gestern bin ich ins Kino gegangen.",
+          "orderAccept": [
+            "Ich bin gestern ins Kino gegangen"
+          ]
+        },
+        {
+          "id": "sen_a2_pizza",
+          "prompt": "Wir haben Pizza gegessen.",
+          "answer": "We ate pizza.",
+          "exampleMeaning": "We ate pizza.",
+          "order": "Wir haben Pizza gegessen."
+        },
+        {
+          "id": "sen_a2_weil",
+          "prompt": "Ich bleibe hier, weil es regnet.",
+          "answer": "I'm staying here because it's raining.",
+          "exampleMeaning": "I'm staying here because it's raining.",
+          "order": "Ich bleibe hier, weil es regnet."
+        },
+        {
+          "id": "sen_a2_glaube",
+          "prompt": "Ich glaube, dass sie recht hat.",
+          "answer": "I think she's right.",
+          "exampleMeaning": "I think she's right.",
+          "order": "Ich glaube, dass sie recht hat."
+        },
+        {
+          "id": "sen_a2_bus",
+          "prompt": "Er fährt mit dem Bus zur Arbeit.",
+          "answer": "He takes the bus to work.",
+          "exampleMeaning": "He takes the bus to work.",
+          "order": "Er fährt mit dem Bus zur Arbeit."
+        },
+        {
+          "id": "sen_a2_anrufen",
+          "prompt": "Ich rufe dich heute Abend an.",
+          "answer": "I'll call you this evening.",
+          "exampleMeaning": "I'll call you this evening.",
+          "order": "Ich rufe dich heute Abend an.",
+          "orderAccept": [
+            "Heute Abend rufe ich dich an"
+          ]
+        },
+        {
+          "id": "sen_a2_besser",
+          "prompt": "Dein Deutsch ist viel besser.",
+          "answer": "Your German is much better.",
+          "exampleMeaning": "Your German is much better.",
+          "order": "Dein Deutsch ist viel besser."
+        },
+        {
+          "id": "sen_a2_gefaellt",
+          "prompt": "Die Stadt gefällt mir sehr.",
+          "answer": "I really like the city.",
+          "exampleMeaning": "I really like the city.",
+          "order": "Die Stadt gefällt mir sehr."
+        }
+      ]
+    },
+    {
+      "id": "sen_b1",
+      "title": "Longer Sentences",
+      "description": "Relatives, wishes, plans. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sen_b1_mann",
+          "prompt": "Der Mann, der dort steht, ist Arzt.",
+          "answer": "The man standing there is a doctor.",
+          "exampleMeaning": "The man standing there is a doctor.",
+          "order": "Der Mann, der dort steht, ist Arzt."
+        },
+        {
+          "id": "sen_b1_zeit",
+          "prompt": "Wenn ich Zeit hätte, würde ich kommen.",
+          "answer": "If I had time, I'd come.",
+          "exampleMeaning": "If I had time, I'd come.",
+          "order": "Wenn ich Zeit hätte, würde ich kommen."
+        },
+        {
+          "id": "sen_b1_lernen",
+          "prompt": "Ich lerne Deutsch, um hier zu arbeiten.",
+          "answer": "I'm learning German in order to work here.",
+          "exampleMeaning": "I'm learning German in order to work here.",
+          "order": "Ich lerne Deutsch, um hier zu arbeiten."
+        },
+        {
+          "id": "sen_b1_freue",
+          "prompt": "Ich freue mich auf das Wochenende.",
+          "answer": "I'm looking forward to the weekend.",
+          "exampleMeaning": "I'm looking forward to the weekend.",
+          "order": "Ich freue mich auf das Wochenende."
+        },
+        {
+          "id": "sen_b1_obwohl",
+          "prompt": "Er kommt, obwohl er müde ist.",
+          "answer": "He's coming although he's tired.",
+          "exampleMeaning": "He's coming although he's tired.",
+          "order": "Er kommt, obwohl er müde ist."
+        },
+        {
+          "id": "sen_b1_werde",
+          "prompt": "Nächstes Jahr werde ich mehr reisen.",
+          "answer": "Next year I'll travel more.",
+          "exampleMeaning": "Next year I'll travel more.",
+          "order": "Nächstes Jahr werde ich mehr reisen.",
+          "orderAccept": [
+            "Ich werde nächstes Jahr mehr reisen"
+          ]
+        },
+        {
+          "id": "sen_b1_guter",
+          "prompt": "Sie ist eine sehr gute Freundin.",
+          "answer": "She's a very good friend.",
+          "exampleMeaning": "She's a very good friend.",
+          "order": "Sie ist eine sehr gute Freundin."
+        },
+        {
+          "id": "sen_b1_ging",
+          "prompt": "Gestern Abend ging er früh schlafen.",
+          "answer": "Last night he went to bed early.",
+          "exampleMeaning": "Last night he went to bed early.",
+          "order": "Gestern Abend ging er früh schlafen.",
+          "orderAccept": [
+            "Er ging gestern Abend früh schlafen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sen_b2",
+      "title": "Complex Sentences",
+      "description": "Passive, genitive, reports. (B2)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sen_b2_gebaut",
+          "prompt": "Das Haus wurde 1900 gebaut.",
+          "answer": "The house was built in 1900.",
+          "exampleMeaning": "The house was built in 1900.",
+          "order": "Das Haus wurde 1900 gebaut."
+        },
+        {
+          "id": "sen_b2_repariert",
+          "prompt": "Die Heizung muss repariert werden.",
+          "answer": "The heating must be repaired.",
+          "exampleMeaning": "The heating must be repaired.",
+          "order": "Die Heizung muss repariert werden."
+        },
+        {
+          "id": "sen_b2_wegen",
+          "prompt": "Wegen des Regens fiel das Spiel aus.",
+          "answer": "Because of the rain the game was cancelled.",
+          "exampleMeaning": "Because of the rain the game was cancelled.",
+          "order": "Wegen des Regens fiel das Spiel aus."
+        },
+        {
+          "id": "sen_b2_sei",
+          "prompt": "Er sagt, er sei krank.",
+          "answer": "He says he's ill.",
+          "exampleMeaning": "He says he's ill.",
+          "order": "Er sagt, er sei krank."
+        },
+        {
+          "id": "sen_b2_warte",
+          "prompt": "Ich warte schon lange darauf.",
+          "answer": "I've been waiting for it for a long time.",
+          "exampleMeaning": "I've been waiting for it for a long time.",
+          "order": "Ich warte schon lange darauf."
+        },
+        {
+          "id": "sen_b2_je",
+          "prompt": "Je älter, desto weiser.",
+          "answer": "The older, the wiser.",
+          "exampleMeaning": "The older, the wiser.",
+          "order": "Je älter, desto weiser."
+        },
+        {
+          "id": "sen_b2_weder",
+          "prompt": "Ich habe weder Zeit noch Lust.",
+          "answer": "I have neither the time nor the inclination.",
+          "exampleMeaning": "I have neither the time nor the inclination.",
+          "order": "Ich habe weder Zeit noch Lust."
+        },
+        {
+          "id": "sen_b2_kuemmert",
+          "prompt": "Wer kümmert sich um die Kinder?",
+          "answer": "Who is looking after the children?",
+          "exampleMeaning": "Who is looking after the children?",
+          "order": "Wer kümmert sich um die Kinder?"
+        }
+      ]
+    },
+    {
+      "id": "sen_c1",
+      "title": "Advanced Sentences",
+      "description": "Everything together. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "sen_c1_soll",
+          "prompt": "Er soll sehr reich sein.",
+          "answer": "He's said to be very rich.",
+          "exampleMeaning": "He's said to be very rich.",
+          "order": "Er soll sehr reich sein."
+        },
+        {
+          "id": "sen_c1_indem",
+          "prompt": "Man lernt, indem man Fehler macht.",
+          "answer": "You learn by making mistakes.",
+          "exampleMeaning": "You learn by making mistakes.",
+          "order": "Man lernt, indem man Fehler macht."
+        },
+        {
+          "id": "sen_c1_frage",
+          "prompt": "Das kommt überhaupt nicht in Frage.",
+          "answer": "That's completely out of the question.",
+          "exampleMeaning": "That's completely out of the question.",
+          "order": "Das kommt überhaupt nicht in Frage."
+        },
+        {
+          "id": "sen_c1_brief",
+          "prompt": "Der gestern geschriebene Brief ist weg.",
+          "answer": "The letter written yesterday is gone.",
+          "exampleMeaning": "The letter written yesterday is gone.",
+          "order": "Der gestern geschriebene Brief ist weg."
+        },
+        {
+          "id": "sen_c1_doch",
+          "prompt": "Komm doch einfach mal vorbei!",
+          "answer": "Just drop by sometime!",
+          "exampleMeaning": "Just drop by sometime!",
+          "order": "Komm doch einfach mal vorbei!"
+        },
+        {
+          "id": "sen_c1_muss",
+          "prompt": "Das muss schwer gewesen sein.",
+          "answer": "That must have been hard.",
+          "exampleMeaning": "That must have been hard.",
+          "order": "Das muss schwer gewesen sein."
+        },
+        {
+          "id": "sen_c1_geschweige",
+          "prompt": "Er kann kaum laufen, geschweige denn rennen.",
+          "answer": "He can hardly walk, let alone run.",
+          "exampleMeaning": "He can hardly walk, let alone run.",
+          "order": "Er kann kaum laufen, geschweige denn rennen."
+        },
+        {
+          "id": "sen_c1_bahnhof",
+          "prompt": "Ehrlich gesagt verstehe ich nur Bahnhof.",
+          "answer": "Honestly, it's all Greek to me.",
+          "exampleMeaning": "Honestly, it's all Greek to me.",
+          "order": "Ehrlich gesagt verstehe ich nur Bahnhof."
+        }
+      ]
+    }
+  ]
+}

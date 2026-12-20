@@ -1,0 +1,388 @@
+{
+  "id": "futuro",
+  "name": "Future and Conditional",
+  "concept": "farei, faria",
+  "description": "Speech uses vou + infinitive; writing and promises use the future (farei). The conditional (faria) is for wishes and politeness.",
+  "icon": "star",
+  "color": "#9D4EDD",
+  "requires": {
+    "perfeito": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Planner",
+      "label": "Title: Planner"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Dreamer",
+      "label": "Title: Dreamer"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Possibility",
+      "label": "Title: Master of Possibility"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fut_forms",
+      "title": "The Future",
+      "description": "-rei, -rá. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fut_falarei",
+          "prompt": "I will speak",
+          "answer": "falarei",
+          "audio": "falarei",
+          "meaning": "infinitive + -ei",
+          "example": "Amanhã falarei com o chefe.",
+          "exampleMeaning": "Tomorrow I'll speak to the boss.",
+          "cloze": "Amanhã [falarei] com o chefe.",
+          "clozeOptions": [
+            "falo",
+            "falaria"
+          ],
+          "clozeMeaning": "Tomorrow I'll speak to the boss."
+        },
+        {
+          "id": "fut_sera",
+          "prompt": "it will be",
+          "answer": "será",
+          "audio": "será",
+          "example": "Será um dia lindo.",
+          "exampleMeaning": "It will be a beautiful day.",
+          "cloze": "[Será] um dia lindo.",
+          "clozeOptions": [
+            "É",
+            "Seria"
+          ],
+          "clozeMeaning": "It will be a beautiful day."
+        },
+        {
+          "id": "fut_teremos",
+          "prompt": "we will have",
+          "answer": "teremos",
+          "audio": "teremos",
+          "example": "Teremos mais tempo.",
+          "exampleMeaning": "We'll have more time.",
+          "cloze": "[Teremos] mais tempo.",
+          "clozeOptions": [
+            "Temos",
+            "Teríamos"
+          ],
+          "clozeMeaning": "We'll have more time."
+        },
+        {
+          "id": "fut_farei",
+          "prompt": "I will do",
+          "answer": "farei",
+          "audio": "farei",
+          "meaning": "fazer → farei",
+          "example": "Farei o possível.",
+          "exampleMeaning": "I'll do my best.",
+          "cloze": "[Farei] o possível.",
+          "clozeOptions": [
+            "Faço",
+            "Faria"
+          ],
+          "clozeMeaning": "I'll do my best."
+        },
+        {
+          "id": "fut_direi",
+          "prompt": "I will say",
+          "answer": "direi",
+          "audio": "direi",
+          "meaning": "dizer → direi",
+          "example": "Não direi nada.",
+          "exampleMeaning": "I won't say anything.",
+          "cloze": "Não [direi] nada.",
+          "clozeOptions": [
+            "digo",
+            "diria"
+          ],
+          "clozeMeaning": "I won't say anything."
+        },
+        {
+          "id": "fut_trarao",
+          "prompt": "they will bring",
+          "answer": "trarão",
+          "audio": "trarão",
+          "meaning": "trazer → trarei",
+          "example": "Eles trarão a comida.",
+          "exampleMeaning": "They'll bring the food.",
+          "cloze": "Eles [trarão] a comida.",
+          "clozeOptions": [
+            "trazem",
+            "trariam"
+          ],
+          "clozeMeaning": "They'll bring the food."
+        }
+      ]
+    },
+    {
+      "id": "fut_cond",
+      "title": "The Conditional",
+      "description": "Would. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "fut_gostaria",
+          "prompt": "I'd like",
+          "answer": "eu gostaria",
+          "audio": "eu gostaria",
+          "example": "Eu gostaria de viajar mais.",
+          "exampleMeaning": "I'd like to travel more.",
+          "cloze": "Eu [gostaria] de viajar mais.",
+          "clozeOptions": [
+            "gosto",
+            "gostarei"
+          ],
+          "clozeMeaning": "I'd like to travel more."
+        },
+        {
+          "id": "fut_poderia",
+          "prompt": "could you",
+          "answer": "você poderia",
+          "audio": "você poderia",
+          "example": "Você poderia me ajudar?",
+          "exampleMeaning": "Could you help me?",
+          "cloze": "Você [poderia] me ajudar?",
+          "clozeOptions": [
+            "pode",
+            "poderá"
+          ],
+          "clozeMeaning": "Could you help me?"
+        },
+        {
+          "id": "fut_deveria",
+          "prompt": "you should",
+          "answer": "você deveria",
+          "audio": "você deveria",
+          "example": "Você deveria descansar.",
+          "exampleMeaning": "You should rest.",
+          "cloze": "Você [deveria] descansar.",
+          "clozeOptions": [
+            "deve",
+            "deverá"
+          ],
+          "clozeMeaning": "You should rest."
+        },
+        {
+          "id": "fut_seria",
+          "prompt": "it would be great",
+          "answer": "seria ótimo",
+          "audio": "seria ótimo",
+          "example": "Seria ótimo te ver.",
+          "exampleMeaning": "It would be great to see you.",
+          "cloze": "[Seria] ótimo te ver.",
+          "clozeOptions": [
+            "Será",
+            "É"
+          ],
+          "clozeMeaning": "It would be great to see you."
+        },
+        {
+          "id": "fut_no_seu_lugar",
+          "prompt": "if I were you",
+          "answer": "no seu lugar",
+          "audio": "no seu lugar",
+          "example": "No seu lugar, eu não faria isso.",
+          "exampleMeaning": "If I were you, I wouldn't do that.",
+          "cloze": "No seu [lugar], eu não faria isso.",
+          "clozeOptions": [
+            "caso",
+            "local"
+          ],
+          "clozeMeaning": "If I were you, I wouldn't do that."
+        },
+        {
+          "id": "fut_faria",
+          "prompt": "I would do",
+          "answer": "eu faria",
+          "audio": "eu faria",
+          "meaning": "fazer → faria",
+          "example": "Eu faria tudo de novo.",
+          "exampleMeaning": "I would do it all again.",
+          "cloze": "Eu [faria] tudo de novo.",
+          "clozeOptions": [
+            "farei",
+            "faço"
+          ],
+          "clozeMeaning": "I would do it all again."
+        }
+      ]
+    },
+    {
+      "id": "fut_speech",
+      "title": "Plans in Speech",
+      "description": "vou + infinitive, acho que. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fut_vou_fazer",
+          "prompt": "I'm going to do",
+          "answer": "vou fazer",
+          "audio": "vou fazer",
+          "meaning": "speech prefers ir + infinitive",
+          "example": "Amanhã vou fazer compras.",
+          "exampleMeaning": "Tomorrow I'm going shopping.",
+          "cloze": "Amanhã [vou] fazer compras.",
+          "clozeOptions": [
+            "farei",
+            "fui"
+          ],
+          "clozeMeaning": "Tomorrow I'm going shopping."
+        },
+        {
+          "id": "fut_acho_que",
+          "prompt": "I think it'll rain",
+          "answer": "acho que vai chover",
+          "audio": "acho que vai chover",
+          "example": "Acho que vai chover.",
+          "exampleMeaning": "I think it's going to rain.",
+          "cloze": "[Acho] que vai chover.",
+          "clozeOptions": [
+            "Sei",
+            "Penso de"
+          ],
+          "clozeMeaning": "I think it's going to rain."
+        },
+        {
+          "id": "fut_pretendo",
+          "prompt": "I intend",
+          "answer": "pretendo",
+          "audio": "pretendo",
+          "meaning": "pretender: intend",
+          "example": "Pretendo estudar no exterior.",
+          "exampleMeaning": "I intend to study abroad.",
+          "cloze": "[Pretendo] estudar no exterior.",
+          "clozeOptions": [
+            "Finjo",
+            "Penso"
+          ],
+          "clozeMeaning": "I intend to study abroad."
+        },
+        {
+          "id": "fut_tomara",
+          "prompt": "hopefully; let's hope",
+          "answer": "tomara que",
+          "audio": "tomara que",
+          "meaning": "tomara que + subjunctive",
+          "example": "Tomara que faça sol!",
+          "exampleMeaning": "Let's hope it's sunny!",
+          "cloze": "[Tomara] que faça sol!",
+          "clozeOptions": [
+            "Talvez",
+            "Acho"
+          ],
+          "clozeMeaning": "Let's hope it's sunny!"
+        },
+        {
+          "id": "fut_quem_sabe",
+          "prompt": "maybe; who knows",
+          "answer": "quem sabe",
+          "audio": "quem sabe",
+          "example": "Quem sabe a gente se vê amanhã.",
+          "exampleMeaning": "Maybe we'll see each other tomorrow.",
+          "cloze": "[Quem] sabe a gente se vê amanhã.",
+          "clozeOptions": [
+            "Que",
+            "Onde"
+          ],
+          "clozeMeaning": "Maybe we'll see each other tomorrow."
+        },
+        {
+          "id": "fut_daqui_pouco",
+          "prompt": "in a little while",
+          "answer": "daqui a pouco",
+          "audio": "daqui a pouco",
+          "example": "Volto daqui a pouco.",
+          "exampleMeaning": "I'll be back in a bit.",
+          "cloze": "Volto daqui a [pouco].",
+          "clozeOptions": [
+            "muito",
+            "tempo"
+          ],
+          "clozeMeaning": "I'll be back in a bit."
+        }
+      ]
+    }
+  ]
+}

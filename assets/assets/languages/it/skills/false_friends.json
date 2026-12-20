@@ -1,0 +1,190 @@
+{
+  "id": "false_friends",
+  "name": "False Friends",
+  "concept": "Words that look English and are not",
+  "description": "Una camera is a room, i parenti are all your relatives, and morbido just means soft. Learn the traps.",
+  "icon": "mask",
+  "color": "#8D99AE",
+  "requires": {
+    "lexicon": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Skeptic",
+      "label": "Title: Skeptic"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Trap Spotter",
+      "label": "Title: Trap Spotter"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Disguise",
+      "label": "Title: Master of Disguise"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "ff_traps",
+      "title": "Traps",
+      "description": "Looks English, means something else. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "ff_parenti",
+          "prompt": "i parenti",
+          "answer": "the relatives",
+          "meaning": "parents are i genitori"
+        },
+        {
+          "id": "ff_libreria",
+          "prompt": "la libreria",
+          "answer": "the bookshop",
+          "meaning": "a library is la biblioteca"
+        },
+        {
+          "id": "ff_morbido",
+          "prompt": "morbido",
+          "answer": "soft"
+        },
+        {
+          "id": "ff_fattoria",
+          "prompt": "la fattoria",
+          "answer": "the farm",
+          "meaning": "a factory is la fabbrica"
+        },
+        {
+          "id": "ff_attualmente",
+          "prompt": "attualmente",
+          "answer": "currently",
+          "meaning": "actually is in realtà"
+        },
+        {
+          "id": "ff_eventualmente",
+          "prompt": "eventualmente",
+          "answer": "if need be",
+          "meaning": "eventually is alla fine"
+        },
+        {
+          "id": "ff_magazzino",
+          "prompt": "il magazzino",
+          "answer": "the warehouse",
+          "meaning": "a magazine is una rivista"
+        },
+        {
+          "id": "ff_confetti",
+          "prompt": "i confetti",
+          "answer": "sugared almonds"
+        }
+      ]
+    },
+    {
+      "id": "ff_more",
+      "title": "More Traps",
+      "description": "Familiar but different. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "ff_annoiato",
+          "prompt": "annoiato",
+          "answer": "bored",
+          "meaning": "annoyed is infastidito"
+        },
+        {
+          "id": "ff_bravo",
+          "prompt": "bravo",
+          "answer": "good; skilful",
+          "meaning": "brave is coraggioso"
+        },
+        {
+          "id": "ff_cantina",
+          "prompt": "la cantina",
+          "answer": "the cellar"
+        },
+        {
+          "id": "ff_educato",
+          "prompt": "educato",
+          "answer": "polite; well-mannered",
+          "meaning": "educated is istruito"
+        },
+        {
+          "id": "ff_fame",
+          "prompt": "la fame",
+          "answer": "hunger",
+          "meaning": "fame is la fama"
+        },
+        {
+          "id": "ff_firma",
+          "prompt": "la firma",
+          "answer": "the signature"
+        },
+        {
+          "id": "ff_crudo",
+          "prompt": "crudo",
+          "answer": "raw"
+        },
+        {
+          "id": "ff_simpatico_ff",
+          "prompt": "simpatia",
+          "answer": "liking; friendliness",
+          "meaning": "sympathy is la compassione"
+        }
+      ]
+    }
+  ]
+}

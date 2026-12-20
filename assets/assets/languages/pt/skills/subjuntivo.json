@@ -1,0 +1,390 @@
+{
+  "id": "subjuntivo",
+  "name": "Subjunctive",
+  "concept": "que eu seja, quando eu tiver",
+  "description": "The present subjunctive follows wishes, doubts and feelings. And Portuguese has a future subjunctive: quando eu puder, se você quiser.",
+  "icon": "verb",
+  "color": "#E07A9B",
+  "requires": {
+    "futuro": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Doubter",
+      "label": "Title: Doubter"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Wisher",
+      "label": "Title: Wisher"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Moods",
+      "label": "Title: Master of Moods"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "subj_present",
+      "title": "Present Subjunctive",
+      "description": "espero que, quero que. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "subj_seja",
+          "prompt": "that it is (subjunctive)",
+          "answer": "que seja",
+          "audio": "que seja",
+          "meaning": "ser → seja",
+          "example": "Espero que seja verdade.",
+          "exampleMeaning": "I hope it is true.",
+          "cloze": "Espero que [seja] verdade.",
+          "clozeOptions": [
+            "é",
+            "será"
+          ],
+          "clozeMeaning": "I hope it is true."
+        },
+        {
+          "id": "subj_venha",
+          "prompt": "that you come (subjunctive)",
+          "answer": "que você venha",
+          "audio": "que você venha",
+          "meaning": "vir → venha",
+          "example": "Quero que você venha comigo.",
+          "exampleMeaning": "I want you to come with me.",
+          "cloze": "Quero que você [venha] comigo.",
+          "clozeOptions": [
+            "vem",
+            "virá"
+          ],
+          "clozeMeaning": "I want you to come with me."
+        },
+        {
+          "id": "subj_esteja",
+          "prompt": "that you are (state, subjunctive)",
+          "answer": "que esteja",
+          "audio": "que esteja",
+          "meaning": "estar → esteja",
+          "example": "Espero que você esteja bem.",
+          "exampleMeaning": "I hope you are well.",
+          "cloze": "Espero que você [esteja] bem.",
+          "clozeOptions": [
+            "está",
+            "estará"
+          ],
+          "clozeMeaning": "I hope you are well."
+        },
+        {
+          "id": "subj_fale",
+          "prompt": "that he speaks (subjunctive)",
+          "answer": "que fale",
+          "audio": "que fale",
+          "meaning": "-ar → -e",
+          "example": "Peço que ele fale mais devagar.",
+          "exampleMeaning": "I ask him to speak more slowly.",
+          "cloze": "Peço que ele [fale] mais devagar.",
+          "clozeOptions": [
+            "fala",
+            "falará"
+          ],
+          "clozeMeaning": "I ask him to speak more slowly."
+        },
+        {
+          "id": "subj_talvez",
+          "prompt": "maybe",
+          "answer": "talvez",
+          "audio": "talvez",
+          "meaning": "talvez + subjunctive",
+          "example": "Talvez ele tenha razão.",
+          "exampleMeaning": "Maybe he is right.",
+          "cloze": "[Talvez] ele tenha razão.",
+          "clozeOptions": [
+            "Tomara",
+            "Acho"
+          ],
+          "clozeMeaning": "Maybe he is right."
+        },
+        {
+          "id": "subj_e_importante",
+          "prompt": "it's important that",
+          "answer": "é importante que",
+          "audio": "é importante que",
+          "example": "É importante que você saiba.",
+          "exampleMeaning": "It's important that you know.",
+          "cloze": "É importante que você [saiba].",
+          "clozeOptions": [
+            "sabe",
+            "saberá"
+          ],
+          "clozeMeaning": "It's important that you know."
+        }
+      ]
+    },
+    {
+      "id": "subj_future",
+      "title": "Future Subjunctive",
+      "description": "quando eu tiver, se você quiser. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "subj_quando_tiver",
+          "prompt": "when I have",
+          "answer": "quando eu tiver",
+          "audio": "quando eu tiver",
+          "meaning": "quando + future subjunctive",
+          "example": "Quando eu tiver tempo, te ligo.",
+          "exampleMeaning": "When I have time, I'll call you.",
+          "cloze": "Quando eu [tiver] tempo, te ligo.",
+          "clozeOptions": [
+            "tenho",
+            "tenha"
+          ],
+          "clozeMeaning": "When I have time, I'll call you."
+        },
+        {
+          "id": "subj_se_quiser",
+          "prompt": "if you want",
+          "answer": "se você quiser",
+          "audio": "se você quiser",
+          "meaning": "se + future subjunctive",
+          "example": "Se você quiser, a gente vai.",
+          "exampleMeaning": "If you want, we'll go.",
+          "cloze": "Se você [quiser], a gente vai.",
+          "clozeOptions": [
+            "quer",
+            "queira"
+          ],
+          "clozeMeaning": "If you want, we'll go."
+        },
+        {
+          "id": "subj_se_puder",
+          "prompt": "if I can",
+          "answer": "se eu puder",
+          "audio": "se eu puder",
+          "example": "Se eu puder, eu vou.",
+          "exampleMeaning": "If I can, I'll go.",
+          "cloze": "Se eu [puder], eu vou.",
+          "clozeOptions": [
+            "posso",
+            "possa"
+          ],
+          "clozeMeaning": "If I can, I'll go."
+        },
+        {
+          "id": "subj_quando_chegar",
+          "prompt": "when you arrive",
+          "answer": "quando você chegar",
+          "audio": "quando você chegar",
+          "meaning": "-ar verbs: like the infinitive",
+          "example": "Me avise quando você chegar.",
+          "exampleMeaning": "Let me know when you arrive.",
+          "cloze": "Me avise quando você [chegar].",
+          "clozeOptions": [
+            "chega",
+            "chegue"
+          ],
+          "clozeMeaning": "Let me know when you arrive."
+        },
+        {
+          "id": "subj_assim_que",
+          "prompt": "as soon as",
+          "answer": "assim que",
+          "audio": "assim que",
+          "example": "Assim que eu souber, te conto.",
+          "exampleMeaning": "As soon as I know, I'll tell you.",
+          "cloze": "[Assim] que eu souber, te conto.",
+          "clozeOptions": [
+            "Tão",
+            "Logo"
+          ],
+          "clozeMeaning": "As soon as I know, I'll tell you."
+        },
+        {
+          "id": "subj_o_que_for",
+          "prompt": "whatever it takes",
+          "answer": "o que for preciso",
+          "audio": "o que for preciso",
+          "example": "Farei o que for preciso.",
+          "exampleMeaning": "I'll do whatever it takes.",
+          "cloze": "Farei o que [for] preciso.",
+          "clozeOptions": [
+            "é",
+            "seja"
+          ],
+          "clozeMeaning": "I'll do whatever it takes."
+        }
+      ]
+    },
+    {
+      "id": "subj_triggers",
+      "title": "Triggers",
+      "description": "embora, para que, antes que. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "subj_embora",
+          "prompt": "although",
+          "answer": "embora",
+          "audio": "embora",
+          "meaning": "embora + subjunctive",
+          "example": "Embora esteja cansado, vou sair.",
+          "exampleMeaning": "Although I'm tired, I'm going out.",
+          "cloze": "[Embora] esteja cansado, vou sair.",
+          "clozeOptions": [
+            "Porque",
+            "Como"
+          ],
+          "clozeMeaning": "Although I'm tired, I'm going out."
+        },
+        {
+          "id": "subj_para_que",
+          "prompt": "so that",
+          "answer": "para que",
+          "audio": "para que",
+          "example": "Falo devagar para que você entenda.",
+          "exampleMeaning": "I speak slowly so that you understand.",
+          "cloze": "Falo devagar [para que] você entenda.",
+          "clozeOptions": [
+            "porque",
+            "embora"
+          ],
+          "clozeMeaning": "I speak slowly so that you understand."
+        },
+        {
+          "id": "subj_antes_que",
+          "prompt": "before (+ subjunctive)",
+          "answer": "antes que",
+          "audio": "antes que",
+          "example": "Vamos embora antes que chova.",
+          "exampleMeaning": "Let's go before it rains.",
+          "cloze": "Vamos embora [antes que] chova.",
+          "clozeOptions": [
+            "depois que",
+            "porque"
+          ],
+          "clozeMeaning": "Let's go before it rains."
+        },
+        {
+          "id": "subj_caso",
+          "prompt": "in case; if",
+          "answer": "caso",
+          "audio": "caso",
+          "meaning": "caso + subjunctive",
+          "example": "Caso precise, me ligue.",
+          "exampleMeaning": "If you need anything, call me.",
+          "cloze": "[Caso] precise, me ligue.",
+          "clozeOptions": [
+            "Se",
+            "Quando"
+          ],
+          "clozeMeaning": "If you need anything, call me."
+        },
+        {
+          "id": "subj_a_nao_ser",
+          "prompt": "unless",
+          "answer": "a não ser que",
+          "audio": "a não ser que",
+          "example": "Vou, a não ser que chova.",
+          "exampleMeaning": "I'll go, unless it rains.",
+          "cloze": "Vou, a não ser [que] chova.",
+          "clozeOptions": [
+            "se",
+            "quando"
+          ],
+          "clozeMeaning": "I'll go, unless it rains."
+        },
+        {
+          "id": "subj_duvido",
+          "prompt": "I doubt that",
+          "answer": "duvido que",
+          "audio": "duvido que",
+          "example": "Duvido que ele venha.",
+          "exampleMeaning": "I doubt he'll come.",
+          "cloze": "Duvido que ele [venha].",
+          "clozeOptions": [
+            "vem",
+            "virá"
+          ],
+          "clozeMeaning": "I doubt he'll come."
+        }
+      ]
+    }
+  ]
+}

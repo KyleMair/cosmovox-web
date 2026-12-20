@@ -1,0 +1,301 @@
+{
+  "id": "perfect",
+  "name": "Present Perfect",
+  "concept": "He comido, has visto",
+  "description": "Haber + participle for what has happened: he comido, I have eaten. Common in Spain for today; Latin America prefers the preterite.",
+  "icon": "verb",
+  "color": "#C9628A",
+  "requires": {
+    "past": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Witness",
+      "label": "Title: Witness"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Chronicler",
+      "label": "Title: Chronicler"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Perfect",
+      "label": "Title: Master of the Perfect"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "perf_forms",
+      "title": "He, Has, Ha",
+      "description": "He hablado, ha comido. (A2)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "perf_he_comido",
+          "prompt": "I have eaten",
+          "answer": "he comido",
+          "audio": "he comido",
+          "meaning": "-ar → -ado, -er/-ir → -ido",
+          "example": "Ya he comido, gracias.",
+          "exampleMeaning": "I've already eaten, thanks.",
+          "cloze": "Ya he [comido], gracias.",
+          "clozeOptions": [
+            "comí",
+            "como"
+          ],
+          "clozeMeaning": "I've already eaten, thanks."
+        },
+        {
+          "id": "perf_has_estado",
+          "prompt": "you have been",
+          "answer": "has estado",
+          "audio": "has estado",
+          "example": "¿Has estado en México?",
+          "exampleMeaning": "Have you been to Mexico?",
+          "cloze": "¿Has [estado] en México?",
+          "clozeOptions": [
+            "estás",
+            "estuviste"
+          ],
+          "clozeMeaning": "Have you been to Mexico?"
+        },
+        {
+          "id": "perf_ha_llegado",
+          "prompt": "has arrived",
+          "answer": "ha llegado",
+          "audio": "ha llegado",
+          "example": "El paquete ha llegado.",
+          "exampleMeaning": "The package has arrived.",
+          "cloze": "El paquete ha [llegado].",
+          "clozeOptions": [
+            "llega",
+            "llegó"
+          ],
+          "clozeMeaning": "The package has arrived."
+        },
+        {
+          "id": "perf_hemos_terminado",
+          "prompt": "we have finished",
+          "answer": "hemos terminado",
+          "audio": "hemos terminado",
+          "example": "Por fin hemos terminado.",
+          "exampleMeaning": "We've finally finished.",
+          "cloze": "Por fin [hemos] terminado.",
+          "clozeOptions": [
+            "habemos",
+            "han"
+          ],
+          "clozeMeaning": "We've finally finished."
+        },
+        {
+          "id": "perf_han_salido",
+          "prompt": "they have gone out",
+          "answer": "han salido",
+          "audio": "han salido",
+          "example": "Los niños han salido a jugar.",
+          "exampleMeaning": "The kids have gone out to play.",
+          "cloze": "Los niños [han] salido a jugar.",
+          "clozeOptions": [
+            "ha",
+            "hemos"
+          ],
+          "clozeMeaning": "The kids have gone out to play."
+        },
+        {
+          "id": "perf_nunca_he",
+          "prompt": "I have never seen",
+          "answer": "nunca he visto",
+          "audio": "nunca he visto",
+          "meaning": "visto: irregular participle of ver",
+          "example": "Nunca he visto la nieve.",
+          "exampleMeaning": "I've never seen snow.",
+          "cloze": "Nunca he [visto] la nieve.",
+          "clozeOptions": [
+            "vido",
+            "veído"
+          ],
+          "clozeMeaning": "I've never seen snow."
+        }
+      ]
+    },
+    {
+      "id": "perf_irregular",
+      "title": "Irregular Participles",
+      "description": "Hecho, dicho, escrito, roto. (A2)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "perf_hecho",
+          "prompt": "I have done; I have made",
+          "answer": "he hecho",
+          "audio": "he hecho",
+          "meaning": "hacer → hecho",
+          "example": "¿Qué has hecho hoy?",
+          "exampleMeaning": "What have you done today?",
+          "cloze": "¿Qué has [hecho] hoy?",
+          "clozeOptions": [
+            "hacido",
+            "hizo"
+          ],
+          "clozeMeaning": "What have you done today?"
+        },
+        {
+          "id": "perf_dicho",
+          "prompt": "he has said",
+          "answer": "ha dicho",
+          "audio": "ha dicho",
+          "meaning": "decir → dicho",
+          "example": "¿Qué te ha dicho?",
+          "exampleMeaning": "What has he told you?",
+          "cloze": "¿Qué te ha [dicho]?",
+          "clozeOptions": [
+            "decido",
+            "dijo"
+          ],
+          "clozeMeaning": "What has he told you?"
+        },
+        {
+          "id": "perf_escrito",
+          "prompt": "you have written",
+          "answer": "has escrito",
+          "audio": "has escrito",
+          "meaning": "escribir → escrito",
+          "example": "¿Has escrito el correo?",
+          "exampleMeaning": "Have you written the email?",
+          "cloze": "¿Has [escrito] el correo?",
+          "clozeOptions": [
+            "escribido",
+            "escribiste"
+          ],
+          "clozeMeaning": "Have you written the email?"
+        },
+        {
+          "id": "perf_roto",
+          "prompt": "it has broken",
+          "answer": "se ha roto",
+          "audio": "se ha roto",
+          "meaning": "romper → roto",
+          "example": "Se ha roto la ventana.",
+          "exampleMeaning": "The window has broken.",
+          "cloze": "Se ha [roto] la ventana.",
+          "clozeOptions": [
+            "rompido",
+            "rompió"
+          ],
+          "clozeMeaning": "The window has broken."
+        },
+        {
+          "id": "perf_puesto",
+          "prompt": "I have put",
+          "answer": "he puesto",
+          "audio": "he puesto",
+          "meaning": "poner → puesto",
+          "example": "¿Dónde he puesto las llaves?",
+          "exampleMeaning": "Where have I put the keys?",
+          "cloze": "¿Dónde he [puesto] las llaves?",
+          "clozeOptions": [
+            "ponido",
+            "puse"
+          ],
+          "clozeMeaning": "Where have I put the keys?"
+        },
+        {
+          "id": "perf_vuelto",
+          "prompt": "they have come back",
+          "answer": "han vuelto",
+          "audio": "han vuelto",
+          "meaning": "volver → vuelto",
+          "example": "Ya han vuelto de vacaciones.",
+          "exampleMeaning": "They've already come back from vacation.",
+          "cloze": "Ya han [vuelto] de vacaciones.",
+          "clozeOptions": [
+            "volvido",
+            "volvieron"
+          ],
+          "clozeMeaning": "They've already come back from vacation."
+        },
+        {
+          "id": "perf_abierto",
+          "prompt": "it's open",
+          "answer": "está abierto",
+          "audio": "está abierto",
+          "meaning": "abrir → abierto, also an adjective",
+          "example": "El museo está abierto hoy.",
+          "exampleMeaning": "The museum is open today.",
+          "cloze": "El museo está [abierto] hoy.",
+          "clozeOptions": [
+            "abrido",
+            "abre"
+          ],
+          "clozeMeaning": "The museum is open today."
+        }
+      ]
+    }
+  ]
+}

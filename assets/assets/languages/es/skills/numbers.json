@@ -1,0 +1,395 @@
+{
+  "id": "numbers",
+  "name": "Numbers & Time",
+  "concept": "Counting, clock time, days and months",
+  "description": "Count to a hundred, tell the time, and name the days and months.",
+  "icon": "alphabet",
+  "color": "#F28F3B",
+  "requires": {
+    "lexicon": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which Spanish matches?",
+    "typed": "Type it in Spanish",
+    "listen_choice": "Which did you hear?",
+    "speak": "Say it aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Counter",
+      "label": "Title: Counter"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Timekeeper",
+      "label": "Title: Timekeeper"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2,500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Numbers",
+      "label": "Title: Master of Numbers"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "num_1_10",
+      "title": "One to Ten",
+      "description": "Cero to diez. (A1)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "num_0",
+          "prompt": "0",
+          "answer": "cero",
+          "audio": "cero"
+        },
+        {
+          "id": "num_1",
+          "prompt": "1",
+          "answer": "uno",
+          "meaning": "un / una before a noun",
+          "audio": "uno"
+        },
+        {
+          "id": "num_2",
+          "prompt": "2",
+          "answer": "dos",
+          "audio": "dos"
+        },
+        {
+          "id": "num_3",
+          "prompt": "3",
+          "answer": "tres",
+          "audio": "tres"
+        },
+        {
+          "id": "num_4",
+          "prompt": "4",
+          "answer": "cuatro",
+          "audio": "cuatro"
+        },
+        {
+          "id": "num_5",
+          "prompt": "5",
+          "answer": "cinco",
+          "audio": "cinco"
+        },
+        {
+          "id": "num_6",
+          "prompt": "6",
+          "answer": "seis",
+          "audio": "seis"
+        },
+        {
+          "id": "num_7",
+          "prompt": "7",
+          "answer": "siete",
+          "audio": "siete"
+        },
+        {
+          "id": "num_8",
+          "prompt": "8",
+          "answer": "ocho",
+          "audio": "ocho"
+        },
+        {
+          "id": "num_9",
+          "prompt": "9",
+          "answer": "nueve",
+          "audio": "nueve"
+        },
+        {
+          "id": "num_10",
+          "prompt": "10",
+          "answer": "diez",
+          "audio": "diez"
+        }
+      ]
+    },
+    {
+      "id": "num_11_100",
+      "title": "Eleven to a Hundred",
+      "description": "Once, quince, veinte, treinta y uno, cien. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "num_11",
+          "prompt": "11",
+          "answer": "once",
+          "audio": "once"
+        },
+        {
+          "id": "num_12",
+          "prompt": "12",
+          "answer": "doce",
+          "audio": "doce"
+        },
+        {
+          "id": "num_15",
+          "prompt": "15",
+          "answer": "quince",
+          "audio": "quince"
+        },
+        {
+          "id": "num_16",
+          "prompt": "16",
+          "answer": "dieciséis",
+          "accept": [
+            "dieciseis"
+          ],
+          "meaning": "one word from 16 to 29",
+          "audio": "dieciséis"
+        },
+        {
+          "id": "num_20",
+          "prompt": "20",
+          "answer": "veinte",
+          "audio": "veinte"
+        },
+        {
+          "id": "num_22",
+          "prompt": "22",
+          "answer": "veintidós",
+          "accept": [
+            "veintidos"
+          ],
+          "audio": "veintidós"
+        },
+        {
+          "id": "num_30",
+          "prompt": "30",
+          "answer": "treinta",
+          "audio": "treinta"
+        },
+        {
+          "id": "num_31",
+          "prompt": "31",
+          "answer": "treinta y uno",
+          "meaning": "from 31: tens + y + units",
+          "audio": "treinta y uno"
+        },
+        {
+          "id": "num_50",
+          "prompt": "50",
+          "answer": "cincuenta",
+          "audio": "cincuenta"
+        },
+        {
+          "id": "num_100",
+          "prompt": "100",
+          "answer": "cien",
+          "meaning": "ciento before other numbers: ciento uno",
+          "audio": "cien"
+        }
+      ]
+    },
+    {
+      "id": "num_time",
+      "title": "Telling the Time",
+      "description": "¿Qué hora es? Es la una, son las dos y media. (A1)",
+      "xpPerCard": 13,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "num_es_la_una",
+          "prompt": "It's one o'clock",
+          "answer": "es la una",
+          "meaning": "singular for one o'clock",
+          "audio": "es la una"
+        },
+        {
+          "id": "num_son_las_dos",
+          "prompt": "It's two o'clock",
+          "answer": "son las dos",
+          "meaning": "plural from two",
+          "audio": "son las dos"
+        },
+        {
+          "id": "num_y_media",
+          "prompt": "It's half past three",
+          "answer": "son las tres y media",
+          "audio": "son las tres y media"
+        },
+        {
+          "id": "num_y_cuarto",
+          "prompt": "It's quarter past four",
+          "answer": "son las cuatro y cuarto",
+          "audio": "son las cuatro y cuarto"
+        },
+        {
+          "id": "num_menos_cuarto",
+          "prompt": "It's quarter to six",
+          "answer": "son las seis menos cuarto",
+          "meaning": "menos: minus",
+          "audio": "son las seis menos cuarto"
+        },
+        {
+          "id": "num_a_las",
+          "prompt": "at eight",
+          "answer": "a las ocho",
+          "audio": "a las ocho"
+        },
+        {
+          "id": "num_mediodia",
+          "prompt": "noon",
+          "answer": "el mediodía",
+          "accept": [
+            "el mediodia",
+            "mediodia",
+            "mediodía"
+          ],
+          "audio": "el mediodía"
+        },
+        {
+          "id": "num_de_la_manana",
+          "prompt": "in the morning",
+          "answer": "de la mañana",
+          "accept": [
+            "de la manana"
+          ],
+          "meaning": "son las siete de la mañana",
+          "audio": "de la mañana"
+        }
+      ]
+    },
+    {
+      "id": "num_days",
+      "title": "Days and Months",
+      "description": "Lunes to domingo, enero to diciembre. No capital letters! (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "num_lunes",
+          "prompt": "Monday",
+          "answer": "lunes",
+          "meaning": "the week starts on Monday; no capitals",
+          "audio": "lunes"
+        },
+        {
+          "id": "num_martes",
+          "prompt": "Tuesday",
+          "answer": "martes",
+          "audio": "martes"
+        },
+        {
+          "id": "num_miercoles",
+          "prompt": "Wednesday",
+          "answer": "miércoles",
+          "accept": [
+            "miercoles"
+          ],
+          "audio": "miércoles"
+        },
+        {
+          "id": "num_jueves",
+          "prompt": "Thursday",
+          "answer": "jueves",
+          "audio": "jueves"
+        },
+        {
+          "id": "num_viernes",
+          "prompt": "Friday",
+          "answer": "viernes",
+          "audio": "viernes"
+        },
+        {
+          "id": "num_sabado",
+          "prompt": "Saturday",
+          "answer": "sábado",
+          "accept": [
+            "sabado"
+          ],
+          "audio": "sábado"
+        },
+        {
+          "id": "num_domingo",
+          "prompt": "Sunday",
+          "answer": "domingo",
+          "audio": "domingo"
+        },
+        {
+          "id": "num_enero",
+          "prompt": "January",
+          "answer": "enero",
+          "audio": "enero"
+        },
+        {
+          "id": "num_julio",
+          "prompt": "July",
+          "answer": "julio",
+          "audio": "julio"
+        },
+        {
+          "id": "num_diciembre",
+          "prompt": "December",
+          "answer": "diciembre",
+          "audio": "diciembre"
+        }
+      ]
+    }
+  ]
+}

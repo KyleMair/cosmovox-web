@@ -1,0 +1,190 @@
+{
+  "id": "false_friends",
+  "name": "False Friends",
+  "concept": "Words that look English and are not",
+  "description": "puxar means pull, os parentes are all your relatives, and assistir is to watch. Learn the traps.",
+  "icon": "mask",
+  "color": "#8D99AE",
+  "requires": {
+    "lexicon": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Skeptic",
+      "label": "Title: Skeptic"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Trap Spotter",
+      "label": "Title: Trap Spotter"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Disguise",
+      "label": "Title: Master of Disguise"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "ff_traps",
+      "title": "Traps",
+      "description": "Looks English, means something else. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "ff_puxe",
+          "prompt": "puxe",
+          "answer": "pull (on doors)",
+          "meaning": "push is empurre"
+        },
+        {
+          "id": "ff_parentes",
+          "prompt": "os parentes",
+          "answer": "the relatives",
+          "meaning": "parents are os pais"
+        },
+        {
+          "id": "ff_livraria",
+          "prompt": "a livraria",
+          "answer": "the bookshop",
+          "meaning": "a library is a biblioteca"
+        },
+        {
+          "id": "ff_assistir",
+          "prompt": "assistir",
+          "answer": "to watch (TV, a film)"
+        },
+        {
+          "id": "ff_pretender",
+          "prompt": "pretender",
+          "answer": "to intend",
+          "meaning": "pretend is fingir"
+        },
+        {
+          "id": "ff_esquisito",
+          "prompt": "esquisito",
+          "answer": "strange; weird",
+          "meaning": "exquisite is requintado"
+        },
+        {
+          "id": "ff_atualmente",
+          "prompt": "atualmente",
+          "answer": "currently",
+          "meaning": "actually is na verdade"
+        },
+        {
+          "id": "ff_propaganda",
+          "prompt": "a propaganda",
+          "answer": "the advert"
+        }
+      ]
+    },
+    {
+      "id": "ff_more",
+      "title": "More Traps",
+      "description": "Familiar but different. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "ff_costume",
+          "prompt": "o costume",
+          "answer": "the habit; the custom",
+          "meaning": "a costume is a fantasia"
+        },
+        {
+          "id": "ff_borracha",
+          "prompt": "a borracha",
+          "answer": "the rubber; the eraser"
+        },
+        {
+          "id": "ff_cigarro",
+          "prompt": "o cigarro",
+          "answer": "the cigarette",
+          "meaning": "a cigar is o charuto"
+        },
+        {
+          "id": "ff_educado",
+          "prompt": "educado",
+          "answer": "polite",
+          "meaning": "educated is instruído"
+        },
+        {
+          "id": "ff_injuria",
+          "prompt": "a injúria",
+          "answer": "the insult",
+          "meaning": "an injury is um ferimento"
+        },
+        {
+          "id": "ff_data",
+          "prompt": "a data",
+          "answer": "the date (calendar)"
+        },
+        {
+          "id": "ff_balcao",
+          "prompt": "o balcão",
+          "answer": "the counter"
+        },
+        {
+          "id": "ff_lanche",
+          "prompt": "o lanche",
+          "answer": "the snack",
+          "meaning": "lunch is o almoço"
+        }
+      ]
+    }
+  ]
+}

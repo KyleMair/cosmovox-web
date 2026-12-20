@@ -1,0 +1,341 @@
+{
+  "id": "etre_avoir",
+  "name": "Être & Avoir",
+  "concept": "To be and to have",
+  "description": "The two verbs that hold French together. Both are irregular and both help make the past tense, so they come first.",
+  "icon": "verb",
+  "color": "#E0C84F",
+  "requires": {
+    "articles": 6
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which French matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it in French",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Foundation Layer",
+      "label": "Title: Foundation Layer"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Keystone",
+      "label": "Title: Keystone"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Être",
+      "label": "Title: Master of Être"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "ea_etre",
+      "title": "Être: To Be",
+      "description": "je suis, tu es, il est. (A1)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "ea_je_suis",
+          "prompt": "I am",
+          "answer": "je suis",
+          "audio": "je suis",
+          "example": "Je suis étudiant.",
+          "exampleMeaning": "I'm a student.",
+          "cloze": "Je [suis] étudiant.",
+          "clozeOptions": [
+            "es",
+            "est"
+          ],
+          "clozeMeaning": "I'm a student."
+        },
+        {
+          "id": "ea_tu_es",
+          "prompt": "you are (one friend)",
+          "answer": "tu es",
+          "audio": "tu es",
+          "meaning": "tu: one person you know well",
+          "example": "Tu es fatigué ?",
+          "exampleMeaning": "Are you tired?",
+          "cloze": "Tu [es] fatigué ?",
+          "clozeOptions": [
+            "suis",
+            "sommes"
+          ],
+          "clozeMeaning": "Are you tired?"
+        },
+        {
+          "id": "ea_il_est",
+          "prompt": "he is; it is",
+          "answer": "il est",
+          "audio": "il est",
+          "example": "Il est français.",
+          "exampleMeaning": "He's French.",
+          "cloze": "Il [est] français.",
+          "clozeOptions": [
+            "es",
+            "sont"
+          ],
+          "clozeMeaning": "He's French."
+        },
+        {
+          "id": "ea_elle_est",
+          "prompt": "she is; it is",
+          "answer": "elle est",
+          "audio": "elle est",
+          "example": "Elle est médecin.",
+          "exampleMeaning": "She's a doctor.",
+          "cloze": "Elle [est] médecin.",
+          "clozeOptions": [
+            "es",
+            "sont"
+          ],
+          "clozeMeaning": "She's a doctor."
+        },
+        {
+          "id": "ea_nous_sommes",
+          "prompt": "we are",
+          "answer": "nous sommes",
+          "audio": "nous sommes",
+          "example": "Nous sommes prêts.",
+          "exampleMeaning": "We're ready.",
+          "cloze": "Nous [sommes] prêts.",
+          "clozeOptions": [
+            "êtes",
+            "sont"
+          ],
+          "clozeMeaning": "We're ready."
+        },
+        {
+          "id": "ea_vous_etes",
+          "prompt": "you are (polite or plural)",
+          "answer": "vous êtes",
+          "audio": "vous êtes",
+          "meaning": "vous: a stranger, or more than one person",
+          "example": "Vous êtes très gentil.",
+          "exampleMeaning": "You're very kind.",
+          "cloze": "Vous [êtes] très gentil.",
+          "clozeOptions": [
+            "sommes",
+            "est"
+          ],
+          "clozeMeaning": "You're very kind."
+        },
+        {
+          "id": "ea_ils_sont",
+          "prompt": "they are",
+          "answer": "ils sont",
+          "audio": "ils sont",
+          "meaning": "elles for a group of only women",
+          "example": "Ils sont ici.",
+          "exampleMeaning": "They are here.",
+          "cloze": "Ils [sont] ici.",
+          "clozeOptions": [
+            "est",
+            "sommes"
+          ],
+          "clozeMeaning": "They are here."
+        },
+        {
+          "id": "ea_c_est",
+          "prompt": "it is; this is",
+          "answer": "c'est",
+          "audio": "c'est",
+          "meaning": "the everyday way to say \"it's\"",
+          "example": "C'est bon !",
+          "exampleMeaning": "It's good!",
+          "cloze": "[C'est] bon !",
+          "clozeOptions": [
+            "Il est",
+            "Elle est"
+          ],
+          "clozeMeaning": "It's good!"
+        }
+      ]
+    },
+    {
+      "id": "ea_avoir",
+      "title": "Avoir: To Have",
+      "description": "j'ai, tu as, il a. (A1)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "ea_j_ai",
+          "prompt": "I have",
+          "answer": "j'ai",
+          "audio": "j'ai",
+          "example": "J'ai un frère.",
+          "exampleMeaning": "I have a brother.",
+          "cloze": "J'[ai] un frère.",
+          "clozeOptions": [
+            "as",
+            "a"
+          ],
+          "clozeMeaning": "I have a brother."
+        },
+        {
+          "id": "ea_tu_as",
+          "prompt": "you have",
+          "answer": "tu as",
+          "audio": "tu as",
+          "example": "Tu as un stylo ?",
+          "exampleMeaning": "Do you have a pen?",
+          "cloze": "Tu [as] un stylo ?",
+          "clozeOptions": [
+            "ai",
+            "avez"
+          ],
+          "clozeMeaning": "Do you have a pen?"
+        },
+        {
+          "id": "ea_il_a",
+          "prompt": "he has",
+          "answer": "il a",
+          "audio": "il a",
+          "example": "Il a une voiture.",
+          "exampleMeaning": "He has a car.",
+          "cloze": "Il [a] une voiture.",
+          "clozeOptions": [
+            "as",
+            "ont"
+          ],
+          "clozeMeaning": "He has a car."
+        },
+        {
+          "id": "ea_nous_avons",
+          "prompt": "we have",
+          "answer": "nous avons",
+          "audio": "nous avons",
+          "example": "Nous avons le temps.",
+          "exampleMeaning": "We have time.",
+          "cloze": "Nous [avons] le temps.",
+          "clozeOptions": [
+            "avez",
+            "ont"
+          ],
+          "clozeMeaning": "We have time."
+        },
+        {
+          "id": "ea_vous_avez",
+          "prompt": "you have (polite or plural)",
+          "answer": "vous avez",
+          "audio": "vous avez",
+          "example": "Vous avez des enfants ?",
+          "exampleMeaning": "Do you have children?",
+          "cloze": "Vous [avez] des enfants ?",
+          "clozeOptions": [
+            "avons",
+            "ont"
+          ],
+          "clozeMeaning": "Do you have children?"
+        },
+        {
+          "id": "ea_ils_ont",
+          "prompt": "they have",
+          "answer": "ils ont",
+          "audio": "ils ont",
+          "meaning": "said \"eel-zon\"; ils sont is \"eel-son\"",
+          "example": "Ils ont un chien.",
+          "exampleMeaning": "They have a dog.",
+          "cloze": "Ils [ont] un chien.",
+          "clozeOptions": [
+            "sont",
+            "a"
+          ],
+          "clozeMeaning": "They have a dog."
+        },
+        {
+          "id": "ea_j_ai_faim",
+          "prompt": "I'm hungry",
+          "answer": "j'ai faim",
+          "audio": "j'ai faim",
+          "meaning": "French has hunger: avoir faim",
+          "example": "J'ai faim, on mange ?",
+          "exampleMeaning": "I'm hungry, shall we eat?",
+          "cloze": "J'ai [faim], on mange ?",
+          "clozeOptions": [
+            "soif",
+            "froid"
+          ],
+          "clozeMeaning": "I'm hungry, shall we eat?"
+        },
+        {
+          "id": "ea_j_ai_vingt_ans",
+          "prompt": "I'm twenty",
+          "answer": "j'ai vingt ans",
+          "audio": "j'ai vingt ans",
+          "meaning": "age uses avoir: I have twenty years",
+          "example": "Moi, j'ai vingt ans.",
+          "exampleMeaning": "Me, I'm twenty.",
+          "cloze": "Moi, j'ai vingt [ans].",
+          "clozeOptions": [
+            "années",
+            "jours"
+          ],
+          "clozeMeaning": "Me, I'm twenty."
+        }
+      ]
+    }
+  ]
+}

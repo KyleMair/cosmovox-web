@@ -1,0 +1,191 @@
+{
+  "id": "false_friends",
+  "name": "False Friends",
+  "concept": "Words that look English and are not",
+  "description": "bekommen is not \"become\", Gift is poison, and der Chef is your boss. Learn the traps.",
+  "icon": "mask",
+  "color": "#8D99AE",
+  "requires": {
+    "lexicon": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Skeptic",
+      "label": "Title: Skeptic"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Trap Spotter",
+      "label": "Title: Trap Spotter"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Disguise",
+      "label": "Title: Master of Disguise"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "ff_traps",
+      "title": "Traps",
+      "description": "Looks English, means something else. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "ff_bekommen",
+          "prompt": "bekommen",
+          "answer": "to get; to receive",
+          "meaning": "not \"to become\" (that is werden)"
+        },
+        {
+          "id": "ff_gift",
+          "prompt": "das Gift",
+          "answer": "poison",
+          "meaning": "a present is ein Geschenk"
+        },
+        {
+          "id": "ff_chef",
+          "prompt": "der Chef",
+          "answer": "the boss",
+          "meaning": "a cook is ein Koch"
+        },
+        {
+          "id": "ff_also",
+          "prompt": "also",
+          "answer": "so; therefore",
+          "meaning": "\"also\" is auch"
+        },
+        {
+          "id": "ff_bald",
+          "prompt": "bald",
+          "answer": "soon",
+          "meaning": "nothing to do with hair"
+        },
+        {
+          "id": "ff_rat",
+          "prompt": "der Rat",
+          "answer": "advice",
+          "meaning": "a rat is eine Ratte"
+        },
+        {
+          "id": "ff_hell",
+          "prompt": "hell",
+          "answer": "bright; light"
+        },
+        {
+          "id": "ff_wand",
+          "prompt": "die Wand",
+          "answer": "the wall"
+        }
+      ]
+    },
+    {
+      "id": "ff_more",
+      "title": "More Traps",
+      "description": "Familiar but different. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "ff_brav",
+          "prompt": "brav",
+          "answer": "well-behaved",
+          "meaning": "brave is mutig"
+        },
+        {
+          "id": "ff_eventuell",
+          "prompt": "eventuell",
+          "answer": "possibly; maybe",
+          "meaning": "eventually is schließlich"
+        },
+        {
+          "id": "ff_aktuell",
+          "prompt": "aktuell",
+          "answer": "current; up to date",
+          "meaning": "actually is eigentlich"
+        },
+        {
+          "id": "ff_fabrik",
+          "prompt": "die Fabrik",
+          "answer": "the factory",
+          "meaning": "fabric is der Stoff"
+        },
+        {
+          "id": "ff_kind",
+          "prompt": "das Kind",
+          "answer": "the kid",
+          "meaning": "kind (nice) is nett"
+        },
+        {
+          "id": "ff_mist",
+          "prompt": "der Mist",
+          "answer": "manure; rubbish",
+          "meaning": "mist is der Nebel"
+        },
+        {
+          "id": "ff_see",
+          "prompt": "der See",
+          "answer": "the lake"
+        },
+        {
+          "id": "ff_bad",
+          "prompt": "das Bad",
+          "answer": "the bath; the bathroom"
+        }
+      ]
+    }
+  ]
+}

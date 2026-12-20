@@ -1,0 +1,414 @@
+{
+  "id": "reading",
+  "name": "Reading",
+  "concept": "Notes, signs and notices",
+  "description": "Read real-world Japanese: a note from a friend, signs and announcements. Then put the sentences back together.",
+  "icon": "reading",
+  "color": "#355070",
+  "requires": {
+    "sentences": 8
+  },
+  "instructions": {
+    "choice": "What does this sentence mean?",
+    "reverse_choice": "Which sentence says this?",
+    "listen_choice": "Which sentence did you hear?",
+    "speak": "Read the sentence aloud",
+    "word_order": "Put the words in order"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Reader",
+      "label": "Title: Reader"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Bookworm",
+      "label": "Title: Bookworm"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Reading",
+      "label": "Title: Master of Reading"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "read_b1_note",
+      "title": "A Note from a Friend",
+      "description": "Reading a message. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jrd_genki",
+          "prompt": "こんにちは。げんきですか。",
+          "answer": "Hi. How are you?",
+          "exampleMeaning": "Hi. How are you?",
+          "order": "こんにちは げんき ですか"
+        },
+        {
+          "id": "jrd_raishuu",
+          "prompt": "らいしゅう、とうきょうにいきます。",
+          "answer": "Next week I'm going to Tokyo.",
+          "exampleMeaning": "Next week I'm going to Tokyo.",
+          "order": "らいしゅう とうきょうに いきます"
+        },
+        {
+          "id": "jrd_attara",
+          "prompt": "じかんがあったら、あいませんか。",
+          "answer": "If you have time, shall we meet?",
+          "exampleMeaning": "If you have time, shall we meet?",
+          "order": "じかんが あったら あいませんか"
+        },
+        {
+          "id": "jrd_matte",
+          "prompt": "しぶやのえきでまっています。",
+          "answer": "I'll be waiting at Shibuya station.",
+          "exampleMeaning": "I'll be waiting at Shibuya station.",
+          "order": "しぶやの えきで まっています"
+        },
+        {
+          "id": "jrd_henji",
+          "prompt": "おへんじをたのしみにまっています。",
+          "answer": "Looking forward to your reply.",
+          "exampleMeaning": "Looking forward to your reply.",
+          "order": "おへんじを たのしみに まっています"
+        },
+        {
+          "id": "jrd_renraku",
+          "prompt": "それでは、またれんらくします。",
+          "answer": "Well then, I'll be in touch.",
+          "exampleMeaning": "Well then, I'll be in touch.",
+          "order": "それでは また れんらくします"
+        }
+      ]
+    },
+    {
+      "id": "read_b1_signs",
+      "title": "Signs and Announcements",
+      "description": "Reading notices. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jrd_suwanaide",
+          "prompt": "ここでたばこをすわないでください。",
+          "answer": "Please don't smoke here.",
+          "exampleMeaning": "Please don't smoke here.",
+          "order": "ここで たばこを すわないでください"
+        },
+        {
+          "id": "jrd_kouji",
+          "prompt": "このさきこうじちゅうです。",
+          "answer": "Construction ahead.",
+          "exampleMeaning": "Construction ahead.",
+          "order": "このさき こうじ ちゅうです"
+        },
+        {
+          "id": "jrd_eigyou",
+          "prompt": "えいぎょうじかんはくじからです。",
+          "answer": "Opening hours start at nine.",
+          "exampleMeaning": "Opening hours start at nine.",
+          "order": "えいぎょうじかんは くじ からです"
+        },
+        {
+          "id": "jrd_satsuei",
+          "prompt": "しゃしんさつえいはごえんりょください。",
+          "answer": "Please refrain from taking photos.",
+          "exampleMeaning": "Please refrain from taking photos.",
+          "order": "しゃしんさつえいは ごえんりょ ください"
+        },
+        {
+          "id": "jrd_mairimasu",
+          "prompt": "でんしゃがまいりますので、ごちゅういください。",
+          "answer": "A train is arriving, please take care.",
+          "exampleMeaning": "A train is arriving, please take care.",
+          "order": "でんしゃが まいりますので ごちゅうい ください"
+        },
+        {
+          "id": "jrd_kochira",
+          "prompt": "あかちゃんのいるかたはこちらへ。",
+          "answer": "Those with babies, this way please.",
+          "exampleMeaning": "Those with babies, this way please.",
+          "order": "あかちゃんの いる かたは こちらへ"
+        }
+      ]
+    },
+    {
+      "id": "read_b2_news",
+      "title": "A News Report",
+      "description": "Reading the news. (B2)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "jrd_keiki",
+          "prompt": "けいきがすこしずつかいふくしています。",
+          "answer": "The economy is gradually recovering.",
+          "exampleMeaning": "The economy is gradually recovering.",
+          "order": "けいきが すこしずつ かいふくしています"
+        },
+        {
+          "id": "jrd_houritsu",
+          "prompt": "せいふはあたらしいほうりつをきめました。",
+          "answer": "The government decided on a new law.",
+          "exampleMeaning": "The government decided on a new law.",
+          "order": "せいふは あたらしい ほうりつを きめました"
+        },
+        {
+          "id": "jrd_higai",
+          "prompt": "じしんによるひがいはありませんでした。",
+          "answer": "There was no damage from the earthquake.",
+          "exampleMeaning": "There was no damage from the earthquake.",
+          "order": "じしんによる ひがいは ありませんでした"
+        },
+        {
+          "id": "jrd_kankoukyaku",
+          "prompt": "かんこうきゃくのかずがふえています。",
+          "answer": "The number of tourists is increasing.",
+          "exampleMeaning": "The number of tourists is increasing.",
+          "order": "かんこうきゃくの かずが ふえています"
+        },
+        {
+          "id": "jrd_senmonka",
+          "prompt": "せんもんかはちゅういをよびかけています。",
+          "answer": "Experts are calling for caution.",
+          "exampleMeaning": "Experts are calling for caution.",
+          "order": "せんもんかは ちゅういを よびかけています"
+        },
+        {
+          "id": "jrd_kuwashii",
+          "prompt": "くわしいことはまだわかっていません。",
+          "answer": "The details are not yet known.",
+          "exampleMeaning": "The details are not yet known.",
+          "order": "くわしい ことは まだ わかっていません"
+        }
+      ]
+    },
+    {
+      "id": "read_b2_essay",
+      "title": "An Opinion Piece",
+      "description": "Reading an argument. (B2)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jrd_wakamono",
+          "prompt": "さいきん、わかものがほんをよまなくなったといわれる。",
+          "answer": "It is said that young people have stopped reading books recently.",
+          "exampleMeaning": "It is said that young people have stopped reading books recently.",
+          "order": "さいきん わかものが ほんを よまなくなったと いわれる"
+        },
+        {
+          "id": "jrd_hontou",
+          "prompt": "しかし、それはほんとうだろうか。",
+          "answer": "But is that really true?",
+          "exampleMeaning": "But is that really true?",
+          "order": "しかし それは ほんとう だろうか"
+        },
+        {
+          "id": "jrd_sumaho",
+          "prompt": "スマホでしょうせつをよむひともおおい。",
+          "answer": "Many people read novels on their phones.",
+          "exampleMeaning": "Many people read novels on their phones.",
+          "order": "スマホで しょうせつを よむ ひとも おおい"
+        },
+        {
+          "id": "jrd_katachi",
+          "prompt": "よむかたちがかわっただけなのかもしれない。",
+          "answer": "Perhaps only the way we read has changed.",
+          "exampleMeaning": "Perhaps only the way we read has changed.",
+          "order": "よむ かたちが かわっただけ なのかもしれない"
+        },
+        {
+          "id": "jrd_taisetsu",
+          "prompt": "たいせつなのは、よむことそのものだ。",
+          "answer": "What matters is reading itself.",
+          "exampleMeaning": "What matters is reading itself.",
+          "order": "たいせつなのは よむこと そのものだ"
+        },
+        {
+          "id": "jrd_sou_omou",
+          "prompt": "わたしはそうおもう。",
+          "answer": "That is what I think.",
+          "exampleMeaning": "That is what I think.",
+          "order": "わたしは そう おもう"
+        }
+      ]
+    },
+    {
+      "id": "read_c1_essay",
+      "title": "An Essay",
+      "description": "Academic argument. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jrd_shinpo",
+          "prompt": "ぎじゅつのしんぽはしゃかいをゆたかにするのだろうか。",
+          "answer": "Does technological progress make society richer?",
+          "exampleMeaning": "Does technological progress make society richer?",
+          "order": "ぎじゅつの しんぽは しゃかいを ゆたかにする のだろうか"
+        },
+        {
+          "id": "jrd_benri",
+          "prompt": "たしかに、せいかつはべんりになった。",
+          "answer": "Certainly, life has become more convenient.",
+          "exampleMeaning": "Certainly, life has become more convenient.",
+          "order": "たしかに せいかつは べんりに なった"
+        },
+        {
+          "id": "jrd_kakusa",
+          "prompt": "いっぽうで、かくさはしんこくになっている。",
+          "answer": "On the other hand, inequality is becoming serious.",
+          "exampleMeaning": "On the other hand, inequality is becoming serious.",
+          "order": "いっぽうで かくさは しんこくに なっている"
+        },
+        {
+          "id": "jrd_sonomono",
+          "prompt": "もんだいはぎじゅつそのものではない。",
+          "answer": "The problem is not technology itself.",
+          "exampleMeaning": "The problem is not technology itself.",
+          "order": "もんだいは ぎじゅつ そのものでは ない"
+        },
+        {
+          "id": "jrd_towareru",
+          "prompt": "それをどうつかうかがとわれている。",
+          "answer": "What matters is how we use it.",
+          "exampleMeaning": "What matters is how we use it.",
+          "order": "それを どう つかうかが とわれている"
+        },
+        {
+          "id": "jrd_yueni",
+          "prompt": "ゆえに、ぎろんはまだつづくであろう。",
+          "answer": "Therefore, the debate will surely continue.",
+          "exampleMeaning": "Therefore, the debate will surely continue.",
+          "order": "ゆえに ぎろんは まだ つづくであろう"
+        }
+      ]
+    },
+    {
+      "id": "read_c1_literary",
+      "title": "A Literary Passage",
+      "description": "Narrative style. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jrd_yoru",
+          "prompt": "そのよる、むらはしずまりかえっていた。",
+          "answer": "That night, the village was utterly silent.",
+          "exampleMeaning": "That night, the village was utterly silent.",
+          "order": "そのよる むらは しずまりかえっていた"
+        },
+        {
+          "id": "jrd_kuchi",
+          "prompt": "だれもくちをひらこうとしなかった。",
+          "answer": "No one tried to speak.",
+          "exampleMeaning": "No one tried to speak.",
+          "order": "だれも くちを ひらこうと しなかった"
+        },
+        {
+          "id": "jrd_sobo",
+          "prompt": "そぼはまどべで、だまってあみものをしていた。",
+          "answer": "Grandmother was knitting silently by the window.",
+          "exampleMeaning": "Grandmother was knitting silently by the window.",
+          "order": "そぼは まどべで だまって あみものを していた"
+        },
+        {
+          "id": "jrd_futo",
+          "prompt": "ふと、かのじょはかおをあげた。",
+          "answer": "Suddenly, she looked up.",
+          "exampleMeaning": "Suddenly, she looked up.",
+          "order": "ふと かのじょは かおを あげた"
+        },
+        {
+          "id": "jrd_hohoende",
+          "prompt": "そして、なにもいわずにほほえんだ。",
+          "answer": "And she smiled without a word.",
+          "exampleMeaning": "And she smiled without a word.",
+          "order": "そして なにも いわずに ほほえんだ"
+        },
+        {
+          "id": "jrd_anotoki",
+          "prompt": "あのとき、そぼはなにをみたのだろう。",
+          "answer": "What did grandmother see then, I wonder.",
+          "exampleMeaning": "What did grandmother see then, I wonder.",
+          "order": "あのとき そぼは なにを みたのだろう"
+        }
+      ]
+    }
+  ]
+}

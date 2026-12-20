@@ -1,0 +1,717 @@
+{
+  "id": "vocab_b2",
+  "name": "Precise Words",
+  "concept": "Economy, technology, health and culture (B2)",
+  "description": "Vocabulary for nuance: business, technology, medicine, tradition, the many expressions with 気, debate and feelings.",
+  "icon": "book",
+  "color": "#7E64C9",
+  "requires": {
+    "vocab_b1": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Wordsmith",
+      "label": "Title: Wordsmith"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Lexicographer",
+      "label": "Title: Lexicographer"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Nuance",
+      "label": "Title: Master of Nuance"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "jv4_economy",
+      "title": "Economy and Business",
+      "description": "けいき, ゆしゅつ, うりあげ. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jv4_keiki",
+          "prompt": "けいき",
+          "answer": "the economy; business conditions",
+          "written": [
+            "景気"
+          ]
+        },
+        {
+          "id": "jv4_yushutsu",
+          "prompt": "ゆしゅつ",
+          "answer": "export",
+          "written": [
+            "輸出"
+          ]
+        },
+        {
+          "id": "jv4_yunyuu",
+          "prompt": "ゆにゅう",
+          "answer": "import",
+          "written": [
+            "輸入"
+          ]
+        },
+        {
+          "id": "jv4_shouhin",
+          "prompt": "しょうひん",
+          "answer": "goods; product",
+          "written": [
+            "商品"
+          ]
+        },
+        {
+          "id": "jv4_uriage",
+          "prompt": "うりあげ",
+          "answer": "sales (revenue)",
+          "written": [
+            "売り上げ"
+          ]
+        },
+        {
+          "id": "jv4_rieki",
+          "prompt": "りえき",
+          "answer": "profit",
+          "written": [
+            "利益"
+          ]
+        },
+        {
+          "id": "jv4_songai",
+          "prompt": "そんがい",
+          "answer": "damage; loss",
+          "written": [
+            "損害"
+          ]
+        },
+        {
+          "id": "jv4_torihiki",
+          "prompt": "とりひき",
+          "answer": "deal; transaction",
+          "written": [
+            "取引"
+          ]
+        },
+        {
+          "id": "jv4_kabu",
+          "prompt": "かぶ",
+          "answer": "shares; stock",
+          "written": [
+            "株"
+          ]
+        },
+        {
+          "id": "jv4_bukka",
+          "prompt": "ぶっか",
+          "answer": "cost of living",
+          "written": [
+            "物価"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv4_tech",
+      "title": "Technology",
+      "description": "ぎじゅつ, じょうほう, せってい. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "jv4_gijutsu",
+          "prompt": "ぎじゅつ",
+          "answer": "technology; technique",
+          "written": [
+            "技術"
+          ]
+        },
+        {
+          "id": "jv4_hatsumei",
+          "prompt": "はつめい",
+          "answer": "invention",
+          "written": [
+            "発明"
+          ]
+        },
+        {
+          "id": "jv4_jouhou",
+          "prompt": "じょうほう",
+          "answer": "information",
+          "written": [
+            "情報"
+          ]
+        },
+        {
+          "id": "jv4_netto",
+          "prompt": "ネット",
+          "answer": "the internet"
+        },
+        {
+          "id": "jv4_gamen",
+          "prompt": "がめん",
+          "answer": "screen",
+          "written": [
+            "画面"
+          ]
+        },
+        {
+          "id": "jv4_hozon",
+          "prompt": "ほぞん",
+          "answer": "saving (a file)",
+          "written": [
+            "保存"
+          ]
+        },
+        {
+          "id": "jv4_kensaku",
+          "prompt": "けんさく",
+          "answer": "search",
+          "written": [
+            "検索"
+          ]
+        },
+        {
+          "id": "jv4_settei",
+          "prompt": "せってい",
+          "answer": "settings",
+          "written": [
+            "設定"
+          ]
+        },
+        {
+          "id": "jv4_koshou",
+          "prompt": "こしょう",
+          "answer": "breakdown; fault",
+          "written": [
+            "故障"
+          ]
+        },
+        {
+          "id": "jv4_ai",
+          "prompt": "じんこうちのう",
+          "answer": "artificial intelligence",
+          "written": [
+            "人工知能"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv4_health",
+      "title": "Health and Medicine",
+      "description": "けんこう, しゅじゅつ, ちりょう. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jv4_kenkou",
+          "prompt": "けんこう",
+          "answer": "health",
+          "written": [
+            "健康"
+          ]
+        },
+        {
+          "id": "jv4_byouki",
+          "prompt": "びょうき",
+          "answer": "illness",
+          "written": [
+            "病気"
+          ]
+        },
+        {
+          "id": "jv4_shujutsu",
+          "prompt": "しゅじゅつ",
+          "answer": "operation; surgery",
+          "written": [
+            "手術"
+          ]
+        },
+        {
+          "id": "jv4_nyuuin",
+          "prompt": "にゅういん",
+          "answer": "going into hospital",
+          "written": [
+            "入院"
+          ]
+        },
+        {
+          "id": "jv4_taiin",
+          "prompt": "たいいん",
+          "answer": "leaving hospital",
+          "written": [
+            "退院"
+          ]
+        },
+        {
+          "id": "jv4_yobou",
+          "prompt": "よぼう",
+          "answer": "prevention",
+          "written": [
+            "予防"
+          ]
+        },
+        {
+          "id": "jv4_chiryou",
+          "prompt": "ちりょう",
+          "answer": "treatment",
+          "written": [
+            "治療"
+          ]
+        },
+        {
+          "id": "jv4_shinsatsu",
+          "prompt": "しんさつ",
+          "answer": "medical examination",
+          "written": [
+            "診察"
+          ]
+        },
+        {
+          "id": "jv4_arerugii",
+          "prompt": "アレルギー",
+          "answer": "allergy"
+        },
+        {
+          "id": "jv4_sutoresu",
+          "prompt": "ストレス",
+          "answer": "stress"
+        }
+      ]
+    },
+    {
+      "id": "jv4_culture",
+      "title": "Culture and Tradition",
+      "description": "でんとう, まつり, じんじゃ. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jv4_dentou",
+          "prompt": "でんとう",
+          "answer": "tradition",
+          "written": [
+            "伝統"
+          ]
+        },
+        {
+          "id": "jv4_bunka",
+          "prompt": "ぶんか",
+          "answer": "culture",
+          "written": [
+            "文化"
+          ]
+        },
+        {
+          "id": "jv4_matsuri",
+          "prompt": "まつり",
+          "answer": "festival",
+          "written": [
+            "祭り"
+          ]
+        },
+        {
+          "id": "jv4_jinja",
+          "prompt": "じんじゃ",
+          "answer": "shrine",
+          "written": [
+            "神社"
+          ]
+        },
+        {
+          "id": "jv4_otera",
+          "prompt": "おてら",
+          "answer": "temple",
+          "written": [
+            "お寺"
+          ]
+        },
+        {
+          "id": "jv4_kimono",
+          "prompt": "きもの",
+          "answer": "kimono",
+          "written": [
+            "着物"
+          ]
+        },
+        {
+          "id": "jv4_oshougatsu",
+          "prompt": "おしょうがつ",
+          "answer": "New Year",
+          "written": [
+            "お正月"
+          ]
+        },
+        {
+          "id": "jv4_shuukan",
+          "prompt": "しゅうかん",
+          "answer": "custom; habit",
+          "written": [
+            "習慣"
+          ]
+        },
+        {
+          "id": "jv4_rekishi",
+          "prompt": "れきし",
+          "answer": "history",
+          "written": [
+            "歴史"
+          ]
+        },
+        {
+          "id": "jv4_geijutsu",
+          "prompt": "げいじゅつ",
+          "answer": "art",
+          "written": [
+            "芸術"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv4_ki",
+      "title": "Expressions with 気",
+      "description": "きにする, きがつく, きにいる. (B2)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jv4_ki_ni_suru",
+          "prompt": "きにする",
+          "answer": "to worry about; to mind",
+          "written": [
+            "気にする"
+          ]
+        },
+        {
+          "id": "jv4_ki_ga_tsuku",
+          "prompt": "きがつく",
+          "answer": "to notice",
+          "written": [
+            "気がつく"
+          ]
+        },
+        {
+          "id": "jv4_ki_ni_iru",
+          "prompt": "きにいる",
+          "answer": "to like; to be pleased with",
+          "written": [
+            "気に入る"
+          ]
+        },
+        {
+          "id": "jv4_ki_ga_suru",
+          "prompt": "きがする",
+          "answer": "to have a feeling (that)",
+          "written": [
+            "気がする"
+          ]
+        },
+        {
+          "id": "jv4_ki_ga_kiku",
+          "prompt": "きがきく",
+          "answer": "to be thoughtful",
+          "written": [
+            "気が利く"
+          ]
+        },
+        {
+          "id": "jv4_ki_ga_mijikai",
+          "prompt": "きがみじかい",
+          "answer": "short-tempered",
+          "written": [
+            "気が短い"
+          ]
+        },
+        {
+          "id": "jv4_ki_ga_omoi",
+          "prompt": "きがおもい",
+          "answer": "to feel down; to dread",
+          "written": [
+            "気が重い"
+          ]
+        },
+        {
+          "id": "jv4_ki_ga_kawaru",
+          "prompt": "きがかわる",
+          "answer": "to change your mind",
+          "written": [
+            "気が変わる"
+          ]
+        },
+        {
+          "id": "jv4_ki_ni_naru",
+          "prompt": "きになる",
+          "answer": "to be on your mind; to be curious",
+          "written": [
+            "気になる"
+          ]
+        },
+        {
+          "id": "jv4_ki_wo_tsukau",
+          "prompt": "きをつかう",
+          "answer": "to be considerate",
+          "written": [
+            "気を使う"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv4_debate",
+      "title": "Discussing and Arguing",
+      "description": "しゅちょう, けつろん, ていあん. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jv4_shuchou",
+          "prompt": "しゅちょう",
+          "answer": "claim; argument",
+          "written": [
+            "主張"
+          ]
+        },
+        {
+          "id": "jv4_riyuu",
+          "prompt": "りゆう",
+          "answer": "reason",
+          "written": [
+            "理由"
+          ]
+        },
+        {
+          "id": "jv4_ketsuron",
+          "prompt": "けつろん",
+          "answer": "conclusion",
+          "written": [
+            "結論"
+          ]
+        },
+        {
+          "id": "jv4_giron",
+          "prompt": "ぎろん",
+          "answer": "debate; discussion",
+          "written": [
+            "議論"
+          ]
+        },
+        {
+          "id": "jv4_mondaiten",
+          "prompt": "もんだいてん",
+          "answer": "problem; issue",
+          "written": [
+            "問題点"
+          ]
+        },
+        {
+          "id": "jv4_kaiketsu",
+          "prompt": "かいけつ",
+          "answer": "solution",
+          "written": [
+            "解決"
+          ]
+        },
+        {
+          "id": "jv4_teian",
+          "prompt": "ていあん",
+          "answer": "proposal",
+          "written": [
+            "提案"
+          ]
+        },
+        {
+          "id": "jv4_hitei",
+          "prompt": "ひてい",
+          "answer": "denial",
+          "written": [
+            "否定"
+          ]
+        },
+        {
+          "id": "jv4_mitomeru",
+          "prompt": "みとめる",
+          "answer": "to admit; to approve",
+          "written": [
+            "認める"
+          ]
+        },
+        {
+          "id": "jv4_setsumei",
+          "prompt": "せつめい",
+          "answer": "explanation",
+          "written": [
+            "説明"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv4_feelings",
+      "title": "Feelings and Reactions",
+      "description": "なやむ, がまん, がっかり. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "jv4_okoru",
+          "prompt": "おこる",
+          "answer": "to get angry",
+          "written": [
+            "怒る"
+          ]
+        },
+        {
+          "id": "jv4_nayamu",
+          "prompt": "なやむ",
+          "answer": "to be troubled; to agonise",
+          "written": [
+            "悩む"
+          ]
+        },
+        {
+          "id": "jv4_akirameru",
+          "prompt": "あきらめる",
+          "answer": "to give up",
+          "written": [
+            "諦める"
+          ]
+        },
+        {
+          "id": "jv4_gaman",
+          "prompt": "がまんする",
+          "answer": "to put up with",
+          "written": [
+            "我慢する"
+          ]
+        },
+        {
+          "id": "jv4_hotto",
+          "prompt": "ほっとする",
+          "answer": "to feel relieved"
+        },
+        {
+          "id": "jv4_iraira",
+          "prompt": "いらいらする",
+          "answer": "to be irritated"
+        },
+        {
+          "id": "jv4_wakuwaku",
+          "prompt": "わくわくする",
+          "answer": "to be excited"
+        },
+        {
+          "id": "jv4_gakkari",
+          "prompt": "がっかりする",
+          "answer": "to be disappointed"
+        },
+        {
+          "id": "jv4_urayamashii",
+          "prompt": "うらやましい",
+          "answer": "envious",
+          "written": [
+            "羨ましい"
+          ]
+        },
+        {
+          "id": "jv4_natsukashii",
+          "prompt": "なつかしい",
+          "answer": "nostalgic; fondly remembered",
+          "written": [
+            "懐かしい"
+          ]
+        }
+      ]
+    }
+  ]
+}

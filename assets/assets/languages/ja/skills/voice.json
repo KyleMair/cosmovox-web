@@ -1,0 +1,442 @@
+{
+  "id": "voice",
+  "name": "Can, Is Done, Make Do",
+  "concept": "Potential, passive, causative",
+  "description": "Three verb endings: can (よめる), is done to (よまれる) and make or let (よませる). The passive often means something happened to you.",
+  "icon": "verb",
+  "color": "#6D597A",
+  "requires": {
+    "plain": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Shape Shifter",
+      "label": "Title: Shape Shifter"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Voice Changer",
+      "label": "Title: Voice Changer"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Voices",
+      "label": "Title: Master of Voices"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "voi_potential",
+      "title": "Can",
+      "description": "たべられる, よめる, できる. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jb1_taberareru",
+          "prompt": "can eat",
+          "answer": "たべられます",
+          "audio": "たべられます",
+          "meaning": "る-verbs: る → られる",
+          "example": "なっとうがたべられますか。",
+          "exampleMeaning": "Can you eat natto?",
+          "cloze": "なっとうが[たべられ]ますか。",
+          "clozeOptions": [
+            "たべ",
+            "たべさせ"
+          ],
+          "clozeMeaning": "Can you eat natto?",
+          "written": [
+            "食べられます"
+          ]
+        },
+        {
+          "id": "jb1_yomeru",
+          "prompt": "can read",
+          "answer": "よめます",
+          "audio": "よめます",
+          "meaning": "う-verbs: u → e + る",
+          "example": "かんじがよめます。",
+          "exampleMeaning": "I can read kanji.",
+          "cloze": "かんじが[よめ]ます。",
+          "clozeOptions": [
+            "よみ",
+            "よま"
+          ],
+          "clozeMeaning": "I can read kanji.",
+          "written": [
+            "読めます"
+          ]
+        },
+        {
+          "id": "jb1_hanaseru",
+          "prompt": "can speak",
+          "answer": "はなせます",
+          "audio": "はなせます",
+          "example": "えいごがすこしはなせます。",
+          "exampleMeaning": "I can speak a little English.",
+          "cloze": "えいごがすこし[はなせ]ます。",
+          "clozeOptions": [
+            "はなし",
+            "はなさ"
+          ],
+          "clozeMeaning": "I can speak a little English.",
+          "written": [
+            "話せます"
+          ]
+        },
+        {
+          "id": "jb1_dekiru",
+          "prompt": "can play the piano",
+          "answer": "ピアノができます",
+          "audio": "ピアノができます",
+          "meaning": "する → できる",
+          "example": "あねはピアノができます。",
+          "exampleMeaning": "My sister can play the piano.",
+          "cloze": "あねはピアノが[でき]ます。",
+          "clozeOptions": [
+            "し",
+            "され"
+          ],
+          "clozeMeaning": "My sister can play the piano."
+        },
+        {
+          "id": "jb1_korareru",
+          "prompt": "can come",
+          "answer": "こられます",
+          "audio": "こられます",
+          "meaning": "くる → こられる",
+          "example": "あしたこられますか。",
+          "exampleMeaning": "Can you come tomorrow?",
+          "cloze": "あした[こられ]ますか。",
+          "clozeOptions": [
+            "き",
+            "こさせ"
+          ],
+          "clozeMeaning": "Can you come tomorrow?",
+          "written": [
+            "来られます"
+          ]
+        },
+        {
+          "id": "jb1_mieru",
+          "prompt": "can be seen",
+          "answer": "みえます",
+          "audio": "みえます",
+          "meaning": "みえる: visible by itself",
+          "example": "ここからふじさんがみえます。",
+          "exampleMeaning": "You can see Mt Fuji from here.",
+          "cloze": "ここからふじさんが[みえ]ます。",
+          "clozeOptions": [
+            "み",
+            "みさせ"
+          ],
+          "clozeMeaning": "You can see Mt Fuji from here.",
+          "written": [
+            "見えます"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voi_passive",
+      "title": "Is Done",
+      "description": "The passive, and things done to you. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "jb1_shikarareta",
+          "prompt": "was scolded",
+          "answer": "しかられました",
+          "audio": "しかられました",
+          "meaning": "passive: る-verbs られる, う-verbs u → a + れる",
+          "example": "せんせいにしかられました。",
+          "exampleMeaning": "I was scolded by the teacher.",
+          "cloze": "せんせいに[しかられ]ました。",
+          "clozeOptions": [
+            "しかり",
+            "しからせ"
+          ],
+          "clozeMeaning": "I was scolded by the teacher.",
+          "written": [
+            "叱られました"
+          ]
+        },
+        {
+          "id": "jb1_nusumareta",
+          "prompt": "had (it) stolen",
+          "answer": "ぬすまれました",
+          "audio": "ぬすまれました",
+          "meaning": "the \"suffering\" passive: something done to you",
+          "example": "さいふをぬすまれました。",
+          "exampleMeaning": "My wallet was stolen.",
+          "cloze": "さいふを[ぬすまれ]ました。",
+          "clozeOptions": [
+            "ぬすみ",
+            "ぬすませ"
+          ],
+          "clozeMeaning": "My wallet was stolen.",
+          "written": [
+            "盗まれました"
+          ]
+        },
+        {
+          "id": "jb1_furareta",
+          "prompt": "got caught in the rain",
+          "answer": "あめにふられました",
+          "audio": "あめにふられました",
+          "meaning": "even rain can happen to you",
+          "example": "かえりにあめにふられました。",
+          "exampleMeaning": "I got caught in the rain on the way home.",
+          "cloze": "かえりにあめに[ふられ]ました。",
+          "clozeOptions": [
+            "ふり",
+            "ふらせ"
+          ],
+          "clozeMeaning": "I got caught in the rain on the way home.",
+          "written": [
+            "雨に降られました"
+          ]
+        },
+        {
+          "id": "jb1_tsukurareta",
+          "prompt": "was built; was made",
+          "answer": "つくられました",
+          "audio": "つくられました",
+          "example": "このてらはせんねんまえにつくられました。",
+          "exampleMeaning": "This temple was built a thousand years ago.",
+          "cloze": "このてらはせんねんまえに[つくられ]ました。",
+          "clozeOptions": [
+            "つくり",
+            "つくらせ"
+          ],
+          "clozeMeaning": "This temple was built a thousand years ago.",
+          "written": [
+            "作られました"
+          ]
+        },
+        {
+          "id": "jb1_iwareta",
+          "prompt": "was told",
+          "answer": "いわれました",
+          "audio": "いわれました",
+          "example": "ははにはやくねなさいといわれました。",
+          "exampleMeaning": "My mother told me to go to bed early.",
+          "cloze": "ははにはやくねなさいと[いわれ]ました。",
+          "clozeOptions": [
+            "いい",
+            "いわせ"
+          ],
+          "clozeMeaning": "My mother told me to go to bed early.",
+          "written": [
+            "言われました"
+          ]
+        },
+        {
+          "id": "jb1_shirarete",
+          "prompt": "is known (for)",
+          "answer": "しられています",
+          "audio": "しられています",
+          "example": "このまちはおんせんでしられています。",
+          "exampleMeaning": "This town is known for its hot springs.",
+          "cloze": "このまちはおんせんで[しられて]います。",
+          "clozeOptions": [
+            "しって",
+            "しらせて"
+          ],
+          "clozeMeaning": "This town is known for its hot springs.",
+          "written": [
+            "知られています"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voi_causative",
+      "title": "Make and Let",
+      "description": "させる, させてください, おまたせ. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jb1_ikaseru",
+          "prompt": "make (someone) go",
+          "answer": "いかせます",
+          "audio": "いかせます",
+          "meaning": "causative: u → a + せる",
+          "example": "こどもをじゅくにいかせます。",
+          "exampleMeaning": "I make my child go to cram school.",
+          "cloze": "こどもをじゅくに[いかせ]ます。",
+          "clozeOptions": [
+            "いき",
+            "いかれ"
+          ],
+          "clozeMeaning": "I make my child go to cram school.",
+          "written": [
+            "行かせます"
+          ]
+        },
+        {
+          "id": "jb1_tabesaseru",
+          "prompt": "make (someone) eat",
+          "answer": "たべさせます",
+          "audio": "たべさせます",
+          "meaning": "る-verbs: る → させる",
+          "example": "こどもにやさいをたべさせます。",
+          "exampleMeaning": "I make my children eat vegetables.",
+          "cloze": "こどもにやさいを[たべさせ]ます。",
+          "clozeOptions": [
+            "たべられ",
+            "たべ"
+          ],
+          "clozeMeaning": "I make my children eat vegetables.",
+          "written": [
+            "食べさせます"
+          ]
+        },
+        {
+          "id": "jb1_yarasete",
+          "prompt": "please let me do it",
+          "answer": "やらせてください",
+          "audio": "やらせてください",
+          "meaning": "causative て-form + ください: let me",
+          "example": "そのしごと、わたしにやらせてください。",
+          "exampleMeaning": "Please let me do that job.",
+          "cloze": "そのしごと、わたしに[やらせて]ください。",
+          "clozeOptions": [
+            "やって",
+            "やられて"
+          ],
+          "clozeMeaning": "Please let me do that job."
+        },
+        {
+          "id": "jb1_omatase",
+          "prompt": "sorry to keep you waiting",
+          "answer": "おまたせしました",
+          "audio": "おまたせしました",
+          "meaning": "literally: I made you wait",
+          "example": "おまたせしました。どうぞ。",
+          "exampleMeaning": "Sorry to keep you waiting. Here you are.",
+          "cloze": "[おまたせ]しました。どうぞ。",
+          "clozeOptions": [
+            "おまち",
+            "おまたれ"
+          ],
+          "clozeMeaning": "Sorry to keep you waiting. Here you are.",
+          "written": [
+            "お待たせしました"
+          ]
+        },
+        {
+          "id": "jb1_yamesaserareta",
+          "prompt": "was made to quit",
+          "answer": "やめさせられました",
+          "audio": "やめさせられました",
+          "meaning": "causative-passive: made to do",
+          "example": "かいしゃをやめさせられました。",
+          "exampleMeaning": "I was forced to leave the company.",
+          "cloze": "かいしゃを[やめさせられ]ました。",
+          "clozeOptions": [
+            "やめられ",
+            "やめさせ"
+          ],
+          "clozeMeaning": "I was forced to leave the company.",
+          "written": [
+            "辞めさせられました"
+          ]
+        },
+        {
+          "id": "jb1_shinpai_sasete",
+          "prompt": "making (you) worry",
+          "answer": "しんぱいさせて",
+          "audio": "しんぱいさせて",
+          "meaning": "する → させる",
+          "example": "しんぱいさせて、ごめんなさい。",
+          "exampleMeaning": "Sorry for making you worry.",
+          "cloze": "[しんぱいさせて]、ごめんなさい。",
+          "clozeOptions": [
+            "しんぱいして",
+            "しんぱいされて"
+          ],
+          "clozeMeaning": "Sorry for making you worry.",
+          "written": [
+            "心配させて"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,399 @@
+{
+  "id": "vocab_a2",
+  "name": "Everyday Life",
+  "concept": "Work, health, travel and home (A2)",
+  "description": "The words for routines, jobs, the body, trips, the weather and the home.",
+  "icon": "book",
+  "color": "#4FA36B",
+  "requires": {
+    "lexicon": 12,
+    "present": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Commuter",
+      "label": "Title: Commuter"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Local",
+      "label": "Title: Local"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Daily Life",
+      "label": "Title: Master of Daily Life"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fa2_work",
+      "title": "At Work",
+      "description": "Jobs and the office. (A2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fa2_travail",
+          "prompt": "le travail",
+          "answer": "work; the job"
+        },
+        {
+          "id": "fa2_bureau",
+          "prompt": "le bureau",
+          "answer": "the office; the desk"
+        },
+        {
+          "id": "fa2_patron",
+          "prompt": "le patron",
+          "answer": "the boss"
+        },
+        {
+          "id": "fa2_reunion",
+          "prompt": "la réunion",
+          "answer": "the meeting"
+        },
+        {
+          "id": "fa2_salaire",
+          "prompt": "le salaire",
+          "answer": "the salary"
+        },
+        {
+          "id": "fa2_collegue",
+          "prompt": "le collègue",
+          "answer": "the colleague"
+        },
+        {
+          "id": "fa2_entreprise",
+          "prompt": "l'entreprise",
+          "answer": "the company"
+        },
+        {
+          "id": "fa2_entretien",
+          "prompt": "l'entretien d'embauche",
+          "answer": "the job interview"
+        },
+        {
+          "id": "fa2_medecin",
+          "prompt": "le médecin",
+          "answer": "the doctor"
+        },
+        {
+          "id": "fa2_infirmiere",
+          "prompt": "l'infirmière",
+          "answer": "the nurse (female)"
+        }
+      ]
+    },
+    {
+      "id": "fa2_health",
+      "title": "Health and the Body",
+      "description": "J'ai mal à la tête. (A2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "fa2_tete",
+          "prompt": "la tête",
+          "answer": "the head"
+        },
+        {
+          "id": "fa2_ventre",
+          "prompt": "le ventre",
+          "answer": "the stomach; the belly"
+        },
+        {
+          "id": "fa2_dos",
+          "prompt": "le dos",
+          "answer": "the back"
+        },
+        {
+          "id": "fa2_gorge",
+          "prompt": "la gorge",
+          "answer": "the throat"
+        },
+        {
+          "id": "fa2_mal_tete",
+          "prompt": "j'ai mal à la tête",
+          "answer": "I have a headache",
+          "meaning": "avoir mal à: to hurt"
+        },
+        {
+          "id": "fa2_rhume",
+          "prompt": "j'ai un rhume",
+          "answer": "I have a cold"
+        },
+        {
+          "id": "fa2_fievre",
+          "prompt": "j'ai de la fièvre",
+          "answer": "I have a fever"
+        },
+        {
+          "id": "fa2_pharmacie",
+          "prompt": "la pharmacie",
+          "answer": "the pharmacy"
+        },
+        {
+          "id": "fa2_ordonnance",
+          "prompt": "l'ordonnance",
+          "answer": "the prescription"
+        },
+        {
+          "id": "fa2_rendez_vous",
+          "prompt": "le rendez-vous",
+          "answer": "the appointment; the date"
+        }
+      ]
+    },
+    {
+      "id": "fa2_travel",
+      "title": "Travel",
+      "description": "Tickets, luggage and hotels. (A2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fa2_voyage",
+          "prompt": "le voyage",
+          "answer": "the trip"
+        },
+        {
+          "id": "fa2_valise",
+          "prompt": "la valise",
+          "answer": "the suitcase"
+        },
+        {
+          "id": "fa2_passeport",
+          "prompt": "le passeport",
+          "answer": "the passport"
+        },
+        {
+          "id": "fa2_vol",
+          "prompt": "le vol",
+          "answer": "the flight",
+          "meaning": "also theft"
+        },
+        {
+          "id": "fa2_aeroport",
+          "prompt": "l'aéroport",
+          "answer": "the airport"
+        },
+        {
+          "id": "fa2_aller_retour",
+          "prompt": "un aller-retour",
+          "answer": "a return ticket"
+        },
+        {
+          "id": "fa2_reservation",
+          "prompt": "la réservation",
+          "answer": "the booking"
+        },
+        {
+          "id": "fa2_chambre",
+          "prompt": "la chambre",
+          "answer": "the bedroom; the hotel room"
+        },
+        {
+          "id": "fa2_bagages",
+          "prompt": "les bagages",
+          "answer": "the luggage"
+        },
+        {
+          "id": "fa2_quai",
+          "prompt": "le quai",
+          "answer": "the platform"
+        }
+      ]
+    },
+    {
+      "id": "fa2_weather",
+      "title": "Weather and Seasons",
+      "description": "Il pleut, il fait froid. (A2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fa2_il_fait_chaud",
+          "prompt": "il fait chaud",
+          "answer": "it's hot"
+        },
+        {
+          "id": "fa2_il_fait_froid",
+          "prompt": "il fait froid",
+          "answer": "it's cold"
+        },
+        {
+          "id": "fa2_il_pleut",
+          "prompt": "il pleut",
+          "answer": "it's raining"
+        },
+        {
+          "id": "fa2_il_neige",
+          "prompt": "il neige",
+          "answer": "it's snowing"
+        },
+        {
+          "id": "fa2_soleil",
+          "prompt": "il y a du soleil",
+          "answer": "it's sunny"
+        },
+        {
+          "id": "fa2_nuageux",
+          "prompt": "le ciel est nuageux",
+          "answer": "it's cloudy"
+        },
+        {
+          "id": "fa2_printemps",
+          "prompt": "le printemps",
+          "answer": "spring"
+        },
+        {
+          "id": "fa2_ete",
+          "prompt": "l'été",
+          "answer": "summer"
+        },
+        {
+          "id": "fa2_automne",
+          "prompt": "l'automne",
+          "answer": "autumn"
+        },
+        {
+          "id": "fa2_hiver",
+          "prompt": "l'hiver",
+          "answer": "winter"
+        }
+      ]
+    },
+    {
+      "id": "fa2_home",
+      "title": "At Home",
+      "description": "Rooms and chores. (A2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fa2_cuisine",
+          "prompt": "la cuisine",
+          "answer": "the kitchen; cooking"
+        },
+        {
+          "id": "fa2_salon",
+          "prompt": "le salon",
+          "answer": "the living room"
+        },
+        {
+          "id": "fa2_salle_de_bain",
+          "prompt": "la salle de bains",
+          "answer": "the bathroom"
+        },
+        {
+          "id": "fa2_lit",
+          "prompt": "le lit",
+          "answer": "the bed"
+        },
+        {
+          "id": "fa2_appartement",
+          "prompt": "l'appartement",
+          "answer": "the apartment"
+        },
+        {
+          "id": "fa2_loyer",
+          "prompt": "le loyer",
+          "answer": "the rent"
+        },
+        {
+          "id": "fa2_voisin",
+          "prompt": "le voisin",
+          "answer": "the neighbour"
+        },
+        {
+          "id": "fa2_menage",
+          "prompt": "faire le ménage",
+          "answer": "to do the housework"
+        },
+        {
+          "id": "fa2_vaisselle",
+          "prompt": "faire la vaisselle",
+          "answer": "to do the dishes"
+        },
+        {
+          "id": "fa2_courses",
+          "prompt": "faire les courses",
+          "answer": "to do the shopping"
+        }
+      ]
+    }
+  ]
+}

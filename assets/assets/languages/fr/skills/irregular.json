@@ -1,0 +1,341 @@
+{
+  "id": "irregular",
+  "name": "Key Irregular Verbs",
+  "concept": "aller, faire, prendre, vouloir, pouvoir",
+  "description": "The verbs you use most break the pattern. Aller also makes the near future: je vais manger, I'm going to eat.",
+  "icon": "motion",
+  "color": "#9B7FE0",
+  "requires": {
+    "present": 6
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which French matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it in French",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Rule Breaker",
+      "label": "Title: Rule Breaker"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Verb Wrangler",
+      "label": "Title: Verb Wrangler"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Irregulars",
+      "label": "Title: Master of Irregulars"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "irr_aller_faire",
+      "title": "Aller and Faire",
+      "description": "je vais, je fais. (A1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "irr_je_vais",
+          "prompt": "I go; I'm going",
+          "answer": "je vais",
+          "audio": "je vais",
+          "example": "Je vais au marché.",
+          "exampleMeaning": "I'm going to the market.",
+          "cloze": "Je [vais] au marché.",
+          "clozeOptions": [
+            "vas",
+            "va"
+          ],
+          "clozeMeaning": "I'm going to the market."
+        },
+        {
+          "id": "irr_il_va",
+          "prompt": "he goes",
+          "answer": "il va",
+          "audio": "il va",
+          "example": "Il va à la gare.",
+          "exampleMeaning": "He's going to the station.",
+          "cloze": "Il [va] à la gare.",
+          "clozeOptions": [
+            "vais",
+            "vont"
+          ],
+          "clozeMeaning": "He's going to the station."
+        },
+        {
+          "id": "irr_nous_allons",
+          "prompt": "we go",
+          "answer": "nous allons",
+          "audio": "nous allons",
+          "example": "Nous allons au cinéma.",
+          "exampleMeaning": "We're going to the cinema.",
+          "cloze": "Nous [allons] au cinéma.",
+          "clozeOptions": [
+            "allez",
+            "vont"
+          ],
+          "clozeMeaning": "We're going to the cinema."
+        },
+        {
+          "id": "irr_ils_vont",
+          "prompt": "they go",
+          "answer": "ils vont",
+          "audio": "ils vont",
+          "example": "Ils vont en France.",
+          "exampleMeaning": "They're going to France.",
+          "cloze": "Ils [vont] en France.",
+          "clozeOptions": [
+            "vais",
+            "allons"
+          ],
+          "clozeMeaning": "They're going to France."
+        },
+        {
+          "id": "irr_je_vais_manger",
+          "prompt": "I'm going to eat",
+          "answer": "je vais manger",
+          "audio": "je vais manger",
+          "meaning": "aller + infinitive: the near future",
+          "example": "Je vais manger à midi.",
+          "exampleMeaning": "I'm going to eat at noon.",
+          "cloze": "Je vais [manger] à midi.",
+          "clozeOptions": [
+            "mange",
+            "mangé"
+          ],
+          "clozeMeaning": "I'm going to eat at noon."
+        },
+        {
+          "id": "irr_je_fais",
+          "prompt": "I do; I make",
+          "answer": "je fais",
+          "audio": "je fais",
+          "example": "Je fais mes devoirs.",
+          "exampleMeaning": "I'm doing my homework.",
+          "cloze": "Je [fais] mes devoirs.",
+          "clozeOptions": [
+            "fait",
+            "faites"
+          ],
+          "clozeMeaning": "I'm doing my homework."
+        },
+        {
+          "id": "irr_il_fait_beau",
+          "prompt": "the weather's nice",
+          "answer": "il fait beau",
+          "audio": "il fait beau",
+          "meaning": "weather uses faire",
+          "example": "Aujourd'hui, il fait beau.",
+          "exampleMeaning": "The weather is nice today.",
+          "cloze": "Aujourd'hui, il [fait] beau.",
+          "clozeOptions": [
+            "est",
+            "a"
+          ],
+          "clozeMeaning": "The weather is nice today."
+        },
+        {
+          "id": "irr_vous_faites",
+          "prompt": "you do; you make (polite)",
+          "answer": "vous faites",
+          "audio": "vous faites",
+          "example": "Qu'est-ce que vous faites ?",
+          "exampleMeaning": "What are you doing?",
+          "cloze": "Qu'est-ce que vous [faites] ?",
+          "clozeOptions": [
+            "faisons",
+            "font"
+          ],
+          "clozeMeaning": "What are you doing?"
+        }
+      ]
+    },
+    {
+      "id": "irr_want_can",
+      "title": "Want, Can, Take, Come",
+      "description": "je veux, je peux, je prends, je viens. (A1)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "irr_je_veux",
+          "prompt": "I want",
+          "answer": "je veux",
+          "audio": "je veux",
+          "meaning": "je voudrais is the polite \"I would like\"",
+          "example": "Je veux partir.",
+          "exampleMeaning": "I want to leave.",
+          "cloze": "Je [veux] partir.",
+          "clozeOptions": [
+            "peux",
+            "dois"
+          ],
+          "clozeMeaning": "I want to leave."
+        },
+        {
+          "id": "irr_je_voudrais",
+          "prompt": "I would like",
+          "answer": "je voudrais",
+          "audio": "je voudrais",
+          "meaning": "use it in shops and cafés",
+          "example": "Je voudrais un café, s'il vous plaît.",
+          "exampleMeaning": "I'd like a coffee, please.",
+          "cloze": "Je [voudrais] un café, s'il vous plaît.",
+          "clozeOptions": [
+            "veux",
+            "veut"
+          ],
+          "clozeMeaning": "I'd like a coffee, please."
+        },
+        {
+          "id": "irr_je_peux",
+          "prompt": "I can; may I",
+          "answer": "je peux",
+          "audio": "je peux",
+          "example": "Je peux entrer ?",
+          "exampleMeaning": "May I come in?",
+          "cloze": "Je [peux] entrer ?",
+          "clozeOptions": [
+            "veux",
+            "dois"
+          ],
+          "clozeMeaning": "May I come in?"
+        },
+        {
+          "id": "irr_tu_peux",
+          "prompt": "you can",
+          "answer": "tu peux",
+          "audio": "tu peux",
+          "example": "Tu peux m'aider ?",
+          "exampleMeaning": "Can you help me?",
+          "cloze": "Tu [peux] m'aider ?",
+          "clozeOptions": [
+            "veux",
+            "peut"
+          ],
+          "clozeMeaning": "Can you help me?"
+        },
+        {
+          "id": "irr_je_prends",
+          "prompt": "I take; I'll have",
+          "answer": "je prends",
+          "audio": "je prends",
+          "meaning": "in a café, je prends means I'll have",
+          "example": "Je prends le bus.",
+          "exampleMeaning": "I take the bus.",
+          "cloze": "Je [prends] le bus.",
+          "clozeOptions": [
+            "prend",
+            "prenez"
+          ],
+          "clozeMeaning": "I take the bus."
+        },
+        {
+          "id": "irr_je_viens",
+          "prompt": "I come",
+          "answer": "je viens",
+          "audio": "je viens",
+          "meaning": "je viens de: I come from",
+          "example": "Je viens du Canada.",
+          "exampleMeaning": "I'm from Canada.",
+          "cloze": "Je [viens] du Canada.",
+          "clozeOptions": [
+            "vais",
+            "vient"
+          ],
+          "clozeMeaning": "I'm from Canada."
+        },
+        {
+          "id": "irr_je_dois",
+          "prompt": "I must; I have to",
+          "answer": "je dois",
+          "audio": "je dois",
+          "example": "Je dois partir.",
+          "exampleMeaning": "I have to go.",
+          "cloze": "Je [dois] partir.",
+          "clozeOptions": [
+            "veux",
+            "peux"
+          ],
+          "clozeMeaning": "I have to go."
+        },
+        {
+          "id": "irr_je_sais",
+          "prompt": "I know (a fact)",
+          "answer": "je sais",
+          "audio": "je sais",
+          "meaning": "connaître is to know a person or place",
+          "example": "Je sais nager.",
+          "exampleMeaning": "I can swim.",
+          "cloze": "Je [sais] nager.",
+          "clozeOptions": [
+            "connais",
+            "peux"
+          ],
+          "clozeMeaning": "I can swim."
+        }
+      ]
+    }
+  ]
+}

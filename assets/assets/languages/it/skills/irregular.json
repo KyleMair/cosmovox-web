@@ -1,0 +1,425 @@
+{
+  "id": "irregular",
+  "name": "Irregular Verbs",
+  "concept": "andare, fare, volere, potere, dovere",
+  "description": "The most common verbs are irregular: vado, faccio, voglio, posso, devo. Learn them early.",
+  "icon": "verb",
+  "color": "#D4A373",
+  "requires": {
+    "present": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Shapeshifter",
+      "label": "Title: Shapeshifter"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Modal Mind",
+      "label": "Title: Modal Mind"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Change",
+      "label": "Title: Master of Change"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "irr_common",
+      "title": "Go, Do, Come",
+      "description": "andare, fare, venire, stare. (A1)",
+      "xpPerCard": 13,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "irr_vado",
+          "prompt": "I go",
+          "answer": "vado",
+          "audio": "vado",
+          "meaning": "andare: vado, vai, va",
+          "example": "Vado a Roma.",
+          "exampleMeaning": "I'm going to Rome.",
+          "cloze": "[Vado] a Roma.",
+          "clozeOptions": [
+            "Vai",
+            "Andò"
+          ],
+          "clozeMeaning": "I'm going to Rome."
+        },
+        {
+          "id": "irr_vai",
+          "prompt": "you go (tu)",
+          "answer": "vai",
+          "audio": "vai",
+          "example": "Dove vai?",
+          "exampleMeaning": "Where are you going?",
+          "cloze": "Dove [vai]?",
+          "clozeOptions": [
+            "vado",
+            "va"
+          ],
+          "clozeMeaning": "Where are you going?"
+        },
+        {
+          "id": "irr_faccio",
+          "prompt": "I do; I make",
+          "answer": "faccio",
+          "audio": "faccio",
+          "meaning": "fare: faccio, fai, fa",
+          "example": "Faccio colazione.",
+          "exampleMeaning": "I'm having breakfast.",
+          "cloze": "[Faccio] colazione.",
+          "clozeOptions": [
+            "Fai",
+            "Fa"
+          ],
+          "clozeMeaning": "I'm having breakfast."
+        },
+        {
+          "id": "irr_fa_freddo",
+          "prompt": "it's cold",
+          "answer": "fa freddo",
+          "audio": "fa freddo",
+          "meaning": "weather uses fare",
+          "example": "Oggi fa freddo.",
+          "exampleMeaning": "It's cold today.",
+          "cloze": "Oggi [fa] freddo.",
+          "clozeOptions": [
+            "è",
+            "ha"
+          ],
+          "clozeMeaning": "It's cold today."
+        },
+        {
+          "id": "irr_vengo",
+          "prompt": "I come",
+          "answer": "vengo",
+          "audio": "vengo",
+          "meaning": "venire: vengo, vieni, viene",
+          "example": "Vengo anch'io!",
+          "exampleMeaning": "I'm coming too!",
+          "cloze": "[Vengo] anch'io!",
+          "clozeOptions": [
+            "Vieni",
+            "Viene"
+          ],
+          "clozeMeaning": "I'm coming too!"
+        },
+        {
+          "id": "irr_stai",
+          "prompt": "you are; you stay (tu)",
+          "answer": "stai",
+          "audio": "stai",
+          "meaning": "stare: how you are",
+          "example": "Come stai?",
+          "exampleMeaning": "How are you?",
+          "cloze": "Come [stai]?",
+          "clozeOptions": [
+            "sei",
+            "sta"
+          ],
+          "clozeMeaning": "How are you?"
+        },
+        {
+          "id": "irr_esco",
+          "prompt": "I go out",
+          "answer": "esco",
+          "audio": "esco",
+          "meaning": "uscire: esco, esci, esce",
+          "example": "Stasera esco con gli amici.",
+          "exampleMeaning": "Tonight I'm going out with friends.",
+          "cloze": "Stasera [esco] con gli amici.",
+          "clozeOptions": [
+            "esci",
+            "usco"
+          ],
+          "clozeMeaning": "Tonight I'm going out with friends."
+        }
+      ]
+    },
+    {
+      "id": "irr_modal",
+      "title": "Want, Can, Must",
+      "description": "Modal verbs. (A1)",
+      "xpPerCard": 13,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "irr_voglio",
+          "prompt": "I want",
+          "answer": "voglio",
+          "audio": "voglio",
+          "meaning": "volere: voglio, vuoi, vuole",
+          "example": "Voglio un gelato.",
+          "exampleMeaning": "I want an ice cream.",
+          "cloze": "[Voglio] un gelato.",
+          "clozeOptions": [
+            "Vuoi",
+            "Posso"
+          ],
+          "clozeMeaning": "I want an ice cream."
+        },
+        {
+          "id": "irr_vorrei",
+          "prompt": "I'd like",
+          "answer": "vorrei",
+          "audio": "vorrei",
+          "meaning": "the polite way to want",
+          "example": "Vorrei un caffè, per favore.",
+          "exampleMeaning": "I'd like a coffee, please.",
+          "cloze": "[Vorrei] un caffè, per favore.",
+          "clozeOptions": [
+            "Voglio",
+            "Volevo"
+          ],
+          "clozeMeaning": "I'd like a coffee, please."
+        },
+        {
+          "id": "irr_posso",
+          "prompt": "I can; may I",
+          "answer": "posso",
+          "audio": "posso",
+          "meaning": "potere: posso, puoi, può",
+          "example": "Posso entrare?",
+          "exampleMeaning": "May I come in?",
+          "cloze": "[Posso] entrare?",
+          "clozeOptions": [
+            "Puoi",
+            "Devo"
+          ],
+          "clozeMeaning": "May I come in?"
+        },
+        {
+          "id": "irr_puoi",
+          "prompt": "you can (tu)",
+          "answer": "puoi",
+          "audio": "puoi",
+          "example": "Puoi aiutarmi?",
+          "exampleMeaning": "Can you help me?",
+          "cloze": "[Puoi] aiutarmi?",
+          "clozeOptions": [
+            "Posso",
+            "Può"
+          ],
+          "clozeMeaning": "Can you help me?"
+        },
+        {
+          "id": "irr_devo",
+          "prompt": "I must; I have to",
+          "answer": "devo",
+          "audio": "devo",
+          "meaning": "dovere: devo, devi, deve",
+          "example": "Devo lavorare.",
+          "exampleMeaning": "I have to work.",
+          "cloze": "[Devo] lavorare.",
+          "clozeOptions": [
+            "Voglio",
+            "Posso"
+          ],
+          "clozeMeaning": "I have to work."
+        },
+        {
+          "id": "irr_so",
+          "prompt": "I know (how to)",
+          "answer": "so",
+          "audio": "so",
+          "meaning": "sapere: so, sai, sa",
+          "example": "So nuotare.",
+          "exampleMeaning": "I can swim.",
+          "cloze": "[So] nuotare.",
+          "clozeOptions": [
+            "Posso",
+            "Conosco"
+          ],
+          "clozeMeaning": "I can swim."
+        },
+        {
+          "id": "irr_mi_piace",
+          "prompt": "I like (it pleases me)",
+          "answer": "mi piace",
+          "audio": "mi piace",
+          "meaning": "one thing: piace; several: piacciono",
+          "example": "Mi piace il cioccolato.",
+          "exampleMeaning": "I like chocolate.",
+          "cloze": "Mi [piace] il cioccolato.",
+          "clozeOptions": [
+            "piacciono",
+            "piaccio"
+          ],
+          "clozeMeaning": "I like chocolate."
+        }
+      ]
+    },
+    {
+      "id": "irr_imperative",
+      "title": "Commands",
+      "description": "The imperative. (A2)",
+      "xpPerCard": 13,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "irr_guarda",
+          "prompt": "Look! (tu)",
+          "answer": "Guarda",
+          "audio": "Guarda",
+          "meaning": "-are verbs: -a",
+          "example": "Guarda che bello!",
+          "exampleMeaning": "Look how lovely!",
+          "cloze": "[Guarda] che bello!",
+          "clozeOptions": [
+            "Guardi",
+            "Guardo"
+          ],
+          "clozeMeaning": "Look how lovely!"
+        },
+        {
+          "id": "irr_senti",
+          "prompt": "Listen! Hey (tu)",
+          "answer": "Senti",
+          "audio": "Senti",
+          "meaning": "-ere, -ire: -i",
+          "example": "Senti, hai un minuto?",
+          "exampleMeaning": "Listen, have you got a minute?",
+          "cloze": "[Senti], hai un minuto?",
+          "clozeOptions": [
+            "Senta",
+            "Sento"
+          ],
+          "clozeMeaning": "Listen, have you got a minute?"
+        },
+        {
+          "id": "irr_scusi",
+          "prompt": "Excuse me (Lei)",
+          "answer": "Mi scusi",
+          "audio": "Mi scusi",
+          "meaning": "Lei: -i for -are verbs",
+          "example": "Mi scusi, dov'è il bagno?",
+          "exampleMeaning": "Excuse me, where is the toilet?",
+          "cloze": "Mi [scusi], dov'è il bagno?",
+          "clozeOptions": [
+            "scusa",
+            "scuso"
+          ],
+          "clozeMeaning": "Excuse me, where is the toilet?"
+        },
+        {
+          "id": "irr_non_toccare",
+          "prompt": "Don't touch! (tu)",
+          "answer": "Non toccare",
+          "audio": "Non toccare",
+          "meaning": "negative tu: non + infinitive",
+          "example": "Non toccare, è caldo!",
+          "exampleMeaning": "Don't touch, it's hot!",
+          "cloze": "Non [toccare], è caldo!",
+          "clozeOptions": [
+            "tocca",
+            "tocchi"
+          ],
+          "clozeMeaning": "Don't touch, it's hot!"
+        },
+        {
+          "id": "irr_vieni",
+          "prompt": "Come here! (tu)",
+          "answer": "Vieni qui",
+          "audio": "Vieni qui",
+          "example": "Vieni qui, presto!",
+          "exampleMeaning": "Come here, quick!",
+          "cloze": "[Vieni] qui, presto!",
+          "clozeOptions": [
+            "Venga",
+            "Vengo"
+          ],
+          "clozeMeaning": "Come here, quick!"
+        },
+        {
+          "id": "irr_andiamo",
+          "prompt": "Let's go",
+          "answer": "Andiamo",
+          "audio": "Andiamo",
+          "meaning": "noi: let's",
+          "example": "Andiamo a mangiare!",
+          "exampleMeaning": "Let's go and eat!",
+          "cloze": "[Andiamo] a mangiare!",
+          "clozeOptions": [
+            "Andate",
+            "Vado"
+          ],
+          "clozeMeaning": "Let's go and eat!"
+        }
+      ]
+    }
+  ]
+}

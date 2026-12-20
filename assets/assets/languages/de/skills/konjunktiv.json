@@ -1,0 +1,388 @@
+{
+  "id": "konjunktiv",
+  "name": "Wishes and Plans",
+  "concept": "würde, hätte, wäre, könnte; werden",
+  "description": "The Konjunktiv II for wishes, polite requests and unreal ifs, and werden for the future.",
+  "icon": "star",
+  "color": "#9D4EDD",
+  "requires": {
+    "perfekt": 12,
+    "connectors": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Dreamer",
+      "label": "Title: Dreamer"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Planner",
+      "label": "Title: Planner"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Possibility",
+      "label": "Title: Master of Possibility"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "kon2_wuerde",
+      "title": "würde and Politeness",
+      "description": "Would. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "kon2_wuerde",
+          "prompt": "I would",
+          "answer": "ich würde",
+          "audio": "ich würde",
+          "meaning": "würde + infinitive at the end",
+          "example": "Ich würde gern nach Japan reisen.",
+          "exampleMeaning": "I'd love to travel to Japan.",
+          "cloze": "Ich [würde] gern nach Japan reisen.",
+          "clozeOptions": [
+            "werde",
+            "wurde"
+          ],
+          "clozeMeaning": "I'd love to travel to Japan."
+        },
+        {
+          "id": "kon2_koennten_sie",
+          "prompt": "Could you (polite)",
+          "answer": "Könnten Sie",
+          "audio": "Könnten Sie",
+          "example": "Könnten Sie mir bitte helfen?",
+          "exampleMeaning": "Could you help me, please?",
+          "cloze": "[Könnten] Sie mir bitte helfen?",
+          "clozeOptions": [
+            "Können",
+            "Konnten"
+          ],
+          "clozeMeaning": "Could you help me, please?"
+        },
+        {
+          "id": "kon2_haette_gern",
+          "prompt": "I'd like (ordering)",
+          "answer": "Ich hätte gern",
+          "audio": "Ich hätte gern",
+          "example": "Ich hätte gern ein Bier.",
+          "exampleMeaning": "I'd like a beer.",
+          "cloze": "Ich [hätte] gern ein Bier.",
+          "clozeOptions": [
+            "habe",
+            "hatte"
+          ],
+          "clozeMeaning": "I'd like a beer."
+        },
+        {
+          "id": "kon2_waere_schoen",
+          "prompt": "That would be nice",
+          "answer": "Das wäre schön",
+          "audio": "Das wäre schön",
+          "example": "Ein freier Tag? Das wäre schön!",
+          "exampleMeaning": "A day off? That would be nice!",
+          "cloze": "Ein freier Tag? Das [wäre] schön!",
+          "clozeOptions": [
+            "war",
+            "ist"
+          ],
+          "clozeMeaning": "A day off? That would be nice!"
+        },
+        {
+          "id": "kon2_solltest",
+          "prompt": "you should (du)",
+          "answer": "du solltest",
+          "audio": "du solltest",
+          "meaning": "sollte: advice",
+          "example": "Du solltest mehr schlafen.",
+          "exampleMeaning": "You should sleep more.",
+          "cloze": "Du [solltest] mehr schlafen.",
+          "clozeOptions": [
+            "sollst",
+            "würdest"
+          ],
+          "clozeMeaning": "You should sleep more."
+        },
+        {
+          "id": "kon2_an_deiner_stelle",
+          "prompt": "If I were you",
+          "answer": "An deiner Stelle",
+          "audio": "An deiner Stelle",
+          "example": "An deiner Stelle würde ich das nicht machen.",
+          "exampleMeaning": "If I were you, I wouldn't do that.",
+          "cloze": "An deiner [Stelle] würde ich das nicht machen.",
+          "clozeOptions": [
+            "Platz",
+            "Seite"
+          ],
+          "clozeMeaning": "If I were you, I wouldn't do that."
+        }
+      ]
+    },
+    {
+      "id": "kon2_wenn",
+      "title": "If Only",
+      "description": "Unreal conditions. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "kon2_wenn_ich_haette",
+          "prompt": "If I had time",
+          "answer": "Wenn ich Zeit hätte",
+          "audio": "Wenn ich Zeit hätte",
+          "example": "Wenn ich Zeit hätte, würde ich kommen.",
+          "exampleMeaning": "If I had time, I'd come.",
+          "cloze": "Wenn ich Zeit [hätte], würde ich kommen.",
+          "clozeOptions": [
+            "habe",
+            "hatte"
+          ],
+          "clozeMeaning": "If I had time, I'd come."
+        },
+        {
+          "id": "kon2_wenn_ich_waere",
+          "prompt": "If I were rich",
+          "answer": "Wenn ich reich wäre",
+          "audio": "Wenn ich reich wäre",
+          "example": "Wenn ich reich wäre, würde ich ein Haus kaufen.",
+          "exampleMeaning": "If I were rich, I'd buy a house.",
+          "cloze": "Wenn ich reich [wäre], würde ich ein Haus kaufen.",
+          "clozeOptions": [
+            "war",
+            "bin"
+          ],
+          "clozeMeaning": "If I were rich, I'd buy a house."
+        },
+        {
+          "id": "kon2_wenn_doch",
+          "prompt": "If only it",
+          "answer": "Wenn es doch nur",
+          "audio": "Wenn es doch nur",
+          "example": "Wenn es doch nur nicht regnen würde!",
+          "exampleMeaning": "If only it weren't raining!",
+          "cloze": "Wenn es [doch] nur nicht regnen würde!",
+          "clozeOptions": [
+            "noch",
+            "auch"
+          ],
+          "clozeMeaning": "If only it weren't raining!"
+        },
+        {
+          "id": "kon2_ich_wuenschte",
+          "prompt": "I wish",
+          "answer": "Ich wünschte",
+          "audio": "Ich wünschte",
+          "example": "Ich wünschte, ich könnte fliegen.",
+          "exampleMeaning": "I wish I could fly.",
+          "cloze": "Ich wünschte, ich [könnte] fliegen.",
+          "clozeOptions": [
+            "kann",
+            "konnte"
+          ],
+          "clozeMeaning": "I wish I could fly."
+        },
+        {
+          "id": "kon2_haette_gemacht",
+          "prompt": "I would have done",
+          "answer": "hätte ich gemacht",
+          "audio": "hätte ich gemacht",
+          "meaning": "hätte + participle: the past",
+          "example": "Das hätte ich anders gemacht.",
+          "exampleMeaning": "I would have done that differently.",
+          "cloze": "Das [hätte] ich anders gemacht.",
+          "clozeOptions": [
+            "habe",
+            "hatte"
+          ],
+          "clozeMeaning": "I would have done that differently."
+        },
+        {
+          "id": "kon2_waere_gekommen",
+          "prompt": "I would have come",
+          "answer": "wäre ich gekommen",
+          "audio": "wäre ich gekommen",
+          "meaning": "wäre + participle for sein verbs",
+          "example": "Ich wäre gern gekommen.",
+          "exampleMeaning": "I would have liked to come.",
+          "cloze": "Ich [wäre] gern gekommen.",
+          "clozeOptions": [
+            "war",
+            "bin"
+          ],
+          "clozeMeaning": "I would have liked to come."
+        }
+      ]
+    },
+    {
+      "id": "kon2_werden",
+      "title": "The Future",
+      "description": "werden + infinitive. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "kon2_ich_werde",
+          "prompt": "I will",
+          "answer": "ich werde",
+          "audio": "ich werde",
+          "meaning": "werden + infinitive",
+          "example": "Ich werde dich nie vergessen.",
+          "exampleMeaning": "I will never forget you.",
+          "cloze": "Ich [werde] dich nie vergessen.",
+          "clozeOptions": [
+            "würde",
+            "wurde"
+          ],
+          "clozeMeaning": "I will never forget you."
+        },
+        {
+          "id": "kon2_es_wird",
+          "prompt": "it will rain",
+          "answer": "es wird regnen",
+          "audio": "es wird regnen",
+          "example": "Morgen wird es regnen.",
+          "exampleMeaning": "It will rain tomorrow.",
+          "cloze": "Morgen [wird] es regnen.",
+          "clozeOptions": [
+            "werdet",
+            "wurde"
+          ],
+          "clozeMeaning": "It will rain tomorrow."
+        },
+        {
+          "id": "kon2_wirst_du",
+          "prompt": "will you (du)",
+          "answer": "wirst du",
+          "audio": "wirst du",
+          "example": "Wirst du mich besuchen?",
+          "exampleMeaning": "Will you visit me?",
+          "cloze": "[Wirst] du mich besuchen?",
+          "clozeOptions": [
+            "Wird",
+            "Würdest"
+          ],
+          "clozeMeaning": "Will you visit me?"
+        },
+        {
+          "id": "kon2_wird_wohl",
+          "prompt": "is probably",
+          "answer": "wird wohl",
+          "audio": "wird wohl",
+          "meaning": "werden + wohl: a guess",
+          "example": "Er wird wohl krank sein.",
+          "exampleMeaning": "He's probably ill.",
+          "cloze": "Er wird [wohl] krank sein.",
+          "clozeOptions": [
+            "gut",
+            "viel"
+          ],
+          "clozeMeaning": "He's probably ill."
+        },
+        {
+          "id": "kon2_vorhaben",
+          "prompt": "I'm planning",
+          "answer": "ich habe vor",
+          "audio": "ich habe vor",
+          "meaning": "vorhaben: to plan",
+          "example": "Ich habe vor, nächstes Jahr zu studieren.",
+          "exampleMeaning": "I'm planning to study next year.",
+          "cloze": "Ich habe [vor], nächstes Jahr zu studieren.",
+          "clozeOptions": [
+            "an",
+            "mit"
+          ],
+          "clozeMeaning": "I'm planning to study next year."
+        },
+        {
+          "id": "kon2_werden_wir",
+          "prompt": "we'll see",
+          "answer": "werden wir sehen",
+          "audio": "werden wir sehen",
+          "example": "Das werden wir sehen.",
+          "exampleMeaning": "We'll see.",
+          "cloze": "Das [werden] wir sehen.",
+          "clozeOptions": [
+            "würden",
+            "wurden"
+          ],
+          "clozeMeaning": "We'll see."
+        }
+      ]
+    }
+  ]
+}

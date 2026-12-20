@@ -1,0 +1,439 @@
+{
+  "id": "sentences",
+  "name": "Sentences",
+  "concept": "Putting it all together",
+  "description": "Build whole sentences. French word order is close to English, except that most adjectives and object pronouns move.",
+  "icon": "speech",
+  "color": "#7E64C9",
+  "requires": {
+    "adjectives": 4,
+    "past": 4
+  },
+  "instructions": {
+    "choice": "What does this sentence mean?",
+    "reverse_choice": "Which sentence says this?",
+    "listen_choice": "Which sentence did you hear?",
+    "speak": "Read the sentence aloud",
+    "word_order": "Put the words in order"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Phrase Builder",
+      "label": "Title: Phrase Builder"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Sentence Captain",
+      "label": "Title: Sentence Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Sentences",
+      "label": "Title: Master of Sentences"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "sen_present",
+      "title": "Everyday Sentences",
+      "description": "Who, what and where. (A1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sen_habite_paris",
+          "prompt": "J'habite à Paris avec ma famille.",
+          "answer": "I live in Paris with my family.",
+          "exampleMeaning": "I live in Paris with my family.",
+          "order": "J'habite à Paris avec ma famille."
+        },
+        {
+          "id": "sen_parle_un_peu",
+          "prompt": "Je parle un peu français.",
+          "answer": "I speak a little French.",
+          "exampleMeaning": "I speak a little French.",
+          "order": "Je parle un peu français."
+        },
+        {
+          "id": "sen_pain_matin",
+          "prompt": "Le matin, je mange du pain.",
+          "answer": "In the morning, I eat bread.",
+          "exampleMeaning": "In the morning, I eat bread.",
+          "order": "Le matin, je mange du pain.",
+          "orderAccept": [
+            "Je mange du pain le matin."
+          ]
+        },
+        {
+          "id": "sen_soeur_medecin",
+          "prompt": "Ma sœur est médecin.",
+          "answer": "My sister is a doctor.",
+          "exampleMeaning": "My sister is a doctor.",
+          "order": "Ma sœur est médecin.",
+          "meaning": "no article before a job"
+        },
+        {
+          "id": "sen_gare_loin",
+          "prompt": "La gare n'est pas loin.",
+          "answer": "The station isn't far.",
+          "exampleMeaning": "The station isn't far.",
+          "order": "La gare n'est pas loin."
+        },
+        {
+          "id": "sen_cafe_lait",
+          "prompt": "Je voudrais un café au lait.",
+          "answer": "I'd like a coffee with milk.",
+          "exampleMeaning": "I'd like a coffee with milk.",
+          "order": "Je voudrais un café au lait."
+        }
+      ]
+    },
+    {
+      "id": "sen_describe",
+      "title": "Describing",
+      "description": "Adjectives in sentences. (A1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "sen_voiture_rouge",
+          "prompt": "Il a une voiture rouge.",
+          "answer": "He has a red car.",
+          "exampleMeaning": "He has a red car.",
+          "order": "Il a une voiture rouge."
+        },
+        {
+          "id": "sen_belle_maison",
+          "prompt": "C'est une belle maison.",
+          "answer": "It's a beautiful house.",
+          "exampleMeaning": "It's a beautiful house.",
+          "order": "C'est une belle maison."
+        },
+        {
+          "id": "sen_film_long",
+          "prompt": "Le film est trop long.",
+          "answer": "The film is too long.",
+          "exampleMeaning": "The film is too long.",
+          "order": "Le film est trop long."
+        },
+        {
+          "id": "sen_beau_aujourdhui",
+          "prompt": "Il fait beau aujourd'hui.",
+          "answer": "The weather is nice today.",
+          "exampleMeaning": "The weather is nice today.",
+          "order": "Il fait beau aujourd'hui.",
+          "orderAccept": [
+            "Aujourd'hui il fait beau."
+          ]
+        },
+        {
+          "id": "sen_chat_dort",
+          "prompt": "Le petit chat noir dort.",
+          "answer": "The little black cat is sleeping.",
+          "exampleMeaning": "The little black cat is sleeping.",
+          "order": "Le petit chat noir dort."
+        },
+        {
+          "id": "sen_cher",
+          "prompt": "Ce n'est pas très cher.",
+          "answer": "It's not very expensive.",
+          "exampleMeaning": "It's not very expensive.",
+          "order": "Ce n'est pas très cher."
+        }
+      ]
+    },
+    {
+      "id": "sen_past_future",
+      "title": "Yesterday and Tomorrow",
+      "description": "Past and near future. (A2)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sen_hier_cinema",
+          "prompt": "Hier, je suis allé au cinéma.",
+          "answer": "Yesterday I went to the cinema.",
+          "exampleMeaning": "Yesterday I went to the cinema.",
+          "order": "Hier, je suis allé au cinéma.",
+          "orderAccept": [
+            "Je suis allé au cinéma hier."
+          ]
+        },
+        {
+          "id": "sen_pizza",
+          "prompt": "Nous avons mangé une pizza.",
+          "answer": "We ate a pizza.",
+          "exampleMeaning": "We ate a pizza.",
+          "order": "Nous avons mangé une pizza."
+        },
+        {
+          "id": "sen_train_retard",
+          "prompt": "Le train est arrivé en retard.",
+          "answer": "The train arrived late.",
+          "exampleMeaning": "The train arrived late.",
+          "order": "Le train est arrivé en retard."
+        },
+        {
+          "id": "sen_demain_plage",
+          "prompt": "Demain, on va à la plage.",
+          "answer": "Tomorrow we're going to the beach.",
+          "exampleMeaning": "Tomorrow we're going to the beach.",
+          "order": "Demain, on va à la plage.",
+          "orderAccept": [
+            "On va à la plage demain."
+          ]
+        },
+        {
+          "id": "sen_vais_appeler",
+          "prompt": "Je vais appeler ma mère.",
+          "answer": "I'm going to call my mother.",
+          "exampleMeaning": "I'm going to call my mother.",
+          "order": "Je vais appeler ma mère."
+        },
+        {
+          "id": "sen_pas_compris",
+          "prompt": "Je n'ai pas compris la question.",
+          "answer": "I didn't understand the question.",
+          "exampleMeaning": "I didn't understand the question.",
+          "order": "Je n'ai pas compris la question."
+        }
+      ]
+    },
+    {
+      "id": "sen_b1",
+      "title": "Longer Sentences",
+      "description": "Opinions with reasons. (B1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sen_b1_pense",
+          "prompt": "Je pense que nous devrions prendre le train.",
+          "answer": "I think we should take the train.",
+          "exampleMeaning": "I think we should take the train."
+        },
+        {
+          "id": "sen_b1_ne_pense_pas",
+          "prompt": "Je ne pense pas que ce soit une bonne idée.",
+          "answer": "I don't think it's a good idea.",
+          "exampleMeaning": "I don't think it's a good idea."
+        },
+        {
+          "id": "sen_b1_bien_que",
+          "prompt": "Bien qu'il pleuve, nous allons sortir.",
+          "answer": "Although it's raining, we're going out.",
+          "exampleMeaning": "Although it's raining, we're going out.",
+          "order": "Bien qu'il pleuve, nous allons sortir.",
+          "orderAccept": [
+            "Nous allons sortir bien qu'il pleuve."
+          ]
+        },
+        {
+          "id": "sen_b1_deja",
+          "prompt": "Quand je suis arrivé, le film avait déjà commencé.",
+          "answer": "When I arrived, the film had already started.",
+          "exampleMeaning": "When I arrived, the film had already started."
+        },
+        {
+          "id": "sen_b1_ce_qui",
+          "prompt": "Ce qui me plaît, c'est voyager seul.",
+          "answer": "What I like is travelling alone.",
+          "exampleMeaning": "What I like is travelling alone.",
+          "order": "Ce qui me plaît, c'est voyager seul."
+        },
+        {
+          "id": "sen_b1_il_faut",
+          "prompt": "Il faut que tout le monde recycle.",
+          "answer": "Everyone has to recycle.",
+          "exampleMeaning": "Everyone has to recycle.",
+          "order": "Il faut que tout le monde recycle."
+        }
+      ]
+    },
+    {
+      "id": "fsen_b2",
+      "title": "Complex Sentences",
+      "description": "Hypotheses and reports. (B2)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fsen_b2_si_j_avais",
+          "prompt": "Si j'avais plus de temps, j'apprendrais à jouer du piano.",
+          "answer": "If I had more time, I'd learn to play the piano.",
+          "exampleMeaning": "If I had more time, I'd learn to play the piano."
+        },
+        {
+          "id": "fsen_b2_si_tu_m_avais",
+          "prompt": "Si tu m'avais prévenu, je t'aurais attendu.",
+          "answer": "If you had warned me, I would have waited for you.",
+          "exampleMeaning": "If you had warned me, I would have waited for you.",
+          "order": "Si tu m'avais prévenu, je t'aurais attendu.",
+          "orderAccept": [
+            "Je t'aurais attendu si tu m'avais prévenu."
+          ]
+        },
+        {
+          "id": "fsen_b2_il_m_a_dit",
+          "prompt": "Il m'a dit qu'il ne pouvait pas venir parce qu'il était malade.",
+          "answer": "He told me he couldn't come because he was ill.",
+          "exampleMeaning": "He told me he couldn't come because he was ill."
+        },
+        {
+          "id": "fsen_b2_on_dit",
+          "prompt": "On dit que le musée sera rénové l'année prochaine.",
+          "answer": "They say the museum will be renovated next year.",
+          "exampleMeaning": "They say the museum will be renovated next year."
+        },
+        {
+          "id": "fsen_b2_fait_reparer",
+          "prompt": "J'ai fait réparer mon vélo chez le voisin.",
+          "answer": "I had my bike repaired at the neighbour's.",
+          "exampleMeaning": "I had my bike repaired at the neighbour's."
+        },
+        {
+          "id": "fsen_b2_meme_si",
+          "prompt": "Même si tu me l'avais demandé, je ne l'aurais pas fait.",
+          "answer": "Even if you had asked me, I wouldn't have done it.",
+          "exampleMeaning": "Even if you had asked me, I wouldn't have done it."
+        }
+      ]
+    },
+    {
+      "id": "fsen_c1",
+      "title": "Advanced Sentences",
+      "description": "Everything together. (C1)",
+      "xpPerCard": 24,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fsen_c1_quoi_qu",
+          "prompt": "Quoi qu'il arrive, je n'abandonnerai pas.",
+          "answer": "Whatever happens, I won't give up.",
+          "exampleMeaning": "Whatever happens, I won't give up.",
+          "order": "Quoi qu'il arrive, je n'abandonnerai pas."
+        },
+        {
+          "id": "fsen_c1_j_ai_beau",
+          "prompt": "J'ai beau lui expliquer, il ne comprend rien.",
+          "answer": "However much I explain it to him, he doesn't understand anything.",
+          "exampleMeaning": "However much I explain it to him, he doesn't understand anything."
+        },
+        {
+          "id": "fsen_c1_ce_n_est_pas",
+          "prompt": "Ce n'est pas que ça me dérange, mais ça me surprend.",
+          "answer": "It's not that it bothers me, but it surprises me.",
+          "exampleMeaning": "It's not that it bothers me, but it surprises me."
+        },
+        {
+          "id": "fsen_c1_ayant",
+          "prompt": "Ayant perdu ses clés, elle a dû appeler un serrurier.",
+          "answer": "Having lost her keys, she had to call a locksmith.",
+          "exampleMeaning": "Having lost her keys, she had to call a locksmith."
+        },
+        {
+          "id": "fsen_c1_bien_que",
+          "prompt": "Bien qu'il n'ait rien dit, tout le monde a compris.",
+          "answer": "Although he said nothing, everyone understood.",
+          "exampleMeaning": "Although he said nothing, everyone understood."
+        },
+        {
+          "id": "fsen_c1_a_peine",
+          "prompt": "À peine était-elle sortie qu'il s'est mis à pleuvoir.",
+          "answer": "No sooner had she gone out than it started to rain.",
+          "exampleMeaning": "No sooner had she gone out than it started to rain."
+        },
+        {
+          "id": "fsen_c1_il_convient",
+          "prompt": "Il convient de prendre en compte tous les points de vue.",
+          "answer": "All points of view should be taken into account.",
+          "exampleMeaning": "All points of view should be taken into account."
+        },
+        {
+          "id": "fsen_c1_quitte_a",
+          "prompt": "Je vais lui dire la vérité, quitte à le décevoir.",
+          "answer": "I'm going to tell him the truth, even if it disappoints him.",
+          "exampleMeaning": "I'm going to tell him the truth, even if it disappoints him."
+        }
+      ]
+    }
+  ]
+}

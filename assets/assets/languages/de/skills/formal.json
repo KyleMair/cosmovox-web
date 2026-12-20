@@ -1,0 +1,387 @@
+{
+  "id": "formal",
+  "name": "Formal Style",
+  "concept": "Nominal style, participles, set phrases",
+  "description": "Written German packs ideas into nouns and long participle phrases: zur Verbesserung der Lage, der von ihm geschriebene Brief.",
+  "icon": "scroll",
+  "color": "#355070",
+  "requires": {
+    "passive": 12,
+    "genitive": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Scribe",
+      "label": "Title: Scribe"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Official",
+      "label": "Title: Official"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Written Word",
+      "label": "Title: Master of the Written Word"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "frm_nominal",
+      "title": "Nominal Style",
+      "description": "Verbs become nouns. (C1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "frm_nach_der_ankunft",
+          "prompt": "after arriving",
+          "answer": "nach der Ankunft",
+          "audio": "nach der Ankunft",
+          "meaning": "nachdem wir ankamen → nach der Ankunft",
+          "example": "Nach der Ankunft gingen wir ins Hotel.",
+          "exampleMeaning": "After arriving we went to the hotel.",
+          "cloze": "Nach der [Ankunft] gingen wir ins Hotel.",
+          "clozeOptions": [
+            "Ankommen",
+            "Ankunften"
+          ],
+          "clozeMeaning": "After arriving we went to the hotel."
+        },
+        {
+          "id": "frm_zur_verbesserung",
+          "prompt": "to improve",
+          "answer": "zur Verbesserung",
+          "audio": "zur Verbesserung",
+          "meaning": "um … zu verbessern → zur Verbesserung",
+          "example": "Zur Verbesserung der Lage wurden Maßnahmen ergriffen.",
+          "exampleMeaning": "Measures were taken to improve the situation.",
+          "cloze": "Zur [Verbesserung] der Lage wurden Maßnahmen ergriffen.",
+          "clozeOptions": [
+            "Verbessern",
+            "Besserung"
+          ],
+          "clozeMeaning": "Measures were taken to improve the situation."
+        },
+        {
+          "id": "frm_bei_regen",
+          "prompt": "if it rains; in rain",
+          "answer": "bei Regen",
+          "audio": "bei Regen",
+          "meaning": "wenn es regnet → bei Regen",
+          "example": "Bei Regen fällt das Konzert aus.",
+          "exampleMeaning": "If it rains, the concert is cancelled.",
+          "cloze": "[Bei] Regen fällt das Konzert aus.",
+          "clozeOptions": [
+            "Mit",
+            "Von"
+          ],
+          "clozeMeaning": "If it rains, the concert is cancelled."
+        },
+        {
+          "id": "frm_trotz_bemuehungen",
+          "prompt": "despite every effort",
+          "answer": "trotz aller Bemühungen",
+          "audio": "trotz aller Bemühungen",
+          "example": "Trotz aller Bemühungen scheiterte das Projekt.",
+          "exampleMeaning": "Despite every effort the project failed.",
+          "cloze": "Trotz aller [Bemühungen] scheiterte das Projekt.",
+          "clozeOptions": [
+            "Bemühen",
+            "Mühe"
+          ],
+          "clozeMeaning": "Despite every effort the project failed."
+        },
+        {
+          "id": "frm_infolge",
+          "prompt": "as a result of",
+          "answer": "infolge",
+          "audio": "infolge",
+          "example": "Infolge des Streiks fielen viele Flüge aus.",
+          "exampleMeaning": "As a result of the strike many flights were cancelled.",
+          "cloze": "[Infolge] des Streiks fielen viele Flüge aus.",
+          "clozeOptions": [
+            "Trotz",
+            "Statt"
+          ],
+          "clozeMeaning": "As a result of the strike many flights were cancelled."
+        },
+        {
+          "id": "frm_hinsichtlich",
+          "prompt": "with regard to",
+          "answer": "hinsichtlich",
+          "audio": "hinsichtlich",
+          "example": "Hinsichtlich der Kosten gibt es noch Fragen.",
+          "exampleMeaning": "There are still questions regarding the costs.",
+          "cloze": "[Hinsichtlich] der Kosten gibt es noch Fragen.",
+          "clozeOptions": [
+            "Während",
+            "Trotz"
+          ],
+          "clozeMeaning": "There are still questions regarding the costs."
+        }
+      ]
+    },
+    {
+      "id": "frm_participle",
+      "title": "Participle Phrases",
+      "description": "der von ihm geschriebene Brief. (C1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "frm_geschriebene",
+          "prompt": "the letter written by him",
+          "answer": "der von ihm geschriebene Brief",
+          "audio": "der von ihm geschriebene Brief",
+          "meaning": "a whole clause before the noun",
+          "example": "Der von ihm geschriebene Brief kam nie an.",
+          "exampleMeaning": "The letter he wrote never arrived.",
+          "cloze": "Der von ihm [geschriebene] Brief kam nie an.",
+          "clozeOptions": [
+            "geschrieben",
+            "schreibende"
+          ],
+          "clozeMeaning": "The letter he wrote never arrived."
+        },
+        {
+          "id": "frm_wartenden",
+          "prompt": "the waiting guests",
+          "answer": "die wartenden Gäste",
+          "audio": "die wartenden Gäste",
+          "meaning": "present participle: -end",
+          "example": "Die wartenden Gäste wurden ungeduldig.",
+          "exampleMeaning": "The waiting guests became impatient.",
+          "cloze": "Die [wartenden] Gäste wurden ungeduldig.",
+          "clozeOptions": [
+            "gewarteten",
+            "warten"
+          ],
+          "clozeMeaning": "The waiting guests became impatient."
+        },
+        {
+          "id": "frm_steigende",
+          "prompt": "the rising prices",
+          "answer": "die steigenden Preise",
+          "audio": "die steigenden Preise",
+          "example": "Die steigenden Preise belasten viele Familien.",
+          "exampleMeaning": "Rising prices are a burden on many families.",
+          "cloze": "Die [steigenden] Preise belasten viele Familien.",
+          "clozeOptions": [
+            "gestiegen",
+            "steigen"
+          ],
+          "clozeMeaning": "Rising prices are a burden on many families."
+        },
+        {
+          "id": "frm_zu_loesende",
+          "prompt": "the problem to be solved",
+          "answer": "das zu lösende Problem",
+          "audio": "das zu lösende Problem",
+          "meaning": "zu + present participle: must be done",
+          "example": "Das zu lösende Problem ist komplex.",
+          "exampleMeaning": "The problem to be solved is complex.",
+          "cloze": "Das zu [lösende] Problem ist komplex.",
+          "clozeOptions": [
+            "gelöste",
+            "lösen"
+          ],
+          "clozeMeaning": "The problem to be solved is complex."
+        },
+        {
+          "id": "frm_erwaehnt",
+          "prompt": "the points mentioned above",
+          "answer": "die oben erwähnten Punkte",
+          "audio": "die oben erwähnten Punkte",
+          "example": "Die oben erwähnten Punkte sind wichtig.",
+          "exampleMeaning": "The points mentioned above are important.",
+          "cloze": "Die oben [erwähnten] Punkte sind wichtig.",
+          "clozeOptions": [
+            "erwähnenden",
+            "erwähnt"
+          ],
+          "clozeMeaning": "The points mentioned above are important."
+        },
+        {
+          "id": "frm_seit_jahren",
+          "prompt": "the project planned for years",
+          "answer": "das seit Jahren geplante Projekt",
+          "audio": "das seit Jahren geplante Projekt",
+          "example": "Das seit Jahren geplante Projekt beginnt endlich.",
+          "exampleMeaning": "The project planned for years is finally starting.",
+          "cloze": "Das seit Jahren [geplante] Projekt beginnt endlich.",
+          "clozeOptions": [
+            "planende",
+            "geplant"
+          ],
+          "clozeMeaning": "The project planned for years is finally starting."
+        }
+      ]
+    },
+    {
+      "id": "frm_fvg",
+      "title": "Set Verb Phrases",
+      "description": "eine Entscheidung treffen. (C1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "frm_entscheidung_treffen",
+          "prompt": "to make a decision",
+          "answer": "eine Entscheidung treffen",
+          "audio": "eine Entscheidung treffen",
+          "example": "Wir müssen heute eine Entscheidung treffen.",
+          "exampleMeaning": "We have to make a decision today.",
+          "cloze": "Wir müssen heute eine Entscheidung [treffen].",
+          "clozeOptions": [
+            "machen",
+            "tun"
+          ],
+          "clozeMeaning": "We have to make a decision today."
+        },
+        {
+          "id": "frm_zur_verfuegung",
+          "prompt": "to make available",
+          "answer": "zur Verfügung stellen",
+          "audio": "zur Verfügung stellen",
+          "example": "Die Firma stellt Laptops zur Verfügung.",
+          "exampleMeaning": "The company provides laptops.",
+          "cloze": "Die Firma stellt Laptops zur [Verfügung].",
+          "clozeOptions": [
+            "Hand",
+            "Stelle"
+          ],
+          "clozeMeaning": "The company provides laptops."
+        },
+        {
+          "id": "frm_in_frage",
+          "prompt": "to be an option",
+          "answer": "in Frage kommen",
+          "audio": "in Frage kommen",
+          "example": "Das kommt nicht in Frage!",
+          "exampleMeaning": "That's out of the question!",
+          "cloze": "Das kommt nicht in [Frage]!",
+          "clozeOptions": [
+            "Sache",
+            "Rede"
+          ],
+          "clozeMeaning": "That's out of the question!"
+        },
+        {
+          "id": "frm_in_kauf",
+          "prompt": "to accept (a downside)",
+          "answer": "in Kauf nehmen",
+          "audio": "in Kauf nehmen",
+          "example": "Wir nehmen die Verspätung in Kauf.",
+          "exampleMeaning": "We accept the delay.",
+          "cloze": "Wir nehmen die Verspätung in [Kauf].",
+          "clozeOptions": [
+            "Frage",
+            "Kraft"
+          ],
+          "clozeMeaning": "We accept the delay."
+        },
+        {
+          "id": "frm_kritik_ueben",
+          "prompt": "to criticise",
+          "answer": "Kritik üben",
+          "audio": "Kritik üben",
+          "example": "Die Opposition übte scharfe Kritik.",
+          "exampleMeaning": "The opposition criticised sharply.",
+          "cloze": "Die Opposition [übte] scharfe Kritik.",
+          "clozeOptions": [
+            "machte",
+            "gab"
+          ],
+          "clozeMeaning": "The opposition criticised sharply."
+        },
+        {
+          "id": "frm_in_kraft",
+          "prompt": "to come into force",
+          "answer": "in Kraft treten",
+          "audio": "in Kraft treten",
+          "example": "Das Gesetz tritt morgen in Kraft.",
+          "exampleMeaning": "The law comes into force tomorrow.",
+          "cloze": "Das Gesetz tritt morgen in [Kraft].",
+          "clozeOptions": [
+            "Frage",
+            "Kauf"
+          ],
+          "clozeMeaning": "The law comes into force tomorrow."
+        }
+      ]
+    }
+  ]
+}

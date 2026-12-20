@@ -1,0 +1,317 @@
+{
+  "id": "praeteritum",
+  "name": "Präteritum",
+  "concept": "The written past",
+  "description": "Stories, books and the news use the Präteritum: er machte, sie ging, wir fuhren.",
+  "icon": "clock",
+  "color": "#BC6C25",
+  "requires": {
+    "perfekt": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Narrator",
+      "label": "Title: Narrator"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Novelist",
+      "label": "Title: Novelist"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Stories",
+      "label": "Title: Master of Stories"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "prt_weak",
+      "title": "Regular Verbs",
+      "description": "-te endings. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "prt_machte",
+          "prompt": "he did; he made",
+          "answer": "er machte",
+          "audio": "er machte",
+          "meaning": "stem + -te",
+          "example": "Er machte eine Pause.",
+          "exampleMeaning": "He took a break.",
+          "cloze": "Er [machte] eine Pause.",
+          "clozeOptions": [
+            "macht",
+            "gemacht"
+          ],
+          "clozeMeaning": "He took a break."
+        },
+        {
+          "id": "prt_wohnten",
+          "prompt": "we lived",
+          "answer": "wir wohnten",
+          "audio": "wir wohnten",
+          "meaning": "wir: -ten",
+          "example": "Früher wohnten wir in Bonn.",
+          "exampleMeaning": "We used to live in Bonn.",
+          "cloze": "Früher [wohnten] wir in Bonn.",
+          "clozeOptions": [
+            "wohnen",
+            "wohnte"
+          ],
+          "clozeMeaning": "We used to live in Bonn."
+        },
+        {
+          "id": "prt_arbeitete",
+          "prompt": "she worked",
+          "answer": "sie arbeitete",
+          "audio": "sie arbeitete",
+          "meaning": "stem in -t: -ete",
+          "example": "Sie arbeitete als Ärztin.",
+          "exampleMeaning": "She worked as a doctor.",
+          "cloze": "Sie [arbeitete] als Ärztin.",
+          "clozeOptions": [
+            "arbeitet",
+            "arbeitte"
+          ],
+          "clozeMeaning": "She worked as a doctor."
+        },
+        {
+          "id": "prt_sagte",
+          "prompt": "he said",
+          "answer": "sagte er",
+          "audio": "sagte er",
+          "example": "„Komm!“, sagte er.",
+          "exampleMeaning": "\"Come!\" he said.",
+          "cloze": "„Komm!“, [sagte] er.",
+          "clozeOptions": [
+            "sagt",
+            "gesagt"
+          ],
+          "clozeMeaning": "\"Come!\" he said."
+        },
+        {
+          "id": "prt_konnte",
+          "prompt": "I could",
+          "answer": "ich konnte",
+          "audio": "ich konnte",
+          "meaning": "modals: konnte, musste, wollte",
+          "example": "Ich konnte nicht schlafen.",
+          "exampleMeaning": "I couldn't sleep.",
+          "cloze": "Ich [konnte] nicht schlafen.",
+          "clozeOptions": [
+            "kann",
+            "könnte"
+          ],
+          "clozeMeaning": "I couldn't sleep."
+        },
+        {
+          "id": "prt_musste",
+          "prompt": "we had to",
+          "answer": "wir mussten",
+          "audio": "wir mussten",
+          "example": "Wir mussten lange warten.",
+          "exampleMeaning": "We had to wait a long time.",
+          "cloze": "Wir [mussten] lange warten.",
+          "clozeOptions": [
+            "müssen",
+            "müssten"
+          ],
+          "clozeMeaning": "We had to wait a long time."
+        },
+        {
+          "id": "prt_wollte",
+          "prompt": "he wanted",
+          "answer": "er wollte",
+          "audio": "er wollte",
+          "example": "Er wollte Arzt werden.",
+          "exampleMeaning": "He wanted to become a doctor.",
+          "cloze": "Er [wollte] Arzt werden.",
+          "clozeOptions": [
+            "will",
+            "wollen"
+          ],
+          "clozeMeaning": "He wanted to become a doctor."
+        }
+      ]
+    },
+    {
+      "id": "prt_strong",
+      "title": "Strong Verbs",
+      "description": "A new vowel, no ending. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "prt_ging",
+          "prompt": "she went",
+          "answer": "sie ging",
+          "audio": "sie ging",
+          "meaning": "gehen → ging",
+          "example": "Sie ging langsam nach Hause.",
+          "exampleMeaning": "She walked home slowly.",
+          "cloze": "Sie [ging] langsam nach Hause.",
+          "clozeOptions": [
+            "geht",
+            "gang"
+          ],
+          "clozeMeaning": "She walked home slowly."
+        },
+        {
+          "id": "prt_kam",
+          "prompt": "he came",
+          "answer": "er kam",
+          "audio": "er kam",
+          "meaning": "kommen → kam",
+          "example": "Er kam zu spät.",
+          "exampleMeaning": "He came too late.",
+          "cloze": "Er [kam] zu spät.",
+          "clozeOptions": [
+            "kommte",
+            "kommt"
+          ],
+          "clozeMeaning": "He came too late."
+        },
+        {
+          "id": "prt_sah",
+          "prompt": "I saw",
+          "answer": "ich sah",
+          "audio": "ich sah",
+          "meaning": "sehen → sah",
+          "example": "Ich sah ihn im Park.",
+          "exampleMeaning": "I saw him in the park.",
+          "cloze": "Ich [sah] ihn im Park.",
+          "clozeOptions": [
+            "sehte",
+            "sieh"
+          ],
+          "clozeMeaning": "I saw him in the park."
+        },
+        {
+          "id": "prt_fuhren",
+          "prompt": "we drove; we travelled",
+          "answer": "wir fuhren",
+          "audio": "wir fuhren",
+          "meaning": "fahren → fuhr",
+          "example": "Wir fuhren ans Meer.",
+          "exampleMeaning": "We drove to the sea.",
+          "cloze": "Wir [fuhren] ans Meer.",
+          "clozeOptions": [
+            "fahrten",
+            "fuhrten"
+          ],
+          "clozeMeaning": "We drove to the sea."
+        },
+        {
+          "id": "prt_fand",
+          "prompt": "she found",
+          "answer": "sie fand",
+          "audio": "sie fand",
+          "meaning": "finden → fand",
+          "example": "Sie fand den Brief.",
+          "exampleMeaning": "She found the letter.",
+          "cloze": "Sie [fand] den Brief.",
+          "clozeOptions": [
+            "findete",
+            "fund"
+          ],
+          "clozeMeaning": "She found the letter."
+        },
+        {
+          "id": "prt_stand",
+          "prompt": "it stood; it said (in print)",
+          "answer": "es stand",
+          "audio": "es stand",
+          "meaning": "stehen → stand",
+          "example": "Es stand in der Zeitung.",
+          "exampleMeaning": "It was in the newspaper.",
+          "cloze": "Es [stand] in der Zeitung.",
+          "clozeOptions": [
+            "stehte",
+            "steht"
+          ],
+          "clozeMeaning": "It was in the newspaper."
+        },
+        {
+          "id": "prt_wurde",
+          "prompt": "he became",
+          "answer": "er wurde",
+          "audio": "er wurde",
+          "meaning": "werden → wurde",
+          "example": "Er wurde schnell müde.",
+          "exampleMeaning": "He quickly got tired.",
+          "cloze": "Er [wurde] schnell müde.",
+          "clozeOptions": [
+            "werdete",
+            "ward"
+          ],
+          "clozeMeaning": "He quickly got tired."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "id": "basics",
+  "name": "First Words",
+  "concept": "Greetings and polite phrases",
+  "description": "Oi, obrigado, por favor: the words of your first conversation, and the everyday você.",
+  "icon": "speech",
+  "color": "#5B8DEF",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Greeter",
+      "label": "Title: Greeter"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Smalltalker",
+      "label": "Title: Smalltalker"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Manners",
+      "label": "Title: Master of Manners"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "bas_hello",
+      "title": "Hello",
+      "description": "Greetings through the day. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "bas_oi",
+          "prompt": "oi",
+          "answer": "hi"
+        },
+        {
+          "id": "bas_ola",
+          "prompt": "olá",
+          "answer": "hello"
+        },
+        {
+          "id": "bas_bom_dia",
+          "prompt": "bom dia",
+          "answer": "good morning"
+        },
+        {
+          "id": "bas_boa_tarde",
+          "prompt": "boa tarde",
+          "answer": "good afternoon"
+        },
+        {
+          "id": "bas_boa_noite",
+          "prompt": "boa noite",
+          "answer": "good evening; good night"
+        },
+        {
+          "id": "bas_tchau",
+          "prompt": "tchau",
+          "answer": "bye"
+        },
+        {
+          "id": "bas_ate_logo",
+          "prompt": "até logo",
+          "answer": "see you later"
+        },
+        {
+          "id": "bas_ate_amanha",
+          "prompt": "até amanhã",
+          "answer": "see you tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "bas_polite",
+      "title": "Please and Thank You",
+      "description": "Being polite. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "bas_obrigado",
+          "prompt": "obrigado",
+          "answer": "thank you (said by a man)"
+        },
+        {
+          "id": "bas_obrigada",
+          "prompt": "obrigada",
+          "answer": "thank you (said by a woman)"
+        },
+        {
+          "id": "bas_por_favor",
+          "prompt": "por favor",
+          "answer": "please"
+        },
+        {
+          "id": "bas_sim",
+          "prompt": "sim",
+          "answer": "yes"
+        },
+        {
+          "id": "bas_nao",
+          "prompt": "não",
+          "answer": "no; not"
+        },
+        {
+          "id": "bas_com_licenca",
+          "prompt": "com licença",
+          "answer": "excuse me (to pass)"
+        },
+        {
+          "id": "bas_desculpa",
+          "prompt": "desculpa",
+          "answer": "sorry"
+        },
+        {
+          "id": "bas_de_nada",
+          "prompt": "de nada",
+          "answer": "you're welcome"
+        }
+      ]
+    },
+    {
+      "id": "bas_meet",
+      "title": "Meeting People",
+      "description": "Names and how are you. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "bas_meu_nome",
+          "prompt": "My name is",
+          "answer": "Meu nome é",
+          "audio": "Meu nome é"
+        },
+        {
+          "id": "bas_como_voce_se_chama",
+          "prompt": "What's your name?",
+          "answer": "Como você se chama",
+          "audio": "Como você se chama",
+          "meaning": "você: the everyday you in Brazil"
+        },
+        {
+          "id": "bas_tudo_bem",
+          "prompt": "How are things? / All good",
+          "answer": "Tudo bem",
+          "audio": "Tudo bem",
+          "meaning": "both the question and the answer"
+        },
+        {
+          "id": "bas_como_vai",
+          "prompt": "How are you?",
+          "answer": "Como vai",
+          "audio": "Como vai"
+        },
+        {
+          "id": "bas_estou_bem",
+          "prompt": "I'm fine",
+          "answer": "Estou bem",
+          "audio": "Estou bem"
+        },
+        {
+          "id": "bas_prazer",
+          "prompt": "Nice to meet you",
+          "answer": "Prazer",
+          "audio": "Prazer"
+        },
+        {
+          "id": "bas_sou_ingles",
+          "prompt": "I'm English (man)",
+          "answer": "Sou inglês",
+          "audio": "Sou inglês"
+        }
+      ]
+    }
+  ]
+}

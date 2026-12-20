@@ -1,0 +1,441 @@
+{
+  "id": "listening",
+  "name": "Listening",
+  "concept": "Everyday phrases by ear",
+  "description": "Phrases you will hear in bars, shops and stations.",
+  "icon": "ear",
+  "color": "#2A9D8F",
+  "requires": {
+    "basics": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Listener",
+      "label": "Title: Listener"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Eavesdropper",
+      "label": "Title: Eavesdropper"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Ear",
+      "label": "Title: Master of the Ear"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lis_daily",
+      "title": "Everyday Phrases",
+      "description": "Things you will hear. (A1)",
+      "xpPerCard": 10,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_altro",
+          "prompt": "Altro?",
+          "answer": "Anything else?"
+        },
+        {
+          "id": "lis_ecco",
+          "prompt": "Ecco a Lei.",
+          "answer": "Here you are."
+        },
+        {
+          "id": "lis_va_bene",
+          "prompt": "Va bene.",
+          "answer": "OK. Fine."
+        },
+        {
+          "id": "lis_certo",
+          "prompt": "Certo!",
+          "answer": "Of course!"
+        },
+        {
+          "id": "lis_dai",
+          "prompt": "Dai!",
+          "answer": "Come on!"
+        },
+        {
+          "id": "lis_figurati",
+          "prompt": "Figurati!",
+          "answer": "Don't mention it!"
+        },
+        {
+          "id": "lis_un_attimo",
+          "prompt": "Un attimo, per favore.",
+          "answer": "One moment, please."
+        },
+        {
+          "id": "lis_come",
+          "prompt": "Come, scusi?",
+          "answer": "Pardon?"
+        }
+      ]
+    },
+    {
+      "id": "lis_travel",
+      "title": "On the Move",
+      "description": "Trains and directions. (A1)",
+      "xpPerCard": 10,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_binario",
+          "prompt": "Il treno parte dal binario tre.",
+          "answer": "The train leaves from platform three."
+        },
+        {
+          "id": "lis_ritardo",
+          "prompt": "Il treno è in ritardo.",
+          "answer": "The train is late."
+        },
+        {
+          "id": "lis_biglietto",
+          "prompt": "Biglietto, prego.",
+          "answer": "Ticket, please."
+        },
+        {
+          "id": "lis_dritto",
+          "prompt": "Sempre dritto.",
+          "answer": "Straight on."
+        },
+        {
+          "id": "lis_sinistra",
+          "prompt": "Poi a sinistra.",
+          "answer": "Then left."
+        },
+        {
+          "id": "lis_destra",
+          "prompt": "La prima a destra.",
+          "answer": "The first on the right."
+        },
+        {
+          "id": "lis_lontano",
+          "prompt": "È lontano?",
+          "answer": "Is it far?"
+        },
+        {
+          "id": "lis_fermata",
+          "prompt": "Prossima fermata: Termini.",
+          "answer": "Next stop: Termini."
+        }
+      ]
+    },
+    {
+      "id": "lis_a2",
+      "title": "Small Talk",
+      "description": "Chatting. (A2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_che_lavoro",
+          "prompt": "Che lavoro fai?",
+          "answer": "What do you do for a living?"
+        },
+        {
+          "id": "lis_da_quanto",
+          "prompt": "Da quanto tempo abiti qui?",
+          "answer": "How long have you lived here?"
+        },
+        {
+          "id": "lis_buon_weekend",
+          "prompt": "Buon fine settimana!",
+          "answer": "Have a nice weekend!"
+        },
+        {
+          "id": "lis_altrettanto",
+          "prompt": "Grazie, altrettanto!",
+          "answer": "Thanks, you too!"
+        },
+        {
+          "id": "lis_che_bello",
+          "prompt": "Che bello!",
+          "answer": "How lovely!"
+        },
+        {
+          "id": "lis_peccato",
+          "prompt": "Peccato!",
+          "answer": "What a pity!"
+        },
+        {
+          "id": "lis_non_mi_va",
+          "prompt": "Non mi va.",
+          "answer": "I don't feel like it."
+        },
+        {
+          "id": "lis_non_fa_niente",
+          "prompt": "Non fa niente.",
+          "answer": "It doesn't matter."
+        },
+        {
+          "id": "lis_divertiti",
+          "prompt": "Divertiti!",
+          "answer": "Have fun!"
+        },
+        {
+          "id": "lis_auguri",
+          "prompt": "Tanti auguri!",
+          "answer": "Best wishes! Happy birthday!"
+        }
+      ]
+    },
+    {
+      "id": "lis_b1",
+      "title": "Announcements and Phone Calls",
+      "description": "Annunci. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_attenzione",
+          "prompt": "Attenzione, binario cinque!",
+          "answer": "Attention, platform five!"
+        },
+        {
+          "id": "lis_soppresso",
+          "prompt": "Il treno è stato soppresso.",
+          "answer": "The train has been cancelled."
+        },
+        {
+          "id": "lis_sciopero",
+          "prompt": "C'è uno sciopero dei treni.",
+          "answer": "There's a train strike."
+        },
+        {
+          "id": "lis_bagagli",
+          "prompt": "Non lasciate i bagagli incustoditi.",
+          "answer": "Do not leave luggage unattended."
+        },
+        {
+          "id": "lis_pronto",
+          "prompt": "Pronto, chi parla?",
+          "answer": "Hello, who is speaking?"
+        },
+        {
+          "id": "lis_messaggio",
+          "prompt": "Posso lasciare un messaggio?",
+          "answer": "Can I leave a message?"
+        },
+        {
+          "id": "lis_glielo_passo",
+          "prompt": "Glielo passo subito.",
+          "answer": "I'll put you through right away."
+        },
+        {
+          "id": "lis_richiamo",
+          "prompt": "La richiamo più tardi.",
+          "answer": "I'll call you back later."
+        },
+        {
+          "id": "lis_numero_sbagliato",
+          "prompt": "Ha sbagliato numero.",
+          "answer": "You've got the wrong number."
+        },
+        {
+          "id": "lis_ripetere",
+          "prompt": "Può ripetere, per favore?",
+          "answer": "Could you repeat that, please?"
+        }
+      ]
+    },
+    {
+      "id": "lis_b2",
+      "title": "Colloquial Italian",
+      "description": "Lingua parlata. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "lis_e_allora",
+          "prompt": "E allora?",
+          "answer": "So what?"
+        },
+        {
+          "id": "lis_sciocchezze",
+          "prompt": "Sciocchezze!",
+          "answer": "Nonsense!"
+        },
+        {
+          "id": "lis_pazzesco",
+          "prompt": "Pazzesco!",
+          "answer": "Crazy! Incredible!"
+        },
+        {
+          "id": "lis_ah_ecco",
+          "prompt": "Ah, ecco!",
+          "answer": "Oh, I see!"
+        },
+        {
+          "id": "lis_vedremo_b2",
+          "prompt": "Vedremo.",
+          "answer": "We'll see."
+        },
+        {
+          "id": "lis_davvero",
+          "prompt": "Davvero?",
+          "answer": "Really?"
+        },
+        {
+          "id": "lis_non_ne_ho_idea",
+          "prompt": "Non ne ho la minima idea.",
+          "answer": "I haven't the faintest idea."
+        },
+        {
+          "id": "lis_tranquillo",
+          "prompt": "Tranquillo!",
+          "answer": "Don't worry!"
+        },
+        {
+          "id": "lis_ci_sta",
+          "prompt": "Ci sta.",
+          "answer": "Fair enough."
+        },
+        {
+          "id": "lis_sono_distrutto",
+          "prompt": "Sono distrutto.",
+          "answer": "I'm exhausted."
+        }
+      ]
+    },
+    {
+      "id": "lis_c1",
+      "title": "Fast Speech",
+      "description": "Spoken shortcuts. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_ce_lho",
+          "prompt": "Ce l'hai?",
+          "answer": "Have you got it?"
+        },
+        {
+          "id": "lis_vabbuo",
+          "prompt": "Vabbuò.",
+          "answer": "OK then. (South)"
+        },
+        {
+          "id": "lis_un_casino",
+          "prompt": "C'è un casino.",
+          "answer": "It's chaos."
+        },
+        {
+          "id": "lis_che_figata",
+          "prompt": "Che figata!",
+          "answer": "How cool!"
+        },
+        {
+          "id": "lis_tipo",
+          "prompt": "Tipo, non so…",
+          "answer": "Like, I dunno…"
+        },
+        {
+          "id": "lis_cioe",
+          "prompt": "Cioè…",
+          "answer": "I mean… That is…"
+        },
+        {
+          "id": "lis_ma_va",
+          "prompt": "Ma va là!",
+          "answer": "Get away! Come off it!"
+        },
+        {
+          "id": "lis_mi_sa",
+          "prompt": "Mi sa che piove.",
+          "answer": "I reckon it will rain."
+        },
+        {
+          "id": "lis_ci_sta_c1",
+          "prompt": "Ci sta tutto.",
+          "answer": "Totally fair."
+        },
+        {
+          "id": "lis_scherzi",
+          "prompt": "Scherzi?",
+          "answer": "Are you kidding?"
+        }
+      ]
+    }
+  ]
+}

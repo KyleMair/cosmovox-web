@@ -1,0 +1,928 @@
+{
+  "stories": [
+    {
+      "id": "lore_azbuka",
+      "planet": "azbuka",
+      "title": "Первый день",
+      "titleMeaning": "The First Day",
+      "sentences": [
+        [
+          "Я пилот.",
+          "I am a pilot."
+        ],
+        [
+          "Мой корабль маленький.",
+          "My ship is small."
+        ],
+        [
+          "Это планета Азбука.",
+          "This is the planet Azbuka."
+        ],
+        [
+          "Здесь жёлтый песок и старые буквы.",
+          "Here there is yellow sand and old letters."
+        ],
+        [
+          "Буквы говорят.",
+          "The letters speak."
+        ],
+        [
+          "Я слушаю и учу.",
+          "I listen and learn."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What is the pilot's ship like?",
+          "options": [
+            "Small",
+            "Big",
+            "Old",
+            "Fast"
+          ],
+          "answer": "Small"
+        },
+        {
+          "q": "What is on Azbuka?",
+          "options": [
+            "Yellow sand and old letters",
+            "Blue water",
+            "Crystal towers",
+            "Fire"
+          ],
+          "answer": "Yellow sand and old letters"
+        },
+        {
+          "q": "What does the pilot do?",
+          "options": [
+            "Listens and learns",
+            "Sleeps",
+            "Sings",
+            "Flies away"
+          ],
+          "answer": "Listens and learns"
+        }
+      ],
+      "requires": {
+        "skill": "lexicon",
+        "stages": 4
+      }
+    },
+    {
+      "id": "lore_lexis",
+      "planet": "lexis",
+      "title": "Океан слов",
+      "titleMeaning": "The Ocean of Words",
+      "sentences": [
+        [
+          "Лексис — синяя планета.",
+          "Lexis is a blue planet."
+        ],
+        [
+          "Там много воды.",
+          "There is a lot of water there."
+        ],
+        [
+          "В городе живут рыбаки.",
+          "Fishermen live in the town."
+        ],
+        [
+          "Они ловят не рыбу, а слова.",
+          "They catch not fish, but words."
+        ],
+        [
+          "Каждое утро они идут к морю.",
+          "Every morning they go to the sea."
+        ],
+        [
+          "Вечером они продают слова на рынке.",
+          "In the evening they sell words at the market."
+        ],
+        [
+          "Я покупаю слово «дом».",
+          "I buy the word «дом» (house)."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What do the fishermen catch?",
+          "options": [
+            "Words",
+            "Fish",
+            "Stars",
+            "Letters"
+          ],
+          "answer": "Words"
+        },
+        {
+          "q": "When do they go to the sea?",
+          "options": [
+            "Every morning",
+            "Every evening",
+            "On Sundays",
+            "Never"
+          ],
+          "answer": "Every morning"
+        },
+        {
+          "q": "Which word does the pilot buy?",
+          "options": [
+            "дом",
+            "море",
+            "рыба",
+            "город"
+          ],
+          "answer": "дом"
+        }
+      ],
+      "requires": {
+        "skill": "lexicon",
+        "stages": 9
+      }
+    },
+    {
+      "id": "lore_fonema",
+      "planet": "fonema",
+      "title": "Песня бури",
+      "titleMeaning": "The Song of the Storm",
+      "sentences": [
+        [
+          "На Фонеме всегда ветер.",
+          "On Fonema there is always wind."
+        ],
+        [
+          "Ветер поёт.",
+          "The wind sings."
+        ],
+        [
+          "Люди здесь не пишут письма.",
+          "People here don't write letters."
+        ],
+        [
+          "Они записывают звуки.",
+          "They record sounds."
+        ],
+        [
+          "Моя подруга Аня работает в обсерватории.",
+          "My friend Anya works at the observatory."
+        ],
+        [
+          "Она слушает бурю и рисует музыку.",
+          "She listens to the storm and draws music."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What does the wind do on Fonema?",
+          "options": [
+            "It sings",
+            "It sleeps",
+            "It writes",
+            "It stops"
+          ],
+          "answer": "It sings"
+        },
+        {
+          "q": "What do people on Fonema record?",
+          "options": [
+            "Sounds",
+            "Letters",
+            "Pictures",
+            "Numbers"
+          ],
+          "answer": "Sounds"
+        },
+        {
+          "q": "Where does Anya work?",
+          "options": [
+            "At the observatory",
+            "At the market",
+            "At school",
+            "On a ship"
+          ],
+          "answer": "At the observatory"
+        }
+      ],
+      "requires": {
+        "skill": "listening",
+        "stages": 5
+      }
+    },
+    {
+      "id": "lore_padezh",
+      "planet": "padezh",
+      "title": "Кристальный город",
+      "titleMeaning": "The Crystal City",
+      "sentences": [
+        [
+          "Город на Падеже сделан из кристаллов.",
+          "The city on Padezh is made of crystals."
+        ],
+        [
+          "Каждый кристалл меняет форму.",
+          "Every crystal changes its shape."
+        ],
+        [
+          "Утром я иду в библиотеку.",
+          "In the morning I go to the library."
+        ],
+        [
+          "В библиотеке я читаю книгу о кристаллах.",
+          "In the library I read a book about crystals."
+        ],
+        [
+          "Потом я пишу письмо брату.",
+          "Then I write a letter to my brother."
+        ],
+        [
+          "Я пишу ручкой, а не карандашом.",
+          "I write with a pen, not a pencil."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "Where does the pilot go in the morning?",
+          "options": [
+            "To the library",
+            "To the sea",
+            "To the market",
+            "To the ship"
+          ],
+          "answer": "To the library"
+        },
+        {
+          "q": "Who does the pilot write to?",
+          "options": [
+            "Their brother",
+            "Their sister",
+            "A friend",
+            "The captain"
+          ],
+          "answer": "Their brother"
+        },
+        {
+          "q": "What does the pilot write with?",
+          "options": [
+            "A pen",
+            "A pencil",
+            "Chalk",
+            "A crystal"
+          ],
+          "answer": "A pen"
+        }
+      ],
+      "requires": {
+        "skill": "cases",
+        "stages": 10
+      }
+    },
+    {
+      "id": "lore_glagol",
+      "planet": "glagol",
+      "title": "Кузница",
+      "titleMeaning": "The Forge",
+      "sentences": [
+        [
+          "Вчера я был на Глаголе.",
+          "Yesterday I was on Glagol."
+        ],
+        [
+          "Там работают кузнецы.",
+          "Blacksmiths work there."
+        ],
+        [
+          "Они делают глаголы из огня.",
+          "They make verbs out of fire."
+        ],
+        [
+          "Старый кузнец сказал: «Я делаю, ты делаешь, мы делаем».",
+          "The old blacksmith said: \"I make, you make, we make.\""
+        ],
+        [
+          "Я тоже попробовал.",
+          "I tried too."
+        ],
+        [
+          "Мой первый глагол получился кривым, но живым.",
+          "My first verb came out crooked, but alive."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "When was the pilot on Glagol?",
+          "options": [
+            "Yesterday",
+            "Today",
+            "Tomorrow",
+            "Last year"
+          ],
+          "answer": "Yesterday"
+        },
+        {
+          "q": "What do the blacksmiths make?",
+          "options": [
+            "Verbs",
+            "Ships",
+            "Swords",
+            "Books"
+          ],
+          "answer": "Verbs"
+        },
+        {
+          "q": "How did the pilot's first verb turn out?",
+          "options": [
+            "Crooked, but alive",
+            "Perfect",
+            "Broken",
+            "Cold"
+          ],
+          "answer": "Crooked, but alive"
+        }
+      ],
+      "requires": {
+        "skill": "conjugation",
+        "stages": 6
+      }
+    },
+    {
+      "id": "lore_biblioteka",
+      "planet": "biblioteka",
+      "title": "Архив",
+      "titleMeaning": "The Archive",
+      "sentences": [
+        [
+          "Библиотека — самая тихая планета в галактике.",
+          "Biblioteka is the quietest planet in the galaxy."
+        ],
+        [
+          "Здесь хранятся все истории.",
+          "All the stories are kept here."
+        ],
+        [
+          "Архивариус дал мне ключ.",
+          "The archivist gave me a key."
+        ],
+        [
+          "«Читай каждый день, — сказал он, — и истории будут жить».",
+          "\"Read every day,\" he said, \"and the stories will live.\""
+        ],
+        [
+          "Теперь я читаю каждый вечер.",
+          "Now I read every evening."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What is special about Biblioteka?",
+          "options": [
+            "It is the quietest planet",
+            "It is the hottest planet",
+            "It has no people",
+            "It is the biggest planet"
+          ],
+          "answer": "It is the quietest planet"
+        },
+        {
+          "q": "What did the archivist give the pilot?",
+          "options": [
+            "A key",
+            "A book",
+            "A map",
+            "A letter"
+          ],
+          "answer": "A key"
+        },
+        {
+          "q": "When does the pilot read now?",
+          "options": [
+            "Every evening",
+            "Every morning",
+            "Once a week",
+            "Never"
+          ],
+          "answer": "Every evening"
+        }
+      ],
+      "requires": {
+        "skill": "reading",
+        "stages": 4
+      }
+    },
+    {
+      "id": "lore_obshchestvo",
+      "planet": "obshchestvo",
+      "title": "Спор на площади",
+      "titleMeaning": "The Argument in the Square",
+      "sentences": [
+        [
+          "На площади Общества люди спорят обо всём.",
+          "In the square on Obshchestvo, people argue about everything."
+        ],
+        [
+          "Сегодня спорили об экологии.",
+          "Today they were arguing about ecology."
+        ],
+        [
+          "Одна женщина сказала, что нужно меньше ездить на машине.",
+          "One woman said people should drive less."
+        ],
+        [
+          "Старик ответил: «С одной стороны, вы правы. С другой — как я доеду до дачи?»",
+          "An old man replied: \"On the one hand, you're right. On the other — how will I get to my dacha?\""
+        ],
+        [
+          "Все засмеялись.",
+          "Everyone laughed."
+        ],
+        [
+          "В конце концов решили построить новую станцию метро.",
+          "In the end they decided to build a new metro station."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What were they arguing about?",
+          "options": [
+            "Ecology",
+            "Taxes",
+            "Sport",
+            "Elections"
+          ],
+          "answer": "Ecology"
+        },
+        {
+          "q": "What did they decide in the end?",
+          "options": [
+            "To build a new metro station",
+            "To ban cars",
+            "To stop arguing",
+            "To move to a dacha"
+          ],
+          "answer": "To build a new metro station"
+        }
+      ],
+      "requires": {
+        "skill": "vocab_b1",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_arkhiv",
+      "planet": "arkhiv",
+      "title": "Архивариус",
+      "titleMeaning": "The Archivist",
+      "sentences": [
+        [
+          "В Архиве хранятся слова всех языков галактики.",
+          "The Archive holds the words of every language in the galaxy."
+        ],
+        [
+          "Архивариус — упрямый старик, который никому не доверяет.",
+          "The archivist is a stubborn old man who trusts no one."
+        ],
+        [
+          "Как бы Радар ни просил, он не пускал его внутрь.",
+          "However much Radar begged, he would not let him in."
+        ],
+        [
+          "Тогда Радар сказал: «Ни пуха ни пера!» — и старик засмеялся.",
+          "Then Radar said, \"Break a leg!\" — and the old man laughed."
+        ],
+        [
+          "«Ладно, — ответил он. — Кто знает наши идиомы, тот свой».",
+          "\"All right,\" he replied. \"Whoever knows our idioms is one of us.\""
+        ],
+        [
+          "Так Радар попал в Архив.",
+          "That is how Radar got into the Archive."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What kind of man is the archivist?",
+          "options": [
+            "Stubborn",
+            "Generous",
+            "Young",
+            "Absent-minded"
+          ],
+          "answer": "Stubborn"
+        },
+        {
+          "q": "What made the archivist laugh?",
+          "options": [
+            "An idiom",
+            "A gift",
+            "A song",
+            "A bribe"
+          ],
+          "answer": "An idiom"
+        }
+      ],
+      "requires": {
+        "skill": "vocab_b2",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_vershina",
+      "planet": "vershina",
+      "title": "Вершина",
+      "titleMeaning": "The Summit",
+      "sentences": [
+        [
+          "На вершине планеты раз в столетие собирается конгресс всех языков.",
+          "At the planet's summit, once a century, a congress of all languages gathers."
+        ],
+        [
+          "В этом году заседание открылось на рассвете.",
+          "This year the session opened at dawn."
+        ],
+        [
+          "Председатель подчеркнула, что ни один язык не является главнее другого.",
+          "The chair emphasised that no language is more important than another."
+        ],
+        [
+          "Тем не менее некоторые делегаты отнеслись к этому скептически.",
+          "Nevertheless, some delegates were sceptical."
+        ],
+        [
+          "После долгих споров они скрепя сердце пришли к согласию.",
+          "After long debates they reluctantly reached an agreement."
+        ],
+        [
+          "«Что бы ни случилось, — сказал Радар, — я буду учиться дальше».",
+          "\"Whatever happens,\" said Radar, \"I will keep learning.\""
+        ]
+      ],
+      "questions": [
+        {
+          "q": "How often does the congress gather?",
+          "options": [
+            "Once a century",
+            "Every year",
+            "Every decade",
+            "Every month"
+          ],
+          "answer": "Once a century"
+        },
+        {
+          "q": "How did the delegates reach an agreement?",
+          "options": [
+            "Reluctantly",
+            "Immediately",
+            "Happily",
+            "They never did"
+          ],
+          "answer": "Reluctantly"
+        }
+      ],
+      "requires": {
+        "skill": "register",
+        "stages": 2
+      }
+    }
+  ],
+  "logs": [
+    {
+      "id": "log_pump",
+      "planet": "padezh",
+      "level": "A2",
+      "title": "Журнал техника",
+      "titleMeaning": "The Technician's Log",
+      "sentences": [
+        [
+          "День сорок второй. Утром я проверил насос на станции.",
+          "Day forty-two. In the morning I checked the pump at the station."
+        ],
+        [
+          "Насос работал очень громко и медленно.",
+          "The pump was running very loudly and slowly."
+        ],
+        [
+          "Я открыл крышку и увидел старый фильтр.",
+          "I opened the cover and saw an old filter."
+        ],
+        [
+          "Фильтр был грязный, потому что здесь много песка.",
+          "The filter was dirty, because there is a lot of sand here."
+        ],
+        [
+          "У меня не было нового фильтра.",
+          "I didn't have a new filter."
+        ],
+        [
+          "Я позвонил на склад и попросил два фильтра.",
+          "I called the warehouse and asked for two filters."
+        ],
+        [
+          "Кладовщик сказал, что фильтры будут завтра.",
+          "The storekeeper said the filters would be there tomorrow."
+        ],
+        [
+          "Пока я помыл старый фильтр водой.",
+          "For now I washed the old filter with water."
+        ],
+        [
+          "Теперь насос работает тише, но не идеально.",
+          "Now the pump runs more quietly, but not perfectly."
+        ],
+        [
+          "Завтра я поставлю новый фильтр и напишу отчёт.",
+          "Tomorrow I will put in a new filter and write a report."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What was wrong with the pump?",
+          "options": [
+            "It was loud and slow",
+            "It was on fire",
+            "It was missing",
+            "It was too fast"
+          ],
+          "answer": "It was loud and slow"
+        },
+        {
+          "q": "Why was the filter dirty?",
+          "options": [
+            "There is a lot of sand",
+            "Nobody used it",
+            "It was new",
+            "It rained"
+          ],
+          "answer": "There is a lot of sand"
+        },
+        {
+          "q": "When will the new filters arrive?",
+          "options": [
+            "Tomorrow",
+            "Today",
+            "Next week",
+            "Never"
+          ],
+          "answer": "Tomorrow"
+        },
+        {
+          "q": "What did the technician do for now?",
+          "options": [
+            "Washed the old filter",
+            "Turned the pump off",
+            "Went home",
+            "Bought a new pump"
+          ],
+          "answer": "Washed the old filter"
+        }
+      ],
+      "requires": {
+        "skill": "cases",
+        "stages": 4
+      }
+    },
+    {
+      "id": "log_cargo",
+      "planet": "glagol",
+      "level": "A2",
+      "title": "Сообщение с грузового корабля",
+      "titleMeaning": "A Message from a Cargo Ship",
+      "sentences": [
+        [
+          "Говорит грузовой корабль «Волна».",
+          "This is the cargo ship Volna speaking."
+        ],
+        [
+          "Мы летим к станции уже три дня.",
+          "We have been flying to the station for three days already."
+        ],
+        [
+          "У нас на борту вода, еда и запчасти для двигателей.",
+          "On board we have water, food and spare parts for engines."
+        ],
+        [
+          "Вчера у нас сломалась антенна, поэтому связь была плохая.",
+          "Yesterday our antenna broke, so the connection was bad."
+        ],
+        [
+          "Сегодня инженер её починил.",
+          "Today the engineer repaired it."
+        ],
+        [
+          "Мы будем у вас в пятницу вечером.",
+          "We will be with you on Friday evening."
+        ],
+        [
+          "Пожалуйста, приготовьте второй док, потому что первый док слишком маленький для нас.",
+          "Please prepare the second dock, because the first dock is too small for us."
+        ],
+        [
+          "Если у вас есть вопросы, звоните капитану.",
+          "If you have questions, call the captain."
+        ],
+        [
+          "Конец связи.",
+          "End of transmission."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What is the ship carrying?",
+          "options": [
+            "Water, food and engine parts",
+            "Passengers",
+            "Fuel only",
+            "Nothing"
+          ],
+          "answer": "Water, food and engine parts"
+        },
+        {
+          "q": "What broke yesterday?",
+          "options": [
+            "The antenna",
+            "The engine",
+            "The dock",
+            "The radio of the station"
+          ],
+          "answer": "The antenna"
+        },
+        {
+          "q": "Which dock should the station prepare?",
+          "options": [
+            "The second dock",
+            "The first dock",
+            "Any dock",
+            "No dock"
+          ],
+          "answer": "The second dock"
+        }
+      ],
+      "requires": {
+        "skill": "conjugation",
+        "stages": 4
+      }
+    },
+    {
+      "id": "log_reactor",
+      "planet": "vid",
+      "level": "B1",
+      "title": "Отчёт о неисправности",
+      "titleMeaning": "Fault Report",
+      "sentences": [
+        [
+          "В 03:40 по корабельному времени система предупредила о перегреве второго реактора.",
+          "At 03:40 ship time the system warned that the second reactor was overheating."
+        ],
+        [
+          "Дежурный инженер сразу снизил мощность на тридцать процентов.",
+          "The engineer on duty immediately reduced power by thirty percent."
+        ],
+        [
+          "Через десять минут температура перестала расти, но осталась выше нормы.",
+          "Ten minutes later the temperature stopped rising, but stayed above normal."
+        ],
+        [
+          "Мы осмотрели систему охлаждения и обнаружили, что один из клапанов закрылся сам по себе.",
+          "We inspected the cooling system and found that one of the valves had closed by itself."
+        ],
+        [
+          "Скорее всего, причина — ошибка в программе, а не механическая поломка.",
+          "Most likely the cause is a software error, not a mechanical failure."
+        ],
+        [
+          "Клапан открыли вручную, и к пяти часам утра температура вернулась к норме.",
+          "The valve was opened by hand, and by five in the morning the temperature had returned to normal."
+        ],
+        [
+          "Пока программу не исправят, клапан будут проверять каждые два часа.",
+          "Until the program is fixed, the valve will be checked every two hours."
+        ],
+        [
+          "Пострадавших нет. Полёт продолжается по плану.",
+          "There are no injuries. The flight continues as planned."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What did the system warn about?",
+          "options": [
+            "The second reactor overheating",
+            "A hull breach",
+            "Low fuel",
+            "A fire in the kitchen"
+          ],
+          "answer": "The second reactor overheating"
+        },
+        {
+          "q": "What was found in the cooling system?",
+          "options": [
+            "A valve had closed by itself",
+            "A leak of water",
+            "A broken pump",
+            "Nothing"
+          ],
+          "answer": "A valve had closed by itself"
+        },
+        {
+          "q": "What is the most likely cause?",
+          "options": [
+            "A software error",
+            "A mechanical failure",
+            "A crew mistake",
+            "A meteor"
+          ],
+          "answer": "A software error"
+        },
+        {
+          "q": "What will happen until the program is fixed?",
+          "options": [
+            "The valve is checked every two hours",
+            "The reactor stays off",
+            "The ship returns home",
+            "Nothing changes"
+          ],
+          "answer": "The valve is checked every two hours"
+        }
+      ],
+      "requires": {
+        "skill": "aspect",
+        "stages": 3
+      }
+    },
+    {
+      "id": "log_eva",
+      "planet": "dvizhenie",
+      "level": "B1",
+      "title": "Инструкция для выхода в космос",
+      "titleMeaning": "Spacewalk Instructions",
+      "sentences": [
+        [
+          "Перед выходом в открытый космос каждый член экипажа должен проверить скафандр вместе с напарником.",
+          "Before a spacewalk, every crew member must check their suit together with a partner."
+        ],
+        [
+          "Сначала убедитесь, что кислорода хватит минимум на восемь часов.",
+          "First make sure there is enough oxygen for at least eight hours."
+        ],
+        [
+          "Затем проверьте связь: вы должны слышать дежурного и напарника.",
+          "Then check communication: you must hear the duty officer and your partner."
+        ],
+        [
+          "Выходите из шлюза только после команды дежурного.",
+          "Leave the airlock only after the duty officer's command."
+        ],
+        [
+          "Снаружи всегда держитесь за поручни и не отцепляйте страховочный трос.",
+          "Outside, always hold on to the handrails and don't unhook the safety line."
+        ],
+        [
+          "Если вы почувствуете усталость или головную боль, сразу сообщите об этом и возвращайтесь.",
+          "If you feel tired or have a headache, report it immediately and come back."
+        ],
+        [
+          "Не пытайтесь закончить работу любой ценой: её можно доделать завтра.",
+          "Don't try to finish the job at any cost: it can be done tomorrow."
+        ],
+        [
+          "После возвращения запишите в журнал, сколько времени вы провели снаружи.",
+          "After returning, write in the log how much time you spent outside."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "Who checks the suit?",
+          "options": [
+            "You and a partner",
+            "The captain alone",
+            "Nobody",
+            "A robot"
+          ],
+          "answer": "You and a partner"
+        },
+        {
+          "q": "When may you leave the airlock?",
+          "options": [
+            "After the duty officer's command",
+            "Whenever you are ready",
+            "At night only",
+            "After eight hours"
+          ],
+          "answer": "After the duty officer's command"
+        },
+        {
+          "q": "What should you do if you get a headache?",
+          "options": [
+            "Report it and come back",
+            "Finish the job first",
+            "Take off the helmet",
+            "Unhook the safety line"
+          ],
+          "answer": "Report it and come back"
+        }
+      ],
+      "requires": {
+        "skill": "motion",
+        "stages": 3
+      }
+    }
+  ]
+}

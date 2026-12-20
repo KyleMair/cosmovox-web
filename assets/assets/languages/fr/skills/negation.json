@@ -1,0 +1,418 @@
+{
+  "id": "negation",
+  "name": "Negation & Questions",
+  "concept": "ne… pas, and asking things",
+  "description": "Negation wraps the verb: ne before, pas after. Questions can be just a rising voice, or start with est-ce que.",
+  "icon": "cases",
+  "color": "#4FB3E0",
+  "requires": {
+    "irregular": 4
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which French matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it in French",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Naysayer",
+      "label": "Title: Naysayer"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Interrogator",
+      "label": "Title: Interrogator"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Questions",
+      "label": "Title: Master of Questions"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "neg_ne_pas",
+      "title": "Ne… Pas",
+      "description": "je ne parle pas, ce n'est pas. (A1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "neg_je_ne_parle_pas",
+          "prompt": "I don't speak",
+          "answer": "je ne parle pas",
+          "audio": "je ne parle pas",
+          "meaning": "ne + verb + pas",
+          "example": "Je ne parle pas allemand.",
+          "exampleMeaning": "I don't speak German.",
+          "cloze": "Je ne parle [pas] allemand.",
+          "clozeOptions": [
+            "plus",
+            "jamais"
+          ],
+          "clozeMeaning": "I don't speak German."
+        },
+        {
+          "id": "neg_ce_n_est_pas",
+          "prompt": "it isn't",
+          "answer": "ce n'est pas",
+          "audio": "ce n'est pas",
+          "meaning": "ne becomes n' before a vowel",
+          "example": "Ce n'est pas grave.",
+          "exampleMeaning": "It's not a big deal.",
+          "cloze": "Ce n'est [pas] grave.",
+          "clozeOptions": [
+            "jamais",
+            "rien"
+          ],
+          "clozeMeaning": "It's not a big deal."
+        },
+        {
+          "id": "neg_je_n_ai_pas",
+          "prompt": "I don't have",
+          "answer": "je n'ai pas",
+          "audio": "je n'ai pas",
+          "example": "Je n'ai pas le temps.",
+          "exampleMeaning": "I don't have time.",
+          "cloze": "Je n'ai [pas] le temps.",
+          "clozeOptions": [
+            "plus",
+            "rien"
+          ],
+          "clozeMeaning": "I don't have time."
+        },
+        {
+          "id": "neg_ne_jamais",
+          "prompt": "I never eat",
+          "answer": "je ne mange jamais",
+          "audio": "je ne mange jamais",
+          "meaning": "jamais replaces pas",
+          "example": "Je ne mange jamais de viande.",
+          "exampleMeaning": "I never eat meat.",
+          "cloze": "Je ne mange [jamais] de viande.",
+          "clozeOptions": [
+            "pas",
+            "plus"
+          ],
+          "clozeMeaning": "I never eat meat."
+        },
+        {
+          "id": "neg_ne_plus",
+          "prompt": "I no longer live",
+          "answer": "je n'habite plus",
+          "audio": "je n'habite plus",
+          "meaning": "plus replaces pas: no longer",
+          "example": "Je n'habite plus ici.",
+          "exampleMeaning": "I don't live here anymore.",
+          "cloze": "Je n'habite [plus] ici.",
+          "clozeOptions": [
+            "pas",
+            "jamais"
+          ],
+          "clozeMeaning": "I don't live here anymore."
+        },
+        {
+          "id": "neg_rien",
+          "prompt": "I don't understand anything",
+          "answer": "je ne comprends rien",
+          "audio": "je ne comprends rien",
+          "meaning": "rien: nothing",
+          "example": "Je ne comprends rien !",
+          "exampleMeaning": "I don't understand a thing!",
+          "cloze": "Je ne comprends [rien] !",
+          "clozeOptions": [
+            "pas",
+            "jamais"
+          ],
+          "clozeMeaning": "I don't understand a thing!"
+        }
+      ]
+    },
+    {
+      "id": "neg_questions",
+      "title": "Asking Questions",
+      "description": "Où, quand, pourquoi, est-ce que. (A1)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "neg_ou",
+          "prompt": "where",
+          "answer": "où",
+          "audio": "où",
+          "meaning": "with the accent; ou without it means or",
+          "example": "Où est la gare ?",
+          "exampleMeaning": "Where is the station?",
+          "cloze": "[Où] est la gare ?",
+          "clozeOptions": [
+            "Quand",
+            "Qui"
+          ],
+          "clozeMeaning": "Where is the station?"
+        },
+        {
+          "id": "neg_quand",
+          "prompt": "when",
+          "answer": "quand",
+          "audio": "quand",
+          "example": "Quand est-ce que tu pars ?",
+          "exampleMeaning": "When are you leaving?",
+          "cloze": "[Quand] est-ce que tu pars ?",
+          "clozeOptions": [
+            "Où",
+            "Comment"
+          ],
+          "clozeMeaning": "When are you leaving?"
+        },
+        {
+          "id": "neg_pourquoi",
+          "prompt": "why",
+          "answer": "pourquoi",
+          "audio": "pourquoi",
+          "meaning": "the answer starts with parce que: because",
+          "example": "Pourquoi tu ris ?",
+          "exampleMeaning": "Why are you laughing?",
+          "cloze": "[Pourquoi] tu ris ?",
+          "clozeOptions": [
+            "Comment",
+            "Quand"
+          ],
+          "clozeMeaning": "Why are you laughing?"
+        },
+        {
+          "id": "neg_comment",
+          "prompt": "how",
+          "answer": "comment",
+          "audio": "comment",
+          "example": "Comment tu t'appelles ?",
+          "exampleMeaning": "What's your name?",
+          "cloze": "[Comment] tu t'appelles ?",
+          "clozeOptions": [
+            "Pourquoi",
+            "Où"
+          ],
+          "clozeMeaning": "What's your name?"
+        },
+        {
+          "id": "neg_qui",
+          "prompt": "who",
+          "answer": "qui",
+          "audio": "qui",
+          "example": "Qui est-ce ?",
+          "exampleMeaning": "Who is it?",
+          "cloze": "[Qui] est-ce ?",
+          "clozeOptions": [
+            "Que",
+            "Où"
+          ],
+          "clozeMeaning": "Who is it?"
+        },
+        {
+          "id": "neg_combien",
+          "prompt": "how much; how many",
+          "answer": "combien",
+          "audio": "combien",
+          "example": "C'est combien ?",
+          "exampleMeaning": "How much is it?",
+          "cloze": "C'est [combien] ?",
+          "clozeOptions": [
+            "comment",
+            "quand"
+          ],
+          "clozeMeaning": "How much is it?"
+        },
+        {
+          "id": "neg_est_ce_que",
+          "prompt": "(starts a yes/no question)",
+          "answer": "est-ce que",
+          "audio": "est-ce que",
+          "meaning": "literally \"is it that\"",
+          "example": "Est-ce que tu viens ?",
+          "exampleMeaning": "Are you coming?",
+          "cloze": "[Est-ce que] tu viens ?",
+          "clozeOptions": [
+            "Qu'est-ce que",
+            "Pourquoi"
+          ],
+          "clozeMeaning": "Are you coming?"
+        },
+        {
+          "id": "neg_qu_est_ce_que",
+          "prompt": "what",
+          "answer": "qu'est-ce que",
+          "audio": "qu'est-ce que",
+          "example": "Qu'est-ce que tu veux ?",
+          "exampleMeaning": "What do you want?",
+          "cloze": "[Qu'est-ce que] tu veux ?",
+          "clozeOptions": [
+            "Est-ce que",
+            "Qui"
+          ],
+          "clozeMeaning": "What do you want?"
+        }
+      ]
+    },
+    {
+      "id": "neg_b1_more",
+      "title": "More Negatives",
+      "description": "Ne… que, ni… ni, personne, aucun. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "neg_ne_que",
+          "prompt": "I only have ten euros",
+          "answer": "je n'ai que dix euros",
+          "audio": "je n'ai que dix euros",
+          "meaning": "ne… que: only",
+          "example": "Je n'ai que dix euros.",
+          "exampleMeaning": "I only have ten euros.",
+          "cloze": "Je n'ai [que] dix euros.",
+          "clozeOptions": [
+            "pas",
+            "rien"
+          ],
+          "clozeMeaning": "I only have ten euros."
+        },
+        {
+          "id": "neg_ni_ni",
+          "prompt": "I like neither tea nor coffee",
+          "answer": "je n'aime ni le thé ni le café",
+          "audio": "je n'aime ni le thé ni le café",
+          "example": "Je n'aime ni le thé ni le café.",
+          "exampleMeaning": "I like neither tea nor coffee.",
+          "cloze": "Je n'aime [ni] le thé ni le café.",
+          "clozeOptions": [
+            "pas",
+            "que"
+          ],
+          "clozeMeaning": "I like neither tea nor coffee."
+        },
+        {
+          "id": "neg_personne",
+          "prompt": "I don't see anyone",
+          "answer": "je ne vois personne",
+          "audio": "je ne vois personne",
+          "example": "Je ne vois personne dans la rue.",
+          "exampleMeaning": "I don't see anyone in the street.",
+          "cloze": "Je ne vois [personne] dans la rue.",
+          "clozeOptions": [
+            "rien",
+            "jamais"
+          ],
+          "clozeMeaning": "I don't see anyone in the street."
+        },
+        {
+          "id": "neg_aucun",
+          "prompt": "I have no idea",
+          "answer": "je n'ai aucune idée",
+          "audio": "je n'ai aucune idée",
+          "meaning": "aucun agrees: aucune idée",
+          "example": "Je n'ai aucune idée.",
+          "exampleMeaning": "I have no idea.",
+          "cloze": "Je n'ai [aucune] idée.",
+          "clozeOptions": [
+            "aucun",
+            "pas"
+          ],
+          "clozeMeaning": "I have no idea."
+        },
+        {
+          "id": "neg_nulle_part",
+          "prompt": "I can't find it anywhere",
+          "answer": "je ne le trouve nulle part",
+          "audio": "je ne le trouve nulle part",
+          "example": "Je ne trouve mes clés nulle part.",
+          "exampleMeaning": "I can't find my keys anywhere.",
+          "cloze": "Je ne trouve mes clés [nulle part].",
+          "clozeOptions": [
+            "personne",
+            "aucun"
+          ],
+          "clozeMeaning": "I can't find my keys anywhere."
+        },
+        {
+          "id": "neg_pas_encore",
+          "prompt": "I haven't finished yet",
+          "answer": "je n'ai pas encore fini",
+          "audio": "je n'ai pas encore fini",
+          "example": "Je n'ai pas encore fini.",
+          "exampleMeaning": "I haven't finished yet.",
+          "cloze": "Je n'ai pas [encore] fini.",
+          "clozeOptions": [
+            "jamais",
+            "plus"
+          ],
+          "clozeMeaning": "I haven't finished yet."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,506 @@
+{
+  "id": "hypothetical",
+  "name": "If I Were…",
+  "concept": "Imperfect subjunctive and si clauses",
+  "description": "Imagine and regret: si tuviera tiempo, viajaría. The imperfect subjunctive (hablara, tuviera) also follows wishes and requests in the past.",
+  "icon": "verb",
+  "color": "#C97B5B",
+  "requires": {
+    "subjunctive": 10,
+    "future": 6
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Dreamer",
+      "label": "Title: Dreamer"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "What-If Pilot",
+      "label": "Title: What-If Pilot"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Maybes",
+      "label": "Title: Master of Maybes"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "hyp_forms",
+      "title": "Hablara, Tuviera, Fuera",
+      "description": "Forming the imperfect subjunctive. (B2)",
+      "xpPerCard": 19,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "hyp_si_tuviera",
+          "prompt": "if I had",
+          "answer": "si tuviera",
+          "audio": "si tuviera",
+          "meaning": "from the preterite ellos form: tuvieron → tuviera",
+          "example": "Si tuviera dinero, compraría una casa.",
+          "exampleMeaning": "If I had money, I'd buy a house.",
+          "cloze": "Si [tuviera] dinero, compraría una casa.",
+          "clozeOptions": [
+            "tengo",
+            "tendría"
+          ],
+          "clozeMeaning": "If I had money, I'd buy a house."
+        },
+        {
+          "id": "hyp_si_fuera",
+          "prompt": "if I were you",
+          "answer": "si fuera tú",
+          "audio": "si fuera tú",
+          "meaning": "ser and ir share fuera",
+          "example": "Si fuera tú, no lo haría.",
+          "exampleMeaning": "If I were you, I wouldn't do it.",
+          "cloze": "Si [fuera] tú, no lo haría.",
+          "clozeOptions": [
+            "soy",
+            "sería"
+          ],
+          "clozeMeaning": "If I were you, I wouldn't do it."
+        },
+        {
+          "id": "hyp_si_pudiera",
+          "prompt": "if I could",
+          "answer": "si pudiera",
+          "audio": "si pudiera",
+          "example": "Si pudiera, viviría en la playa.",
+          "exampleMeaning": "If I could, I would live on the beach.",
+          "cloze": "Si [pudiera], viviría en la playa.",
+          "clozeOptions": [
+            "puedo",
+            "podría"
+          ],
+          "clozeMeaning": "If I could, I would live on the beach."
+        },
+        {
+          "id": "hyp_si_supiera",
+          "prompt": "if I knew it",
+          "answer": "si lo supiera",
+          "audio": "si lo supiera",
+          "example": "Si lo supiera, te lo diría.",
+          "exampleMeaning": "If I knew, I'd tell you.",
+          "cloze": "Si lo [supiera], te lo diría.",
+          "clozeOptions": [
+            "sé",
+            "sabría"
+          ],
+          "clozeMeaning": "If I knew, I'd tell you."
+        },
+        {
+          "id": "hyp_si_hablaras",
+          "prompt": "if you spoke more",
+          "answer": "si hablaras más",
+          "audio": "si hablaras más",
+          "example": "Si hablaras más, aprenderías más rápido.",
+          "exampleMeaning": "If you spoke more, you'd learn faster.",
+          "cloze": "Si [hablaras] más, aprenderías más rápido.",
+          "clozeOptions": [
+            "hablas",
+            "hablarías"
+          ],
+          "clozeMeaning": "If you spoke more, you'd learn faster."
+        },
+        {
+          "id": "hyp_como_si",
+          "prompt": "as if nothing (had happened)",
+          "answer": "como si nada",
+          "audio": "como si nada",
+          "meaning": "como si always takes the imperfect subjunctive",
+          "example": "Siguió trabajando como si nada.",
+          "exampleMeaning": "He kept working as if nothing had happened.",
+          "cloze": "Siguió trabajando como si [nada].",
+          "clozeOptions": [
+            "algo",
+            "todo"
+          ],
+          "clozeMeaning": "He kept working as if nothing had happened."
+        },
+        {
+          "id": "hyp_ojala_pudiera",
+          "prompt": "I wish I could",
+          "answer": "ojalá pudiera",
+          "audio": "ojalá pudiera",
+          "meaning": "ojalá + imperfect subjunctive: unlikely wishes",
+          "example": "Ojalá pudiera ayudarte.",
+          "exampleMeaning": "I wish I could help you.",
+          "cloze": "Ojalá [pudiera] ayudarte.",
+          "clozeOptions": [
+            "puedo",
+            "pueda"
+          ],
+          "clozeMeaning": "I wish I could help you."
+        }
+      ]
+    },
+    {
+      "id": "hyp_past",
+      "title": "Wishes and Requests in the Past",
+      "description": "Quería que vinieras. (B2)",
+      "xpPerCard": 19,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "hyp_queria_que",
+          "prompt": "I wanted you to come",
+          "answer": "quería que vinieras",
+          "audio": "quería que vinieras",
+          "meaning": "past main verb → imperfect subjunctive",
+          "example": "Quería que vinieras a la cena.",
+          "exampleMeaning": "I wanted you to come to the dinner.",
+          "cloze": "Quería que [vinieras] a la cena.",
+          "clozeOptions": [
+            "vengas",
+            "vienes"
+          ],
+          "clozeMeaning": "I wanted you to come to the dinner."
+        },
+        {
+          "id": "hyp_me_pidio",
+          "prompt": "she asked me to wait",
+          "answer": "me pidió que esperara",
+          "audio": "me pidió que esperara",
+          "example": "Me pidió que esperara afuera.",
+          "exampleMeaning": "She asked me to wait outside.",
+          "cloze": "Me pidió que [esperara] afuera.",
+          "clozeOptions": [
+            "espere",
+            "esperaba"
+          ],
+          "clozeMeaning": "She asked me to wait outside."
+        },
+        {
+          "id": "hyp_era_necesario",
+          "prompt": "it was necessary that",
+          "answer": "era necesario que",
+          "audio": "era necesario que",
+          "example": "Era necesario que todos firmaran.",
+          "exampleMeaning": "It was necessary for everyone to sign.",
+          "cloze": "Era necesario que todos [firmaran].",
+          "clozeOptions": [
+            "firmen",
+            "firmaron"
+          ],
+          "clozeMeaning": "It was necessary for everyone to sign."
+        },
+        {
+          "id": "hyp_no_creia",
+          "prompt": "I didn't think it was true",
+          "answer": "no creía que fuera verdad",
+          "audio": "no creía que fuera verdad",
+          "example": "No creía que fuera verdad.",
+          "exampleMeaning": "I didn't believe it was true.",
+          "cloze": "No creía que [fuera] verdad.",
+          "clozeOptions": [
+            "sea",
+            "era"
+          ],
+          "clozeMeaning": "I didn't believe it was true."
+        },
+        {
+          "id": "hyp_para_que",
+          "prompt": "so that he would understand",
+          "answer": "para que entendiera",
+          "audio": "para que entendiera",
+          "example": "Se lo expliqué despacio para que entendiera.",
+          "exampleMeaning": "I explained it slowly so he would understand.",
+          "cloze": "Se lo expliqué despacio para que [entendiera].",
+          "clozeOptions": [
+            "entienda",
+            "entendía"
+          ],
+          "clozeMeaning": "I explained it slowly so he would understand."
+        },
+        {
+          "id": "hyp_me_alegro",
+          "prompt": "I was glad they came",
+          "answer": "me alegré de que vinieran",
+          "audio": "me alegré de que vinieran",
+          "example": "Me alegré de que vinieran todos.",
+          "exampleMeaning": "I was glad everyone came.",
+          "cloze": "Me alegré de que [vinieran] todos.",
+          "clozeOptions": [
+            "vengan",
+            "vinieron"
+          ],
+          "clozeMeaning": "I was glad everyone came."
+        }
+      ]
+    },
+    {
+      "id": "hyp_regret",
+      "title": "If I Had Known…",
+      "description": "Si hubiera sabido, habría venido. (B2)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "hyp_si_hubiera_sabido",
+          "prompt": "if I had known",
+          "answer": "si hubiera sabido",
+          "audio": "si hubiera sabido",
+          "meaning": "hubiera + participle: the past that did not happen",
+          "example": "Si hubiera sabido, habría venido antes.",
+          "exampleMeaning": "If I'd known, I would have come earlier.",
+          "cloze": "Si [hubiera] sabido, habría venido antes.",
+          "clozeOptions": [
+            "había",
+            "habría"
+          ],
+          "clozeMeaning": "If I'd known, I would have come earlier."
+        },
+        {
+          "id": "hyp_habria_ido",
+          "prompt": "I would have gone",
+          "answer": "habría ido",
+          "audio": "habría ido",
+          "example": "Habría ido, pero estaba enfermo.",
+          "exampleMeaning": "I would have gone, but I was sick.",
+          "cloze": "[Habría] ido, pero estaba enfermo.",
+          "clozeOptions": [
+            "Había",
+            "Hubiera ido"
+          ],
+          "clozeMeaning": "I would have gone, but I was sick."
+        },
+        {
+          "id": "hyp_si_hubieras_estudiado",
+          "prompt": "if you had studied",
+          "answer": "si hubieras estudiado",
+          "audio": "si hubieras estudiado",
+          "example": "Si hubieras estudiado, habrías aprobado.",
+          "exampleMeaning": "If you had studied, you would have passed.",
+          "cloze": "Si hubieras estudiado, [habrías] aprobado.",
+          "clozeOptions": [
+            "habías",
+            "has"
+          ],
+          "clozeMeaning": "If you had studied, you would have passed."
+        },
+        {
+          "id": "hyp_ojala_hubiera",
+          "prompt": "I wish I had gone",
+          "answer": "ojalá hubiera ido",
+          "audio": "ojalá hubiera ido",
+          "example": "Ojalá hubiera ido al concierto.",
+          "exampleMeaning": "I wish I had gone to the concert.",
+          "cloze": "Ojalá [hubiera] ido al concierto.",
+          "clozeOptions": [
+            "habría",
+            "he"
+          ],
+          "clozeMeaning": "I wish I had gone to the concert."
+        },
+        {
+          "id": "hyp_no_habria",
+          "prompt": "it wouldn't have happened",
+          "answer": "no habría pasado",
+          "audio": "no habría pasado",
+          "example": "Con más cuidado, no habría pasado.",
+          "exampleMeaning": "With more care, it wouldn't have happened.",
+          "cloze": "Con más cuidado, no [habría] pasado.",
+          "clozeOptions": [
+            "había",
+            "ha"
+          ],
+          "clozeMeaning": "With more care, it wouldn't have happened."
+        },
+        {
+          "id": "hyp_de_haberlo_sabido",
+          "prompt": "had I known",
+          "answer": "de haberlo sabido",
+          "audio": "de haberlo sabido",
+          "meaning": "de + haber + participle: a shorter if-clause",
+          "example": "De haberlo sabido, te habría avisado.",
+          "exampleMeaning": "Had I known, I would have told you.",
+          "cloze": "[De haberlo sabido], te habría avisado.",
+          "clozeOptions": [
+            "Si lo sé",
+            "Sabiéndolo"
+          ],
+          "clozeMeaning": "Had I known, I would have told you."
+        }
+      ]
+    },
+    {
+      "id": "hyp_conjunctions",
+      "title": "Conditions",
+      "description": "A menos que, con tal de que, en caso de que. (B2)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "hyp_a_menos_que",
+          "prompt": "unless",
+          "answer": "a menos que",
+          "audio": "a menos que",
+          "meaning": "always + subjunctive",
+          "example": "Iré a menos que llueva.",
+          "exampleMeaning": "I'll go unless it rains.",
+          "cloze": "Iré [a menos que] llueva.",
+          "clozeOptions": [
+            "siempre que",
+            "ya que"
+          ],
+          "clozeMeaning": "I'll go unless it rains."
+        },
+        {
+          "id": "hyp_con_tal_de_que",
+          "prompt": "as long as; provided that",
+          "answer": "con tal de que",
+          "audio": "con tal de que",
+          "example": "Te lo presto con tal de que me lo devuelvas.",
+          "exampleMeaning": "I'll lend it to you as long as you give it back.",
+          "cloze": "Te lo presto [con tal de que] me lo devuelvas.",
+          "clozeOptions": [
+            "a menos que",
+            "aunque"
+          ],
+          "clozeMeaning": "I'll lend it to you as long as you give it back."
+        },
+        {
+          "id": "hyp_en_caso_de_que",
+          "prompt": "in case",
+          "answer": "en caso de que",
+          "audio": "en caso de que",
+          "example": "Lleva paraguas en caso de que llueva.",
+          "exampleMeaning": "Take an umbrella in case it rains.",
+          "cloze": "Lleva paraguas [en caso de que] llueva.",
+          "clozeOptions": [
+            "con tal de que",
+            "ya que"
+          ],
+          "clozeMeaning": "Take an umbrella in case it rains."
+        },
+        {
+          "id": "hyp_siempre_que",
+          "prompt": "as long as (+ subjunctive)",
+          "answer": "siempre que",
+          "audio": "siempre que",
+          "meaning": "+ indicative it means whenever",
+          "example": "Puedes salir siempre que vuelvas pronto.",
+          "exampleMeaning": "You can go out as long as you come back early.",
+          "cloze": "Puedes salir [siempre que] vuelvas pronto.",
+          "clozeOptions": [
+            "a menos que",
+            "aunque"
+          ],
+          "clozeMeaning": "You can go out as long as you come back early."
+        },
+        {
+          "id": "hyp_por_mucho_que",
+          "prompt": "however much",
+          "answer": "por mucho que",
+          "audio": "por mucho que",
+          "example": "Por mucho que lo intente, no me sale.",
+          "exampleMeaning": "However hard I try, I can't get it right.",
+          "cloze": "[Por mucho que] lo intente, no me sale.",
+          "clozeOptions": [
+            "Aunque",
+            "Siempre que"
+          ],
+          "clozeMeaning": "However hard I try, I can't get it right."
+        },
+        {
+          "id": "hyp_a_no_ser_que",
+          "prompt": "unless (formal)",
+          "answer": "a no ser que",
+          "audio": "a no ser que",
+          "example": "Firmaremos, a no ser que cambien las condiciones.",
+          "exampleMeaning": "We'll sign, unless the conditions change.",
+          "cloze": "Firmaremos, [a no ser que] cambien las condiciones.",
+          "clozeOptions": [
+            "con tal de que",
+            "puesto que"
+          ],
+          "clozeMeaning": "We'll sign, unless the conditions change."
+        }
+      ]
+    }
+  ]
+}

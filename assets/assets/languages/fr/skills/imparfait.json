@@ -1,0 +1,311 @@
+{
+  "id": "imparfait",
+  "name": "The Imperfect",
+  "concept": "Il était une fois…",
+  "description": "The imparfait paints the background and habits of the past: quand j'étais petit, je jouais dehors. The passé composé tells what happened.",
+  "icon": "verb",
+  "color": "#5B8DEF",
+  "requires": {
+    "past": 6
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Daydreamer",
+      "label": "Title: Daydreamer"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Storyteller",
+      "label": "Title: Storyteller"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Memories",
+      "label": "Title: Master of Memories"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "imp_forms",
+      "title": "Forming the Imperfect",
+      "description": "J'étais, j'avais, je parlais. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "imp_j_etais",
+          "prompt": "I was (used to be)",
+          "answer": "j'étais",
+          "audio": "j'étais",
+          "meaning": "être is the only irregular stem: ét-",
+          "example": "J'étais très timide.",
+          "exampleMeaning": "I used to be very shy.",
+          "cloze": "[J'étais] très timide.",
+          "clozeOptions": [
+            "J'ai été",
+            "Je suis"
+          ],
+          "clozeMeaning": "I used to be very shy."
+        },
+        {
+          "id": "imp_j_avais",
+          "prompt": "I had (used to have)",
+          "answer": "j'avais",
+          "audio": "j'avais",
+          "example": "J'avais un chien.",
+          "exampleMeaning": "I used to have a dog.",
+          "cloze": "[J'avais] un chien.",
+          "clozeOptions": [
+            "J'ai eu",
+            "J'ai"
+          ],
+          "clozeMeaning": "I used to have a dog."
+        },
+        {
+          "id": "imp_il_faisait",
+          "prompt": "the weather was nice",
+          "answer": "il faisait beau",
+          "audio": "il faisait beau",
+          "example": "Il faisait beau ce jour-là.",
+          "exampleMeaning": "The weather was nice that day.",
+          "cloze": "Il [faisait] beau ce jour-là.",
+          "clozeOptions": [
+            "a fait",
+            "fait"
+          ],
+          "clozeMeaning": "The weather was nice that day."
+        },
+        {
+          "id": "imp_nous_habitions",
+          "prompt": "we lived (used to live)",
+          "answer": "nous habitions",
+          "audio": "nous habitions",
+          "meaning": "nous form minus -ons + -ions",
+          "example": "Nous habitions à la campagne.",
+          "exampleMeaning": "We used to live in the countryside.",
+          "cloze": "Nous [habitions] à la campagne.",
+          "clozeOptions": [
+            "habitons",
+            "avons habité"
+          ],
+          "clozeMeaning": "We used to live in the countryside."
+        },
+        {
+          "id": "imp_ils_jouaient",
+          "prompt": "they used to play",
+          "answer": "ils jouaient",
+          "audio": "ils jouaient",
+          "example": "Ils jouaient dans le jardin.",
+          "exampleMeaning": "They used to play in the garden.",
+          "cloze": "Ils [jouaient] dans le jardin.",
+          "clozeOptions": [
+            "jouent",
+            "ont joué"
+          ],
+          "clozeMeaning": "They used to play in the garden."
+        },
+        {
+          "id": "imp_c_etait",
+          "prompt": "it was",
+          "answer": "c'était",
+          "audio": "c'était",
+          "example": "C'était génial !",
+          "exampleMeaning": "It was great!",
+          "cloze": "[C'était] génial !",
+          "clozeOptions": [
+            "C'est",
+            "Ça a"
+          ],
+          "clozeMeaning": "It was great!"
+        },
+        {
+          "id": "imp_il_y_avait",
+          "prompt": "there was; there were",
+          "answer": "il y avait",
+          "audio": "il y avait",
+          "example": "Il y avait beaucoup de monde.",
+          "exampleMeaning": "There were a lot of people.",
+          "cloze": "Il y [avait] beaucoup de monde.",
+          "clozeOptions": [
+            "a",
+            "a eu"
+          ],
+          "clozeMeaning": "There were a lot of people."
+        }
+      ]
+    },
+    {
+      "id": "imp_contrast",
+      "title": "Imperfect or Passé Composé?",
+      "description": "Background or event. (A2)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "imp_je_dormais_quand",
+          "prompt": "I was sleeping when",
+          "answer": "je dormais quand",
+          "audio": "je dormais quand",
+          "meaning": "background (imparfait) + event (passé composé)",
+          "example": "Je dormais quand le téléphone a sonné.",
+          "exampleMeaning": "I was sleeping when the phone rang.",
+          "cloze": "Je [dormais] quand le téléphone a sonné.",
+          "clozeOptions": [
+            "ai dormi",
+            "dors"
+          ],
+          "clozeMeaning": "I was sleeping when the phone rang."
+        },
+        {
+          "id": "imp_a_sonne",
+          "prompt": "rang",
+          "answer": "a sonné",
+          "audio": "a sonné",
+          "example": "Je dormais quand le téléphone a sonné.",
+          "exampleMeaning": "I was sleeping when the phone rang.",
+          "cloze": "Je dormais quand le téléphone [a sonné].",
+          "clozeOptions": [
+            "sonnait",
+            "sonne"
+          ],
+          "clozeMeaning": "I was sleeping when the phone rang."
+        },
+        {
+          "id": "imp_tous_les_jours",
+          "prompt": "every day I took",
+          "answer": "tous les jours, je prenais",
+          "audio": "tous les jours, je prenais",
+          "meaning": "habits → imparfait",
+          "example": "Tous les jours, je prenais le bus.",
+          "exampleMeaning": "Every day I took the bus.",
+          "cloze": "Tous les jours, je [prenais] le bus.",
+          "clozeOptions": [
+            "ai pris",
+            "prends"
+          ],
+          "clozeMeaning": "Every day I took the bus."
+        },
+        {
+          "id": "imp_un_jour",
+          "prompt": "one day he decided",
+          "answer": "un jour, il a décidé",
+          "audio": "un jour, il a décidé",
+          "meaning": "a single event → passé composé",
+          "example": "Un jour, il a décidé de partir.",
+          "exampleMeaning": "One day he decided to leave.",
+          "cloze": "Un jour, il [a décidé] de partir.",
+          "clozeOptions": [
+            "décidait",
+            "décide"
+          ],
+          "clozeMeaning": "One day he decided to leave."
+        },
+        {
+          "id": "imp_quand_j_etais_petit",
+          "prompt": "when I was little",
+          "answer": "quand j'étais petit",
+          "audio": "quand j'étais petit",
+          "example": "Quand j'étais petit, j'adorais les bonbons.",
+          "exampleMeaning": "When I was little, I loved sweets.",
+          "cloze": "Quand [j'étais] petit, j'adorais les bonbons.",
+          "clozeOptions": [
+            "j'ai été",
+            "je suis"
+          ],
+          "clozeMeaning": "When I was little, I loved sweets."
+        },
+        {
+          "id": "imp_pendant_que",
+          "prompt": "while",
+          "answer": "pendant que",
+          "audio": "pendant que",
+          "example": "Pendant que je cuisinais, il lisait.",
+          "exampleMeaning": "While I was cooking, he was reading.",
+          "cloze": "[Pendant que] je cuisinais, il lisait.",
+          "clozeOptions": [
+            "Depuis que",
+            "Avant que"
+          ],
+          "clozeMeaning": "While I was cooking, he was reading."
+        },
+        {
+          "id": "imp_soudain",
+          "prompt": "suddenly",
+          "answer": "soudain",
+          "audio": "soudain",
+          "example": "Soudain, la lumière s'est éteinte.",
+          "exampleMeaning": "Suddenly, the light went out.",
+          "cloze": "[Soudain], la lumière s'est éteinte.",
+          "clozeOptions": [
+            "Pendant",
+            "Souvent"
+          ],
+          "clozeMeaning": "Suddenly, the light went out."
+        }
+      ]
+    }
+  ]
+}

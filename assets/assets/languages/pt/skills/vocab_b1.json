@@ -1,0 +1,461 @@
+{
+  "id": "vocab_b1",
+  "name": "Wider Words",
+  "concept": "Media, environment, feelings, society (B1)",
+  "description": "Words to give opinions and talk about the world: news, nature, relationships and paperwork.",
+  "icon": "book",
+  "color": "#588157",
+  "requires": {
+    "vocab_a2": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Reader",
+      "label": "Title: Reader"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Commentator",
+      "label": "Title: Commentator"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Topics",
+      "label": "Title: Master of Topics"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pv3_media",
+      "title": "Media",
+      "description": "A mídia. (B1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pv3_noticias",
+          "prompt": "as notícias",
+          "answer": "the news"
+        },
+        {
+          "id": "pv3_jornal",
+          "prompt": "o jornal",
+          "answer": "the newspaper; the news programme"
+        },
+        {
+          "id": "pv3_reportagem",
+          "prompt": "a reportagem",
+          "answer": "the report (feature)"
+        },
+        {
+          "id": "pv3_propaganda_b1",
+          "prompt": "o anúncio",
+          "answer": "the advertisement"
+        },
+        {
+          "id": "pv3_jornalista",
+          "prompt": "o jornalista",
+          "answer": "the journalist"
+        },
+        {
+          "id": "pv3_revista",
+          "prompt": "a revista",
+          "answer": "the magazine"
+        },
+        {
+          "id": "pv3_opiniao",
+          "prompt": "a opinião",
+          "answer": "the opinion"
+        },
+        {
+          "id": "pv3_manchete",
+          "prompt": "a manchete",
+          "answer": "the headline"
+        },
+        {
+          "id": "pv3_publicar",
+          "prompt": "publicar",
+          "answer": "to publish"
+        },
+        {
+          "id": "pv3_baixar",
+          "prompt": "baixar",
+          "answer": "to download"
+        }
+      ]
+    },
+    {
+      "id": "pv3_nature",
+      "title": "Environment",
+      "description": "O meio ambiente. (B1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "pv3_meio_ambiente",
+          "prompt": "o meio ambiente",
+          "answer": "the environment"
+        },
+        {
+          "id": "pv3_clima",
+          "prompt": "o clima",
+          "answer": "the climate"
+        },
+        {
+          "id": "pv3_lixo",
+          "prompt": "o lixo",
+          "answer": "the rubbish"
+        },
+        {
+          "id": "pv3_energia",
+          "prompt": "a energia",
+          "answer": "the energy"
+        },
+        {
+          "id": "pv3_floresta",
+          "prompt": "a floresta",
+          "answer": "the forest"
+        },
+        {
+          "id": "pv3_rio",
+          "prompt": "o rio",
+          "answer": "the river"
+        },
+        {
+          "id": "pv3_bicho",
+          "prompt": "o bicho",
+          "answer": "the animal; the creature"
+        },
+        {
+          "id": "pv3_reciclar",
+          "prompt": "reciclar",
+          "answer": "to recycle"
+        },
+        {
+          "id": "pv3_proteger",
+          "prompt": "proteger",
+          "answer": "to protect"
+        },
+        {
+          "id": "pv3_poluicao",
+          "prompt": "a poluição",
+          "answer": "the pollution"
+        }
+      ]
+    },
+    {
+      "id": "pv3_feelings",
+      "title": "Feelings and Relationships",
+      "description": "Sentimentos. (B1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pv3_saudade",
+          "prompt": "a saudade",
+          "answer": "longing; missing someone"
+        },
+        {
+          "id": "pv3_medo",
+          "prompt": "o medo",
+          "answer": "the fear"
+        },
+        {
+          "id": "pv3_preocupado",
+          "prompt": "preocupado",
+          "answer": "worried"
+        },
+        {
+          "id": "pv3_orgulhoso",
+          "prompt": "orgulhoso",
+          "answer": "proud"
+        },
+        {
+          "id": "pv3_ciumento",
+          "prompt": "ciumento",
+          "answer": "jealous"
+        },
+        {
+          "id": "pv3_decepcionado",
+          "prompt": "decepcionado",
+          "answer": "disappointed"
+        },
+        {
+          "id": "pv3_apaixonado",
+          "prompt": "apaixonado",
+          "answer": "in love"
+        },
+        {
+          "id": "pv3_brigar",
+          "prompt": "brigar",
+          "answer": "to argue; to fight"
+        },
+        {
+          "id": "pv3_confiar",
+          "prompt": "confiar",
+          "answer": "to trust"
+        },
+        {
+          "id": "pv3_casar",
+          "prompt": "casar-se",
+          "answer": "to get married"
+        }
+      ]
+    },
+    {
+      "id": "pv3_society",
+      "title": "Paperwork",
+      "description": "A burocracia. (B1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pv3_cartorio",
+          "prompt": "o cartório",
+          "answer": "the registry office (Brazil)"
+        },
+        {
+          "id": "pv3_formulario",
+          "prompt": "o formulário",
+          "answer": "the form"
+        },
+        {
+          "id": "pv3_pedido",
+          "prompt": "o pedido",
+          "answer": "the request; the order"
+        },
+        {
+          "id": "pv3_identidade",
+          "prompt": "a carteira de identidade",
+          "answer": "the ID card"
+        },
+        {
+          "id": "pv3_horario",
+          "prompt": "o horário marcado",
+          "answer": "the appointment"
+        },
+        {
+          "id": "pv3_inscrever",
+          "prompt": "inscrever-se",
+          "answer": "to sign up; to enrol"
+        },
+        {
+          "id": "pv3_assinar",
+          "prompt": "assinar",
+          "answer": "to sign"
+        },
+        {
+          "id": "pv3_seguro",
+          "prompt": "o seguro",
+          "answer": "the insurance"
+        },
+        {
+          "id": "pv3_impostos",
+          "prompt": "os impostos",
+          "answer": "the taxes"
+        },
+        {
+          "id": "pv3_cidadao",
+          "prompt": "o cidadão",
+          "answer": "the citizen"
+        }
+      ]
+    },
+    {
+      "id": "pv3_opinion",
+      "title": "Giving Opinions",
+      "description": "Opiniões. (B1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pv3_na_minha_opiniao",
+          "prompt": "na minha opinião",
+          "answer": "in my opinion"
+        },
+        {
+          "id": "pv3_concordo",
+          "prompt": "concordo",
+          "answer": "I agree"
+        },
+        {
+          "id": "pv3_vantagem",
+          "prompt": "a vantagem",
+          "answer": "the advantage"
+        },
+        {
+          "id": "pv3_desvantagem",
+          "prompt": "a desvantagem",
+          "answer": "the disadvantage"
+        },
+        {
+          "id": "pv3_por_um_lado",
+          "prompt": "por um lado … por outro",
+          "answer": "on the one hand … on the other"
+        },
+        {
+          "id": "pv3_depende",
+          "prompt": "depende",
+          "answer": "it depends"
+        },
+        {
+          "id": "pv3_convencido",
+          "prompt": "convencido",
+          "answer": "convinced; conceited"
+        },
+        {
+          "id": "pv3_alias",
+          "prompt": "aliás",
+          "answer": "by the way; in fact"
+        },
+        {
+          "id": "pv3_de_qualquer_forma",
+          "prompt": "de qualquer forma",
+          "answer": "anyway"
+        },
+        {
+          "id": "pv3_porem",
+          "prompt": "porém",
+          "answer": "however"
+        }
+      ]
+    },
+    {
+      "id": "pv3_food",
+      "title": "Cooking and Eating Out",
+      "description": "Na cozinha. (B1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pv3_receita",
+          "prompt": "a receita",
+          "answer": "the recipe; the revenue"
+        },
+        {
+          "id": "pv3_ingredientes",
+          "prompt": "os ingredientes",
+          "answer": "the ingredients"
+        },
+        {
+          "id": "pv3_cozinhar",
+          "prompt": "cozinhar",
+          "answer": "to cook"
+        },
+        {
+          "id": "pv3_cortar",
+          "prompt": "cortar",
+          "answer": "to cut"
+        },
+        {
+          "id": "pv3_assar",
+          "prompt": "assar",
+          "answer": "to roast; to bake"
+        },
+        {
+          "id": "pv3_entrada",
+          "prompt": "a entrada",
+          "answer": "the starter; the entrance"
+        },
+        {
+          "id": "pv3_sobremesa",
+          "prompt": "a sobremesa",
+          "answer": "the dessert"
+        },
+        {
+          "id": "pv3_conta",
+          "prompt": "a conta",
+          "answer": "the bill"
+        },
+        {
+          "id": "pv3_gorjeta",
+          "prompt": "a gorjeta",
+          "answer": "the tip"
+        },
+        {
+          "id": "pv3_reservar",
+          "prompt": "reservar",
+          "answer": "to book"
+        }
+      ]
+    }
+  ]
+}

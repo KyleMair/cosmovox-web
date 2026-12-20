@@ -1,0 +1,718 @@
+{
+  "id": "listening",
+  "name": "Listening",
+  "concept": "Audio to meaning",
+  "description": "Recognise phrases, numbers and minimal pairs by ear: classroom, shop, street and phone.",
+  "icon": "ear",
+  "color": "#4FB3E0",
+  "requires": {
+    "script": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which phrase means this?",
+    "listen_choice": "What did you hear?",
+    "speak": "Say it aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Keen Ear",
+      "label": "Title: Keen Ear"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Echo Hunter",
+      "label": "Title: Echo Hunter"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2,500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Listening",
+      "label": "Title: Master of Listening"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lis_classroom",
+      "title": "Classroom Russian",
+      "description": "Phrases a teacher and student use. (A1)",
+      "instructions": {
+        "choice": "What does this mean?",
+        "reverse_choice": "Which phrase means this?",
+        "listen_choice": "What did you hear?",
+        "speak": "Say it aloud"
+      },
+      "xpPerCard": 12,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_slushayte",
+          "prompt": "Слушайте.",
+          "answer": "Listen.",
+          "meaning": "formal or plural"
+        },
+        {
+          "id": "lis_povtoryayte",
+          "prompt": "Повторяйте.",
+          "answer": "Repeat after me."
+        },
+        {
+          "id": "lis_chitayte",
+          "prompt": "Читайте.",
+          "answer": "Read."
+        },
+        {
+          "id": "lis_pishite",
+          "prompt": "Пишите.",
+          "answer": "Write."
+        },
+        {
+          "id": "lis_medlennee",
+          "prompt": "Говорите медленнее, пожалуйста.",
+          "answer": "Speak more slowly, please."
+        },
+        {
+          "id": "lis_ne_znayu",
+          "prompt": "Я не знаю.",
+          "answer": "I don't know."
+        },
+        {
+          "id": "lis_kak_po_russki",
+          "prompt": "Как по-русски «book»?",
+          "answer": "How do you say \"book\" in Russian?"
+        },
+        {
+          "id": "lis_chto_eto",
+          "prompt": "Что это?",
+          "answer": "What is this?"
+        },
+        {
+          "id": "lis_pravilno",
+          "prompt": "Правильно!",
+          "answer": "That's right!"
+        },
+        {
+          "id": "lis_eshchyo_raz",
+          "prompt": "Ещё раз.",
+          "answer": "Once more."
+        }
+      ]
+    },
+    {
+      "id": "lis_numbers",
+      "title": "Numbers by Ear",
+      "description": "Teens and tens that sound alike. (A1)",
+      "instructions": {
+        "choice": "What does this mean?",
+        "reverse_choice": "Which phrase means this?",
+        "listen_choice": "What did you hear?",
+        "speak": "Say it aloud"
+      },
+      "xpPerCard": 13,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "lis_12",
+          "prompt": "двенадцать",
+          "answer": "12",
+          "confusables": [
+            "lis_20"
+          ]
+        },
+        {
+          "id": "lis_20",
+          "prompt": "двадцать",
+          "answer": "20",
+          "confusables": [
+            "lis_12"
+          ]
+        },
+        {
+          "id": "lis_13",
+          "prompt": "тринадцать",
+          "answer": "13",
+          "confusables": [
+            "lis_30"
+          ]
+        },
+        {
+          "id": "lis_30",
+          "prompt": "тридцать",
+          "answer": "30",
+          "confusables": [
+            "lis_13"
+          ]
+        },
+        {
+          "id": "lis_14",
+          "prompt": "четырнадцать",
+          "answer": "14",
+          "confusables": [
+            "lis_40"
+          ]
+        },
+        {
+          "id": "lis_40",
+          "prompt": "сорок",
+          "answer": "40",
+          "confusables": [
+            "lis_14"
+          ]
+        },
+        {
+          "id": "lis_15",
+          "prompt": "пятнадцать",
+          "answer": "15",
+          "confusables": [
+            "lis_50"
+          ]
+        },
+        {
+          "id": "lis_50",
+          "prompt": "пятьдесят",
+          "answer": "50",
+          "confusables": [
+            "lis_15"
+          ]
+        },
+        {
+          "id": "lis_17",
+          "prompt": "семнадцать",
+          "answer": "17",
+          "confusables": [
+            "lis_70"
+          ]
+        },
+        {
+          "id": "lis_70",
+          "prompt": "семьдесят",
+          "answer": "70",
+          "confusables": [
+            "lis_17"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lis_shop",
+      "title": "In a Shop or Café",
+      "description": "What you hear at the till and the table. (A1)",
+      "instructions": {
+        "choice": "What does this mean?",
+        "reverse_choice": "Which phrase means this?",
+        "listen_choice": "What did you hear?",
+        "speak": "Say it aloud"
+      },
+      "xpPerCard": 14,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_skolko_stoit",
+          "prompt": "Сколько стоит?",
+          "answer": "How much is it?"
+        },
+        {
+          "id": "lis_dayte_kofe",
+          "prompt": "Дайте, пожалуйста, кофе.",
+          "answer": "A coffee, please."
+        },
+        {
+          "id": "lis_schyot",
+          "prompt": "Счёт, пожалуйста.",
+          "answer": "The bill, please."
+        },
+        {
+          "id": "lis_s_vas",
+          "prompt": "С вас двести рублей.",
+          "answer": "That's two hundred roubles."
+        },
+        {
+          "id": "lis_kartoy",
+          "prompt": "Картой или наличными?",
+          "answer": "Card or cash?"
+        },
+        {
+          "id": "lis_paket",
+          "prompt": "Пакет нужен?",
+          "answer": "Do you need a bag?"
+        },
+        {
+          "id": "lis_chto_khotite",
+          "prompt": "Что вы хотите?",
+          "answer": "What would you like?"
+        },
+        {
+          "id": "lis_eto_vsyo",
+          "prompt": "Это всё.",
+          "answer": "That's all."
+        },
+        {
+          "id": "lis_sdachi",
+          "prompt": "Сдачи не надо.",
+          "answer": "Keep the change."
+        },
+        {
+          "id": "lis_eshchyo_chto",
+          "prompt": "Что-нибудь ещё?",
+          "answer": "Anything else?"
+        }
+      ]
+    },
+    {
+      "id": "lis_directions",
+      "title": "Directions & Transport",
+      "description": "Asking the way and riding the metro. (A1)",
+      "instructions": {
+        "choice": "What does this mean?",
+        "reverse_choice": "Which phrase means this?",
+        "listen_choice": "What did you hear?",
+        "speak": "Say it aloud"
+      },
+      "xpPerCard": 15,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_gde_metro",
+          "prompt": "Где метро?",
+          "answer": "Where is the metro?"
+        },
+        {
+          "id": "lis_pryamo",
+          "prompt": "Идите прямо.",
+          "answer": "Go straight on."
+        },
+        {
+          "id": "lis_napravo",
+          "prompt": "Направо.",
+          "answer": "To the right."
+        },
+        {
+          "id": "lis_nalevo",
+          "prompt": "Налево.",
+          "answer": "To the left."
+        },
+        {
+          "id": "lis_daleko",
+          "prompt": "Это далеко?",
+          "answer": "Is it far?"
+        },
+        {
+          "id": "lis_blizko",
+          "prompt": "Нет, это близко.",
+          "answer": "No, it's close."
+        },
+        {
+          "id": "lis_ostanovka",
+          "prompt": "Следующая остановка — «Театральная».",
+          "answer": "Next stop: Teatralnaya."
+        },
+        {
+          "id": "lis_dveri",
+          "prompt": "Осторожно, двери закрываются!",
+          "answer": "Careful, the doors are closing!"
+        },
+        {
+          "id": "lis_vykhodite",
+          "prompt": "Вы выходите?",
+          "answer": "Are you getting off?"
+        },
+        {
+          "id": "lis_kakoy_avtobus",
+          "prompt": "Какой автобус идёт в центр?",
+          "answer": "Which bus goes to the centre?"
+        }
+      ]
+    },
+    {
+      "id": "lis_smalltalk",
+      "title": "Small Talk & Phone",
+      "description": "Getting to know someone and phone calls. (A1)",
+      "instructions": {
+        "choice": "What does this mean?",
+        "reverse_choice": "Which phrase means this?",
+        "listen_choice": "What did you hear?",
+        "speak": "Say it aloud"
+      },
+      "xpPerCard": 16,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_allo",
+          "prompt": "Алло!",
+          "answer": "Hello? (on the phone)"
+        },
+        {
+          "id": "lis_kto_govorit",
+          "prompt": "Кто говорит?",
+          "answer": "Who's speaking?"
+        },
+        {
+          "id": "lis_ne_slyshno",
+          "prompt": "Вас плохо слышно.",
+          "answer": "I can't hear you well."
+        },
+        {
+          "id": "lis_perezvonite",
+          "prompt": "Перезвоните, пожалуйста.",
+          "answer": "Please call back."
+        },
+        {
+          "id": "lis_minutochku",
+          "prompt": "Минуточку!",
+          "answer": "Just a minute!"
+        },
+        {
+          "id": "lis_otkuda",
+          "prompt": "Откуда вы?",
+          "answer": "Where are you from?"
+        },
+        {
+          "id": "lis_iz_anglii",
+          "prompt": "Я из Англии.",
+          "answer": "I'm from England."
+        },
+        {
+          "id": "lis_skolko_let",
+          "prompt": "Сколько вам лет?",
+          "answer": "How old are you?"
+        },
+        {
+          "id": "lis_chem_zanimaetes",
+          "prompt": "Чем вы занимаетесь?",
+          "answer": "What do you do?"
+        },
+        {
+          "id": "lis_kak_interesno",
+          "prompt": "Как интересно!",
+          "answer": "How interesting!"
+        }
+      ]
+    },
+    {
+      "id": "lis_minimal_pairs",
+      "title": "Minimal Pairs",
+      "description": "Words that differ by one sound. Listen closely. (A1)",
+      "instructions": {
+        "choice": "What does this mean?",
+        "reverse_choice": "Which phrase means this?",
+        "listen_choice": "What did you hear?",
+        "speak": "Say it aloud"
+      },
+      "xpPerCard": 18,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [
+        "arcology"
+      ],
+      "cards": [
+        {
+          "id": "lis_dom",
+          "prompt": "дом",
+          "answer": "house",
+          "meaning": "voiced д",
+          "confusables": [
+            "lis_tom"
+          ]
+        },
+        {
+          "id": "lis_tom",
+          "prompt": "том",
+          "answer": "volume (book)",
+          "meaning": "voiceless т",
+          "confusables": [
+            "lis_dom"
+          ]
+        },
+        {
+          "id": "lis_den",
+          "prompt": "день",
+          "answer": "day (noun)",
+          "meaning": "voiced soft дь",
+          "confusables": [
+            "lis_ten"
+          ]
+        },
+        {
+          "id": "lis_ten",
+          "prompt": "тень",
+          "answer": "shadow",
+          "meaning": "voiceless soft ть",
+          "confusables": [
+            "lis_den"
+          ]
+        },
+        {
+          "id": "lis_god",
+          "prompt": "год",
+          "answer": "year",
+          "meaning": "г at the start",
+          "confusables": [
+            "lis_kot"
+          ]
+        },
+        {
+          "id": "lis_kot",
+          "prompt": "кот",
+          "answer": "cat",
+          "meaning": "к at the start",
+          "confusables": [
+            "lis_god"
+          ]
+        },
+        {
+          "id": "lis_rad",
+          "prompt": "рад",
+          "answer": "glad",
+          "meaning": "hard р before а",
+          "confusables": [
+            "lis_ryad"
+          ]
+        },
+        {
+          "id": "lis_ryad",
+          "prompt": "ряд",
+          "answer": "row",
+          "meaning": "soft р before я",
+          "confusables": [
+            "lis_rad"
+          ]
+        },
+        {
+          "id": "lis_mylo",
+          "prompt": "мыло",
+          "answer": "soap",
+          "meaning": "ы",
+          "confusables": [
+            "lis_milo"
+          ]
+        },
+        {
+          "id": "lis_milo",
+          "prompt": "мило",
+          "answer": "sweet, nice",
+          "meaning": "и",
+          "confusables": [
+            "lis_mylo"
+          ]
+        },
+        {
+          "id": "lis_nos",
+          "prompt": "нос",
+          "answer": "nose",
+          "meaning": "final с",
+          "confusables": [
+            "lis_nozh"
+          ]
+        },
+        {
+          "id": "lis_nozh",
+          "prompt": "нож",
+          "answer": "knife",
+          "meaning": "final ж, said like ш",
+          "confusables": [
+            "lis_nos"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rb2_colloquial",
+      "title": "Colloquial Russian",
+      "description": "Ну, ладно, ничего себе. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rb2_ladno",
+          "prompt": "Ладно.",
+          "answer": "OK. Fine."
+        },
+        {
+          "id": "rb2_da_ladno",
+          "prompt": "Да ладно!",
+          "answer": "No way! Come off it!"
+        },
+        {
+          "id": "rb2_nichego_sebe",
+          "prompt": "Ничего себе!",
+          "answer": "Wow! Well, I never!"
+        },
+        {
+          "id": "rb2_bez_problem",
+          "prompt": "Без проблем.",
+          "answer": "No problem."
+        },
+        {
+          "id": "rb2_eshchyo_by",
+          "prompt": "Ещё бы!",
+          "answer": "You bet! Of course!"
+        },
+        {
+          "id": "rb2_tak_sebe",
+          "prompt": "Так себе.",
+          "answer": "So-so."
+        },
+        {
+          "id": "rb2_koroche_razg",
+          "prompt": "Короче…",
+          "answer": "Long story short…"
+        },
+        {
+          "id": "rb2_slushay",
+          "prompt": "Слушай…",
+          "answer": "Listen… Hey…"
+        },
+        {
+          "id": "rb2_nu_i_chto",
+          "prompt": "Ну и что?",
+          "answer": "So what?"
+        },
+        {
+          "id": "rb2_vsyo_ravno",
+          "prompt": "Мне всё равно.",
+          "answer": "I don't care."
+        }
+      ]
+    },
+    {
+      "id": "rc1_slang",
+      "title": "Everyday Slang",
+      "description": "Круто, тачка, тусоваться. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rc1_kruto",
+          "prompt": "Круто!",
+          "answer": "Cool!"
+        },
+        {
+          "id": "rc1_tachka",
+          "prompt": "Классная тачка.",
+          "answer": "Nice car."
+        },
+        {
+          "id": "rc1_babki",
+          "prompt": "Нет бабок.",
+          "answer": "No cash."
+        },
+        {
+          "id": "rc1_tusovatsya",
+          "prompt": "Пойдём потусуемся.",
+          "answer": "Let's go hang out."
+        },
+        {
+          "id": "rc1_oblom",
+          "prompt": "Облом!",
+          "answer": "What a bummer!"
+        },
+        {
+          "id": "rc1_khalyava",
+          "prompt": "Это халява.",
+          "answer": "It's a freebie."
+        },
+        {
+          "id": "rc1_norm",
+          "prompt": "Всё норм.",
+          "answer": "Everything's fine."
+        },
+        {
+          "id": "rc1_zhest",
+          "prompt": "Жесть!",
+          "answer": "That's brutal! Insane!"
+        },
+        {
+          "id": "rc1_prikol",
+          "prompt": "Прикольно!",
+          "answer": "Funny! Neat!"
+        },
+        {
+          "id": "rc1_chel",
+          "prompt": "Какой-то чел звонил.",
+          "answer": "Some guy called."
+        }
+      ]
+    }
+  ]
+}

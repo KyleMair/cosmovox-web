@@ -1,0 +1,314 @@
+{
+  "id": "relatives",
+  "name": "Linking Ideas",
+  "concept": "Qui, que, où, dont, and connectors",
+  "description": "Build longer sentences: la personne qui, le livre que, la ville où, ce dont j'ai besoin. Link ideas with cependant, donc, pourtant, alors que.",
+  "icon": "cases",
+  "color": "#F28F3B",
+  "requires": {
+    "pronouns": 6
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Weaver",
+      "label": "Title: Weaver"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Bridge Builder",
+      "label": "Title: Bridge Builder"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Links",
+      "label": "Title: Master of Links"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "rel_pronouns",
+      "title": "Qui, Que, Où, Dont",
+      "description": "Relative pronouns. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rel_qui",
+          "prompt": "the man who is speaking",
+          "answer": "l'homme qui parle",
+          "audio": "l'homme qui parle",
+          "meaning": "qui: subject",
+          "example": "L'homme qui parle est mon oncle.",
+          "exampleMeaning": "The man who is speaking is my uncle.",
+          "cloze": "L'homme [qui] parle est mon oncle.",
+          "clozeOptions": [
+            "que",
+            "dont"
+          ],
+          "clozeMeaning": "The man who is speaking is my uncle."
+        },
+        {
+          "id": "rel_que",
+          "prompt": "the book I'm reading",
+          "answer": "le livre que je lis",
+          "audio": "le livre que je lis",
+          "meaning": "que: object, never left out",
+          "example": "Le livre que je lis est passionnant.",
+          "exampleMeaning": "The book I'm reading is gripping.",
+          "cloze": "Le livre [que] je lis est passionnant.",
+          "clozeOptions": [
+            "qui",
+            "où"
+          ],
+          "clozeMeaning": "The book I'm reading is gripping."
+        },
+        {
+          "id": "rel_ou",
+          "prompt": "the city where I was born",
+          "answer": "la ville où je suis né",
+          "audio": "la ville où je suis né",
+          "meaning": "où: where, and also when (le jour où)",
+          "example": "Voici la ville où je suis né.",
+          "exampleMeaning": "This is the city where I was born.",
+          "cloze": "Voici la ville [où] je suis né.",
+          "clozeOptions": [
+            "que",
+            "dont"
+          ],
+          "clozeMeaning": "This is the city where I was born."
+        },
+        {
+          "id": "rel_dont",
+          "prompt": "the film I told you about",
+          "answer": "le film dont je t'ai parlé",
+          "audio": "le film dont je t'ai parlé",
+          "meaning": "dont replaces de + noun",
+          "example": "C'est le film dont je t'ai parlé.",
+          "exampleMeaning": "It's the film I told you about.",
+          "cloze": "C'est le film [dont] je t'ai parlé.",
+          "clozeOptions": [
+            "que",
+            "où"
+          ],
+          "clozeMeaning": "It's the film I told you about."
+        },
+        {
+          "id": "rel_ce_que",
+          "prompt": "what you want",
+          "answer": "ce que tu veux",
+          "audio": "ce que tu veux",
+          "meaning": "ce que: the thing that (object)",
+          "example": "Fais ce que tu veux.",
+          "exampleMeaning": "Do what you want.",
+          "cloze": "Fais [ce que] tu veux.",
+          "clozeOptions": [
+            "ce qui",
+            "que"
+          ],
+          "clozeMeaning": "Do what you want."
+        },
+        {
+          "id": "rel_ce_qui",
+          "prompt": "what annoys me",
+          "answer": "ce qui m'énerve",
+          "audio": "ce qui m'énerve",
+          "meaning": "ce qui: the thing that (subject)",
+          "example": "Ce qui m'énerve, c'est le bruit.",
+          "exampleMeaning": "What annoys me is the noise.",
+          "cloze": "[Ce qui] m'énerve, c'est le bruit.",
+          "clozeOptions": [
+            "Ce que",
+            "Qui"
+          ],
+          "clozeMeaning": "What annoys me is the noise."
+        },
+        {
+          "id": "rel_lequel",
+          "prompt": "with which",
+          "answer": "avec lequel",
+          "audio": "avec lequel",
+          "meaning": "lequel after a preposition, agreeing with its noun",
+          "example": "C'est l'outil avec lequel je travaille.",
+          "exampleMeaning": "It's the tool I work with.",
+          "cloze": "C'est l'outil avec [lequel] je travaille.",
+          "clozeOptions": [
+            "que",
+            "qui"
+          ],
+          "clozeMeaning": "It's the tool I work with."
+        }
+      ]
+    },
+    {
+      "id": "rel_connectors",
+      "title": "Connectors",
+      "description": "Cependant, donc, pourtant, alors que. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "rel_cependant",
+          "prompt": "however",
+          "answer": "cependant",
+          "audio": "cependant",
+          "example": "C'est cher ; cependant, ça vaut le coup.",
+          "exampleMeaning": "It's expensive; however, it's worth it.",
+          "cloze": "C'est cher ; [cependant], ça vaut le coup.",
+          "clozeOptions": [
+            "donc",
+            "en effet"
+          ],
+          "clozeMeaning": "It's expensive; however, it's worth it."
+        },
+        {
+          "id": "rel_donc",
+          "prompt": "so; therefore",
+          "answer": "donc",
+          "audio": "donc",
+          "example": "Il pleuvait, donc je suis resté.",
+          "exampleMeaning": "It was raining, so I stayed.",
+          "cloze": "Il pleuvait, [donc] je suis resté.",
+          "clozeOptions": [
+            "pourtant",
+            "cependant"
+          ],
+          "clozeMeaning": "It was raining, so I stayed."
+        },
+        {
+          "id": "rel_pourtant",
+          "prompt": "and yet",
+          "answer": "pourtant",
+          "audio": "pourtant",
+          "example": "Il a étudié ; pourtant, il a raté l'examen.",
+          "exampleMeaning": "He studied; and yet he failed the exam.",
+          "cloze": "Il a étudié ; [pourtant], il a raté l'examen.",
+          "clozeOptions": [
+            "donc",
+            "ainsi"
+          ],
+          "clozeMeaning": "He studied; and yet he failed the exam."
+        },
+        {
+          "id": "rel_alors_que",
+          "prompt": "whereas; while",
+          "answer": "alors que",
+          "audio": "alors que",
+          "example": "Il travaille alors que je me repose.",
+          "exampleMeaning": "He's working while I rest.",
+          "cloze": "Il travaille [alors que] je me repose.",
+          "clozeOptions": [
+            "parce que",
+            "donc"
+          ],
+          "clozeMeaning": "He's working while I rest."
+        },
+        {
+          "id": "rel_puisque",
+          "prompt": "since (as you know)",
+          "answer": "puisque",
+          "audio": "puisque",
+          "example": "Puisque tu es là, aide-moi.",
+          "exampleMeaning": "Since you're here, help me.",
+          "cloze": "[Puisque] tu es là, aide-moi.",
+          "clozeOptions": [
+            "Bien que",
+            "Pourtant"
+          ],
+          "clozeMeaning": "Since you're here, help me."
+        },
+        {
+          "id": "rel_en_effet",
+          "prompt": "indeed",
+          "answer": "en effet",
+          "audio": "en effet",
+          "meaning": "not \"in effect\"",
+          "example": "Il était fatigué ; en effet, il avait mal dormi.",
+          "exampleMeaning": "He was tired; indeed, he had slept badly.",
+          "cloze": "Il était fatigué ; [en effet], il avait mal dormi.",
+          "clozeOptions": [
+            "pourtant",
+            "par contre"
+          ],
+          "clozeMeaning": "He was tired; indeed, he had slept badly."
+        },
+        {
+          "id": "rel_par_contre",
+          "prompt": "on the other hand",
+          "answer": "par contre",
+          "audio": "par contre",
+          "example": "J'aime le thé ; par contre, je déteste le café.",
+          "exampleMeaning": "I like tea; on the other hand, I hate coffee.",
+          "cloze": "J'aime le thé ; [par contre], je déteste le café.",
+          "clozeOptions": [
+            "donc",
+            "en effet"
+          ],
+          "clozeMeaning": "I like tea; on the other hand, I hate coffee."
+        }
+      ]
+    }
+  ]
+}

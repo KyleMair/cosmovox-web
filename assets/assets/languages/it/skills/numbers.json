@@ -1,0 +1,302 @@
+{
+  "id": "numbers",
+  "name": "Numbers and Time",
+  "concept": "Counting, days and clock times",
+  "description": "Numbers, days of the week and telling the time: sono le tre, è l'una.",
+  "icon": "star",
+  "color": "#F4A261",
+  "requires": {
+    "basics": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Counter",
+      "label": "Title: Counter"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Timekeeper",
+      "label": "Title: Timekeeper"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Numbers",
+      "label": "Title: Master of Numbers"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "num_1_10",
+      "title": "One to Ten",
+      "description": "Counting. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "num_uno",
+          "prompt": "uno",
+          "answer": "one"
+        },
+        {
+          "id": "num_due",
+          "prompt": "due",
+          "answer": "two"
+        },
+        {
+          "id": "num_tre",
+          "prompt": "tre",
+          "answer": "three"
+        },
+        {
+          "id": "num_quattro",
+          "prompt": "quattro",
+          "answer": "four"
+        },
+        {
+          "id": "num_cinque",
+          "prompt": "cinque",
+          "answer": "five"
+        },
+        {
+          "id": "num_sei",
+          "prompt": "sei",
+          "answer": "six"
+        },
+        {
+          "id": "num_otto",
+          "prompt": "otto",
+          "answer": "eight"
+        },
+        {
+          "id": "num_dieci",
+          "prompt": "dieci",
+          "answer": "ten"
+        }
+      ]
+    },
+    {
+      "id": "num_big",
+      "title": "Bigger Numbers",
+      "description": "From eleven up. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "num_undici",
+          "prompt": "undici",
+          "answer": "eleven"
+        },
+        {
+          "id": "num_dodici",
+          "prompt": "dodici",
+          "answer": "twelve"
+        },
+        {
+          "id": "num_venti",
+          "prompt": "venti",
+          "answer": "twenty"
+        },
+        {
+          "id": "num_ventuno",
+          "prompt": "ventuno",
+          "answer": "twenty-one",
+          "meaning": "venti + uno drops the i"
+        },
+        {
+          "id": "num_trenta",
+          "prompt": "trenta",
+          "answer": "thirty"
+        },
+        {
+          "id": "num_cinquanta",
+          "prompt": "cinquanta",
+          "answer": "fifty"
+        },
+        {
+          "id": "num_cento",
+          "prompt": "cento",
+          "answer": "a hundred"
+        },
+        {
+          "id": "num_mille",
+          "prompt": "mille",
+          "answer": "a thousand"
+        }
+      ]
+    },
+    {
+      "id": "num_days",
+      "title": "Days of the Week",
+      "description": "lunedì to domenica. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "num_lunedi",
+          "prompt": "lunedì",
+          "answer": "Monday"
+        },
+        {
+          "id": "num_martedi",
+          "prompt": "martedì",
+          "answer": "Tuesday"
+        },
+        {
+          "id": "num_mercoledi",
+          "prompt": "mercoledì",
+          "answer": "Wednesday"
+        },
+        {
+          "id": "num_giovedi",
+          "prompt": "giovedì",
+          "answer": "Thursday"
+        },
+        {
+          "id": "num_venerdi",
+          "prompt": "venerdì",
+          "answer": "Friday"
+        },
+        {
+          "id": "num_sabato",
+          "prompt": "sabato",
+          "answer": "Saturday"
+        },
+        {
+          "id": "num_domenica",
+          "prompt": "domenica",
+          "answer": "Sunday"
+        },
+        {
+          "id": "num_fine_settimana",
+          "prompt": "il fine settimana",
+          "answer": "the weekend"
+        }
+      ]
+    },
+    {
+      "id": "num_time",
+      "title": "Telling the Time",
+      "description": "Che ore sono? (A1)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "num_che_ore",
+          "prompt": "What time is it?",
+          "answer": "Che ore sono",
+          "audio": "Che ore sono"
+        },
+        {
+          "id": "num_sono_le_tre",
+          "prompt": "It's three o'clock",
+          "answer": "Sono le tre",
+          "audio": "Sono le tre"
+        },
+        {
+          "id": "num_e_l_una",
+          "prompt": "It's one o'clock",
+          "answer": "È l'una",
+          "audio": "È l'una"
+        },
+        {
+          "id": "num_e_mezza",
+          "prompt": "half past two",
+          "answer": "le due e mezza",
+          "audio": "le due e mezza"
+        },
+        {
+          "id": "num_e_un_quarto",
+          "prompt": "quarter past four",
+          "answer": "le quattro e un quarto",
+          "audio": "le quattro e un quarto"
+        },
+        {
+          "id": "num_meno_un_quarto",
+          "prompt": "quarter to five",
+          "answer": "le cinque meno un quarto",
+          "audio": "le cinque meno un quarto"
+        },
+        {
+          "id": "num_alle_otto",
+          "prompt": "at eight o'clock",
+          "answer": "alle otto",
+          "audio": "alle otto"
+        },
+        {
+          "id": "num_dieci_euro",
+          "prompt": "ten euros",
+          "answer": "dieci euro",
+          "audio": "dieci euro"
+        }
+      ]
+    }
+  ]
+}

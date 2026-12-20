@@ -1,0 +1,326 @@
+{
+  "id": "giving",
+  "name": "Giving & Receiving",
+  "concept": "あげる, くれる, もらう",
+  "description": "Japanese marks the direction of a gift or favour: あげる (I give out), くれる (someone gives to me), もらう (I receive). After a て-form they mean doing a favour.",
+  "icon": "cases",
+  "color": "#F28F3B",
+  "requires": {
+    "te_form": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Gift Giver",
+      "label": "Title: Gift Giver"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Favour Trader",
+      "label": "Title: Favour Trader"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Kindness",
+      "label": "Title: Master of Kindness"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "giv_basics",
+      "title": "Gifts and Favours",
+      "description": "あげる, くれる, もらう, てくれる. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jb1_ageru",
+          "prompt": "give (to someone else)",
+          "answer": "あげます",
+          "audio": "あげます",
+          "meaning": "I give outward: あげる",
+          "example": "ともだちにプレゼントをあげます。",
+          "exampleMeaning": "I'm giving my friend a present.",
+          "cloze": "ともだちにプレゼントを[あげます]。",
+          "clozeOptions": [
+            "くれます",
+            "もらいます"
+          ],
+          "clozeMeaning": "I'm giving my friend a present."
+        },
+        {
+          "id": "jb1_kureru",
+          "prompt": "gave (to me)",
+          "answer": "くれました",
+          "audio": "くれました",
+          "meaning": "someone gives to me or my group: くれる",
+          "example": "あねがほんをくれました。",
+          "exampleMeaning": "My sister gave me a book.",
+          "cloze": "あねがほんを[くれました]。",
+          "clozeOptions": [
+            "あげました",
+            "もらいました"
+          ],
+          "clozeMeaning": "My sister gave me a book."
+        },
+        {
+          "id": "jb1_morau",
+          "prompt": "received",
+          "answer": "もらいました",
+          "audio": "もらいました",
+          "meaning": "もらう: I receive from someone (に or から)",
+          "example": "ちちにとけいをもらいました。",
+          "exampleMeaning": "I got a watch from my father.",
+          "cloze": "ちちにとけいを[もらいました]。",
+          "clozeOptions": [
+            "くれました",
+            "あげました"
+          ],
+          "clozeMeaning": "I got a watch from my father."
+        },
+        {
+          "id": "jb1_te_ageru",
+          "prompt": "I'll teach (you, as a favour)",
+          "answer": "おしえてあげます",
+          "audio": "おしえてあげます",
+          "meaning": "て-form + あげる: doing a favour",
+          "example": "にほんごをおしえてあげます。",
+          "exampleMeaning": "I'll teach you Japanese.",
+          "cloze": "にほんごを[おしえて]あげます。",
+          "clozeOptions": [
+            "おしえ",
+            "おしえる"
+          ],
+          "clozeMeaning": "I'll teach you Japanese.",
+          "written": [
+            "教えてあげます"
+          ]
+        },
+        {
+          "id": "jb1_te_kureta",
+          "prompt": "kindly helped me",
+          "answer": "てつだってくれました",
+          "audio": "てつだってくれました",
+          "meaning": "て-form + くれる: someone does me a favour",
+          "example": "ともだちがひっこしをてつだってくれました。",
+          "exampleMeaning": "My friend kindly helped me move house.",
+          "cloze": "ともだちがひっこしを[てつだって]くれました。",
+          "clozeOptions": [
+            "てつだい",
+            "てつだう"
+          ],
+          "clozeMeaning": "My friend kindly helped me move house.",
+          "written": [
+            "手伝ってくれました"
+          ]
+        },
+        {
+          "id": "jb1_te_moratta",
+          "prompt": "had it fixed",
+          "answer": "なおしてもらいました",
+          "audio": "なおしてもらいました",
+          "meaning": "て-form + もらう: get someone to do",
+          "example": "くるまをなおしてもらいました。",
+          "exampleMeaning": "I had my car fixed.",
+          "cloze": "くるまを[なおして]もらいました。",
+          "clozeOptions": [
+            "なおし",
+            "なおす"
+          ],
+          "clozeMeaning": "I had my car fixed.",
+          "written": [
+            "直してもらいました"
+          ]
+        },
+        {
+          "id": "jb1_te_kuremasenka",
+          "prompt": "could you open it (for me)",
+          "answer": "あけてくれませんか",
+          "audio": "あけてくれませんか",
+          "meaning": "て-form + くれませんか: a request",
+          "example": "まどをあけてくれませんか。",
+          "exampleMeaning": "Could you open the window?",
+          "cloze": "まどを[あけて]くれませんか。",
+          "clozeOptions": [
+            "あけ",
+            "あける"
+          ],
+          "clozeMeaning": "Could you open the window?",
+          "written": [
+            "開けてくれませんか"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "giv_keigo",
+      "title": "Polite Giving",
+      "description": "くださる, いただく, さしあげる. (B2)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jb2_kudasaru",
+          "prompt": "gave me (honorific)",
+          "answer": "くださいました",
+          "audio": "くださいました",
+          "meaning": "くれる → くださる",
+          "example": "せんせいがほんをくださいました。",
+          "exampleMeaning": "The teacher gave me a book.",
+          "cloze": "せんせいがほんを[ください]ました。",
+          "clozeOptions": [
+            "いただき",
+            "くれ"
+          ],
+          "clozeMeaning": "The teacher gave me a book.",
+          "written": [
+            "下さいました"
+          ]
+        },
+        {
+          "id": "jb2_oshiete_itadaita",
+          "prompt": "was kindly taught",
+          "answer": "おしえていただきました",
+          "audio": "おしえていただきました",
+          "meaning": "てもらう → ていただく",
+          "example": "せんぱいにおしえていただきました。",
+          "exampleMeaning": "My senior kindly taught me.",
+          "cloze": "せんぱいにおしえて[いただき]ました。",
+          "clozeOptions": [
+            "ください",
+            "さしあげ"
+          ],
+          "clozeMeaning": "My senior kindly taught me.",
+          "written": [
+            "教えて頂きました"
+          ]
+        },
+        {
+          "id": "jb2_sashiageru",
+          "prompt": "give (humble)",
+          "answer": "さしあげます",
+          "audio": "さしあげます",
+          "meaning": "あげる → さしあげる",
+          "example": "おきゃくさまにパンフレットをさしあげます。",
+          "exampleMeaning": "We give the customers a brochure.",
+          "cloze": "おきゃくさまにパンフレットを[さしあげ]ます。",
+          "clozeOptions": [
+            "ください",
+            "いただき"
+          ],
+          "clozeMeaning": "We give the customers a brochure.",
+          "written": [
+            "差し上げます"
+          ]
+        },
+        {
+          "id": "jb2_itadakemasenka",
+          "prompt": "could you kindly tell me",
+          "answer": "おしえていただけませんか",
+          "audio": "おしえていただけませんか",
+          "meaning": "ていただけませんか: the politest request",
+          "example": "みちをおしえていただけませんか。",
+          "exampleMeaning": "Could you kindly tell me the way?",
+          "cloze": "みちをおしえて[いただけ]ませんか。",
+          "clozeOptions": [
+            "あげ",
+            "さしあげ"
+          ],
+          "clozeMeaning": "Could you kindly tell me the way?",
+          "written": [
+            "教えて頂けませんか"
+          ]
+        },
+        {
+          "id": "jb2_yaru",
+          "prompt": "feed (an animal)",
+          "answer": "えさをやります",
+          "audio": "えさをやります",
+          "meaning": "やる: give to animals and plants",
+          "example": "まいあさいぬにえさをやります。",
+          "exampleMeaning": "I feed the dog every morning.",
+          "cloze": "まいあさいぬにえさを[やり]ます。",
+          "clozeOptions": [
+            "くれ",
+            "いただき"
+          ],
+          "clozeMeaning": "I feed the dog every morning."
+        },
+        {
+          "id": "jb2_tsurete_kudasatta",
+          "prompt": "kindly took me",
+          "answer": "つれていってくださいました",
+          "audio": "つれていってくださいました",
+          "example": "ぶちょうがえきまでつれていってくださいました。",
+          "exampleMeaning": "The department head kindly took me to the station.",
+          "cloze": "ぶちょうがえきまでつれていって[ください]ました。",
+          "clozeOptions": [
+            "いただき",
+            "さしあげ"
+          ],
+          "clozeMeaning": "The department head kindly took me to the station."
+        }
+      ]
+    }
+  ]
+}

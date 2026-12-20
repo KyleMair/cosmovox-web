@@ -1,0 +1,296 @@
+{
+  "id": "relatives",
+  "name": "Linking Ideas",
+  "concept": "Que, donde, lo que, and connectors",
+  "description": "Build longer sentences: the person who, the place where, what I want. Connect ideas with sin embargo, por eso, además.",
+  "icon": "cases",
+  "color": "#E07A9B",
+  "requires": {
+    "pronouns": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Weaver",
+      "label": "Title: Weaver"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Bridge Builder",
+      "label": "Title: Bridge Builder"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Links",
+      "label": "Title: Master of Links"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "rel_pronouns",
+      "title": "Que, Quien, Donde",
+      "description": "La chica que, el lugar donde. (B1)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rel_que",
+          "prompt": "the book (that) I read",
+          "answer": "el libro que leí",
+          "audio": "el libro que leí",
+          "meaning": "que can never be left out",
+          "example": "El libro que leí era muy bueno.",
+          "exampleMeaning": "The book I read was very good.",
+          "cloze": "El libro [que] leí era muy bueno.",
+          "clozeOptions": [
+            "quien",
+            "donde"
+          ],
+          "clozeMeaning": "The book I read was very good."
+        },
+        {
+          "id": "rel_donde",
+          "prompt": "the city where I was born",
+          "answer": "la ciudad donde nací",
+          "audio": "la ciudad donde nací",
+          "example": "Esta es la ciudad donde nací.",
+          "exampleMeaning": "This is the city where I was born.",
+          "cloze": "Esta es la ciudad [donde] nací.",
+          "clozeOptions": [
+            "que",
+            "cuando"
+          ],
+          "clozeMeaning": "This is the city where I was born."
+        },
+        {
+          "id": "rel_con_quien",
+          "prompt": "who I spoke with",
+          "answer": "con quien hablé",
+          "audio": "con quien hablé",
+          "meaning": "quien after a preposition, for people",
+          "example": "La mujer con quien hablé es abogada.",
+          "exampleMeaning": "The woman I spoke with is a lawyer.",
+          "cloze": "La mujer con [quien] hablé es abogada.",
+          "clozeOptions": [
+            "que",
+            "cual"
+          ],
+          "clozeMeaning": "The woman I spoke with is a lawyer."
+        },
+        {
+          "id": "rel_lo_que",
+          "prompt": "what you want",
+          "answer": "lo que quieres",
+          "audio": "lo que quieres",
+          "meaning": "lo que: the thing that",
+          "example": "Haz lo que quieras.",
+          "exampleMeaning": "Do what you want.",
+          "cloze": "Haz [lo que] quieras.",
+          "clozeOptions": [
+            "que",
+            "el que"
+          ],
+          "clozeMeaning": "Do what you want."
+        },
+        {
+          "id": "rel_el_que",
+          "prompt": "the one who arrived late",
+          "answer": "el que llegó tarde",
+          "audio": "el que llegó tarde",
+          "example": "El que llegó tarde fue Juan.",
+          "exampleMeaning": "The one who arrived late was Juan.",
+          "cloze": "[El que] llegó tarde fue Juan.",
+          "clozeOptions": [
+            "Lo que",
+            "Quien que"
+          ],
+          "clozeMeaning": "The one who arrived late was Juan."
+        },
+        {
+          "id": "rel_cuyo",
+          "prompt": "whose father",
+          "answer": "cuyo padre",
+          "audio": "cuyo padre",
+          "meaning": "cuyo agrees with what follows: cuya madre",
+          "example": "Es el chico cuyo padre es piloto.",
+          "exampleMeaning": "He's the boy whose father is a pilot.",
+          "cloze": "Es el chico [cuyo] padre es piloto.",
+          "clozeOptions": [
+            "que",
+            "quien"
+          ],
+          "clozeMeaning": "He's the boy whose father is a pilot."
+        }
+      ]
+    },
+    {
+      "id": "rel_connectors",
+      "title": "Connectors",
+      "description": "Sin embargo, por eso, además. (B1)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "rel_sin_embargo",
+          "prompt": "however",
+          "answer": "sin embargo",
+          "audio": "sin embargo",
+          "example": "Es caro; sin embargo, vale la pena.",
+          "exampleMeaning": "It's expensive; however, it's worth it.",
+          "cloze": "Es caro; [sin embargo], vale la pena.",
+          "clozeOptions": [
+            "por eso",
+            "además"
+          ],
+          "clozeMeaning": "It's expensive; however, it's worth it."
+        },
+        {
+          "id": "rel_por_eso",
+          "prompt": "that's why; so",
+          "answer": "por eso",
+          "audio": "por eso",
+          "example": "Estaba cansado, por eso me fui.",
+          "exampleMeaning": "I was tired, so I left.",
+          "cloze": "Estaba cansado, [por eso] me fui.",
+          "clozeOptions": [
+            "sin embargo",
+            "aunque"
+          ],
+          "clozeMeaning": "I was tired, so I left."
+        },
+        {
+          "id": "rel_ademas",
+          "prompt": "besides; also",
+          "answer": "además",
+          "audio": "además",
+          "example": "Es barato y además es bonito.",
+          "exampleMeaning": "It's cheap and it's also pretty.",
+          "cloze": "Es barato y [además] es bonito.",
+          "clozeOptions": [
+            "sin embargo",
+            "por eso"
+          ],
+          "clozeMeaning": "It's cheap and it's also pretty."
+        },
+        {
+          "id": "rel_en_cambio",
+          "prompt": "on the other hand; whereas",
+          "answer": "en cambio",
+          "audio": "en cambio",
+          "example": "Yo trabajo; ella, en cambio, estudia.",
+          "exampleMeaning": "I work; she, on the other hand, studies.",
+          "cloze": "Yo trabajo; ella, [en cambio], estudia.",
+          "clozeOptions": [
+            "por eso",
+            "además"
+          ],
+          "clozeMeaning": "I work; she, on the other hand, studies."
+        },
+        {
+          "id": "rel_ya_que",
+          "prompt": "since; given that",
+          "answer": "ya que",
+          "audio": "ya que",
+          "example": "Ya que estás aquí, ayúdame.",
+          "exampleMeaning": "Since you're here, help me.",
+          "cloze": "[Ya que] estás aquí, ayúdame.",
+          "clozeOptions": [
+            "Aunque",
+            "Sin embargo"
+          ],
+          "clozeMeaning": "Since you're here, help me."
+        },
+        {
+          "id": "rel_asi_que",
+          "prompt": "so (as a result)",
+          "answer": "así que",
+          "audio": "así que",
+          "example": "No tenía dinero, así que no fui.",
+          "exampleMeaning": "I had no money, so I didn't go.",
+          "cloze": "No tenía dinero, [así que] no fui.",
+          "clozeOptions": [
+            "aunque",
+            "además"
+          ],
+          "clozeMeaning": "I had no money, so I didn't go."
+        },
+        {
+          "id": "rel_a_pesar_de",
+          "prompt": "despite",
+          "answer": "a pesar de",
+          "audio": "a pesar de",
+          "example": "Salimos a pesar de la lluvia.",
+          "exampleMeaning": "We went out despite the rain.",
+          "cloze": "Salimos [a pesar de] la lluvia.",
+          "clozeOptions": [
+            "por eso",
+            "gracias a"
+          ],
+          "clozeMeaning": "We went out despite the rain."
+        }
+      ]
+    }
+  ]
+}

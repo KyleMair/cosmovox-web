@@ -1,0 +1,419 @@
+{
+  "id": "prepositions",
+  "name": "In, on, at",
+  "concept": "Preposiciones de tiempo y lugar",
+  "description": "En español todo es \"en\". En inglés: in para dentro y para meses, on para superficies y días, at para puntos y horas.",
+  "icon": "cases",
+  "color": "#C46BD9",
+  "requires": {
+    "pronouns": 6
+  },
+  "instructions": {
+    "choice": "¿Qué significa?",
+    "reverse_choice": "¿Qué frase en inglés corresponde?",
+    "typed": "Escríbelo en inglés",
+    "listen_choice": "¿Qué escuchaste?",
+    "speak": "Lee el ejemplo en voz alta",
+    "gap_fill": "¿In, on o at?"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "Primer golpe: 25 fragmentos"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 fragmentos"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Navegante",
+      "label": "Título: Navegante"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 fragmentos"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 fragmentos"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Cartógrafo",
+      "label": "Título: Cartógrafo"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 fragmentos"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Maestro de las preposiciones",
+      "label": "Título: Maestro de las preposiciones"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "prep_time",
+      "title": "Tiempo",
+      "description": "In July, on Monday, at six. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "prep_in_july",
+          "prompt": "en julio",
+          "answer": "in July",
+          "audio": "in July",
+          "meaning": "in: meses, años, estaciones",
+          "example": "My birthday is in July.",
+          "exampleMeaning": "Mi cumpleaños es en julio.",
+          "cloze": "My birthday is [in] July.",
+          "clozeOptions": [
+            "on",
+            "at"
+          ],
+          "clozeMeaning": "Mi cumpleaños es en julio."
+        },
+        {
+          "id": "prep_on_monday",
+          "prompt": "el lunes",
+          "answer": "on Monday",
+          "audio": "on Monday",
+          "meaning": "on: días y fechas",
+          "example": "See you on Monday.",
+          "exampleMeaning": "Nos vemos el lunes.",
+          "cloze": "See you [on] Monday.",
+          "clozeOptions": [
+            "in",
+            "at"
+          ],
+          "clozeMeaning": "Nos vemos el lunes."
+        },
+        {
+          "id": "prep_at_six",
+          "prompt": "a las seis",
+          "answer": "at six",
+          "audio": "at six",
+          "meaning": "at: horas",
+          "example": "The class starts at six.",
+          "exampleMeaning": "La clase empieza a las seis.",
+          "cloze": "The class starts [at] six.",
+          "clozeOptions": [
+            "in",
+            "on"
+          ],
+          "clozeMeaning": "La clase empieza a las seis."
+        },
+        {
+          "id": "prep_in_morning",
+          "prompt": "por la mañana",
+          "answer": "in the morning",
+          "audio": "in the morning",
+          "meaning": "in the morning / afternoon / evening",
+          "example": "I run in the morning.",
+          "exampleMeaning": "Corro por la mañana.",
+          "cloze": "I run [in] the morning.",
+          "clozeOptions": [
+            "on",
+            "at"
+          ],
+          "clozeMeaning": "Corro por la mañana."
+        },
+        {
+          "id": "prep_at_night",
+          "prompt": "de noche",
+          "answer": "at night",
+          "audio": "at night",
+          "meaning": "excepción: at night",
+          "example": "I read at night.",
+          "exampleMeaning": "Leo de noche.",
+          "cloze": "I read [at] night.",
+          "clozeOptions": [
+            "in",
+            "on"
+          ],
+          "clozeMeaning": "Leo de noche."
+        },
+        {
+          "id": "prep_on_weekend",
+          "prompt": "el fin de semana",
+          "answer": "on the weekend",
+          "audio": "on the weekend",
+          "meaning": "en Reino Unido: at the weekend",
+          "example": "We relax on the weekend.",
+          "exampleMeaning": "Descansamos el fin de semana.",
+          "cloze": "We relax [on] the weekend.",
+          "clozeOptions": [
+            "in",
+            "at"
+          ],
+          "clozeMeaning": "Descansamos el fin de semana."
+        },
+        {
+          "id": "prep_in_2020",
+          "prompt": "en 2020",
+          "answer": "in 2020",
+          "audio": "in 2020",
+          "accept": [
+            "in twenty twenty"
+          ],
+          "example": "I moved here in 2020.",
+          "exampleMeaning": "Me mudé aquí en 2020.",
+          "cloze": "I moved here [in] 2020.",
+          "clozeOptions": [
+            "on",
+            "at"
+          ],
+          "clozeMeaning": "Me mudé aquí en 2020."
+        }
+      ]
+    },
+    {
+      "id": "prep_place",
+      "title": "Lugar",
+      "description": "In the box, on the table, at the door. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "prep_in_box",
+          "prompt": "en (dentro de) la caja",
+          "answer": "in the box",
+          "audio": "in the box",
+          "meaning": "in: dentro",
+          "example": "The keys are in the box.",
+          "exampleMeaning": "Las llaves están en la caja.",
+          "cloze": "The keys are [in] the box.",
+          "clozeOptions": [
+            "on",
+            "at"
+          ],
+          "clozeMeaning": "Las llaves están en la caja."
+        },
+        {
+          "id": "prep_on_table",
+          "prompt": "en (sobre) la mesa",
+          "answer": "on the table",
+          "audio": "on the table",
+          "meaning": "on: encima, tocando",
+          "example": "Your phone is on the table.",
+          "exampleMeaning": "Tu teléfono está en la mesa.",
+          "cloze": "Your phone is [on] the table.",
+          "clozeOptions": [
+            "in",
+            "at"
+          ],
+          "clozeMeaning": "Tu teléfono está en la mesa."
+        },
+        {
+          "id": "prep_at_door",
+          "prompt": "en la puerta",
+          "answer": "at the door",
+          "audio": "at the door",
+          "meaning": "at: un punto concreto",
+          "example": "Someone is at the door.",
+          "exampleMeaning": "Hay alguien en la puerta.",
+          "cloze": "Someone is [at] the door.",
+          "clozeOptions": [
+            "in",
+            "on"
+          ],
+          "clozeMeaning": "Hay alguien en la puerta."
+        },
+        {
+          "id": "prep_at_work",
+          "prompt": "en el trabajo",
+          "answer": "at work",
+          "audio": "at work",
+          "meaning": "at work, at home, at school: sin the",
+          "example": "She's at work.",
+          "exampleMeaning": "Está en el trabajo.",
+          "cloze": "She's [at] work.",
+          "clozeOptions": [
+            "in",
+            "on"
+          ],
+          "clozeMeaning": "Está en el trabajo."
+        },
+        {
+          "id": "prep_in_city",
+          "prompt": "en la ciudad",
+          "answer": "in the city",
+          "audio": "in the city",
+          "meaning": "in: ciudades y países",
+          "example": "I live in Bogotá.",
+          "exampleMeaning": "Vivo en Bogotá.",
+          "cloze": "I live [in] Bogotá.",
+          "clozeOptions": [
+            "at",
+            "on"
+          ],
+          "clozeMeaning": "Vivo en Bogotá."
+        },
+        {
+          "id": "prep_on_bus",
+          "prompt": "en el autobús",
+          "answer": "on the bus",
+          "audio": "on the bus",
+          "meaning": "on: transporte público; in a car",
+          "example": "I'm on the bus.",
+          "exampleMeaning": "Voy en el autobús.",
+          "cloze": "I'm [on] the bus.",
+          "clozeOptions": [
+            "in",
+            "at"
+          ],
+          "clozeMeaning": "Voy en el autobús."
+        },
+        {
+          "id": "prep_on_wall",
+          "prompt": "en la pared",
+          "answer": "on the wall",
+          "audio": "on the wall",
+          "example": "There is a map on the wall.",
+          "exampleMeaning": "Hay un mapa en la pared.",
+          "cloze": "There is a map [on] the wall.",
+          "clozeOptions": [
+            "in",
+            "at"
+          ],
+          "clozeMeaning": "Hay un mapa en la pared."
+        }
+      ]
+    },
+    {
+      "id": "prep_more",
+      "title": "Next to, between, under",
+      "description": "Más palabras de lugar. (A2)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "prep_next_to",
+          "prompt": "al lado de",
+          "answer": "next to",
+          "audio": "next to",
+          "example": "The bank is next to the café.",
+          "exampleMeaning": "El banco está al lado del café.",
+          "cloze": "The bank is [next to] the café.",
+          "clozeOptions": [
+            "between",
+            "under"
+          ],
+          "clozeMeaning": "El banco está al lado del café."
+        },
+        {
+          "id": "prep_between",
+          "prompt": "entre",
+          "answer": "between",
+          "audio": "between",
+          "example": "The pharmacy is between the bank and the park.",
+          "exampleMeaning": "La farmacia está entre el banco y el parque.",
+          "cloze": "It is [between] the bank and the park.",
+          "clozeOptions": [
+            "next to",
+            "across"
+          ],
+          "clozeMeaning": "La farmacia está entre el banco y el parque."
+        },
+        {
+          "id": "prep_under",
+          "prompt": "debajo de",
+          "answer": "under",
+          "audio": "under",
+          "example": "The cat is under the bed.",
+          "exampleMeaning": "El gato está debajo de la cama.",
+          "cloze": "The cat is [under] the bed.",
+          "clozeOptions": [
+            "on",
+            "over"
+          ],
+          "clozeMeaning": "El gato está debajo de la cama."
+        },
+        {
+          "id": "prep_across_from",
+          "prompt": "enfrente de",
+          "answer": "across from",
+          "audio": "across from",
+          "example": "The hotel is across from the station.",
+          "exampleMeaning": "El hotel está enfrente de la estación.",
+          "cloze": "The hotel is [across from] the station.",
+          "clozeOptions": [
+            "next to",
+            "under"
+          ],
+          "clozeMeaning": "El hotel está enfrente de la estación."
+        },
+        {
+          "id": "prep_behind",
+          "prompt": "detrás de",
+          "answer": "behind",
+          "audio": "behind",
+          "example": "The garden is behind the house.",
+          "exampleMeaning": "El jardín está detrás de la casa.",
+          "cloze": "The garden is [behind] the house.",
+          "clozeOptions": [
+            "in front of",
+            "on"
+          ],
+          "clozeMeaning": "El jardín está detrás de la casa."
+        },
+        {
+          "id": "prep_in_front_of",
+          "prompt": "delante de",
+          "answer": "in front of",
+          "audio": "in front of",
+          "example": "Wait in front of the school.",
+          "exampleMeaning": "Espera delante de la escuela.",
+          "cloze": "Wait [in front of] the school.",
+          "clozeOptions": [
+            "behind",
+            "under"
+          ],
+          "clozeMeaning": "Espera delante de la escuela."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "id": "negation",
+  "name": "Not and Questions",
+  "concept": "não, nunca, nada and the question words",
+  "description": "Put não before the verb. Brazilians often say it twice: não sei, não. Questions keep the same order.",
+  "icon": "shield",
+  "color": "#C9184A",
+  "requires": {
+    "present": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Questioner",
+      "label": "Title: Questioner"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Contrarian",
+      "label": "Title: Contrarian"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of No",
+      "label": "Title: Master of No"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "neg_nao",
+      "title": "não",
+      "description": "Saying no. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "neg_nao_entendo",
+          "prompt": "I don't understand",
+          "answer": "não entendo",
+          "audio": "não entendo",
+          "meaning": "não before the verb",
+          "example": "Desculpa, não entendo.",
+          "exampleMeaning": "Sorry, I don't understand.",
+          "cloze": "Desculpa, [não] entendo.",
+          "clozeOptions": [
+            "nada",
+            "nunca"
+          ],
+          "clozeMeaning": "Sorry, I don't understand."
+        },
+        {
+          "id": "neg_nao_sei",
+          "prompt": "I don't know",
+          "answer": "não sei",
+          "audio": "não sei",
+          "example": "Não sei, não.",
+          "exampleMeaning": "I really don't know.",
+          "cloze": "[Não] sei, não.",
+          "clozeOptions": [
+            "Nada",
+            "Nem"
+          ],
+          "clozeMeaning": "I really don't know."
+        },
+        {
+          "id": "neg_nunca",
+          "prompt": "never",
+          "answer": "nunca",
+          "audio": "nunca",
+          "example": "Nunca como carne.",
+          "exampleMeaning": "I never eat meat.",
+          "cloze": "[Nunca] como carne.",
+          "clozeOptions": [
+            "Nada",
+            "Ninguém"
+          ],
+          "clozeMeaning": "I never eat meat."
+        },
+        {
+          "id": "neg_nada",
+          "prompt": "nothing",
+          "answer": "não … nada",
+          "audio": "não … nada",
+          "example": "Não vejo nada.",
+          "exampleMeaning": "I can't see anything.",
+          "cloze": "Não vejo [nada].",
+          "clozeOptions": [
+            "nunca",
+            "ninguém"
+          ],
+          "clozeMeaning": "I can't see anything."
+        },
+        {
+          "id": "neg_ninguem",
+          "prompt": "nobody",
+          "answer": "ninguém",
+          "audio": "ninguém",
+          "example": "Ninguém sabe.",
+          "exampleMeaning": "Nobody knows.",
+          "cloze": "[Ninguém] sabe.",
+          "clozeOptions": [
+            "Nada",
+            "Nunca"
+          ],
+          "clozeMeaning": "Nobody knows."
+        },
+        {
+          "id": "neg_mais",
+          "prompt": "no longer",
+          "answer": "não … mais",
+          "audio": "não … mais",
+          "example": "Não fumo mais.",
+          "exampleMeaning": "I don't smoke any more.",
+          "cloze": "Não fumo [mais].",
+          "clozeOptions": [
+            "nunca",
+            "nada"
+          ],
+          "clozeMeaning": "I don't smoke any more."
+        }
+      ]
+    },
+    {
+      "id": "neg_q",
+      "title": "Question Words",
+      "description": "quem, o que, onde, quando, por que. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "neg_quem",
+          "prompt": "who",
+          "answer": "quem",
+          "audio": "quem",
+          "example": "Quem é você?",
+          "exampleMeaning": "Who are you?",
+          "cloze": "[Quem] é você?",
+          "clozeOptions": [
+            "Que",
+            "Onde"
+          ],
+          "clozeMeaning": "Who are you?"
+        },
+        {
+          "id": "neg_o_que",
+          "prompt": "what",
+          "answer": "o que",
+          "audio": "o que",
+          "example": "O que você faz?",
+          "exampleMeaning": "What do you do?",
+          "cloze": "[O que] você faz?",
+          "clozeOptions": [
+            "Quem",
+            "Como"
+          ],
+          "clozeMeaning": "What do you do?"
+        },
+        {
+          "id": "neg_onde",
+          "prompt": "where",
+          "answer": "onde",
+          "audio": "onde",
+          "example": "Onde fica o banheiro?",
+          "exampleMeaning": "Where is the bathroom?",
+          "cloze": "[Onde] fica o banheiro?",
+          "clozeOptions": [
+            "Quando",
+            "Quem"
+          ],
+          "clozeMeaning": "Where is the bathroom?"
+        },
+        {
+          "id": "neg_quando",
+          "prompt": "when",
+          "answer": "quando",
+          "audio": "quando",
+          "example": "Quando você chega?",
+          "exampleMeaning": "When do you arrive?",
+          "cloze": "[Quando] você chega?",
+          "clozeOptions": [
+            "Onde",
+            "Quanto"
+          ],
+          "clozeMeaning": "When do you arrive?"
+        },
+        {
+          "id": "neg_por_que",
+          "prompt": "why",
+          "answer": "por que",
+          "audio": "por que",
+          "meaning": "por que asks; porque answers",
+          "example": "Por que você estuda português?",
+          "exampleMeaning": "Why do you study Portuguese?",
+          "cloze": "[Por que] você estuda português?",
+          "clozeOptions": [
+            "Porque",
+            "Quando"
+          ],
+          "clozeMeaning": "Why do you study Portuguese?"
+        },
+        {
+          "id": "neg_quanto",
+          "prompt": "how much does it cost",
+          "answer": "quanto custa",
+          "audio": "quanto custa",
+          "example": "Quanto custa isso?",
+          "exampleMeaning": "How much does this cost?",
+          "cloze": "[Quanto] custa isso?",
+          "clozeOptions": [
+            "Como",
+            "Qual"
+          ],
+          "clozeMeaning": "How much does this cost?"
+        },
+        {
+          "id": "neg_qual",
+          "prompt": "which; what",
+          "answer": "qual",
+          "audio": "qual",
+          "example": "Qual é o seu nome?",
+          "exampleMeaning": "What is your name?",
+          "cloze": "[Qual] é o seu nome?",
+          "clozeOptions": [
+            "Que",
+            "Quem"
+          ],
+          "clozeMeaning": "What is your name?"
+        }
+      ]
+    }
+  ]
+}

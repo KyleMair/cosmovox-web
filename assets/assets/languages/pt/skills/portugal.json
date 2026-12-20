@@ -1,0 +1,189 @@
+{
+  "id": "portugal",
+  "name": "European Portuguese",
+  "concept": "tu, estar a, chamo-me",
+  "description": "Portugal and Brazil share one language with different habits: tu forms, estar a + infinitive, pronouns after the verb, and its own words.",
+  "icon": "speech",
+  "color": "#2A9D8F",
+  "requires": {
+    "pronouns": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Traveller",
+      "label": "Title: Traveller"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Lisboeta",
+      "label": "Title: Lisboeta"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Both Shores",
+      "label": "Title: Master of Both Shores"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pt_grammar",
+      "title": "Grammar Differences",
+      "description": "How Portugal says it. (B2)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pt_chamo_me",
+          "prompt": "Chamo-me Ana.",
+          "answer": "My name is Ana. (Portugal: pronoun after the verb)"
+        },
+        {
+          "id": "pt_estou_a_trabalhar",
+          "prompt": "Estou a trabalhar.",
+          "answer": "I'm working. (Portugal: estar a)"
+        },
+        {
+          "id": "pt_tu_es",
+          "prompt": "Tu és muito simpático.",
+          "answer": "You're very nice. (Portugal: tu)"
+        },
+        {
+          "id": "pt_obrigadinho",
+          "prompt": "Obrigadinho!",
+          "answer": "Thanks a lot! (Portugal, friendly)"
+        },
+        {
+          "id": "pt_pois",
+          "prompt": "Pois.",
+          "answer": "Right. Yes. (Portugal)"
+        },
+        {
+          "id": "pt_ora_essa",
+          "prompt": "Ora essa!",
+          "answer": "Don't mention it! (Portugal)"
+        },
+        {
+          "id": "pt_diz_me",
+          "prompt": "Diz-me uma coisa.",
+          "answer": "Tell me something. (Portugal)"
+        },
+        {
+          "id": "pt_vou_te_dizer",
+          "prompt": "Vou-te dizer.",
+          "answer": "I'll tell you. (Portugal)"
+        }
+      ]
+    },
+    {
+      "id": "pt_words",
+      "title": "Different Words",
+      "description": "Brazil and Portugal. (B2)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pt_autocarro",
+          "prompt": "o autocarro",
+          "answer": "the bus (Portugal)"
+        },
+        {
+          "id": "pt_comboio",
+          "prompt": "o comboio",
+          "answer": "the train (Portugal)"
+        },
+        {
+          "id": "pt_telemovel",
+          "prompt": "o telemóvel",
+          "answer": "the mobile phone (Portugal)"
+        },
+        {
+          "id": "pt_pequeno_almoco",
+          "prompt": "o pequeno-almoço",
+          "answer": "breakfast (Portugal)"
+        },
+        {
+          "id": "pt_casa_de_banho",
+          "prompt": "a casa de banho",
+          "answer": "the bathroom (Portugal)"
+        },
+        {
+          "id": "pt_frigorifico",
+          "prompt": "o frigorífico",
+          "answer": "the fridge (Portugal)"
+        },
+        {
+          "id": "pt_rapariga",
+          "prompt": "a rapariga",
+          "answer": "the girl (Portugal)"
+        },
+        {
+          "id": "pt_sumo",
+          "prompt": "o sumo",
+          "answer": "the juice (Portugal)"
+        },
+        {
+          "id": "pt_bica",
+          "prompt": "a bica",
+          "answer": "an espresso (Lisbon)"
+        },
+        {
+          "id": "pt_fixe",
+          "prompt": "fixe",
+          "answer": "cool (Portugal)"
+        }
+      ]
+    }
+  ]
+}

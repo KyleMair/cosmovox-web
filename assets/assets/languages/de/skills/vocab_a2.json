@@ -1,0 +1,461 @@
+{
+  "id": "vocab_a2",
+  "name": "Everyday Words",
+  "concept": "Weather, body, clothes, travel, work (A2)",
+  "description": "The words for talking about your life: the weather, your health, what you wear, where you go and what you do.",
+  "icon": "book",
+  "color": "#7CB518",
+  "requires": {
+    "lexicon": 20
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Gatherer",
+      "label": "Title: Gatherer"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Wordsmith",
+      "label": "Title: Wordsmith"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Everyday",
+      "label": "Title: Master of the Everyday"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "dv2_weather",
+      "title": "Weather and Seasons",
+      "description": "Das Wetter. (A2)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "dv2_wetter",
+          "prompt": "das Wetter",
+          "answer": "the weather"
+        },
+        {
+          "id": "dv2_regen",
+          "prompt": "der Regen",
+          "answer": "the rain"
+        },
+        {
+          "id": "dv2_schnee",
+          "prompt": "der Schnee",
+          "answer": "the snow"
+        },
+        {
+          "id": "dv2_wind",
+          "prompt": "der Wind",
+          "answer": "the wind"
+        },
+        {
+          "id": "dv2_wolke",
+          "prompt": "die Wolke",
+          "answer": "the cloud"
+        },
+        {
+          "id": "dv2_sommer",
+          "prompt": "der Sommer",
+          "answer": "the summer"
+        },
+        {
+          "id": "dv2_winter",
+          "prompt": "der Winter",
+          "answer": "the winter"
+        },
+        {
+          "id": "dv2_fruehling",
+          "prompt": "der Frühling",
+          "answer": "the spring"
+        },
+        {
+          "id": "dv2_herbst",
+          "prompt": "der Herbst",
+          "answer": "the autumn"
+        },
+        {
+          "id": "dv2_warm",
+          "prompt": "warm",
+          "answer": "warm"
+        }
+      ]
+    },
+    {
+      "id": "dv2_body",
+      "title": "Body and Health",
+      "description": "Der Körper. (A2)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "dv2_kopf",
+          "prompt": "der Kopf",
+          "answer": "the head"
+        },
+        {
+          "id": "dv2_hand",
+          "prompt": "die Hand",
+          "answer": "the hand"
+        },
+        {
+          "id": "dv2_bein",
+          "prompt": "das Bein",
+          "answer": "the leg"
+        },
+        {
+          "id": "dv2_auge",
+          "prompt": "das Auge",
+          "answer": "the eye"
+        },
+        {
+          "id": "dv2_bauch",
+          "prompt": "der Bauch",
+          "answer": "the belly"
+        },
+        {
+          "id": "dv2_ruecken",
+          "prompt": "der Rücken",
+          "answer": "the back"
+        },
+        {
+          "id": "dv2_kopfschmerzen",
+          "prompt": "Kopfschmerzen",
+          "answer": "headache"
+        },
+        {
+          "id": "dv2_fieber",
+          "prompt": "das Fieber",
+          "answer": "the fever"
+        },
+        {
+          "id": "dv2_arzt",
+          "prompt": "der Arzt",
+          "answer": "the doctor"
+        },
+        {
+          "id": "dv2_apotheke",
+          "prompt": "die Apotheke",
+          "answer": "the pharmacy"
+        }
+      ]
+    },
+    {
+      "id": "dv2_clothes",
+      "title": "Clothes",
+      "description": "Die Kleidung. (A2)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "dv2_hose",
+          "prompt": "die Hose",
+          "answer": "the trousers"
+        },
+        {
+          "id": "dv2_hemd",
+          "prompt": "das Hemd",
+          "answer": "the shirt"
+        },
+        {
+          "id": "dv2_kleid",
+          "prompt": "das Kleid",
+          "answer": "the dress"
+        },
+        {
+          "id": "dv2_jacke",
+          "prompt": "die Jacke",
+          "answer": "the jacket"
+        },
+        {
+          "id": "dv2_schuhe",
+          "prompt": "die Schuhe",
+          "answer": "the shoes"
+        },
+        {
+          "id": "dv2_rock",
+          "prompt": "der Rock",
+          "answer": "the skirt"
+        },
+        {
+          "id": "dv2_muetze",
+          "prompt": "die Mütze",
+          "answer": "the woolly hat"
+        },
+        {
+          "id": "dv2_mantel",
+          "prompt": "der Mantel",
+          "answer": "the coat"
+        },
+        {
+          "id": "dv2_anziehen",
+          "prompt": "anziehen",
+          "answer": "to put on (clothes)"
+        },
+        {
+          "id": "dv2_tragen",
+          "prompt": "tragen",
+          "answer": "to wear; to carry"
+        }
+      ]
+    },
+    {
+      "id": "dv2_travel",
+      "title": "Travel",
+      "description": "Unterwegs. (A2)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "dv2_urlaub",
+          "prompt": "der Urlaub",
+          "answer": "the holiday"
+        },
+        {
+          "id": "dv2_reise",
+          "prompt": "die Reise",
+          "answer": "the trip; the journey"
+        },
+        {
+          "id": "dv2_koffer",
+          "prompt": "der Koffer",
+          "answer": "the suitcase"
+        },
+        {
+          "id": "dv2_fahrkarte",
+          "prompt": "die Fahrkarte",
+          "answer": "the ticket"
+        },
+        {
+          "id": "dv2_flughafen",
+          "prompt": "der Flughafen",
+          "answer": "the airport"
+        },
+        {
+          "id": "dv2_hotel",
+          "prompt": "das Hotel",
+          "answer": "the hotel"
+        },
+        {
+          "id": "dv2_strand",
+          "prompt": "der Strand",
+          "answer": "the beach"
+        },
+        {
+          "id": "dv2_berg",
+          "prompt": "der Berg",
+          "answer": "the mountain"
+        },
+        {
+          "id": "dv2_ausland",
+          "prompt": "das Ausland",
+          "answer": "abroad"
+        },
+        {
+          "id": "dv2_abfahrt",
+          "prompt": "die Abfahrt",
+          "answer": "the departure"
+        }
+      ]
+    },
+    {
+      "id": "dv2_work",
+      "title": "Work and Study",
+      "description": "Beruf und Schule. (A2)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "dv2_beruf",
+          "prompt": "der Beruf",
+          "answer": "the profession"
+        },
+        {
+          "id": "dv2_buero",
+          "prompt": "das Büro",
+          "answer": "the office"
+        },
+        {
+          "id": "dv2_kollege",
+          "prompt": "der Kollege",
+          "answer": "the colleague"
+        },
+        {
+          "id": "dv2_besprechung",
+          "prompt": "die Besprechung",
+          "answer": "the meeting"
+        },
+        {
+          "id": "dv2_studium",
+          "prompt": "das Studium",
+          "answer": "university studies"
+        },
+        {
+          "id": "dv2_pruefung",
+          "prompt": "die Prüfung",
+          "answer": "the exam"
+        },
+        {
+          "id": "dv2_ausbildung",
+          "prompt": "die Ausbildung",
+          "answer": "the training; the apprenticeship"
+        },
+        {
+          "id": "dv2_gehalt",
+          "prompt": "das Gehalt",
+          "answer": "the salary"
+        },
+        {
+          "id": "dv2_feierabend",
+          "prompt": "der Feierabend",
+          "answer": "the end of the working day"
+        },
+        {
+          "id": "dv2_urlaubstag",
+          "prompt": "der Urlaubstag",
+          "answer": "the day off"
+        }
+      ]
+    },
+    {
+      "id": "dv2_house",
+      "title": "House and Home",
+      "description": "Wohnen. (A2)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "dv2_miete",
+          "prompt": "die Miete",
+          "answer": "the rent"
+        },
+        {
+          "id": "dv2_nachbar",
+          "prompt": "der Nachbar",
+          "answer": "the neighbour"
+        },
+        {
+          "id": "dv2_garten",
+          "prompt": "der Garten",
+          "answer": "the garden"
+        },
+        {
+          "id": "dv2_schluessel",
+          "prompt": "der Schlüssel",
+          "answer": "the key"
+        },
+        {
+          "id": "dv2_treppe",
+          "prompt": "die Treppe",
+          "answer": "the stairs"
+        },
+        {
+          "id": "dv2_bad",
+          "prompt": "das Badezimmer",
+          "answer": "the bathroom"
+        },
+        {
+          "id": "dv2_kuehlschrank",
+          "prompt": "der Kühlschrank",
+          "answer": "the fridge"
+        },
+        {
+          "id": "dv2_sofa",
+          "prompt": "das Sofa",
+          "answer": "the sofa"
+        },
+        {
+          "id": "dv2_umziehen",
+          "prompt": "umziehen",
+          "answer": "to move house"
+        },
+        {
+          "id": "dv2_aufraeumen",
+          "prompt": "aufräumen",
+          "answer": "to tidy up"
+        }
+      ]
+    }
+  ]
+}

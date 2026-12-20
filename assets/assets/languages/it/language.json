@@ -1,0 +1,394 @@
+{
+  "id": "it",
+  "name": "Italian",
+  "nativeName": "Italiano",
+  "from": "en",
+  "skills": [
+    "skills/basics.json",
+    "skills/sounds.json",
+    "skills/lexicon.json",
+    "skills/articles.json",
+    "skills/essere_avere.json",
+    "skills/present.json",
+    "skills/irregular.json",
+    "skills/negation.json",
+    "skills/numbers.json",
+    "skills/false_friends.json",
+    "skills/listening.json",
+    "skills/sentences.json",
+    "skills/passato.json",
+    "skills/imperfetto.json",
+    "skills/pronouns.json",
+    "skills/prepositions.json",
+    "skills/compare.json",
+    "skills/vocab_a2.json",
+    "skills/futuro.json",
+    "skills/congiuntivo.json",
+    "skills/relative.json",
+    "skills/vocab_b1.json",
+    "skills/reading.json",
+    "skills/ipotesi.json",
+    "skills/passive.json",
+    "skills/remoto.json",
+    "skills/connectors.json",
+    "skills/vocab_b2.json",
+    "skills/formal.json",
+    "skills/nuance.json",
+    "skills/vocab_c1.json"
+  ],
+  "speech": {
+    "locale": "it-IT",
+    "locales": [
+      "it-IT",
+      "it-CH"
+    ]
+  },
+  "planets": [
+    {
+      "id": "alba",
+      "name": "Alba",
+      "skills": [
+        "basics",
+        "sounds"
+      ],
+      "palette": {
+        "base": "#5B8DEF",
+        "shade": "#2A4580",
+        "highlight": "#A9C4F7",
+        "accent": "#E0A84F"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {},
+      "subtitle": "Dawn world of first words"
+    },
+    {
+      "id": "parole",
+      "name": "Parole",
+      "skills": [
+        "lexicon",
+        "false_friends"
+      ],
+      "palette": {
+        "base": "#4FB286",
+        "shade": "#22573F",
+        "highlight": "#A6E3C6",
+        "accent": "#8D99AE"
+      },
+      "features": {
+        "rings": false,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "basics": 8
+        }
+      },
+      "subtitle": "Green world of nouns"
+    },
+    {
+      "id": "genere",
+      "name": "Genere",
+      "skills": [
+        "articles"
+      ],
+      "palette": {
+        "base": "#E07A5F",
+        "shade": "#7A3626",
+        "highlight": "#F4B9A8",
+        "accent": "#E07A5F"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "lexicon": 15
+        }
+      },
+      "subtitle": "Twin world of il and la"
+    },
+    {
+      "id": "essere",
+      "name": "Essere",
+      "skills": [
+        "essere_avere",
+        "numbers"
+      ],
+      "palette": {
+        "base": "#9B7EDE",
+        "shade": "#4A3577",
+        "highlight": "#CFC0F2",
+        "accent": "#F4A261"
+      },
+      "features": {
+        "rings": false,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "articles": 12
+        }
+      },
+      "subtitle": "Quiet world of being"
+    },
+    {
+      "id": "bottega",
+      "name": "Bottega",
+      "skills": [
+        "present",
+        "irregular"
+      ],
+      "palette": {
+        "base": "#3FA7D6",
+        "shade": "#1B4F66",
+        "highlight": "#9DD5EE",
+        "accent": "#D4A373"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "essere_avere": 12
+        }
+      },
+      "subtitle": "Workshop world of verbs"
+    },
+    {
+      "id": "domanda",
+      "name": "Domanda",
+      "skills": [
+        "negation",
+        "listening"
+      ],
+      "palette": {
+        "base": "#C9184A",
+        "shade": "#5E0B22",
+        "highlight": "#F28DA9",
+        "accent": "#2A9D8F"
+      },
+      "features": {
+        "rings": false,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "irregular": 12
+        }
+      },
+      "subtitle": "Curious world of questions"
+    },
+    {
+      "id": "frase",
+      "name": "Frase",
+      "skills": [
+        "sentences"
+      ],
+      "palette": {
+        "base": "#6A4C93",
+        "shade": "#33234A",
+        "highlight": "#BBA7D9",
+        "accent": "#6A4C93"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "negation": 10,
+          "present": 12
+        }
+      },
+      "subtitle": "Ordered world of sentences"
+    },
+    {
+      "id": "ricordo",
+      "name": "Ricordo",
+      "skills": [
+        "passato",
+        "imperfetto",
+        "compare"
+      ],
+      "palette": {
+        "base": "#E76F51",
+        "shade": "#7A3020",
+        "highlight": "#F6B9A5",
+        "accent": "#F4A261"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "irregular": 12,
+          "sentences": 8
+        }
+      },
+      "subtitle": "Amber world of memories"
+    },
+    {
+      "id": "ponte",
+      "name": "Ponte",
+      "skills": [
+        "pronouns",
+        "prepositions",
+        "vocab_a2"
+      ],
+      "palette": {
+        "base": "#2A9D8F",
+        "shade": "#134A43",
+        "highlight": "#8FD8CE",
+        "accent": "#6D597A"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "articles": 15,
+          "present": 12
+        }
+      },
+      "subtitle": "Teal world of links"
+    },
+    {
+      "id": "domani",
+      "name": "Domani",
+      "skills": [
+        "futuro",
+        "congiuntivo"
+      ],
+      "palette": {
+        "base": "#9D4EDD",
+        "shade": "#4A2269",
+        "highlight": "#D4B0F2",
+        "accent": "#E07A9B"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "passato": 15,
+          "imperfetto": 10
+        }
+      },
+      "subtitle": "Violet world of maybes"
+    },
+    {
+      "id": "racconto",
+      "name": "Racconto",
+      "skills": [
+        "relative",
+        "reading",
+        "vocab_b1"
+      ],
+      "palette": {
+        "base": "#264653",
+        "shade": "#13232A",
+        "highlight": "#8FB8C9",
+        "accent": "#588157"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "pronouns": 12,
+          "sentences": 12,
+          "vocab_a2": 15
+        }
+      },
+      "subtitle": "Storybook world"
+    },
+    {
+      "id": "cantiere",
+      "name": "Cantiere",
+      "skills": [
+        "passive",
+        "connectors"
+      ],
+      "palette": {
+        "base": "#6C757D",
+        "shade": "#343A40",
+        "highlight": "#CED4DA",
+        "accent": "#3A86FF"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "passato": 15,
+          "congiuntivo": 10
+        }
+      },
+      "subtitle": "Iron world of the passive"
+    },
+    {
+      "id": "cronaca",
+      "name": "Cronaca",
+      "skills": [
+        "ipotesi",
+        "remoto",
+        "vocab_b2"
+      ],
+      "palette": {
+        "base": "#FB8500",
+        "shade": "#7A4100",
+        "highlight": "#FFD199",
+        "accent": "#B5838D"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "congiuntivo": 12,
+          "imperfetto": 12,
+          "vocab_b1": 12
+        }
+      },
+      "subtitle": "Bright world of headlines"
+    },
+    {
+      "id": "vetta",
+      "name": "Vetta",
+      "skills": [
+        "formal",
+        "nuance",
+        "vocab_c1"
+      ],
+      "palette": {
+        "base": "#1A6B5C",
+        "shade": "#0D3B32",
+        "highlight": "#7FC8B5",
+        "accent": "#6D597A"
+      },
+      "features": {
+        "rings": true,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "passive": 15,
+          "ipotesi": 12,
+          "vocab_b2": 15
+        }
+      },
+      "subtitle": "Summit world of eloquence"
+    }
+  ]
+}

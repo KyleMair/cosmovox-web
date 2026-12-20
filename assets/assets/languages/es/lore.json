@@ -1,0 +1,642 @@
+{
+  "stories": [
+    {
+      "id": "lore_sonora",
+      "planet": "sonora",
+      "title": "Hola, Sonora",
+      "titleMeaning": "Hello, Sonora",
+      "sentences": [
+        [
+          "Hola. Me llamo Radar.",
+          "Hello. My name is Radar."
+        ],
+        [
+          "Soy piloto.",
+          "I am a pilot."
+        ],
+        [
+          "Mi nave es pequeña.",
+          "My ship is small."
+        ],
+        [
+          "Sonora es un planeta de arena.",
+          "Sonora is a planet of sand."
+        ],
+        [
+          "La arena canta: a, e, i, o, u.",
+          "The sand sings: a, e, i, o, u."
+        ],
+        [
+          "Me gusta este planeta.",
+          "I like this planet."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What is the pilot's ship like?",
+          "options": [
+            "Small",
+            "Big",
+            "Old",
+            "Fast"
+          ],
+          "answer": "Small"
+        },
+        {
+          "q": "What does the sand do?",
+          "options": [
+            "It sings",
+            "It burns",
+            "It glows",
+            "It sleeps"
+          ],
+          "answer": "It sings"
+        }
+      ],
+      "requires": {
+        "skill": "lexicon",
+        "stages": 3
+      }
+    },
+    {
+      "id": "lore_palabra",
+      "planet": "palabra",
+      "title": "El mercado",
+      "titleMeaning": "The Market",
+      "sentences": [
+        [
+          "En Palabra hay un mercado grande.",
+          "On Palabra there is a big market."
+        ],
+        [
+          "Una señora vende pan y fruta.",
+          "A woman sells bread and fruit."
+        ],
+        [
+          "—¿Cuánto cuesta el pan?",
+          "\"How much is the bread?\""
+        ],
+        [
+          "—Dos monedas, piloto.",
+          "\"Two coins, pilot.\""
+        ],
+        [
+          "Compro pan, queso y una manzana.",
+          "I buy bread, cheese and an apple."
+        ],
+        [
+          "—¡Gracias! ¡Buen viaje!",
+          "\"Thank you! Have a good trip!\""
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What does the woman sell?",
+          "options": [
+            "Bread and fruit",
+            "Fish",
+            "Ships",
+            "Books"
+          ],
+          "answer": "Bread and fruit"
+        },
+        {
+          "q": "How much is the bread?",
+          "options": [
+            "Two coins",
+            "Ten coins",
+            "One coin",
+            "It's free"
+          ],
+          "answer": "Two coins"
+        }
+      ],
+      "requires": {
+        "skill": "lexicon",
+        "stages": 6
+      }
+    },
+    {
+      "id": "lore_dualis",
+      "planet": "dualis",
+      "title": "Dos mares",
+      "titleMeaning": "Two Seas",
+      "sentences": [
+        [
+          "Dualis tiene dos mares.",
+          "Dualis has two seas."
+        ],
+        [
+          "El mar azul es tranquilo.",
+          "The blue sea is calm."
+        ],
+        [
+          "Hoy el mar verde está furioso.",
+          "Today the green sea is angry."
+        ],
+        [
+          "Mi amiga Sol es ingeniera.",
+          "My friend Sol is an engineer."
+        ],
+        [
+          "Ahora está cansada, pero está contenta.",
+          "Right now she's tired, but she's happy."
+        ],
+        [
+          "Somos amigas y estamos aquí juntas.",
+          "We're friends and we're here together."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "How is the green sea today?",
+          "options": [
+            "Angry",
+            "Calm",
+            "Frozen",
+            "Empty"
+          ],
+          "answer": "Angry"
+        },
+        {
+          "q": "What is Sol's job?",
+          "options": [
+            "Engineer",
+            "Pilot",
+            "Doctor",
+            "Teacher"
+          ],
+          "answer": "Engineer"
+        }
+      ],
+      "requires": {
+        "skill": "ser_estar",
+        "stages": 4
+      }
+    },
+    {
+      "id": "lore_presente",
+      "planet": "presente",
+      "title": "La forja",
+      "titleMeaning": "The Forge",
+      "sentences": [
+        [
+          "En Presente todos trabajan.",
+          "On Presente everyone works."
+        ],
+        [
+          "Yo reparo la nave por la mañana.",
+          "I repair the ship in the morning."
+        ],
+        [
+          "Los herreros hacen motores nuevos.",
+          "The smiths make new engines."
+        ],
+        [
+          "Por la tarde comemos juntos.",
+          "In the afternoon we eat together."
+        ],
+        [
+          "Sol quiere volar, pero no puede.",
+          "Sol wants to fly, but she can't."
+        ],
+        [
+          "El motor no funciona todavía.",
+          "The engine doesn't work yet."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What do the smiths make?",
+          "options": [
+            "New engines",
+            "Bread",
+            "Ships' sails",
+            "Maps"
+          ],
+          "answer": "New engines"
+        },
+        {
+          "q": "Why can't Sol fly?",
+          "options": [
+            "The engine doesn't work yet",
+            "She's tired",
+            "It's night",
+            "There is a storm"
+          ],
+          "answer": "The engine doesn't work yet"
+        }
+      ],
+      "requires": {
+        "skill": "present",
+        "stages": 5
+      }
+    },
+    {
+      "id": "lore_pasado",
+      "planet": "pasado",
+      "title": "Las ruinas",
+      "titleMeaning": "The Ruins",
+      "sentences": [
+        [
+          "Ayer llegamos a Pasado.",
+          "Yesterday we arrived at Pasado."
+        ],
+        [
+          "Era un planeta viejo y silencioso.",
+          "It was an old, silent planet."
+        ],
+        [
+          "Había ruinas por todas partes.",
+          "There were ruins everywhere."
+        ],
+        [
+          "Sol encontró una puerta antigua.",
+          "Sol found an ancient door."
+        ],
+        [
+          "Mientras la abríamos, sonó una voz.",
+          "While we were opening it, a voice rang out."
+        ],
+        [
+          "—Bienvenidas, viajeras —dijo la voz.",
+          "\"Welcome, travellers,\" said the voice."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What was Pasado like?",
+          "options": [
+            "Old and silent",
+            "New and noisy",
+            "Full of water",
+            "Very hot"
+          ],
+          "answer": "Old and silent"
+        },
+        {
+          "q": "What happened while they were opening the door?",
+          "options": [
+            "A voice spoke",
+            "It rained",
+            "The ship left",
+            "Nothing"
+          ],
+          "answer": "A voice spoke"
+        }
+      ],
+      "requires": {
+        "skill": "past",
+        "stages": 5
+      }
+    },
+    {
+      "id": "lore_lectura",
+      "planet": "lectura",
+      "title": "La biblioteca",
+      "titleMeaning": "The Library",
+      "sentences": [
+        [
+          "En Lectura hay una biblioteca enorme.",
+          "On Lectura there is an enormous library."
+        ],
+        [
+          "Un cartel dice: «Silencio, por favor».",
+          "A sign says: \"Silence, please.\""
+        ],
+        [
+          "Busco un mapa para volver a casa.",
+          "I'm looking for a map to get back home."
+        ],
+        [
+          "La bibliotecaria me da un libro azul.",
+          "The librarian gives me a blue book."
+        ],
+        [
+          "—Lo necesitas para el viaje —me dice.",
+          "\"You need it for the journey,\" she tells me."
+        ],
+        [
+          "Gracias por todo, Lectura.",
+          "Thank you for everything, Lectura."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What does the sign say?",
+          "options": [
+            "Silence, please",
+            "Closed",
+            "Exit",
+            "No smoking"
+          ],
+          "answer": "Silence, please"
+        },
+        {
+          "q": "What does the librarian give the pilot?",
+          "options": [
+            "A blue book",
+            "A map",
+            "A key",
+            "Some bread"
+          ],
+          "answer": "A blue book"
+        }
+      ],
+      "requires": {
+        "skill": "reading",
+        "stages": 4
+      }
+    },
+    {
+      "id": "lore_deseo",
+      "planet": "deseo",
+      "title": "Un deseo",
+      "titleMeaning": "A Wish",
+      "sentences": [
+        [
+          "Deseo es un planeta de estrellas fugaces.",
+          "Deseo is a planet of shooting stars."
+        ],
+        [
+          "Aquí cada persona pide un deseo.",
+          "Here every person makes a wish."
+        ],
+        [
+          "Sol dice: «Ojalá la nave vuele siempre».",
+          "Sol says: \"I hope the ship always flies.\""
+        ],
+        [
+          "Yo quiero que mis amigos estén bien.",
+          "I want my friends to be well."
+        ],
+        [
+          "No creo que los deseos sean magia.",
+          "I don't think wishes are magic."
+        ],
+        [
+          "Pero espero que se cumplan.",
+          "But I hope they come true."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What is Deseo a planet of?",
+          "options": [
+            "Shooting stars",
+            "Ruins",
+            "Seas",
+            "Forges"
+          ],
+          "answer": "Shooting stars"
+        },
+        {
+          "q": "What does the pilot want?",
+          "options": [
+            "Friends to be well",
+            "A new ship",
+            "To go home",
+            "Money"
+          ],
+          "answer": "Friends to be well"
+        }
+      ],
+      "requires": {
+        "skill": "subjunctive",
+        "stages": 4
+      }
+    },
+    {
+      "id": "lore_rutina",
+      "planet": "rutina",
+      "title": "Un lunes",
+      "titleMeaning": "A Monday",
+      "sentences": [
+        [
+          "El lunes me levanté tarde.",
+          "On Monday I got up late."
+        ],
+        [
+          "Hacía frío y llovía.",
+          "It was cold and it was raining."
+        ],
+        [
+          "Llegué a la oficina a las diez y mi jefa estaba enojada.",
+          "I got to the office at ten and my boss was angry."
+        ],
+        [
+          "«¿Otra vez tarde?», me dijo.",
+          "\"Late again?\" she said."
+        ],
+        [
+          "Por la tarde me dolía la cabeza y fui a la farmacia.",
+          "In the afternoon my head hurt and I went to the pharmacy."
+        ],
+        [
+          "Mañana voy a poner dos alarmas.",
+          "Tomorrow I'm going to set two alarms."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What was the weather like?",
+          "options": [
+            "Cold and rainy",
+            "Hot and sunny",
+            "Snowy",
+            "Windy"
+          ],
+          "answer": "Cold and rainy"
+        },
+        {
+          "q": "What will the speaker do tomorrow?",
+          "options": [
+            "Set two alarms",
+            "Stay home",
+            "Quit the job",
+            "Go to the doctor"
+          ],
+          "answer": "Set two alarms"
+        }
+      ],
+      "requires": {
+        "skill": "vocab_a2",
+        "stages": 3
+      }
+    },
+    {
+      "id": "lore_foro",
+      "planet": "foro",
+      "title": "El debate",
+      "titleMeaning": "The Debate",
+      "sentences": [
+        [
+          "En Foro, los habitantes discuten todo en la plaza.",
+          "On Foro, the inhabitants discuss everything in the square."
+        ],
+        [
+          "Hoy el tema era la energía.",
+          "Today's topic was energy."
+        ],
+        [
+          "Una mujer dijo que había que construir más paneles solares.",
+          "A woman said they had to build more solar panels."
+        ],
+        [
+          "Un anciano no estaba de acuerdo: «No creo que sea necesario».",
+          "An old man disagreed: \"I don't think it's necessary.\""
+        ],
+        [
+          "Sin embargo, al final votaron a favor.",
+          "However, in the end they voted in favour."
+        ],
+        [
+          "Ojalá todos los debates terminen así de bien.",
+          "I hope every debate ends this well."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What was the topic of the debate?",
+          "options": [
+            "Energy",
+            "Water",
+            "Housing",
+            "Taxes"
+          ],
+          "answer": "Energy"
+        },
+        {
+          "q": "How did the debate end?",
+          "options": [
+            "They voted in favour",
+            "Nobody agreed",
+            "The old man left",
+            "It was postponed"
+          ],
+          "answer": "They voted in favour"
+        }
+      ],
+      "requires": {
+        "skill": "relatives",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_quimera",
+      "planet": "quimera",
+      "title": "Si hubiera sabido",
+      "titleMeaning": "If I Had Known",
+      "sentences": [
+        [
+          "Los habitantes de Quimera viven entre dos mundos: el real y el posible.",
+          "Quimera's inhabitants live between two worlds: the real one and the possible one."
+        ],
+        [
+          "Una anciana me contó que de joven había querido ser piloto.",
+          "An old woman told me that as a girl she had wanted to be a pilot."
+        ],
+        [
+          "«Si hubiera tenido el valor, habría volado por toda la galaxia», dijo.",
+          "\"If I'd had the courage, I would have flown across the whole galaxy,\" she said."
+        ],
+        [
+          "Le pregunté si se arrepentía.",
+          "I asked her if she regretted it."
+        ],
+        [
+          "Me respondió que no, porque en su mundo posible ya lo había hecho.",
+          "She answered no, because in her possible world she had already done it."
+        ],
+        [
+          "Ojalá yo pudiera ver ese mundo algún día.",
+          "I wish I could see that world someday."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What had the old woman wanted to be?",
+          "options": [
+            "A pilot",
+            "A doctor",
+            "A writer",
+            "A teacher"
+          ],
+          "answer": "A pilot"
+        },
+        {
+          "q": "Why does she not regret it?",
+          "options": [
+            "She did it in her possible world",
+            "She never liked flying",
+            "She is still young",
+            "She became famous"
+          ],
+          "answer": "She did it in her possible world"
+        }
+      ],
+      "requires": {
+        "skill": "reported",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_cumbre",
+      "planet": "cumbre",
+      "title": "La cumbre",
+      "titleMeaning": "The Summit",
+      "sentences": [
+        [
+          "En lo alto de Cumbre se celebra, cada siglo, un congreso de todas las lenguas.",
+          "At the top of Cumbre, every century, a congress of all languages is held."
+        ],
+        [
+          "Este año, la sesión inaugural tuvo lugar al amanecer.",
+          "This year, the opening session took place at dawn."
+        ],
+        [
+          "La presidenta hizo hincapié en que ninguna lengua es superior a otra.",
+          "The president emphasised that no language is superior to another."
+        ],
+        [
+          "No obstante, algunos delegados se mostraron escépticos.",
+          "Nevertheless, some delegates were sceptical."
+        ],
+        [
+          "Tras horas de debate, llegaron a un acuerdo a regañadientes.",
+          "After hours of debate, they reluctantly reached an agreement."
+        ],
+        [
+          "Pase lo que pase, dijo Radar, seguiré aprendiendo.",
+          "Whatever happens, said Radar, I will keep learning."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "When does the congress take place?",
+          "options": [
+            "Every century",
+            "Every year",
+            "Every decade",
+            "Every month"
+          ],
+          "answer": "Every century"
+        },
+        {
+          "q": "How did the delegates reach an agreement?",
+          "options": [
+            "Reluctantly",
+            "Immediately",
+            "Happily",
+            "They never did"
+          ],
+          "answer": "Reluctantly"
+        }
+      ],
+      "requires": {
+        "skill": "register",
+        "stages": 2
+      }
+    }
+  ]
+}

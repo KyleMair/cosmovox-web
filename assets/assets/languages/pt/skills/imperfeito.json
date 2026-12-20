@@ -1,0 +1,285 @@
+{
+  "id": "imperfeito",
+  "name": "Imperfeito",
+  "concept": "Used to, was doing",
+  "description": "The imperfeito paints the background: habits, descriptions and what was going on. Quando era criança, brincava na rua.",
+  "icon": "clock",
+  "color": "#BC6C25",
+  "requires": {
+    "perfeito": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Painter",
+      "label": "Title: Painter"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Rememberer",
+      "label": "Title: Rememberer"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Memories",
+      "label": "Title: Master of Memories"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "imp_forms",
+      "title": "Forms",
+      "description": "-ava, -ia. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "imp_brincava",
+          "prompt": "I used to play",
+          "answer": "eu brincava",
+          "audio": "eu brincava",
+          "meaning": "-ar → -ava",
+          "example": "Eu brincava na rua.",
+          "exampleMeaning": "I used to play in the street.",
+          "cloze": "Eu [brincava] na rua.",
+          "clozeOptions": [
+            "brinquei",
+            "brinco"
+          ],
+          "clozeMeaning": "I used to play in the street."
+        },
+        {
+          "id": "imp_morava",
+          "prompt": "you used to live",
+          "answer": "você morava",
+          "audio": "você morava",
+          "example": "Onde você morava?",
+          "exampleMeaning": "Where did you use to live?",
+          "cloze": "Onde você [morava]?",
+          "clozeOptions": [
+            "mora",
+            "morou"
+          ],
+          "clozeMeaning": "Where did you use to live?"
+        },
+        {
+          "id": "imp_tinha",
+          "prompt": "he had (back then)",
+          "answer": "ele tinha",
+          "audio": "ele tinha",
+          "meaning": "-er, -ir → -ia",
+          "example": "Ele tinha um cachorro.",
+          "exampleMeaning": "He had a dog.",
+          "cloze": "Ele [tinha] um cachorro.",
+          "clozeOptions": [
+            "teve",
+            "tem"
+          ],
+          "clozeMeaning": "He had a dog."
+        },
+        {
+          "id": "imp_era",
+          "prompt": "was (description)",
+          "answer": "era",
+          "audio": "era",
+          "meaning": "ser: era",
+          "example": "A casa era grande.",
+          "exampleMeaning": "The house was big.",
+          "cloze": "A casa [era] grande.",
+          "clozeOptions": [
+            "foi",
+            "é"
+          ],
+          "clozeMeaning": "The house was big."
+        },
+        {
+          "id": "imp_estava",
+          "prompt": "was (state)",
+          "answer": "estava",
+          "audio": "estava",
+          "meaning": "estar: estava",
+          "example": "Eu estava cansado.",
+          "exampleMeaning": "I was tired.",
+          "cloze": "Eu [estava] cansado.",
+          "clozeOptions": [
+            "estive",
+            "estou"
+          ],
+          "clozeMeaning": "I was tired."
+        },
+        {
+          "id": "imp_iamos",
+          "prompt": "we used to go",
+          "answer": "nós íamos",
+          "audio": "nós íamos",
+          "meaning": "ir: ia, íamos",
+          "example": "Íamos à praia todo verão.",
+          "exampleMeaning": "We used to go to the beach every summer.",
+          "cloze": "[Íamos] à praia todo verão.",
+          "clozeOptions": [
+            "Fomos",
+            "Vamos"
+          ],
+          "clozeMeaning": "We used to go to the beach every summer."
+        }
+      ]
+    },
+    {
+      "id": "imp_vs_pp",
+      "title": "Background or Event",
+      "description": "imperfeito vs perfeito. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "imp_enquanto",
+          "prompt": "while",
+          "answer": "enquanto",
+          "audio": "enquanto",
+          "example": "Enquanto eu jantava, o telefone tocou.",
+          "exampleMeaning": "While I was having dinner, the phone rang.",
+          "cloze": "[Enquanto] eu jantava, o telefone tocou.",
+          "clozeOptions": [
+            "Quando",
+            "Porque"
+          ],
+          "clozeMeaning": "While I was having dinner, the phone rang."
+        },
+        {
+          "id": "imp_chovia",
+          "prompt": "it was raining",
+          "answer": "chovia",
+          "audio": "chovia",
+          "example": "Chovia, então ficamos em casa.",
+          "exampleMeaning": "It was raining, so we stayed home.",
+          "cloze": "[Chovia], então ficamos em casa.",
+          "clozeOptions": [
+            "Choveu",
+            "Chove"
+          ],
+          "clozeMeaning": "It was raining, so we stayed home."
+        },
+        {
+          "id": "imp_era_uma_vez",
+          "prompt": "once upon a time",
+          "answer": "era uma vez",
+          "audio": "era uma vez",
+          "example": "Era uma vez um rei.",
+          "exampleMeaning": "Once upon a time there was a king.",
+          "cloze": "Era uma [vez] um rei.",
+          "clozeOptions": [
+            "hora",
+            "dia"
+          ],
+          "clozeMeaning": "Once upon a time there was a king."
+        },
+        {
+          "id": "imp_costumava",
+          "prompt": "used to (habit)",
+          "answer": "costumava",
+          "audio": "costumava",
+          "meaning": "costumar + infinitive",
+          "example": "Eu costumava correr todo dia.",
+          "exampleMeaning": "I used to run every day.",
+          "cloze": "Eu [costumava] correr todo dia.",
+          "clozeOptions": [
+            "costumei",
+            "costumo"
+          ],
+          "clozeMeaning": "I used to run every day."
+        },
+        {
+          "id": "imp_queria_saber",
+          "prompt": "I wanted to know; I was wondering",
+          "answer": "queria saber",
+          "audio": "queria saber",
+          "example": "Queria saber o preço.",
+          "exampleMeaning": "I was wondering about the price.",
+          "cloze": "[Queria] saber o preço.",
+          "clozeOptions": [
+            "Quis",
+            "Quero"
+          ],
+          "clozeMeaning": "I was wondering about the price."
+        },
+        {
+          "id": "imp_ontem_fui",
+          "prompt": "yesterday I went",
+          "answer": "ontem fui",
+          "audio": "ontem fui",
+          "meaning": "a single event: perfeito",
+          "example": "Ontem fui ao cinema.",
+          "exampleMeaning": "Yesterday I went to the cinema.",
+          "cloze": "Ontem [fui] ao cinema.",
+          "clozeOptions": [
+            "ia",
+            "vou"
+          ],
+          "clozeMeaning": "Yesterday I went to the cinema."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,742 @@
+{
+  "id": "script",
+  "name": "Cyrillic",
+  "concept": "Alphabet & letter sounds",
+  "description": "Read the 33 letters of the Russian alphabet and your first real words.",
+  "icon": "alphabet",
+  "color": "#E0A84F",
+  "requires": {},
+  "instructions": {
+    "choice": "How is this read?",
+    "reverse_choice": "Which one is read like this?",
+    "typed": "Type how it is read, in Latin letters",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Letter Miner",
+      "label": "Title: Letter Miner"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Script Delver",
+      "label": "Title: Script Delver"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2,500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Cyrillic",
+      "label": "Title: Master of Cyrillic"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "script_true_friends",
+      "title": "True Friends",
+      "description": "Letters that look and sound like English. Enough to read мама and кот.",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "let_a",
+          "prompt": "А а",
+          "answer": "a",
+          "hint": "a as in \"father\"",
+          "example": "мама",
+          "exampleMeaning": "mum",
+          "audio": "а"
+        },
+        {
+          "id": "let_k",
+          "prompt": "К к",
+          "answer": "k",
+          "hint": "k as in \"kite\"",
+          "example": "кот",
+          "exampleMeaning": "cat",
+          "audio": "к"
+        },
+        {
+          "id": "let_m",
+          "prompt": "М м",
+          "answer": "m",
+          "hint": "m as in \"mother\"",
+          "example": "мак",
+          "exampleMeaning": "poppy",
+          "audio": "м"
+        },
+        {
+          "id": "let_o",
+          "prompt": "О о",
+          "answer": "o",
+          "hint": "o as in \"more\" when stressed. Unstressed it sounds like а: Москва = maskva.",
+          "example": "кот",
+          "exampleMeaning": "atom",
+          "audio": "о"
+        },
+        {
+          "id": "let_t",
+          "prompt": "Т т",
+          "answer": "t",
+          "hint": "t as in \"tap\"",
+          "example": "там",
+          "exampleMeaning": "there",
+          "audio": "т"
+        },
+        {
+          "id": "w_mama",
+          "prompt": "мама",
+          "answer": "mama",
+          "meaning": "mum"
+        },
+        {
+          "id": "w_kot",
+          "prompt": "кот",
+          "answer": "kot",
+          "meaning": "cat"
+        },
+        {
+          "id": "w_tam",
+          "prompt": "там",
+          "answer": "tam",
+          "meaning": "there"
+        },
+        {
+          "id": "w_kak",
+          "prompt": "как",
+          "answer": "kak",
+          "meaning": "how"
+        }
+      ]
+    },
+    {
+      "id": "script_false_friends",
+      "title": "False Friends",
+      "description": "They look English, but they sound different.",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "let_v",
+          "prompt": "В в",
+          "answer": "v",
+          "hint": "Looks like B, sounds like v in \"van\". Б is b.",
+          "confusables": [
+            "let_b"
+          ],
+          "example": "вот",
+          "exampleMeaning": "here is",
+          "audio": "в"
+        },
+        {
+          "id": "let_n",
+          "prompt": "Н н",
+          "answer": "n",
+          "hint": "Looks like H, sounds like n in \"net\"",
+          "example": "нос",
+          "exampleMeaning": "nose",
+          "audio": "н",
+          "confusables": [
+            "let_i"
+          ]
+        },
+        {
+          "id": "let_r",
+          "prompt": "Р р",
+          "answer": "r",
+          "hint": "Looks like P, sounds like r. Tap the tongue tip once behind the teeth, like tt in American \"butter\".",
+          "example": "рот",
+          "exampleMeaning": "mouth",
+          "audio": "р",
+          "confusables": [
+            "let_p"
+          ]
+        },
+        {
+          "id": "let_s",
+          "prompt": "С с",
+          "answer": "s",
+          "hint": "Looks like C, always s as in \"sun\"",
+          "example": "сок",
+          "exampleMeaning": "juice",
+          "audio": "с"
+        },
+        {
+          "id": "let_u",
+          "prompt": "У у",
+          "answer": "u",
+          "accept": [
+            "oo"
+          ],
+          "hint": "Looks like y, sounds like oo in \"moon\"",
+          "example": "утро",
+          "exampleMeaning": "morning",
+          "audio": "у",
+          "confusables": [
+            "let_y"
+          ]
+        },
+        {
+          "id": "let_kh",
+          "prompt": "Х х",
+          "answer": "kh",
+          "accept": [
+            "h",
+            "x"
+          ],
+          "hint": "Looks like X. A throaty h, as in Scottish \"loch\". Harder than h in \"house\".",
+          "example": "муха",
+          "exampleMeaning": "fly",
+          "audio": "х"
+        },
+        {
+          "id": "w_nos",
+          "prompt": "нос",
+          "answer": "nos",
+          "meaning": "nose"
+        },
+        {
+          "id": "w_rot",
+          "prompt": "рот",
+          "answer": "rot",
+          "meaning": "mouth"
+        },
+        {
+          "id": "w_ruka",
+          "prompt": "рука",
+          "answer": "ruka",
+          "meaning": "hand"
+        },
+        {
+          "id": "w_moskva",
+          "prompt": "Москва",
+          "answer": "moskva",
+          "accept": [
+            "maskva"
+          ],
+          "meaning": "Moscow"
+        }
+      ]
+    },
+    {
+      "id": "script_new_shapes_1",
+      "title": "New Shapes I",
+      "description": "Unfamiliar shapes with familiar sounds.",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "let_b",
+          "prompt": "Б б",
+          "answer": "b",
+          "hint": "b as in \"bat\". Б is b, В is v.",
+          "confusables": [
+            "let_v"
+          ],
+          "example": "брат",
+          "exampleMeaning": "brother",
+          "audio": "б"
+        },
+        {
+          "id": "let_g",
+          "prompt": "Г г",
+          "answer": "g",
+          "hint": "Hard g as in \"go\"",
+          "example": "год",
+          "exampleMeaning": "year",
+          "audio": "г"
+        },
+        {
+          "id": "let_d",
+          "prompt": "Д д",
+          "answer": "d",
+          "hint": "d as in \"dog\". Handwritten, it looks like g.",
+          "example": "дом",
+          "exampleMeaning": "house",
+          "audio": "д"
+        },
+        {
+          "id": "let_z",
+          "prompt": "З з",
+          "answer": "z",
+          "hint": "z as in \"zoo\" (looks like a 3)",
+          "confusables": [
+            "let_e"
+          ],
+          "example": "зима",
+          "exampleMeaning": "winter",
+          "audio": "з"
+        },
+        {
+          "id": "let_i",
+          "prompt": "И и",
+          "answer": "i",
+          "accept": [
+            "ee"
+          ],
+          "hint": "ee as in \"meet\" (a backwards N)",
+          "confusables": [
+            "let_j",
+            "let_n"
+          ],
+          "example": "мир",
+          "exampleMeaning": "world",
+          "audio": "и"
+        },
+        {
+          "id": "let_l",
+          "prompt": "Л л",
+          "answer": "l",
+          "hint": "l as in \"full\", tongue pulled back. Before е, и, ю, я and ь it is lighter, as in \"leaf\".",
+          "confusables": [
+            "let_p"
+          ],
+          "example": "стол",
+          "exampleMeaning": "table",
+          "audio": "л"
+        },
+        {
+          "id": "let_p",
+          "prompt": "П п",
+          "answer": "p",
+          "hint": "p as in \"pen\"",
+          "confusables": [
+            "let_l"
+          ],
+          "example": "папа",
+          "exampleMeaning": "dad",
+          "audio": "п"
+        },
+        {
+          "id": "let_f",
+          "prompt": "Ф ф",
+          "answer": "f",
+          "hint": "f as in \"far\"",
+          "example": "факт",
+          "exampleMeaning": "fact",
+          "audio": "ф"
+        },
+        {
+          "id": "w_papa",
+          "prompt": "папа",
+          "answer": "papa",
+          "meaning": "dad"
+        },
+        {
+          "id": "w_dom",
+          "prompt": "дом",
+          "answer": "dom",
+          "meaning": "house"
+        },
+        {
+          "id": "w_sup",
+          "prompt": "суп",
+          "answer": "sup",
+          "accept": [
+            "soop"
+          ],
+          "meaning": "soup"
+        },
+        {
+          "id": "w_stol",
+          "prompt": "стол",
+          "answer": "stol",
+          "meaning": "table"
+        }
+      ]
+    },
+    {
+      "id": "script_new_shapes_2",
+      "title": "New Shapes II",
+      "description": "Sounds English writes with two letters, and a few it doesn't have at all.",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "let_zh",
+          "prompt": "Ж ж",
+          "answer": "zh",
+          "hint": "zh: the s in \"pleasure\", said harder.",
+          "example": "жук",
+          "exampleMeaning": "beetle",
+          "audio": "ж"
+        },
+        {
+          "id": "let_j",
+          "prompt": "Й й",
+          "answer": "y",
+          "accept": [
+            "j",
+            "i",
+            "short i"
+          ],
+          "hint": "A y glide after a vowel: ай = \"eye\", ой = \"oy\", ей = \"ay\" in \"day\". И with a curved mark; И is a full \"ee\".",
+          "confusables": [
+            "let_i"
+          ],
+          "example": "мой",
+          "exampleMeaning": "my",
+          "audio": "й"
+        },
+        {
+          "id": "let_ts",
+          "prompt": "Ц ц",
+          "answer": "ts",
+          "hint": "ts as in \"cats\", even at the start of a word: цирк = tsirk. Like П with a tail.",
+          "confusables": [
+            "let_shch"
+          ],
+          "example": "цирк",
+          "exampleMeaning": "circus",
+          "audio": "ц"
+        },
+        {
+          "id": "let_ch",
+          "prompt": "Ч ч",
+          "answer": "ch",
+          "hint": "ch as in \"chip\". Looks like an upside-down h.",
+          "example": "чай",
+          "exampleMeaning": "tea",
+          "audio": "ч"
+        },
+        {
+          "id": "let_sh",
+          "prompt": "Ш ш",
+          "answer": "sh",
+          "hint": "sh as in \"shop\", tongue further back. Three prongs, no tail. Щ has a tail.",
+          "confusables": [
+            "let_shch"
+          ],
+          "example": "шум",
+          "exampleMeaning": "noise",
+          "audio": "ш"
+        },
+        {
+          "id": "let_shch",
+          "prompt": "Щ щ",
+          "answer": "shch",
+          "accept": [
+            "sch",
+            "shh",
+            "sh"
+          ],
+          "hint": "A long, soft sh: \"fresh sheep\" said fast. Not sh + ch. Ш with a tail.",
+          "confusables": [
+            "let_sh",
+            "let_ts"
+          ],
+          "example": "борщ",
+          "exampleMeaning": "borscht",
+          "audio": "щ"
+        },
+        {
+          "id": "let_y",
+          "prompt": "Ы ы",
+          "answer": "i (hard)",
+          "hint": "Say \"ee\", then pull your tongue back with lips spread. Only after hard consonants: мы, ты, сыр. быть (be) vs бить (beat).",
+          "example": "мы",
+          "exampleMeaning": "we",
+          "audio": "ы",
+          "accept": [
+            "y",
+            "i"
+          ],
+          "confusables": [
+            "let_i"
+          ]
+        },
+        {
+          "id": "let_e",
+          "prompt": "Э э",
+          "answer": "e",
+          "accept": [
+            "eh"
+          ],
+          "hint": "e as in \"met\", with no y. Mostly in это, эти and loanwords. Е adds a y.",
+          "confusables": [
+            "let_ye",
+            "let_z"
+          ],
+          "example": "это",
+          "exampleMeaning": "this",
+          "audio": "э"
+        },
+        {
+          "id": "w_chay",
+          "prompt": "чай",
+          "answer": "chay",
+          "accept": [
+            "chai",
+            "chaj"
+          ],
+          "meaning": "tea"
+        },
+        {
+          "id": "w_my",
+          "prompt": "мы",
+          "answer": "my",
+          "accept": [
+            "mi",
+            "mui"
+          ],
+          "meaning": "we"
+        },
+        {
+          "id": "w_eto",
+          "prompt": "это",
+          "answer": "eto",
+          "accept": [
+            "eta"
+          ],
+          "meaning": "this"
+        },
+        {
+          "id": "w_borshch",
+          "prompt": "борщ",
+          "answer": "borshch",
+          "accept": [
+            "borsch",
+            "borshh",
+            "borsh"
+          ],
+          "meaning": "borscht"
+        }
+      ]
+    },
+    {
+      "id": "script_iotated",
+      "title": "Y Vowels and Signs",
+      "description": "Each y vowel has a plain twin: а/я, у/ю, о/ё, э/е, ы/и. Then two signs with no sound.",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "let_ye",
+          "prompt": "Е е",
+          "answer": "ye",
+          "accept": [
+            "e",
+            "je"
+          ],
+          "hint": "ye as in \"yes\" at the start of a word. After a consonant it is e and softens it: нет = net, said nyet. Э is plain e.",
+          "confusables": [
+            "let_yo",
+            "let_e"
+          ],
+          "example": "нет",
+          "exampleMeaning": "no",
+          "audio": "е"
+        },
+        {
+          "id": "let_yo",
+          "prompt": "Ё ё",
+          "answer": "yo",
+          "accept": [
+            "jo"
+          ],
+          "hint": "yo as in \"York\". Always stressed. Often printed without dots: ёж appears as еж.",
+          "confusables": [
+            "let_ye"
+          ],
+          "example": "ёж",
+          "exampleMeaning": "hedgehog",
+          "audio": "ё"
+        },
+        {
+          "id": "let_yu",
+          "prompt": "Ю ю",
+          "answer": "yu",
+          "accept": [
+            "ju"
+          ],
+          "hint": "Like \"you\". After a consonant it softens it: люблю = lyublyu.",
+          "confusables": [
+            "let_ya"
+          ],
+          "example": "юг",
+          "exampleMeaning": "south",
+          "audio": "ю"
+        },
+        {
+          "id": "let_ya",
+          "prompt": "Я я",
+          "answer": "ya",
+          "accept": [
+            "ja"
+          ],
+          "hint": "ya as in \"yard\". Also the word for \"I\". After a consonant it softens it: моя. Looks like a backwards R.",
+          "confusables": [
+            "let_yu"
+          ],
+          "example": "яблоко",
+          "exampleMeaning": "apple",
+          "audio": "я"
+        },
+        {
+          "id": "let_soft",
+          "prompt": "Ь ь",
+          "answer": "soft sign",
+          "accept": [
+            "'",
+            "soft"
+          ],
+          "hint": "No sound. Makes the consonant before it soft: middle of the tongue raised, as if a faint y follows. мат (mat) vs мать (mother).",
+          "confusables": [
+            "let_hard",
+            "let_y"
+          ],
+          "example": "мать",
+          "exampleMeaning": "mother",
+          "audio": ""
+        },
+        {
+          "id": "let_hard",
+          "prompt": "Ъ ъ",
+          "answer": "hard sign",
+          "accept": [
+            "\"",
+            "hard"
+          ],
+          "hint": "No sound. Rare. Before е, ё, ю, я it keeps their y: съел = s-yel.",
+          "confusables": [
+            "let_soft"
+          ],
+          "example": "съел",
+          "exampleMeaning": "ate",
+          "audio": ""
+        },
+        {
+          "id": "w_net",
+          "prompt": "нет",
+          "answer": "net",
+          "accept": [
+            "nyet"
+          ],
+          "meaning": "no"
+        },
+        {
+          "id": "w_moya",
+          "prompt": "моя",
+          "answer": "moya",
+          "accept": [
+            "maya",
+            "moja"
+          ],
+          "meaning": "my (f.)"
+        },
+        {
+          "id": "w_yozh",
+          "prompt": "ёж",
+          "answer": "yozh",
+          "accept": [
+            "yosh",
+            "jozh"
+          ],
+          "meaning": "hedgehog"
+        },
+        {
+          "id": "w_yug",
+          "prompt": "юг",
+          "answer": "yug",
+          "accept": [
+            "yuk",
+            "jug"
+          ],
+          "meaning": "south"
+        },
+        {
+          "id": "w_mat",
+          "prompt": "мать",
+          "answer": "mat",
+          "accept": [
+            "mat'",
+            "matʹ"
+          ],
+          "meaning": "mother"
+        },
+        {
+          "id": "w_semya",
+          "prompt": "семья",
+          "answer": "semya",
+          "accept": [
+            "sem'ya",
+            "semja"
+          ],
+          "meaning": "family"
+        }
+      ]
+    }
+  ]
+}

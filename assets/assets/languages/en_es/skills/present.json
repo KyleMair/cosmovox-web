@@ -1,0 +1,529 @@
+{
+  "id": "present",
+  "name": "Presente",
+  "concept": "Presente simple y continuo",
+  "description": "Rutinas con el presente simple (she works, do you...?) y lo que pasa ahora con el continuo (I'm working).",
+  "icon": "verb",
+  "color": "#E0C84F",
+  "requires": {
+    "to_be": 6
+  },
+  "instructions": {
+    "choice": "¿Qué significa?",
+    "reverse_choice": "¿Qué frase en inglés corresponde?",
+    "typed": "Escríbelo en inglés",
+    "listen_choice": "¿Qué escuchaste?",
+    "speak": "Lee el ejemplo en voz alta",
+    "gap_fill": "Elige la forma correcta"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "Primer golpe: 25 fragmentos"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 fragmentos"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Forjador de verbos",
+      "label": "Título: Forjador de verbos"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 fragmentos"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 fragmentos"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Herrero del presente",
+      "label": "Título: Herrero del presente"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 fragmentos"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Maestro del presente",
+      "label": "Título: Maestro del presente"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pre_simple",
+      "title": "Presente simple",
+      "description": "I work, she works: la -s de la tercera persona. (A1)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pre_i_work",
+          "prompt": "trabajo",
+          "answer": "I work",
+          "audio": "I work",
+          "meaning": "el sujeto siempre va: nunca solo \"work\"",
+          "example": "I work in an office.",
+          "exampleMeaning": "Trabajo en una oficina.",
+          "cloze": "I [work] in an office.",
+          "clozeOptions": [
+            "works",
+            "working"
+          ],
+          "clozeMeaning": "Trabajo en una oficina."
+        },
+        {
+          "id": "pre_she_works",
+          "prompt": "ella trabaja",
+          "answer": "she works",
+          "audio": "she works",
+          "meaning": "he, she, it: añade -s",
+          "example": "She works at night.",
+          "exampleMeaning": "Trabaja de noche.",
+          "cloze": "She [works] at night.",
+          "clozeOptions": [
+            "work",
+            "working"
+          ],
+          "clozeMeaning": "Trabaja de noche."
+        },
+        {
+          "id": "pre_he_lives",
+          "prompt": "él vive",
+          "answer": "he lives",
+          "audio": "he lives",
+          "example": "He lives in Chicago.",
+          "exampleMeaning": "Vive en Chicago.",
+          "cloze": "He [lives] in Chicago.",
+          "clozeOptions": [
+            "live",
+            "living"
+          ],
+          "clozeMeaning": "Vive en Chicago."
+        },
+        {
+          "id": "pre_she_goes",
+          "prompt": "ella va",
+          "answer": "she goes",
+          "audio": "she goes",
+          "meaning": "go, do: añaden -es",
+          "example": "She goes to school by bike.",
+          "exampleMeaning": "Va a la escuela en bici.",
+          "cloze": "She [goes] to school by bike.",
+          "clozeOptions": [
+            "go",
+            "gos"
+          ],
+          "clozeMeaning": "Va a la escuela en bici."
+        },
+        {
+          "id": "pre_he_has",
+          "prompt": "él tiene",
+          "answer": "he has",
+          "audio": "he has",
+          "meaning": "have es irregular: has",
+          "example": "He has two cats.",
+          "exampleMeaning": "Tiene dos gatos.",
+          "cloze": "He [has] two cats.",
+          "clozeOptions": [
+            "have",
+            "haves"
+          ],
+          "clozeMeaning": "Tiene dos gatos."
+        },
+        {
+          "id": "pre_it_rains",
+          "prompt": "llueve",
+          "answer": "it rains",
+          "audio": "it rains",
+          "meaning": "el tiempo necesita it",
+          "example": "It rains a lot here.",
+          "exampleMeaning": "Llueve mucho aquí.",
+          "cloze": "It [rains] a lot here.",
+          "clozeOptions": [
+            "rain",
+            "raining"
+          ],
+          "clozeMeaning": "Llueve mucho aquí."
+        },
+        {
+          "id": "pre_we_study",
+          "prompt": "estudiamos",
+          "answer": "we study",
+          "audio": "we study",
+          "example": "We study English on Mondays.",
+          "exampleMeaning": "Estudiamos inglés los lunes.",
+          "cloze": "We [study] English on Mondays.",
+          "clozeOptions": [
+            "studies",
+            "studying"
+          ],
+          "clozeMeaning": "Estudiamos inglés los lunes."
+        }
+      ]
+    },
+    {
+      "id": "pre_do",
+      "title": "Do y does",
+      "description": "Preguntas y negativas con do. (A1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "pre_do_you",
+          "prompt": "¿tú...? (pregunta)",
+          "answer": "do you",
+          "audio": "do you",
+          "meaning": "las preguntas con verbos normales llevan do",
+          "example": "Do you like coffee?",
+          "exampleMeaning": "¿Te gusta el café?",
+          "cloze": "[Do] you like coffee?",
+          "clozeOptions": [
+            "Are",
+            "Does"
+          ],
+          "clozeMeaning": "¿Te gusta el café?"
+        },
+        {
+          "id": "pre_does_she",
+          "prompt": "¿ella...? (pregunta)",
+          "answer": "does she",
+          "audio": "does she",
+          "meaning": "con he, she, it: does, y el verbo sin -s",
+          "example": "Does she speak English?",
+          "exampleMeaning": "¿Habla inglés?",
+          "cloze": "[Does] she speak English?",
+          "clozeOptions": [
+            "Do",
+            "Is"
+          ],
+          "clozeMeaning": "¿Habla inglés?"
+        },
+        {
+          "id": "pre_i_dont",
+          "prompt": "no (yo)",
+          "answer": "I don't",
+          "audio": "I don't",
+          "meaning": "do not",
+          "example": "I don't eat meat.",
+          "exampleMeaning": "No como carne.",
+          "cloze": "I [don't] eat meat.",
+          "clozeOptions": [
+            "doesn't",
+            "no"
+          ],
+          "clozeMeaning": "No como carne."
+        },
+        {
+          "id": "pre_he_doesnt",
+          "prompt": "no (él)",
+          "answer": "he doesn't",
+          "audio": "he doesn't",
+          "meaning": "does not, y el verbo sin -s",
+          "example": "He doesn't drive.",
+          "exampleMeaning": "No maneja.",
+          "cloze": "He [doesn't] drive.",
+          "clozeOptions": [
+            "don't",
+            "no"
+          ],
+          "clozeMeaning": "No maneja."
+        },
+        {
+          "id": "pre_where_do",
+          "prompt": "¿dónde vives?",
+          "answer": "where do you live",
+          "audio": "where do you live",
+          "accept": [
+            "where do you live?"
+          ],
+          "example": "Where do you live?",
+          "exampleMeaning": "¿Dónde vives?",
+          "cloze": "Where [do] you live?",
+          "clozeOptions": [
+            "are",
+            "does"
+          ],
+          "clozeMeaning": "¿Dónde vives?"
+        },
+        {
+          "id": "pre_what_does",
+          "prompt": "¿qué significa?",
+          "answer": "what does it mean",
+          "audio": "what does it mean",
+          "example": "What does \"embarrassed\" mean?",
+          "exampleMeaning": "¿Qué significa \"embarrassed\"?",
+          "cloze": "What [does] it mean?",
+          "clozeOptions": [
+            "do",
+            "is"
+          ],
+          "clozeMeaning": "¿Qué significa \"embarrassed\"?"
+        }
+      ]
+    },
+    {
+      "id": "pre_continuous",
+      "title": "Ahora mismo: -ing",
+      "description": "I'm working, it's raining. (A1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pre_im_working",
+          "prompt": "estoy trabajando",
+          "answer": "I'm working",
+          "audio": "I'm working",
+          "accept": [
+            "i am working",
+            "im working"
+          ],
+          "meaning": "to be + -ing",
+          "example": "I'm working now.",
+          "exampleMeaning": "Estoy trabajando ahora.",
+          "cloze": "I'm [working] now.",
+          "clozeOptions": [
+            "work",
+            "works"
+          ],
+          "clozeMeaning": "Estoy trabajando ahora."
+        },
+        {
+          "id": "pre_its_raining",
+          "prompt": "está lloviendo",
+          "answer": "it's raining",
+          "audio": "it's raining",
+          "accept": [
+            "it is raining",
+            "its raining"
+          ],
+          "example": "Take an umbrella, it's raining.",
+          "exampleMeaning": "Lleva paraguas, está lloviendo.",
+          "cloze": "It's [raining].",
+          "clozeOptions": [
+            "rains",
+            "rain"
+          ],
+          "clozeMeaning": "Lleva paraguas, está lloviendo."
+        },
+        {
+          "id": "pre_shes_sleeping",
+          "prompt": "está durmiendo",
+          "answer": "she's sleeping",
+          "audio": "she's sleeping",
+          "accept": [
+            "she is sleeping",
+            "shes sleeping"
+          ],
+          "example": "Shh, she's sleeping.",
+          "exampleMeaning": "Shh, está durmiendo.",
+          "cloze": "She's [sleeping].",
+          "clozeOptions": [
+            "sleeps",
+            "sleep"
+          ],
+          "clozeMeaning": "Shh, está durmiendo."
+        },
+        {
+          "id": "pre_what_doing",
+          "prompt": "¿qué estás haciendo?",
+          "answer": "what are you doing",
+          "audio": "what are you doing",
+          "accept": [
+            "what are you doing?"
+          ],
+          "example": "What are you doing?",
+          "exampleMeaning": "¿Qué estás haciendo?",
+          "cloze": "What are you [doing]?",
+          "clozeOptions": [
+            "do",
+            "does"
+          ],
+          "clozeMeaning": "¿Qué estás haciendo?"
+        },
+        {
+          "id": "pre_every_day",
+          "prompt": "todos los días (rutina)",
+          "answer": "every day",
+          "audio": "every day",
+          "meaning": "rutinas: presente simple, no -ing",
+          "example": "I run every day.",
+          "exampleMeaning": "Corro todos los días.",
+          "cloze": "I [run] every day.",
+          "clozeOptions": [
+            "am running",
+            "running"
+          ],
+          "clozeMeaning": "Corro todos los días."
+        },
+        {
+          "id": "pre_right_now",
+          "prompt": "ahora mismo",
+          "answer": "right now",
+          "audio": "right now",
+          "meaning": "ahora mismo: -ing",
+          "example": "I'm running right now.",
+          "exampleMeaning": "Estoy corriendo ahora mismo.",
+          "cloze": "I'm [running] right now.",
+          "clozeOptions": [
+            "run",
+            "runs"
+          ],
+          "clozeMeaning": "Estoy corriendo ahora mismo."
+        }
+      ]
+    },
+    {
+      "id": "pre_like",
+      "title": "Like, want, need",
+      "description": "I like it: el gusto al revés. (A1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pre_i_like_it",
+          "prompt": "me gusta",
+          "answer": "I like it",
+          "audio": "I like it",
+          "meaning": "la persona va primero; it no se omite",
+          "example": "I like it a lot.",
+          "exampleMeaning": "Me gusta mucho.",
+          "cloze": "I [like] it a lot.",
+          "clozeOptions": [
+            "likes",
+            "liking"
+          ],
+          "clozeMeaning": "Me gusta mucho."
+        },
+        {
+          "id": "pre_she_likes",
+          "prompt": "le gusta (a ella)",
+          "answer": "she likes",
+          "audio": "she likes",
+          "example": "She likes dogs.",
+          "exampleMeaning": "Le gustan los perros.",
+          "cloze": "She [likes] dogs.",
+          "clozeOptions": [
+            "like",
+            "liking"
+          ],
+          "clozeMeaning": "Le gustan los perros."
+        },
+        {
+          "id": "pre_i_love",
+          "prompt": "me encanta",
+          "answer": "I love",
+          "audio": "I love",
+          "example": "I love this song.",
+          "exampleMeaning": "Me encanta esta canción.",
+          "cloze": "I [love] this song.",
+          "clozeOptions": [
+            "loves",
+            "loving"
+          ],
+          "clozeMeaning": "Me encanta esta canción."
+        },
+        {
+          "id": "pre_id_like",
+          "prompt": "quisiera",
+          "answer": "I'd like",
+          "audio": "I'd like",
+          "accept": [
+            "i would like",
+            "id like"
+          ],
+          "meaning": "más amable que I want",
+          "example": "I'd like a table for two.",
+          "exampleMeaning": "Quisiera una mesa para dos.",
+          "cloze": "[I'd like] a table for two.",
+          "clozeOptions": [
+            "I like",
+            "I liking"
+          ],
+          "clozeMeaning": "Quisiera una mesa para dos."
+        },
+        {
+          "id": "pre_want_to",
+          "prompt": "quiero ir",
+          "answer": "I want to go",
+          "audio": "I want to go",
+          "meaning": "want + to + verbo",
+          "example": "I want to go home.",
+          "exampleMeaning": "Quiero ir a casa.",
+          "cloze": "I want [to] go home.",
+          "clozeOptions": [
+            "for",
+            "go"
+          ],
+          "clozeMeaning": "Quiero ir a casa."
+        },
+        {
+          "id": "pre_need_to",
+          "prompt": "tengo que",
+          "answer": "I need to",
+          "audio": "I need to",
+          "meaning": "obligación: need to o have to",
+          "example": "I need to call my mom.",
+          "exampleMeaning": "Tengo que llamar a mi mamá.",
+          "cloze": "I need [to] call my mom.",
+          "clozeOptions": [
+            "for",
+            "that"
+          ],
+          "clozeMeaning": "Tengo que llamar a mi mamá."
+        }
+      ]
+    }
+  ]
+}

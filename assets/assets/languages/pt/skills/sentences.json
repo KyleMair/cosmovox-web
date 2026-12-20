@@ -1,0 +1,565 @@
+{
+  "id": "sentences",
+  "name": "Sentences",
+  "concept": "Putting it together",
+  "description": "Portuguese word order is close to English, but adjectives usually follow the noun and pronouns move around.",
+  "icon": "scroll",
+  "color": "#6A4C93",
+  "requires": {
+    "present": 10,
+    "negation": 6
+  },
+  "instructions": {
+    "choice": "What does this sentence mean?",
+    "reverse_choice": "Which sentence says this?",
+    "listen_choice": "Which sentence did you hear?",
+    "speak": "Read the sentence aloud",
+    "word_order": "Put the words in order"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Builder",
+      "label": "Title: Builder"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Architect",
+      "label": "Title: Architect"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Sentences",
+      "label": "Title: Master of Sentences"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "sen_basic",
+      "title": "First Sentences",
+      "description": "Simple statements. (A1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sen_moro_rio",
+          "prompt": "Eu moro em São Paulo.",
+          "answer": "I live in São Paulo.",
+          "exampleMeaning": "I live in São Paulo.",
+          "order": "Eu moro em São Paulo.",
+          "orderAccept": [
+            "Moro em São Paulo"
+          ]
+        },
+        {
+          "id": "sen_hoje_nao",
+          "prompt": "Hoje não trabalho.",
+          "answer": "I'm not working today.",
+          "exampleMeaning": "I'm not working today.",
+          "order": "Hoje não trabalho.",
+          "orderAccept": [
+            "Não trabalho hoje"
+          ]
+        },
+        {
+          "id": "sen_amanha_vamos",
+          "prompt": "Amanhã vamos para Salvador.",
+          "answer": "Tomorrow we're going to Salvador.",
+          "exampleMeaning": "Tomorrow we're going to Salvador.",
+          "order": "Amanhã vamos para Salvador.",
+          "orderAccept": [
+            "Vamos para Salvador amanhã"
+          ]
+        },
+        {
+          "id": "sen_livro_bom",
+          "prompt": "O livro é muito bom.",
+          "answer": "The book is very good.",
+          "exampleMeaning": "The book is very good.",
+          "order": "O livro é muito bom."
+        },
+        {
+          "id": "sen_carro_vermelho",
+          "prompt": "Tenho um carro vermelho.",
+          "answer": "I have a red car.",
+          "exampleMeaning": "I have a red car.",
+          "order": "Tenho um carro vermelho.",
+          "meaning": "the adjective follows the noun"
+        },
+        {
+          "id": "sen_tem_tempo",
+          "prompt": "Você tem tempo hoje?",
+          "answer": "Do you have time today?",
+          "exampleMeaning": "Do you have time today?",
+          "order": "Você tem tempo hoje?"
+        }
+      ]
+    },
+    {
+      "id": "sen_modal",
+      "title": "Wants and Plans",
+      "description": "Modals and ir + infinitive. (A1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "sen_sei_nadar",
+          "prompt": "Eu sei nadar muito bem.",
+          "answer": "I can swim very well.",
+          "exampleMeaning": "I can swim very well.",
+          "order": "Eu sei nadar muito bem."
+        },
+        {
+          "id": "sen_temos_que",
+          "prompt": "Temos que trabalhar hoje.",
+          "answer": "We have to work today.",
+          "exampleMeaning": "We have to work today.",
+          "order": "Temos que trabalhar hoje.",
+          "orderAccept": [
+            "Hoje temos que trabalhar"
+          ]
+        },
+        {
+          "id": "sen_quer_comprar",
+          "prompt": "Ele quer comprar uma casa.",
+          "answer": "He wants to buy a house.",
+          "exampleMeaning": "He wants to buy a house.",
+          "order": "Ele quer comprar uma casa."
+        },
+        {
+          "id": "sen_queria_pagar",
+          "prompt": "Queria pagar, por favor.",
+          "answer": "I'd like to pay, please.",
+          "exampleMeaning": "I'd like to pay, please.",
+          "order": "Queria pagar, por favor."
+        },
+        {
+          "id": "sen_pode_ajudar",
+          "prompt": "Você pode me ajudar?",
+          "answer": "Can you help me?",
+          "exampleMeaning": "Can you help me?",
+          "order": "Você pode me ajudar?"
+        },
+        {
+          "id": "sen_vou_viajar",
+          "prompt": "Vou viajar no sábado.",
+          "answer": "I'm going to travel on Saturday.",
+          "exampleMeaning": "I'm going to travel on Saturday.",
+          "order": "Vou viajar no sábado.",
+          "orderAccept": [
+            "No sábado vou viajar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sen_daily",
+      "title": "A Day",
+      "description": "Daily life. (A1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sen_acordo",
+          "prompt": "Acordo às sete horas.",
+          "answer": "I wake up at seven.",
+          "exampleMeaning": "I wake up at seven.",
+          "order": "Acordo às sete horas."
+        },
+        {
+          "id": "sen_cafe_manha",
+          "prompt": "Tomo café da manhã em casa.",
+          "answer": "I have breakfast at home.",
+          "exampleMeaning": "I have breakfast at home.",
+          "order": "Tomo café da manhã em casa."
+        },
+        {
+          "id": "sen_onibus",
+          "prompt": "Vou para o trabalho de ônibus.",
+          "answer": "I go to work by bus.",
+          "exampleMeaning": "I go to work by bus.",
+          "order": "Vou para o trabalho de ônibus."
+        },
+        {
+          "id": "sen_noite",
+          "prompt": "À noite vejo televisão.",
+          "answer": "In the evening I watch television.",
+          "exampleMeaning": "In the evening I watch television.",
+          "order": "À noite vejo televisão.",
+          "orderAccept": [
+            "Vejo televisão à noite"
+          ]
+        },
+        {
+          "id": "sen_fim_semana",
+          "prompt": "No fim de semana durmo muito.",
+          "answer": "At the weekend I sleep a lot.",
+          "exampleMeaning": "At the weekend I sleep a lot.",
+          "order": "No fim de semana durmo muito.",
+          "orderAccept": [
+            "Durmo muito no fim de semana"
+          ]
+        },
+        {
+          "id": "sen_cama",
+          "prompt": "Agora vou para a cama.",
+          "answer": "I'm going to bed now.",
+          "exampleMeaning": "I'm going to bed now.",
+          "order": "Agora vou para a cama.",
+          "orderAccept": [
+            "Vou para a cama agora"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sen_a2",
+      "title": "Telling What Happened",
+      "description": "Past and pronouns. (A2)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sen_a2_ontem",
+          "prompt": "Ontem fui ao cinema.",
+          "answer": "Yesterday I went to the cinema.",
+          "exampleMeaning": "Yesterday I went to the cinema.",
+          "order": "Ontem fui ao cinema.",
+          "orderAccept": [
+            "Fui ao cinema ontem"
+          ]
+        },
+        {
+          "id": "sen_a2_pizza",
+          "prompt": "Comemos uma pizza ótima.",
+          "answer": "We ate a great pizza.",
+          "exampleMeaning": "We ate a great pizza.",
+          "order": "Comemos uma pizza ótima."
+        },
+        {
+          "id": "sen_a2_crianca",
+          "prompt": "Quando era criança, brincava na rua.",
+          "answer": "When I was a child, I played in the street.",
+          "exampleMeaning": "When I was a child, I played in the street.",
+          "order": "Quando era criança, brincava na rua."
+        },
+        {
+          "id": "sen_a2_chovia",
+          "prompt": "Chovia e fazia frio.",
+          "answer": "It was raining and it was cold.",
+          "exampleMeaning": "It was raining and it was cold.",
+          "order": "Chovia e fazia frio."
+        },
+        {
+          "id": "sen_a2_vi_ele",
+          "prompt": "Vi ele ontem à noite.",
+          "answer": "I saw him last night.",
+          "exampleMeaning": "I saw him last night.",
+          "order": "Vi ele ontem à noite."
+        },
+        {
+          "id": "sen_a2_ha_dois",
+          "prompt": "Cheguei aqui há dois anos.",
+          "answer": "I arrived here two years ago.",
+          "exampleMeaning": "I arrived here two years ago.",
+          "order": "Cheguei aqui há dois anos."
+        },
+        {
+          "id": "sen_a2_melhor",
+          "prompt": "É o melhor restaurante da cidade.",
+          "answer": "It's the best restaurant in town.",
+          "exampleMeaning": "It's the best restaurant in town.",
+          "order": "É o melhor restaurante da cidade."
+        },
+        {
+          "id": "sen_a2_estou",
+          "prompt": "Estou trabalhando em casa hoje.",
+          "answer": "I'm working from home today.",
+          "exampleMeaning": "I'm working from home today.",
+          "order": "Estou trabalhando em casa hoje."
+        }
+      ]
+    },
+    {
+      "id": "sen_b1",
+      "title": "Longer Sentences",
+      "description": "Wishes, plans, conditions. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sen_b1_espero",
+          "prompt": "Espero que você esteja bem.",
+          "answer": "I hope you are well.",
+          "exampleMeaning": "I hope you are well.",
+          "order": "Espero que você esteja bem."
+        },
+        {
+          "id": "sen_b1_quando",
+          "prompt": "Quando eu tiver tempo, eu ligo.",
+          "answer": "When I have time, I'll call.",
+          "exampleMeaning": "When I have time, I'll call.",
+          "order": "Quando eu tiver tempo, eu ligo."
+        },
+        {
+          "id": "sen_b1_se_quiser",
+          "prompt": "Se você quiser, a gente vai.",
+          "answer": "If you want, we'll go.",
+          "exampleMeaning": "If you want, we'll go.",
+          "order": "Se você quiser, a gente vai."
+        },
+        {
+          "id": "sen_b1_gostaria",
+          "prompt": "Eu gostaria de morar na praia.",
+          "answer": "I'd like to live by the beach.",
+          "exampleMeaning": "I'd like to live by the beach.",
+          "order": "Eu gostaria de morar na praia."
+        },
+        {
+          "id": "sen_b1_onde",
+          "prompt": "É a cidade onde eu nasci.",
+          "answer": "It's the city where I was born.",
+          "exampleMeaning": "It's the city where I was born.",
+          "order": "É a cidade onde eu nasci."
+        },
+        {
+          "id": "sen_b1_tinha",
+          "prompt": "Eu já tinha comido.",
+          "answer": "I had already eaten.",
+          "exampleMeaning": "I had already eaten.",
+          "order": "Eu já tinha comido."
+        },
+        {
+          "id": "sen_b1_embora",
+          "prompt": "Embora esteja cansado, vou sair.",
+          "answer": "Although I'm tired, I'm going out.",
+          "exampleMeaning": "Although I'm tired, I'm going out.",
+          "order": "Embora esteja cansado, vou sair."
+        },
+        {
+          "id": "sen_b1_hora",
+          "prompt": "Está na hora de irmos.",
+          "answer": "It's time for us to go.",
+          "exampleMeaning": "It's time for us to go.",
+          "order": "Está na hora de irmos."
+        }
+      ]
+    },
+    {
+      "id": "sen_b2",
+      "title": "Complex Sentences",
+      "description": "If, passive, reports. (B2)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sen_b2_fosse",
+          "prompt": "Se eu fosse você, iria.",
+          "answer": "If I were you, I'd go.",
+          "exampleMeaning": "If I were you, I'd go.",
+          "order": "Se eu fosse você, iria."
+        },
+        {
+          "id": "sen_b2_sabido",
+          "prompt": "Se tivesse sabido, teria vindo.",
+          "answer": "If I had known, I would have come.",
+          "exampleMeaning": "If I had known, I would have come.",
+          "order": "Se tivesse sabido, teria vindo."
+        },
+        {
+          "id": "sen_b2_construida",
+          "prompt": "A ponte foi construída em 1974.",
+          "answer": "The bridge was built in 1974.",
+          "exampleMeaning": "The bridge was built in 1974.",
+          "order": "A ponte foi construída em 1974."
+        },
+        {
+          "id": "sen_b2_vende_se",
+          "prompt": "Vende-se casa com piscina.",
+          "answer": "House with pool for sale.",
+          "exampleMeaning": "House with pool for sale.",
+          "order": "Vende-se casa com piscina."
+        },
+        {
+          "id": "sen_b2_disse",
+          "prompt": "Ela disse que viria amanhã.",
+          "answer": "She said she would come tomorrow.",
+          "exampleMeaning": "She said she would come tomorrow.",
+          "order": "Ela disse que viria amanhã."
+        },
+        {
+          "id": "sen_b2_contanto",
+          "prompt": "Eu vou, contanto que você dirija.",
+          "answer": "I'll go, as long as you drive.",
+          "exampleMeaning": "I'll go, as long as you drive.",
+          "order": "Eu vou, contanto que você dirija."
+        },
+        {
+          "id": "sen_b2_quem_dera",
+          "prompt": "Quem dera eu pudesse ir!",
+          "answer": "If only I could go!",
+          "exampleMeaning": "If only I could go!",
+          "order": "Quem dera eu pudesse ir!"
+        },
+        {
+          "id": "sen_b2_ficha",
+          "prompt": "Só agora caiu a ficha.",
+          "answer": "It's only just sunk in.",
+          "exampleMeaning": "It's only just sunk in.",
+          "order": "Só agora caiu a ficha."
+        }
+      ]
+    },
+    {
+      "id": "sen_c1",
+      "title": "Advanced Sentences",
+      "description": "Everything together. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "sen_c1_terminado",
+          "prompt": "Terminado o trabalho, saímos.",
+          "answer": "Once the work was done, we went out.",
+          "exampleMeaning": "Once the work was done, we went out.",
+          "order": "Terminado o trabalho, saímos."
+        },
+        {
+          "id": "sen_c1_mesmo_sendo",
+          "prompt": "Mesmo sendo tarde, continuou.",
+          "answer": "Even though it was late, he carried on.",
+          "exampleMeaning": "Even though it was late, he carried on.",
+          "order": "Mesmo sendo tarde, continuou."
+        },
+        {
+          "id": "sen_c1_e_que",
+          "prompt": "O que é que você quer?",
+          "answer": "What is it that you want?",
+          "exampleMeaning": "What is it that you want?",
+          "order": "O que é que você quer?"
+        },
+        {
+          "id": "sen_c1_far_se_a",
+          "prompt": "A reunião far-se-á amanhã.",
+          "answer": "The meeting will take place tomorrow.",
+          "exampleMeaning": "The meeting will take place tomorrow.",
+          "order": "A reunião far-se-á amanhã."
+        },
+        {
+          "id": "sen_c1_sera_que",
+          "prompt": "Será que ele vem hoje?",
+          "answer": "I wonder if he is coming today.",
+          "exampleMeaning": "I wonder if he is coming today.",
+          "order": "Será que ele vem hoje?"
+        },
+        {
+          "id": "sen_c1_cafezinho",
+          "prompt": "Aceita um cafezinho, por acaso?",
+          "answer": "Would you like a coffee, by any chance?",
+          "exampleMeaning": "Would you like a coffee, by any chance?",
+          "order": "Aceita um cafezinho, por acaso?"
+        },
+        {
+          "id": "sen_c1_grego",
+          "prompt": "Sinceramente, isso para mim é grego.",
+          "answer": "Honestly, it's all Greek to me.",
+          "exampleMeaning": "Honestly, it's all Greek to me.",
+          "order": "Sinceramente, isso para mim é grego."
+        },
+        {
+          "id": "sen_c1_errando",
+          "prompt": "Afinal, é errando que se aprende.",
+          "answer": "After all, you learn from mistakes.",
+          "exampleMeaning": "After all, you learn from mistakes.",
+          "order": "Afinal, é errando que se aprende."
+        }
+      ]
+    }
+  ]
+}

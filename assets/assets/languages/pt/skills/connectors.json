@@ -1,0 +1,386 @@
+{
+  "id": "connectors",
+  "name": "Connectors and Reports",
+  "concept": "no entanto, contanto que; ele disse que",
+  "description": "The words that build an argument, and how tenses shift when you report what someone said.",
+  "icon": "link",
+  "color": "#3A86FF",
+  "requires": {
+    "subjuntivo": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Linker",
+      "label": "Title: Linker"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Debater",
+      "label": "Title: Debater"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Connection",
+      "label": "Title: Master of Connection"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "con_args",
+      "title": "Building an Argument",
+      "description": "portanto, no entanto, contanto que. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "con_portanto",
+          "prompt": "therefore",
+          "answer": "portanto",
+          "audio": "portanto",
+          "example": "Está chovendo, portanto vamos ficar.",
+          "exampleMeaning": "It's raining, therefore we'll stay.",
+          "cloze": "Está chovendo, [portanto] vamos ficar.",
+          "clozeOptions": [
+            "embora",
+            "contanto"
+          ],
+          "clozeMeaning": "It's raining, therefore we'll stay."
+        },
+        {
+          "id": "con_no_entanto",
+          "prompt": "however",
+          "answer": "no entanto",
+          "audio": "no entanto",
+          "example": "É caro; no entanto, vale a pena.",
+          "exampleMeaning": "It's expensive; however, it's worth it.",
+          "cloze": "É caro; no [entanto], vale a pena.",
+          "clozeOptions": [
+            "caso",
+            "fim"
+          ],
+          "clozeMeaning": "It's expensive; however, it's worth it."
+        },
+        {
+          "id": "con_contanto_que",
+          "prompt": "as long as",
+          "answer": "contanto que",
+          "audio": "contanto que",
+          "meaning": "contanto que + subjunctive",
+          "example": "Pode sair, contanto que volte cedo.",
+          "exampleMeaning": "You can go out as long as you come back early.",
+          "cloze": "Pode sair, [contanto] que volte cedo.",
+          "clozeOptions": [
+            "portanto",
+            "embora"
+          ],
+          "clozeMeaning": "You can go out as long as you come back early."
+        },
+        {
+          "id": "con_visto_que",
+          "prompt": "given that",
+          "answer": "visto que",
+          "audio": "visto que",
+          "example": "Visto que você está aqui, me ajude.",
+          "exampleMeaning": "Given that you're here, help me.",
+          "cloze": "[Visto] que você está aqui, me ajude.",
+          "clozeOptions": [
+            "Dado",
+            "Posto"
+          ],
+          "clozeMeaning": "Given that you're here, help me."
+        },
+        {
+          "id": "con_ou_seja",
+          "prompt": "in other words; that is",
+          "answer": "ou seja",
+          "audio": "ou seja",
+          "example": "Ele saiu às oito, ou seja, já chegou.",
+          "exampleMeaning": "He left at eight, so he's already arrived.",
+          "cloze": "Ele saiu às oito, ou [seja], já chegou.",
+          "clozeOptions": [
+            "for",
+            "é"
+          ],
+          "clozeMeaning": "He left at eight, so he's already arrived."
+        },
+        {
+          "id": "con_alem_disso",
+          "prompt": "besides; moreover",
+          "answer": "além disso",
+          "audio": "além disso",
+          "example": "É barato e, além disso, é perto.",
+          "exampleMeaning": "It's cheap and, besides, it's close.",
+          "cloze": "É barato e, [além] disso, é perto.",
+          "clozeOptions": [
+            "apesar",
+            "antes"
+          ],
+          "clozeMeaning": "It's cheap and, besides, it's close."
+        }
+      ]
+    },
+    {
+      "id": "con_report",
+      "title": "Reported Speech",
+      "description": "Ele disse que… (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "con_disse_que_estava",
+          "prompt": "said (he) was",
+          "answer": "disse que estava",
+          "audio": "disse que estava",
+          "meaning": "está → estava",
+          "example": "Ele disse que estava cansado.",
+          "exampleMeaning": "He said he was tired.",
+          "cloze": "Ele disse que [estava] cansado.",
+          "clozeOptions": [
+            "está",
+            "esteve"
+          ],
+          "clozeMeaning": "He said he was tired."
+        },
+        {
+          "id": "con_disse_que_viria",
+          "prompt": "said (he) would come",
+          "answer": "disse que viria",
+          "audio": "disse que viria",
+          "meaning": "future → conditional",
+          "example": "Ela disse que viria amanhã.",
+          "exampleMeaning": "She said she would come tomorrow.",
+          "cloze": "Ela disse que [viria] amanhã.",
+          "clozeOptions": [
+            "virá",
+            "vem"
+          ],
+          "clozeMeaning": "She said she would come tomorrow."
+        },
+        {
+          "id": "con_disse_que_tinha",
+          "prompt": "said (he) had done",
+          "answer": "disse que tinha feito",
+          "audio": "disse que tinha feito",
+          "meaning": "perfeito → tinha + participle",
+          "example": "Disse que tinha feito tudo.",
+          "exampleMeaning": "He said he had done everything.",
+          "cloze": "Disse que [tinha] feito tudo.",
+          "clozeOptions": [
+            "tem",
+            "teve"
+          ],
+          "clozeMeaning": "He said he had done everything."
+        },
+        {
+          "id": "con_perguntou_se",
+          "prompt": "asked whether",
+          "answer": "perguntou se",
+          "audio": "perguntou se",
+          "example": "Ele perguntou se eu estava com fome.",
+          "exampleMeaning": "He asked whether I was hungry.",
+          "cloze": "Ele perguntou [se] eu estava com fome.",
+          "clozeOptions": [
+            "que",
+            "quando"
+          ],
+          "clozeMeaning": "He asked whether I was hungry."
+        },
+        {
+          "id": "con_pediu_para",
+          "prompt": "asked me to wait",
+          "answer": "pediu para eu esperar",
+          "audio": "pediu para eu esperar",
+          "meaning": "Brazil: pedir para + infinitive",
+          "example": "Ele pediu para eu esperar.",
+          "exampleMeaning": "He asked me to wait.",
+          "cloze": "Ele pediu [para] eu esperar.",
+          "clozeOptions": [
+            "de",
+            "que"
+          ],
+          "clozeMeaning": "He asked me to wait."
+        },
+        {
+          "id": "con_naquele_dia",
+          "prompt": "that day",
+          "answer": "naquele dia",
+          "audio": "naquele dia",
+          "meaning": "hoje → naquele dia",
+          "example": "Disse que naquele dia estava ocupado.",
+          "exampleMeaning": "He said he was busy that day.",
+          "cloze": "Disse que [naquele] dia estava ocupado.",
+          "clozeOptions": [
+            "neste",
+            "hoje"
+          ],
+          "clozeMeaning": "He said he was busy that day."
+        }
+      ]
+    },
+    {
+      "id": "con_c1",
+      "title": "Precise Connectors",
+      "description": "conquanto, outrossim, porquanto. (C1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "con_caso_contrario",
+          "prompt": "otherwise",
+          "answer": "caso contrário",
+          "audio": "caso contrário",
+          "example": "Apresse-se; caso contrário, perderemos o trem.",
+          "exampleMeaning": "Hurry up; otherwise we'll miss the train.",
+          "cloze": "Apresse-se; caso [contrário], perderemos o trem.",
+          "clozeOptions": [
+            "oposto",
+            "diferente"
+          ],
+          "clozeMeaning": "Hurry up; otherwise we'll miss the train."
+        },
+        {
+          "id": "con_ao_passo_que",
+          "prompt": "whereas",
+          "answer": "ao passo que",
+          "audio": "ao passo que",
+          "example": "Ele é cauteloso, ao passo que ela arrisca.",
+          "exampleMeaning": "He is cautious, whereas she takes risks.",
+          "cloze": "Ele é cauteloso, ao [passo] que ela arrisca.",
+          "clozeOptions": [
+            "ponto",
+            "tempo"
+          ],
+          "clozeMeaning": "He is cautious, whereas she takes risks."
+        },
+        {
+          "id": "con_na_medida_em_que",
+          "prompt": "insofar as",
+          "answer": "na medida em que",
+          "audio": "na medida em que",
+          "example": "Ajuda, na medida em que esclarece.",
+          "exampleMeaning": "It helps insofar as it clarifies.",
+          "cloze": "Ajuda, na [medida] em que esclarece.",
+          "clozeOptions": [
+            "forma",
+            "hora"
+          ],
+          "clozeMeaning": "It helps insofar as it clarifies."
+        },
+        {
+          "id": "con_logo",
+          "prompt": "therefore (formal)",
+          "answer": "logo",
+          "audio": "logo",
+          "example": "Penso, logo existo.",
+          "exampleMeaning": "I think, therefore I am.",
+          "cloze": "Penso, [logo] existo.",
+          "clozeOptions": [
+            "embora",
+            "contudo"
+          ],
+          "clozeMeaning": "I think, therefore I am."
+        },
+        {
+          "id": "con_contudo",
+          "prompt": "nevertheless",
+          "answer": "contudo",
+          "audio": "contudo",
+          "example": "Estava doente; contudo, veio.",
+          "exampleMeaning": "He was ill; nevertheless, he came.",
+          "cloze": "Estava doente; [contudo], veio.",
+          "clozeOptions": [
+            "portanto",
+            "logo"
+          ],
+          "clozeMeaning": "He was ill; nevertheless, he came."
+        },
+        {
+          "id": "con_tanto_que",
+          "prompt": "so much so that",
+          "answer": "tanto que",
+          "audio": "tanto que",
+          "example": "Estava exausto, tanto que dormiu no sofá.",
+          "exampleMeaning": "He was exhausted, so much so that he slept on the sofa.",
+          "cloze": "Estava exausto, [tanto] que dormiu no sofá.",
+          "clozeOptions": [
+            "tão",
+            "muito"
+          ],
+          "clozeMeaning": "He was exhausted, so much so that he slept on the sofa."
+        }
+      ]
+    }
+  ]
+}

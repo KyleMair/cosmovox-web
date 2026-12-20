@@ -1,0 +1,285 @@
+{
+  "id": "genitive",
+  "name": "Genitive",
+  "concept": "des Mannes, der Frau; wegen, trotz",
+  "description": "The genitive shows belonging (das Auto des Vaters) and follows wegen, trotz, während and statt in careful German.",
+  "icon": "cube",
+  "color": "#8338EC",
+  "requires": {
+    "adj_endings": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Possessor",
+      "label": "Title: Possessor"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Case Collector",
+      "label": "Title: Case Collector"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Genitive",
+      "label": "Title: Master of the Genitive"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "gen_forms",
+      "title": "des and der",
+      "description": "Belonging. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "gen_des_vaters",
+          "prompt": "the father's car",
+          "answer": "das Auto des Vaters",
+          "audio": "das Auto des Vaters",
+          "meaning": "der/das → des + -s",
+          "example": "Das Auto des Vaters ist neu.",
+          "exampleMeaning": "The father's car is new.",
+          "cloze": "Das Auto [des] Vaters ist neu.",
+          "clozeOptions": [
+            "dem",
+            "der"
+          ],
+          "clozeMeaning": "The father's car is new."
+        },
+        {
+          "id": "gen_der_frau",
+          "prompt": "the woman's bag",
+          "answer": "die Tasche der Frau",
+          "audio": "die Tasche der Frau",
+          "meaning": "die → der",
+          "example": "Die Tasche der Frau ist weg.",
+          "exampleMeaning": "The woman's bag is gone.",
+          "cloze": "Die Tasche [der] Frau ist weg.",
+          "clozeOptions": [
+            "die",
+            "des"
+          ],
+          "clozeMeaning": "The woman's bag is gone."
+        },
+        {
+          "id": "gen_des_hauses",
+          "prompt": "the roof of the house",
+          "answer": "das Dach des Hauses",
+          "audio": "das Dach des Hauses",
+          "meaning": "short nouns: -es",
+          "example": "Das Dach des Hauses ist kaputt.",
+          "exampleMeaning": "The roof of the house is broken.",
+          "cloze": "Das Dach des [Hauses] ist kaputt.",
+          "clozeOptions": [
+            "Haus",
+            "Hauser"
+          ],
+          "clozeMeaning": "The roof of the house is broken."
+        },
+        {
+          "id": "gen_der_kinder",
+          "prompt": "the children's toys",
+          "answer": "die Spielsachen der Kinder",
+          "audio": "die Spielsachen der Kinder",
+          "meaning": "plural: der",
+          "example": "Die Spielsachen der Kinder liegen überall.",
+          "exampleMeaning": "The children's toys are lying everywhere.",
+          "cloze": "Die Spielsachen [der] Kinder liegen überall.",
+          "clozeOptions": [
+            "den",
+            "die"
+          ],
+          "clozeMeaning": "The children's toys are lying everywhere."
+        },
+        {
+          "id": "gen_eines",
+          "prompt": "one day",
+          "answer": "eines Tages",
+          "audio": "eines Tages",
+          "meaning": "ein → eines",
+          "example": "Eines Tages wirst du es verstehen.",
+          "exampleMeaning": "One day you will understand.",
+          "cloze": "[Eines] Tages wirst du es verstehen.",
+          "clozeOptions": [
+            "Einem",
+            "Einen"
+          ],
+          "clozeMeaning": "One day you will understand."
+        },
+        {
+          "id": "gen_annas",
+          "prompt": "Anna's brother",
+          "answer": "Annas Bruder",
+          "audio": "Annas Bruder",
+          "meaning": "names: just -s, no apostrophe",
+          "example": "Annas Bruder wohnt in Wien.",
+          "exampleMeaning": "Anna's brother lives in Vienna.",
+          "cloze": "[Annas] Bruder wohnt in Wien.",
+          "clozeOptions": [
+            "Anna's",
+            "Anna"
+          ],
+          "clozeMeaning": "Anna's brother lives in Vienna."
+        }
+      ]
+    },
+    {
+      "id": "gen_prep",
+      "title": "wegen, trotz, während",
+      "description": "Genitive prepositions. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "gen_wegen",
+          "prompt": "because of the weather",
+          "answer": "wegen des Wetters",
+          "audio": "wegen des Wetters",
+          "example": "Wegen des Wetters bleiben wir zu Hause.",
+          "exampleMeaning": "Because of the weather we're staying at home.",
+          "cloze": "[Wegen] des Wetters bleiben wir zu Hause.",
+          "clozeOptions": [
+            "Trotz",
+            "Statt"
+          ],
+          "clozeMeaning": "Because of the weather we're staying at home."
+        },
+        {
+          "id": "gen_trotz",
+          "prompt": "despite the rain",
+          "answer": "trotz des Regens",
+          "audio": "trotz des Regens",
+          "example": "Trotz des Regens gingen wir spazieren.",
+          "exampleMeaning": "Despite the rain we went for a walk.",
+          "cloze": "[Trotz] des Regens gingen wir spazieren.",
+          "clozeOptions": [
+            "Wegen",
+            "Während"
+          ],
+          "clozeMeaning": "Despite the rain we went for a walk."
+        },
+        {
+          "id": "gen_waehrend",
+          "prompt": "during the meal",
+          "answer": "während des Essens",
+          "audio": "während des Essens",
+          "example": "Während des Essens klingelte das Telefon.",
+          "exampleMeaning": "The phone rang during the meal.",
+          "cloze": "[Während] des Essens klingelte das Telefon.",
+          "clozeOptions": [
+            "Wegen",
+            "Trotz"
+          ],
+          "clozeMeaning": "The phone rang during the meal."
+        },
+        {
+          "id": "gen_statt",
+          "prompt": "instead of a car",
+          "answer": "statt eines Autos",
+          "audio": "statt eines Autos",
+          "example": "Statt eines Autos kaufte er ein Fahrrad.",
+          "exampleMeaning": "Instead of a car he bought a bike.",
+          "cloze": "[Statt] eines Autos kaufte er ein Fahrrad.",
+          "clozeOptions": [
+            "Trotz",
+            "Wegen"
+          ],
+          "clozeMeaning": "Instead of a car he bought a bike."
+        },
+        {
+          "id": "gen_innerhalb",
+          "prompt": "within a week",
+          "answer": "innerhalb einer Woche",
+          "audio": "innerhalb einer Woche",
+          "example": "Die Antwort kommt innerhalb einer Woche.",
+          "exampleMeaning": "The answer will come within a week.",
+          "cloze": "Die Antwort kommt [innerhalb] einer Woche.",
+          "clozeOptions": [
+            "außerhalb",
+            "während"
+          ],
+          "clozeMeaning": "The answer will come within a week."
+        },
+        {
+          "id": "gen_aufgrund",
+          "prompt": "due to",
+          "answer": "aufgrund",
+          "audio": "aufgrund",
+          "meaning": "formal wegen",
+          "example": "Aufgrund eines Fehlers fiel der Zug aus.",
+          "exampleMeaning": "Due to a fault the train was cancelled.",
+          "cloze": "[Aufgrund] eines Fehlers fiel der Zug aus.",
+          "clozeOptions": [
+            "Trotz",
+            "Statt"
+          ],
+          "clozeMeaning": "Due to a fault the train was cancelled."
+        }
+      ]
+    }
+  ]
+}

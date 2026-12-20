@@ -1,0 +1,387 @@
+{
+  "id": "nuance",
+  "name": "Spoken Nuance",
+  "concept": "mica, pure, dislocation, emphasis",
+  "description": "What makes Italian sound native: little words like mica and pure, moving the topic to the front, and the tone of real speech.",
+  "icon": "speech",
+  "color": "#6D597A",
+  "requires": {
+    "remoto": 10,
+    "connectors": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Mood Reader",
+      "label": "Title: Mood Reader"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Native Ear",
+      "label": "Title: Native Ear"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Tone",
+      "label": "Title: Master of Tone"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "nua_particles",
+      "title": "Little Words",
+      "description": "mica, pure, mai, proprio. (C1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "nua_mica",
+          "prompt": "it's hardly; it's not at all",
+          "answer": "non è mica",
+          "audio": "non è mica",
+          "meaning": "mica strengthens the no",
+          "example": "Non è mica facile!",
+          "exampleMeaning": "It's not easy at all!",
+          "cloze": "Non è [mica] facile!",
+          "clozeOptions": [
+            "pure",
+            "proprio"
+          ],
+          "clozeMeaning": "It's not easy at all!"
+        },
+        {
+          "id": "nua_pure",
+          "prompt": "go ahead; also",
+          "answer": "pure",
+          "audio": "pure",
+          "meaning": "pure: permission",
+          "example": "Entri pure!",
+          "exampleMeaning": "Do come in!",
+          "cloze": "Entri [pure]!",
+          "clozeOptions": [
+            "mica",
+            "già"
+          ],
+          "clozeMeaning": "Do come in!"
+        },
+        {
+          "id": "nua_proprio",
+          "prompt": "really; exactly",
+          "answer": "proprio",
+          "audio": "proprio",
+          "example": "È proprio quello che cercavo.",
+          "exampleMeaning": "It's exactly what I was looking for.",
+          "cloze": "È [proprio] quello che cercavo.",
+          "clozeOptions": [
+            "mica",
+            "pure"
+          ],
+          "clozeMeaning": "It's exactly what I was looking for."
+        },
+        {
+          "id": "nua_mai_b",
+          "prompt": "how come",
+          "answer": "come mai",
+          "audio": "come mai",
+          "meaning": "come mai: surprised why",
+          "example": "Come mai sei qui?",
+          "exampleMeaning": "How come you are here?",
+          "cloze": "Come [mai] sei qui?",
+          "clozeOptions": [
+            "mica",
+            "già"
+          ],
+          "clozeMeaning": "How come you are here?"
+        },
+        {
+          "id": "nua_altro_che",
+          "prompt": "you bet; far from",
+          "answer": "altro che",
+          "audio": "altro che",
+          "example": "Stanco? Altro che!",
+          "exampleMeaning": "Tired? You bet!",
+          "cloze": "Stanco? [Altro] che!",
+          "clozeOptions": [
+            "Tanto",
+            "Solo"
+          ],
+          "clozeMeaning": "Tired? You bet!"
+        },
+        {
+          "id": "nua_eppure",
+          "prompt": "and yet",
+          "answer": "eppure",
+          "audio": "eppure",
+          "example": "Eppure lo sapevo!",
+          "exampleMeaning": "And yet I knew it!",
+          "cloze": "[Eppure] lo sapevo!",
+          "clozeOptions": [
+            "Quindi",
+            "Perciò"
+          ],
+          "clozeMeaning": "And yet I knew it!"
+        }
+      ]
+    },
+    {
+      "id": "nua_dislocation",
+      "title": "Topic First",
+      "description": "Il libro, l'ho letto. (C1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "nua_lho_letto",
+          "prompt": "the book, I've read it",
+          "answer": "il libro, l'ho letto",
+          "audio": "il libro, l'ho letto",
+          "meaning": "topic first, pronoun repeats it",
+          "example": "Il libro, l'ho già letto.",
+          "exampleMeaning": "The book, I've already read it.",
+          "cloze": "Il libro, [l'ho] già letto.",
+          "clozeOptions": [
+            "ho",
+            "lo"
+          ],
+          "clozeMeaning": "The book, I've already read it."
+        },
+        {
+          "id": "nua_ne_ho",
+          "prompt": "money, I've got little",
+          "answer": "di soldi, ne ho pochi",
+          "audio": "di soldi, ne ho pochi",
+          "example": "Di soldi, ne ho pochi.",
+          "exampleMeaning": "Money, I haven't got much.",
+          "cloze": "Di soldi, [ne] ho pochi.",
+          "clozeOptions": [
+            "li",
+            "ci"
+          ],
+          "clozeMeaning": "Money, I haven't got much."
+        },
+        {
+          "id": "nua_ci_vado",
+          "prompt": "Rome, I go there often",
+          "answer": "a Roma, ci vado spesso",
+          "audio": "a Roma, ci vado spesso",
+          "example": "A Roma, ci vado spesso.",
+          "exampleMeaning": "Rome, I go there often.",
+          "cloze": "A Roma, [ci] vado spesso.",
+          "clozeOptions": [
+            "ne",
+            "la"
+          ],
+          "clozeMeaning": "Rome, I go there often."
+        },
+        {
+          "id": "nua_e_lui_che",
+          "prompt": "it's him who",
+          "answer": "è lui che",
+          "audio": "è lui che",
+          "meaning": "cleft: è … che",
+          "example": "È lui che ha vinto.",
+          "exampleMeaning": "It's him who won.",
+          "cloze": "È lui [che] ha vinto.",
+          "clozeOptions": [
+            "cui",
+            "chi"
+          ],
+          "clozeMeaning": "It's him who won."
+        },
+        {
+          "id": "nua_quello_che_voglio",
+          "prompt": "what I want is",
+          "answer": "quello che voglio è",
+          "audio": "quello che voglio è",
+          "example": "Quello che voglio è un po' di pace.",
+          "exampleMeaning": "What I want is a bit of peace.",
+          "cloze": "Quello che voglio [è] un po' di pace.",
+          "clozeOptions": [
+            "sia",
+            "era"
+          ],
+          "clozeMeaning": "What I want is a bit of peace."
+        },
+        {
+          "id": "nua_lo_so",
+          "prompt": "I know (it)",
+          "answer": "lo so",
+          "audio": "lo so",
+          "meaning": "Italian keeps the lo",
+          "example": "Lo so, lo so.",
+          "exampleMeaning": "I know, I know.",
+          "cloze": "[Lo] so, lo so.",
+          "clozeOptions": [
+            "Ne",
+            "Ci"
+          ],
+          "clozeMeaning": "I know, I know."
+        }
+      ]
+    },
+    {
+      "id": "nua_tone",
+      "title": "Tone and Exclamation",
+      "description": "Che…! Macché! (C1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "nua_macche",
+          "prompt": "not at all; no way",
+          "answer": "macché",
+          "audio": "macché",
+          "example": "Hai vinto? Macché!",
+          "exampleMeaning": "Did you win? No way!",
+          "cloze": "Hai vinto? [Macché]!",
+          "clozeOptions": [
+            "Magari",
+            "Certo"
+          ],
+          "clozeMeaning": "Did you win? No way!"
+        },
+        {
+          "id": "nua_che_peccato",
+          "prompt": "what a shame",
+          "answer": "che peccato",
+          "audio": "che peccato",
+          "example": "Non vieni? Che peccato!",
+          "exampleMeaning": "You're not coming? What a shame!",
+          "cloze": "Non vieni? Che [peccato]!",
+          "clozeOptions": [
+            "bello",
+            "fortuna"
+          ],
+          "clozeMeaning": "You're not coming? What a shame!"
+        },
+        {
+          "id": "nua_ma_dai",
+          "prompt": "come on; no way",
+          "answer": "ma dai",
+          "audio": "ma dai",
+          "example": "Ma dai, non ci credo!",
+          "exampleMeaning": "Come on, I don't believe it!",
+          "cloze": "Ma [dai], non ci credo!",
+          "clozeOptions": [
+            "va",
+            "su"
+          ],
+          "clozeMeaning": "Come on, I don't believe it!"
+        },
+        {
+          "id": "nua_ci_mancava",
+          "prompt": "that was all we needed",
+          "answer": "ci mancava solo questa",
+          "audio": "ci mancava solo questa",
+          "example": "Piove! Ci mancava solo questa.",
+          "exampleMeaning": "It's raining! That's all we needed.",
+          "cloze": "Piove! Ci [mancava] solo questa.",
+          "clozeOptions": [
+            "voleva",
+            "serviva"
+          ],
+          "clozeMeaning": "It's raining! That's all we needed."
+        },
+        {
+          "id": "nua_figuriamoci",
+          "prompt": "imagine that; as if",
+          "answer": "figuriamoci",
+          "audio": "figuriamoci",
+          "example": "Lui, puntuale? Figuriamoci!",
+          "exampleMeaning": "Him, on time? As if!",
+          "cloze": "Lui, puntuale? [Figuriamoci]!",
+          "clozeOptions": [
+            "Magari",
+            "Certo"
+          ],
+          "clozeMeaning": "Him, on time? As if!"
+        },
+        {
+          "id": "nua_meno_male_che",
+          "prompt": "it's a good thing that",
+          "answer": "meno male che",
+          "audio": "meno male che",
+          "example": "Meno male che sei arrivato.",
+          "exampleMeaning": "It's a good thing you came.",
+          "cloze": "Meno [male] che sei arrivato.",
+          "clozeOptions": [
+            "bene",
+            "peggio"
+          ],
+          "clozeMeaning": "It's a good thing you came."
+        }
+      ]
+    }
+  ]
+}

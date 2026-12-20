@@ -1,0 +1,391 @@
+{
+  "id": "formal",
+  "name": "Formal Style",
+  "concept": "Written register, gerunds and participles",
+  "description": "Written Portuguese compresses clauses (Terminado o trabalho, …), places pronouns carefully (far-se-á) and has its own letter style.",
+  "icon": "scroll",
+  "color": "#355070",
+  "requires": {
+    "passive": 12,
+    "hipotese": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Scribe",
+      "label": "Title: Scribe"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Official",
+      "label": "Title: Official"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Written Word",
+      "label": "Title: Master of the Written Word"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "frm_implicit",
+      "title": "Compressed Clauses",
+      "description": "Participles and gerunds. (C1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "frm_terminado",
+          "prompt": "once the work was finished",
+          "answer": "terminado o trabalho",
+          "audio": "terminado o trabalho",
+          "meaning": "participle clause",
+          "example": "Terminado o trabalho, saímos.",
+          "exampleMeaning": "Once the work was finished, we went out.",
+          "cloze": "[Terminado] o trabalho, saímos.",
+          "clozeOptions": [
+            "Terminando",
+            "Terminar"
+          ],
+          "clozeMeaning": "Once the work was finished, we went out."
+        },
+        {
+          "id": "frm_tendo_lido",
+          "prompt": "having read",
+          "answer": "tendo lido",
+          "audio": "tendo lido",
+          "meaning": "tendo + participle",
+          "example": "Tendo lido o livro, conheço a história.",
+          "exampleMeaning": "Having read the book, I know the story.",
+          "cloze": "[Tendo] lido o livro, conheço a história.",
+          "clozeOptions": [
+            "Sendo",
+            "Ter"
+          ],
+          "clozeMeaning": "Having read the book, I know the story."
+        },
+        {
+          "id": "frm_sendo_assim",
+          "prompt": "that being so",
+          "answer": "sendo assim",
+          "audio": "sendo assim",
+          "example": "Sendo assim, vamos começar.",
+          "exampleMeaning": "That being so, let us begin.",
+          "cloze": "[Sendo] assim, vamos começar.",
+          "clozeOptions": [
+            "Tendo",
+            "Estando"
+          ],
+          "clozeMeaning": "That being so, let us begin."
+        },
+        {
+          "id": "frm_depois_de_ter",
+          "prompt": "after having left",
+          "answer": "depois de ter saído",
+          "audio": "depois de ter saído",
+          "meaning": "ter + participle",
+          "example": "Depois de ter saído, ligou para a Ana.",
+          "exampleMeaning": "After leaving, he called Ana.",
+          "cloze": "Depois de [ter] saído, ligou para a Ana.",
+          "clozeOptions": [
+            "tendo",
+            "tido"
+          ],
+          "clozeMeaning": "After leaving, he called Ana."
+        },
+        {
+          "id": "frm_mesmo_sendo",
+          "prompt": "despite being",
+          "answer": "mesmo sendo",
+          "audio": "mesmo sendo",
+          "example": "Mesmo sendo tarde, continuou.",
+          "exampleMeaning": "Despite it being late, he carried on.",
+          "cloze": "[Mesmo] sendo tarde, continuou.",
+          "clozeOptions": [
+            "Ainda",
+            "Tanto"
+          ],
+          "clozeMeaning": "Despite it being late, he carried on."
+        },
+        {
+          "id": "frm_uma_vez",
+          "prompt": "once (done)",
+          "answer": "uma vez",
+          "audio": "uma vez",
+          "example": "Uma vez assinado, o contrato é válido.",
+          "exampleMeaning": "Once signed, the contract is valid.",
+          "cloze": "Uma [vez] assinado, o contrato é válido.",
+          "clozeOptions": [
+            "hora",
+            "feita"
+          ],
+          "clozeMeaning": "Once signed, the contract is valid."
+        }
+      ]
+    },
+    {
+      "id": "frm_letters",
+      "title": "Formal Letters",
+      "description": "Prezado, Atenciosamente. (C1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "frm_prezado",
+          "prompt": "Dear Sir (formal)",
+          "answer": "Prezado Senhor",
+          "audio": "Prezado Senhor",
+          "example": "Prezado Senhor Silva,",
+          "exampleMeaning": "Dear Mr Silva,",
+          "cloze": "[Prezado] Senhor Silva,",
+          "clozeOptions": [
+            "Querido",
+            "Oi"
+          ],
+          "clozeMeaning": "Dear Mr Silva,"
+        },
+        {
+          "id": "frm_venho_por_meio",
+          "prompt": "I am writing to",
+          "answer": "venho por meio desta",
+          "audio": "venho por meio desta",
+          "meaning": "a formal opening",
+          "example": "Venho por meio desta solicitar uma reunião.",
+          "exampleMeaning": "I am writing to request a meeting.",
+          "cloze": "Venho por meio [desta] solicitar uma reunião.",
+          "clozeOptions": [
+            "dessa",
+            "daquela"
+          ],
+          "clozeMeaning": "I am writing to request a meeting."
+        },
+        {
+          "id": "frm_em_anexo",
+          "prompt": "attached",
+          "answer": "em anexo",
+          "audio": "em anexo",
+          "example": "Segue em anexo o meu currículo.",
+          "exampleMeaning": "Please find my CV attached.",
+          "cloze": "Segue em [anexo] o meu currículo.",
+          "clozeOptions": [
+            "junto",
+            "cima"
+          ],
+          "clozeMeaning": "Please find my CV attached."
+        },
+        {
+          "id": "frm_a_disposicao",
+          "prompt": "at your disposal",
+          "answer": "à disposição",
+          "audio": "à disposição",
+          "example": "Fico à disposição para mais informações.",
+          "exampleMeaning": "I remain at your disposal for further information.",
+          "cloze": "Fico à [disposição] para mais informações.",
+          "clozeOptions": [
+            "posição",
+            "decisão"
+          ],
+          "clozeMeaning": "I remain at your disposal for further information."
+        },
+        {
+          "id": "frm_atenciosamente",
+          "prompt": "Yours sincerely",
+          "answer": "Atenciosamente",
+          "audio": "Atenciosamente",
+          "example": "Atenciosamente, Maria Souza",
+          "exampleMeaning": "Yours sincerely, Maria Souza",
+          "cloze": "[Atenciosamente], Maria Souza",
+          "clozeOptions": [
+            "Beijos",
+            "Abraços"
+          ],
+          "clozeMeaning": "Yours sincerely, Maria Souza"
+        },
+        {
+          "id": "frm_vossa",
+          "prompt": "Your Lordship; you (very formal)",
+          "answer": "Vossa Senhoria",
+          "audio": "Vossa Senhoria",
+          "meaning": "official letters",
+          "example": "Informamos a Vossa Senhoria que o pedido foi aceito.",
+          "exampleMeaning": "We inform you that the request has been accepted.",
+          "cloze": "Informamos a [Vossa] Senhoria que o pedido foi aceito.",
+          "clozeOptions": [
+            "Sua",
+            "Tua"
+          ],
+          "clozeMeaning": "We inform you that the request has been accepted."
+        }
+      ]
+    },
+    {
+      "id": "frm_mesoclise",
+      "title": "Pronoun Placement",
+      "description": "far-se-á, dir-lhe-ei. (C1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "frm_far_se_a",
+          "prompt": "will be done (formal)",
+          "answer": "far-se-á",
+          "audio": "far-se-á",
+          "meaning": "mesoclisis: the pronoun sits inside the future",
+          "example": "A reunião far-se-á amanhã.",
+          "exampleMeaning": "The meeting will take place tomorrow.",
+          "cloze": "A reunião [far-se-á] amanhã.",
+          "clozeOptions": [
+            "se fará",
+            "fará-se"
+          ],
+          "clozeMeaning": "The meeting will take place tomorrow."
+        },
+        {
+          "id": "frm_dir_lhe_ei",
+          "prompt": "I shall tell you (formal)",
+          "answer": "dir-lhe-ei",
+          "audio": "dir-lhe-ei",
+          "example": "Dir-lhe-ei a verdade.",
+          "exampleMeaning": "I shall tell you the truth.",
+          "cloze": "[Dir-lhe-ei] a verdade.",
+          "clozeOptions": [
+            "Direi-lhe",
+            "Lhe direi-ei"
+          ],
+          "clozeMeaning": "I shall tell you the truth."
+        },
+        {
+          "id": "frm_encontrar_se_ia",
+          "prompt": "would be found (formal)",
+          "answer": "encontrar-se-ia",
+          "audio": "encontrar-se-ia",
+          "meaning": "also in the conditional",
+          "example": "Encontrar-se-ia uma solução.",
+          "exampleMeaning": "A solution would be found.",
+          "cloze": "[Encontrar-se-ia] uma solução.",
+          "clozeOptions": [
+            "Se encontraria-se",
+            "Encontraria-se"
+          ],
+          "clozeMeaning": "A solution would be found."
+        },
+        {
+          "id": "frm_entrega_se",
+          "prompt": "is delivered",
+          "answer": "entrega-se",
+          "audio": "entrega-se",
+          "meaning": "formal writing: pronoun after the verb",
+          "example": "Entrega-se em domicílio.",
+          "exampleMeaning": "Home delivery available.",
+          "cloze": "[Entrega-se] em domicílio.",
+          "clozeOptions": [
+            "Se-entrega",
+            "Entrega-lhe"
+          ],
+          "clozeMeaning": "Home delivery available."
+        },
+        {
+          "id": "frm_nao_se",
+          "prompt": "it is not known",
+          "answer": "não se sabe",
+          "audio": "não se sabe",
+          "meaning": "negation pulls the pronoun before",
+          "example": "Ainda não se sabe a causa.",
+          "exampleMeaning": "The cause is not yet known.",
+          "cloze": "Ainda não [se sabe] a causa.",
+          "clozeOptions": [
+            "sabe-se",
+            "sabe se"
+          ],
+          "clozeMeaning": "The cause is not yet known."
+        },
+        {
+          "id": "frm_que_se",
+          "prompt": "which is said",
+          "answer": "que se diz",
+          "audio": "que se diz",
+          "meaning": "que pulls the pronoun before",
+          "example": "É o que se diz por aí.",
+          "exampleMeaning": "It's what people are saying.",
+          "cloze": "É o que [se diz] por aí.",
+          "clozeOptions": [
+            "diz-se",
+            "dizem-se"
+          ],
+          "clozeMeaning": "It's what people are saying."
+        }
+      ]
+    }
+  ]
+}

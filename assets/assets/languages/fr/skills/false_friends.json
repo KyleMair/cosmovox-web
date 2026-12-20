@@ -1,0 +1,158 @@
+{
+  "id": "false_friends",
+  "name": "False Friends",
+  "concept": "Words that look English but aren't",
+  "description": "French and English share thousands of words, and a few of them lie. Actuellement means currently, not actually.",
+  "icon": "reading",
+  "color": "#C97B5B",
+  "requires": {
+    "lexicon": 4
+  },
+  "instructions": {
+    "choice": "What does it really mean?",
+    "reverse_choice": "Which French word means this?",
+    "listen_choice": "Which word did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Skeptic",
+      "label": "Title: Skeptic"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Lie Detector",
+      "label": "Title: Lie Detector"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of False Friends",
+      "label": "Title: Master of False Friends"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "ff_traps",
+      "title": "Classic Traps",
+      "description": "actuellement, librairie, attendre. (A2)",
+      "xpPerCard": 11,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "ff_actuellement",
+          "prompt": "actuellement",
+          "answer": "currently",
+          "meaning": "not \"actually\": that is en fait",
+          "audio": "actuellement",
+          "example": "Il travaille actuellement à Lyon.",
+          "exampleMeaning": "He currently works in Lyon."
+        },
+        {
+          "id": "ff_librairie",
+          "prompt": "une librairie",
+          "answer": "a bookshop",
+          "meaning": "a library is une bibliothèque",
+          "audio": "une librairie"
+        },
+        {
+          "id": "ff_attendre",
+          "prompt": "attendre",
+          "answer": "to wait",
+          "meaning": "to attend is assister à",
+          "audio": "attendre",
+          "example": "Je t'attends ici.",
+          "exampleMeaning": "I'll wait for you here."
+        },
+        {
+          "id": "ff_sensible",
+          "prompt": "sensible",
+          "answer": "sensitive",
+          "meaning": "sensible in English is raisonnable",
+          "audio": "sensible"
+        },
+        {
+          "id": "ff_coin",
+          "prompt": "le coin",
+          "answer": "the corner",
+          "meaning": "a coin is une pièce",
+          "audio": "le coin"
+        },
+        {
+          "id": "ff_rester",
+          "prompt": "rester",
+          "answer": "to stay",
+          "meaning": "to rest is se reposer",
+          "audio": "rester"
+        },
+        {
+          "id": "ff_blesser",
+          "prompt": "blesser",
+          "answer": "to injure",
+          "meaning": "to bless is bénir",
+          "audio": "blesser"
+        },
+        {
+          "id": "ff_monnaie",
+          "prompt": "la monnaie",
+          "answer": "change (coins); currency",
+          "meaning": "money is l'argent",
+          "audio": "la monnaie"
+        },
+        {
+          "id": "ff_journee",
+          "prompt": "la journée",
+          "answer": "the day",
+          "meaning": "a journey is un voyage",
+          "audio": "la journée"
+        },
+        {
+          "id": "ff_preservatif",
+          "prompt": "le préservatif",
+          "answer": "the condom",
+          "meaning": "a preservative is un conservateur",
+          "audio": "le préservatif"
+        }
+      ]
+    }
+  ]
+}

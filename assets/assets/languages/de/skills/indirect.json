@@ -1,0 +1,282 @@
+{
+  "id": "indirect",
+  "name": "Reported Speech",
+  "concept": "Konjunktiv I: er sagt, er sei krank",
+  "description": "The news reports what others said with the Konjunktiv I: sei, habe, komme. It keeps a distance from the claim.",
+  "icon": "speech",
+  "color": "#FB8500",
+  "requires": {
+    "konjunktiv": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Messenger",
+      "label": "Title: Messenger"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Correspondent",
+      "label": "Title: Correspondent"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Reports",
+      "label": "Title: Master of Reports"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "ind_k1",
+      "title": "sei and habe",
+      "description": "The Konjunktiv I. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "ind_sei",
+          "prompt": "he is (reportedly)",
+          "answer": "er sei",
+          "audio": "er sei",
+          "meaning": "sein → sei",
+          "example": "Er sagt, er sei krank.",
+          "exampleMeaning": "He says he's ill.",
+          "cloze": "Er sagt, er [sei] krank.",
+          "clozeOptions": [
+            "ist",
+            "wäre"
+          ],
+          "clozeMeaning": "He says he's ill."
+        },
+        {
+          "id": "ind_habe",
+          "prompt": "she has (reportedly)",
+          "answer": "sie habe",
+          "audio": "sie habe",
+          "meaning": "haben → habe",
+          "example": "Sie sagt, sie habe keine Zeit.",
+          "exampleMeaning": "She says she has no time.",
+          "cloze": "Sie sagt, sie [habe] keine Zeit.",
+          "clozeOptions": [
+            "hat",
+            "hatte"
+          ],
+          "clozeMeaning": "She says she has no time."
+        },
+        {
+          "id": "ind_komme",
+          "prompt": "he is coming (reportedly)",
+          "answer": "er komme",
+          "audio": "er komme",
+          "meaning": "er-form: stem + -e",
+          "example": "Er meint, er komme später.",
+          "exampleMeaning": "He says he'll come later.",
+          "cloze": "Er meint, er [komme] später.",
+          "clozeOptions": [
+            "kommt",
+            "kam"
+          ],
+          "clozeMeaning": "He says he'll come later."
+        },
+        {
+          "id": "ind_koenne",
+          "prompt": "one can (reportedly)",
+          "answer": "man könne",
+          "audio": "man könne",
+          "example": "Der Minister sagte, man könne nichts tun.",
+          "exampleMeaning": "The minister said nothing could be done.",
+          "cloze": "Der Minister sagte, man [könne] nichts tun.",
+          "clozeOptions": [
+            "kann",
+            "konnte"
+          ],
+          "clozeMeaning": "The minister said nothing could be done."
+        },
+        {
+          "id": "ind_werde",
+          "prompt": "it will (reportedly)",
+          "answer": "es werde",
+          "audio": "es werde",
+          "example": "Er versprach, es werde besser.",
+          "exampleMeaning": "He promised it would get better.",
+          "cloze": "Er versprach, es [werde] besser.",
+          "clozeOptions": [
+            "wird",
+            "wurde"
+          ],
+          "clozeMeaning": "He promised it would get better."
+        },
+        {
+          "id": "ind_seien",
+          "prompt": "they are (reportedly)",
+          "answer": "sie seien",
+          "audio": "sie seien",
+          "example": "Die Forscher erklärten, die Ergebnisse seien eindeutig.",
+          "exampleMeaning": "The researchers explained that the results were clear.",
+          "cloze": "Die Forscher erklärten, die Ergebnisse [seien] eindeutig.",
+          "clozeOptions": [
+            "sind",
+            "waren"
+          ],
+          "clozeMeaning": "The researchers explained that the results were clear."
+        }
+      ]
+    },
+    {
+      "id": "ind_past",
+      "title": "Reporting the Past and Questions",
+      "description": "sei gewesen, ob, wann. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "ind_sei_gewesen",
+          "prompt": "was (reportedly)",
+          "answer": "sei gewesen",
+          "audio": "sei gewesen",
+          "meaning": "past: sei/habe + participle",
+          "example": "Er behauptet, er sei zu Hause gewesen.",
+          "exampleMeaning": "He claims he was at home.",
+          "cloze": "Er behauptet, er sei zu Hause [gewesen].",
+          "clozeOptions": [
+            "geworden",
+            "war"
+          ],
+          "clozeMeaning": "He claims he was at home."
+        },
+        {
+          "id": "ind_habe_gesehen",
+          "prompt": "saw (reportedly)",
+          "answer": "habe gesehen",
+          "audio": "habe gesehen",
+          "example": "Die Zeugin sagt, sie habe nichts gesehen.",
+          "exampleMeaning": "The witness says she saw nothing.",
+          "cloze": "Die Zeugin sagt, sie [habe] nichts gesehen.",
+          "clozeOptions": [
+            "hat",
+            "hätte"
+          ],
+          "clozeMeaning": "The witness says she saw nothing."
+        },
+        {
+          "id": "ind_haetten",
+          "prompt": "they had (reportedly)",
+          "answer": "sie hätten",
+          "audio": "sie hätten",
+          "meaning": "when K1 looks like the present, use K2",
+          "example": "Sie sagten, sie hätten keine Wahl.",
+          "exampleMeaning": "They said they had no choice.",
+          "cloze": "Sie sagten, sie [hätten] keine Wahl.",
+          "clozeOptions": [
+            "haben",
+            "hatten"
+          ],
+          "clozeMeaning": "They said they had no choice."
+        },
+        {
+          "id": "ind_ob",
+          "prompt": "whether (reported question)",
+          "answer": "ob",
+          "audio": "ob",
+          "example": "Sie fragte, ob ich Zeit habe.",
+          "exampleMeaning": "She asked whether I had time.",
+          "cloze": "Sie fragte, [ob] ich Zeit habe.",
+          "clozeOptions": [
+            "dass",
+            "wenn"
+          ],
+          "clozeMeaning": "She asked whether I had time."
+        },
+        {
+          "id": "ind_solle",
+          "prompt": "I should (reported command)",
+          "answer": "ich solle",
+          "audio": "ich solle",
+          "meaning": "commands: sollen",
+          "example": "Der Arzt sagte, ich solle mich ausruhen.",
+          "exampleMeaning": "The doctor said I should rest.",
+          "cloze": "Der Arzt sagte, ich [solle] mich ausruhen.",
+          "clozeOptions": [
+            "soll",
+            "muss"
+          ],
+          "clozeMeaning": "The doctor said I should rest."
+        },
+        {
+          "id": "ind_angeblich",
+          "prompt": "supposedly",
+          "answer": "angeblich",
+          "audio": "angeblich",
+          "example": "Er ist angeblich sehr reich.",
+          "exampleMeaning": "He's supposedly very rich.",
+          "cloze": "Er ist [angeblich] sehr reich.",
+          "clozeOptions": [
+            "wirklich",
+            "natürlich"
+          ],
+          "clozeMeaning": "He's supposedly very rich."
+        }
+      ]
+    }
+  ]
+}

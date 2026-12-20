@@ -1,0 +1,735 @@
+{
+  "id": "adjectives",
+  "name": "Adjectives",
+  "concept": "い and な adjectives",
+  "description": "Two families of describing words. い adjectives change their own ending (たかい, たかくない); な adjectives add な before a noun.",
+  "icon": "speech",
+  "color": "#5BC0EB",
+  "requires": {
+    "verbs": 6
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which Japanese matches?",
+    "tiles": "Build it from kana",
+    "typed": "Type it in Japanese (romaji works)",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Colorist",
+      "label": "Title: Colorist"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Word Painter",
+      "label": "Title: Word Painter"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Adjectives",
+      "label": "Title: Master of Adjectives"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "adj_i",
+      "title": "い Adjectives",
+      "description": "Big, small, hot, delicious. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "adj_ookii",
+          "prompt": "おおきい",
+          "answer": "big",
+          "written": [
+            "大きい"
+          ]
+        },
+        {
+          "id": "adj_chiisai",
+          "prompt": "ちいさい",
+          "answer": "small",
+          "written": [
+            "小さい"
+          ]
+        },
+        {
+          "id": "adj_takai",
+          "prompt": "たかい",
+          "answer": "expensive; tall",
+          "written": [
+            "高い"
+          ]
+        },
+        {
+          "id": "adj_yasui",
+          "prompt": "やすい",
+          "answer": "cheap",
+          "written": [
+            "安い"
+          ]
+        },
+        {
+          "id": "adj_atsui",
+          "prompt": "あつい",
+          "answer": "hot",
+          "written": [
+            "暑い",
+            "熱い"
+          ]
+        },
+        {
+          "id": "adj_samui",
+          "prompt": "さむい",
+          "answer": "cold (weather)",
+          "written": [
+            "寒い"
+          ]
+        },
+        {
+          "id": "adj_oishii",
+          "prompt": "おいしい",
+          "answer": "delicious",
+          "example": "このすしはおいしいです。",
+          "exampleMeaning": "This sushi is delicious.",
+          "written": [
+            "美味しい"
+          ]
+        },
+        {
+          "id": "adj_tanoshii",
+          "prompt": "たのしい",
+          "answer": "fun",
+          "written": [
+            "楽しい"
+          ]
+        },
+        {
+          "id": "adj_muzukashii",
+          "prompt": "むずかしい",
+          "answer": "difficult",
+          "written": [
+            "難しい"
+          ]
+        },
+        {
+          "id": "adj_atarashii",
+          "prompt": "あたらしい",
+          "answer": "new",
+          "written": [
+            "新しい"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adj_na",
+      "title": "な Adjectives",
+      "description": "Quiet, pretty, famous. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "adj_shizuka",
+          "prompt": "しずか",
+          "answer": "quiet",
+          "meaning": "しずかなへや: a quiet room",
+          "written": [
+            "静か"
+          ]
+        },
+        {
+          "id": "adj_kirei",
+          "prompt": "きれい",
+          "answer": "pretty; clean",
+          "meaning": "ends in い but is a な adjective",
+          "written": [
+            "綺麗"
+          ]
+        },
+        {
+          "id": "adj_genki",
+          "prompt": "げんき",
+          "answer": "well; energetic",
+          "meaning": "おげんきですか: how are you?",
+          "written": [
+            "元気"
+          ]
+        },
+        {
+          "id": "adj_yuumei",
+          "prompt": "ゆうめい",
+          "answer": "famous",
+          "written": [
+            "有名"
+          ]
+        },
+        {
+          "id": "adj_suki",
+          "prompt": "すき",
+          "answer": "liked",
+          "meaning": "すしがすきです: I like sushi",
+          "written": [
+            "好き"
+          ]
+        },
+        {
+          "id": "adj_benri",
+          "prompt": "べんり",
+          "answer": "convenient",
+          "written": [
+            "便利"
+          ]
+        },
+        {
+          "id": "adj_hima",
+          "prompt": "ひま",
+          "answer": "free (not busy)",
+          "written": [
+            "暇"
+          ]
+        },
+        {
+          "id": "adj_taihen",
+          "prompt": "たいへん",
+          "answer": "tough; a lot of trouble",
+          "written": [
+            "大変"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adj_forms",
+      "title": "Isn't and Was",
+      "description": "たかくないです, たかかったです. (A1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "adj_takakunai",
+          "prompt": "isn't expensive",
+          "answer": "たかくないです",
+          "audio": "たかくないです",
+          "meaning": "い becomes くない",
+          "example": "このかばんはたかくないです。",
+          "exampleMeaning": "This bag isn't expensive.",
+          "cloze": "このかばんは[たかくないです]。",
+          "clozeOptions": [
+            "たかいです",
+            "たかかったです"
+          ],
+          "clozeMeaning": "This bag isn't expensive.",
+          "written": [
+            "高くないです"
+          ]
+        },
+        {
+          "id": "adj_takakatta",
+          "prompt": "was expensive",
+          "answer": "たかかったです",
+          "audio": "たかかったです",
+          "meaning": "い becomes かった",
+          "example": "ホテルはたかかったです。",
+          "exampleMeaning": "The hotel was expensive.",
+          "cloze": "ホテルは[たかかったです]。",
+          "clozeOptions": [
+            "たかいです",
+            "たかくないです"
+          ],
+          "clozeMeaning": "The hotel was expensive.",
+          "written": [
+            "高かったです"
+          ]
+        },
+        {
+          "id": "adj_oishikatta",
+          "prompt": "was delicious",
+          "answer": "おいしかったです",
+          "audio": "おいしかったです",
+          "example": "ばんごはんはおいしかったです。",
+          "exampleMeaning": "Dinner was delicious.",
+          "cloze": "ばんごはんは[おいしかったです]。",
+          "clozeOptions": [
+            "おいしいです",
+            "おいしくないです"
+          ],
+          "clozeMeaning": "Dinner was delicious.",
+          "written": [
+            "美味しかったです"
+          ]
+        },
+        {
+          "id": "adj_shizukajanai",
+          "prompt": "isn't quiet",
+          "answer": "しずかじゃないです",
+          "audio": "しずかじゃないです",
+          "meaning": "な adjectives use じゃないです, like nouns",
+          "example": "このまちはしずかじゃないです。",
+          "exampleMeaning": "This town isn't quiet.",
+          "cloze": "このまちは[しずかじゃないです]。",
+          "clozeOptions": [
+            "しずかです",
+            "しずかくないです"
+          ],
+          "clozeMeaning": "This town isn't quiet.",
+          "written": [
+            "静かじゃないです"
+          ]
+        },
+        {
+          "id": "adj_shizukana",
+          "prompt": "a quiet room",
+          "answer": "しずかなへや",
+          "audio": "しずかなへや",
+          "meaning": "な joins the adjective to a noun",
+          "example": "しずかなへやがいいです。",
+          "exampleMeaning": "A quiet room would be good.",
+          "cloze": "[しずかな]へやがいいです。",
+          "clozeOptions": [
+            "しずか",
+            "しずかい"
+          ],
+          "clozeMeaning": "A quiet room would be good.",
+          "written": [
+            "静かな部屋"
+          ]
+        },
+        {
+          "id": "adj_yokunai",
+          "prompt": "isn't good",
+          "answer": "よくないです",
+          "audio": "よくないです",
+          "meaning": "いい is irregular: よくない, よかった",
+          "example": "てんきがよくないです。",
+          "exampleMeaning": "The weather isn't good.",
+          "cloze": "てんきが[よくないです]。",
+          "clozeOptions": [
+            "いくないです",
+            "いいです"
+          ],
+          "clozeMeaning": "The weather isn't good.",
+          "written": [
+            "良くないです"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adj_compare",
+      "title": "Comparing",
+      "description": "より, ほうが, いちばん. (A2)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "adj_yori",
+          "prompt": "than",
+          "answer": "より",
+          "audio": "より",
+          "meaning": "A は B より…: A is more … than B",
+          "example": "とうきょうはおおさかよりおおきいです。",
+          "exampleMeaning": "Tokyo is bigger than Osaka.",
+          "cloze": "とうきょうはおおさか[より]おおきいです。",
+          "clozeOptions": [
+            "から",
+            "まで"
+          ],
+          "clozeMeaning": "Tokyo is bigger than Osaka."
+        },
+        {
+          "id": "adj_hou_ga",
+          "prompt": "(that one) more",
+          "answer": "ほうが",
+          "audio": "ほうが",
+          "meaning": "B より A のほうが…",
+          "example": "いぬよりねこのほうがすきです。",
+          "exampleMeaning": "I like cats more than dogs.",
+          "cloze": "いぬよりねこの[ほうが]すきです。",
+          "clozeOptions": [
+            "より",
+            "も"
+          ],
+          "clozeMeaning": "I like cats more than dogs."
+        },
+        {
+          "id": "adj_ichiban",
+          "prompt": "the most",
+          "answer": "いちばん",
+          "audio": "いちばん",
+          "example": "ふじさんはにほんでいちばんたかいやまです。",
+          "exampleMeaning": "Mount Fuji is the highest mountain in Japan.",
+          "cloze": "ふじさんはにほんで[いちばん]たかいやまです。",
+          "clozeOptions": [
+            "もっと",
+            "とても"
+          ],
+          "clozeMeaning": "Mount Fuji is the highest mountain in Japan.",
+          "written": [
+            "一番"
+          ]
+        },
+        {
+          "id": "adj_motto",
+          "prompt": "more",
+          "answer": "もっと",
+          "audio": "もっと",
+          "example": "もっとゆっくりはなしてください。",
+          "exampleMeaning": "Please speak more slowly.",
+          "cloze": "[もっと]ゆっくりはなしてください。",
+          "clozeOptions": [
+            "いちばん",
+            "より"
+          ],
+          "clozeMeaning": "Please speak more slowly."
+        },
+        {
+          "id": "adj_onaji",
+          "prompt": "about as … as",
+          "answer": "おなじくらい",
+          "audio": "おなじくらい",
+          "example": "あにとおなじくらいせがたかいです。",
+          "exampleMeaning": "I'm about as tall as my older brother.",
+          "cloze": "あにと[おなじくらい]せがたかいです。",
+          "clozeOptions": [
+            "より",
+            "いちばん"
+          ],
+          "clozeMeaning": "I'm about as tall as my older brother.",
+          "written": [
+            "同じくらい"
+          ]
+        },
+        {
+          "id": "adj_dochira",
+          "prompt": "which (of two) more",
+          "answer": "どちらのほうが",
+          "audio": "どちらのほうが",
+          "example": "コーヒーとおちゃとどちらのほうがすきですか。",
+          "exampleMeaning": "Which do you like more, coffee or tea?",
+          "cloze": "コーヒーとおちゃと[どちら]のほうがすきですか。",
+          "clozeOptions": [
+            "どれ",
+            "なに"
+          ],
+          "clozeMeaning": "Which do you like more, coffee or tea?"
+        }
+      ]
+    },
+    {
+      "id": "adj_connect",
+      "title": "And, Become, Too",
+      "description": "くて, で, くなる, すぎる. (A2)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "adj_yasukute",
+          "prompt": "cheap and",
+          "answer": "やすくて",
+          "audio": "やすくて",
+          "meaning": "い-adjectives: い → くて",
+          "example": "このみせはやすくておいしいです。",
+          "exampleMeaning": "This restaurant is cheap and tasty.",
+          "cloze": "このみせは[やすくて]おいしいです。",
+          "clozeOptions": [
+            "やすい",
+            "やすいで"
+          ],
+          "clozeMeaning": "This restaurant is cheap and tasty.",
+          "written": [
+            "安くて"
+          ]
+        },
+        {
+          "id": "adj_kirei_de",
+          "prompt": "clean and; pretty and",
+          "answer": "きれいで",
+          "audio": "きれいで",
+          "meaning": "な-adjectives: で",
+          "example": "へやはきれいでひろいです。",
+          "exampleMeaning": "The room is clean and spacious.",
+          "cloze": "へやは[きれいで]ひろいです。",
+          "clozeOptions": [
+            "きれいくて",
+            "きれい"
+          ],
+          "clozeMeaning": "The room is clean and spacious.",
+          "written": [
+            "綺麗で"
+          ]
+        },
+        {
+          "id": "adj_ookiku",
+          "prompt": "got bigger",
+          "answer": "おおきくなりました",
+          "audio": "おおきくなりました",
+          "meaning": "い → く + なる: become",
+          "example": "こどもはおおきくなりました。",
+          "exampleMeaning": "The children have grown.",
+          "cloze": "こどもは[おおきく]なりました。",
+          "clozeOptions": [
+            "おおきい",
+            "おおきに"
+          ],
+          "clozeMeaning": "The children have grown.",
+          "written": [
+            "大きくなりました"
+          ]
+        },
+        {
+          "id": "adj_genki_ni",
+          "prompt": "got better (from illness)",
+          "answer": "げんきになりました",
+          "audio": "げんきになりました",
+          "meaning": "な-adjective + に + なる",
+          "example": "もうげんきになりました。",
+          "exampleMeaning": "I've already got better.",
+          "cloze": "もう[げんきに]なりました。",
+          "clozeOptions": [
+            "げんき",
+            "げんきく"
+          ],
+          "clozeMeaning": "I've already got better.",
+          "written": [
+            "元気になりました"
+          ]
+        },
+        {
+          "id": "adj_samukatta",
+          "prompt": "it was cold (weather)",
+          "answer": "さむかったです",
+          "audio": "さむかったです",
+          "meaning": "い → かった: past",
+          "example": "きのうはさむかったです。",
+          "exampleMeaning": "It was cold yesterday.",
+          "cloze": "きのうは[さむかった]です。",
+          "clozeOptions": [
+            "さむい",
+            "さむいだった"
+          ],
+          "clozeMeaning": "It was cold yesterday.",
+          "written": [
+            "寒かったです"
+          ]
+        },
+        {
+          "id": "adj_takasugi",
+          "prompt": "is too expensive",
+          "answer": "たかすぎます",
+          "audio": "たかすぎます",
+          "meaning": "drop い + すぎる: too",
+          "example": "このかばんはたかすぎます。",
+          "exampleMeaning": "This bag is too expensive.",
+          "cloze": "このかばんは[たかすぎ]ます。",
+          "clozeOptions": [
+            "たかくて",
+            "たかい"
+          ],
+          "clozeMeaning": "This bag is too expensive.",
+          "written": [
+            "高すぎます"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adj_seems",
+      "title": "Looks, Seems, I Hear",
+      "description": "そう, らしい, みたい, よう. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jb1_oishisou",
+          "prompt": "looks delicious",
+          "answer": "おいしそう",
+          "audio": "おいしそう",
+          "meaning": "drop い + そう: looks",
+          "example": "このケーキ、おいしそう！",
+          "exampleMeaning": "This cake looks delicious!",
+          "cloze": "このケーキ、[おいしそう]！",
+          "clozeOptions": [
+            "おいしい",
+            "おいしかった"
+          ],
+          "clozeMeaning": "This cake looks delicious!",
+          "written": [
+            "美味しそう"
+          ]
+        },
+        {
+          "id": "jb1_furisou",
+          "prompt": "looks like it will rain",
+          "answer": "ふりそうです",
+          "audio": "ふりそうです",
+          "meaning": "ます-stem + そう",
+          "example": "あめがふりそうです。",
+          "exampleMeaning": "It looks like it will rain.",
+          "cloze": "あめが[ふりそう]です。",
+          "clozeOptions": [
+            "ふる",
+            "ふった"
+          ],
+          "clozeMeaning": "It looks like it will rain.",
+          "written": [
+            "降りそうです"
+          ]
+        },
+        {
+          "id": "jb1_sou_desu",
+          "prompt": "I hear it will snow",
+          "answer": "ゆきだそうです",
+          "audio": "ゆきだそうです",
+          "meaning": "plain form + そうです: hearsay",
+          "example": "あしたはゆきだそうです。",
+          "exampleMeaning": "I hear it will snow tomorrow.",
+          "cloze": "あしたはゆきだ[そう]です。",
+          "clozeOptions": [
+            "よう",
+            "らしい"
+          ],
+          "clozeMeaning": "I hear it will snow tomorrow.",
+          "written": [
+            "雪だそうです"
+          ]
+        },
+        {
+          "id": "jb1_rashii",
+          "prompt": "apparently",
+          "answer": "らしいです",
+          "audio": "らしいです",
+          "example": "あのみせはしまったらしいです。",
+          "exampleMeaning": "Apparently that shop has closed.",
+          "cloze": "あのみせはしまった[らしい]です。",
+          "clozeOptions": [
+            "ほしい",
+            "たい"
+          ],
+          "clozeMeaning": "Apparently that shop has closed."
+        },
+        {
+          "id": "jb1_mitai",
+          "prompt": "it seems",
+          "answer": "みたいです",
+          "audio": "みたいです",
+          "meaning": "a casual よう",
+          "example": "かぜをひいたみたいです。",
+          "exampleMeaning": "I seem to have caught a cold.",
+          "cloze": "かぜをひいた[みたい]です。",
+          "clozeOptions": [
+            "ほしい",
+            "たい"
+          ],
+          "clozeMeaning": "I seem to have caught a cold."
+        },
+        {
+          "id": "jb1_you_na",
+          "prompt": "like a dream",
+          "answer": "ゆめのような",
+          "audio": "ゆめのような",
+          "meaning": "noun + のような: like",
+          "example": "ゆめのようなはなしです。",
+          "exampleMeaning": "It's like a dream.",
+          "cloze": "ゆめの[ような]はなしです。",
+          "clozeOptions": [
+            "そうな",
+            "らしい"
+          ],
+          "clozeMeaning": "It's like a dream.",
+          "written": [
+            "夢のような"
+          ]
+        }
+      ]
+    }
+  ]
+}

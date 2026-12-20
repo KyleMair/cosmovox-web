@@ -1,0 +1,593 @@
+{
+  "id": "vocab_c1",
+  "name": "Advanced Vocabulary",
+  "concept": "Abstract words, proverbs and regional Italian (C1)",
+  "description": "The words of essays and sharp conversation, the proverbs every Italian knows, and the words of Rome, Naples and Milan.",
+  "icon": "book",
+  "color": "#1A6B5C",
+  "requires": {
+    "vocab_b2": 15
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Erudite",
+      "label": "Title: Erudite"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Polyglot",
+      "label": "Title: Polyglot"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Lexicon",
+      "label": "Title: Master of the Lexicon"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "iv5_abstract",
+      "title": "Abstract Nouns",
+      "description": "Concetti. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "iv5_approccio",
+          "prompt": "l'approccio",
+          "answer": "the approach"
+        },
+        {
+          "id": "iv5_contesto",
+          "prompt": "il contesto",
+          "answer": "the context"
+        },
+        {
+          "id": "iv5_istanza",
+          "prompt": "l'istanza",
+          "answer": "the demand; the petition"
+        },
+        {
+          "id": "iv5_criterio",
+          "prompt": "il criterio",
+          "answer": "the criterion"
+        },
+        {
+          "id": "iv5_portata",
+          "prompt": "la portata",
+          "answer": "the scope; the significance"
+        },
+        {
+          "id": "iv5_contraddizione",
+          "prompt": "la contraddizione",
+          "answer": "the contradiction"
+        },
+        {
+          "id": "iv5_riserva",
+          "prompt": "la riserva",
+          "answer": "the reservation"
+        },
+        {
+          "id": "iv5_punto_di_vista",
+          "prompt": "il punto di vista",
+          "answer": "the point of view"
+        },
+        {
+          "id": "iv5_presupposto",
+          "prompt": "il presupposto",
+          "answer": "the premise"
+        },
+        {
+          "id": "iv5_mutamento",
+          "prompt": "il mutamento",
+          "answer": "the change; the transformation"
+        }
+      ]
+    },
+    {
+      "id": "iv5_verbs",
+      "title": "Precise Verbs",
+      "description": "Verbi. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "iv5_affrontare",
+          "prompt": "affrontare",
+          "answer": "to face; to tackle"
+        },
+        {
+          "id": "iv5_tenere_conto",
+          "prompt": "tenere conto di",
+          "answer": "to take into account"
+        },
+        {
+          "id": "iv5_compromettere",
+          "prompt": "compromettere",
+          "answer": "to compromise; to jeopardise"
+        },
+        {
+          "id": "iv5_sottolineare",
+          "prompt": "sottolineare",
+          "answer": "to emphasise"
+        },
+        {
+          "id": "iv5_illustrare",
+          "prompt": "illustrare",
+          "answer": "to explain; to illustrate"
+        },
+        {
+          "id": "iv5_comportare",
+          "prompt": "comportare",
+          "answer": "to involve; to entail"
+        },
+        {
+          "id": "iv5_garantire",
+          "prompt": "garantire",
+          "answer": "to guarantee"
+        },
+        {
+          "id": "iv5_rinunciare",
+          "prompt": "rinunciare a",
+          "answer": "to give up; to do without"
+        },
+        {
+          "id": "iv5_sostenere",
+          "prompt": "sostenere",
+          "answer": "to support; to claim"
+        },
+        {
+          "id": "iv5_ammettere",
+          "prompt": "ammettere",
+          "answer": "to admit"
+        }
+      ]
+    },
+    {
+      "id": "iv5_adj",
+      "title": "Sharp Adjectives",
+      "description": "Aggettivi. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "iv5_sostenibile",
+          "prompt": "sostenibile",
+          "answer": "sustainable"
+        },
+        {
+          "id": "iv5_inequivocabile",
+          "prompt": "inequivocabile",
+          "answer": "unequivocal"
+        },
+        {
+          "id": "iv5_ambiguo",
+          "prompt": "ambiguo",
+          "answer": "ambiguous"
+        },
+        {
+          "id": "iv5_indispensabile",
+          "prompt": "indispensabile",
+          "answer": "indispensable"
+        },
+        {
+          "id": "iv5_discutibile",
+          "prompt": "discutibile",
+          "answer": "questionable"
+        },
+        {
+          "id": "iv5_determinante",
+          "prompt": "determinante",
+          "answer": "decisive"
+        },
+        {
+          "id": "iv5_notevole",
+          "prompt": "notevole",
+          "answer": "considerable; remarkable"
+        },
+        {
+          "id": "iv5_provvisorio",
+          "prompt": "provvisorio",
+          "answer": "provisional"
+        },
+        {
+          "id": "iv5_controverso",
+          "prompt": "controverso",
+          "answer": "controversial"
+        },
+        {
+          "id": "iv5_obiettivo_adj",
+          "prompt": "imparziale",
+          "answer": "impartial"
+        }
+      ]
+    },
+    {
+      "id": "iv5_proverbs",
+      "title": "Proverbs",
+      "description": "Proverbi. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "iv5_sbagliando",
+          "prompt": "Sbagliando s'impara.",
+          "answer": "You learn from your mistakes."
+        },
+        {
+          "id": "iv5_mattino",
+          "prompt": "Il mattino ha l'oro in bocca.",
+          "answer": "The early bird catches the worm."
+        },
+        {
+          "id": "iv5_chi_va_piano",
+          "prompt": "Chi va piano va sano e va lontano.",
+          "answer": "Slow and steady wins the race."
+        },
+        {
+          "id": "iv5_tra_il_dire",
+          "prompt": "Tra il dire e il fare c'è di mezzo il mare.",
+          "answer": "Easier said than done."
+        },
+        {
+          "id": "iv5_meglio_tardi",
+          "prompt": "Meglio tardi che mai.",
+          "answer": "Better late than never."
+        },
+        {
+          "id": "iv5_can_che_abbaia",
+          "prompt": "Can che abbaia non morde.",
+          "answer": "His bark is worse than his bite."
+        },
+        {
+          "id": "iv5_roma",
+          "prompt": "Roma non fu fatta in un giorno.",
+          "answer": "Rome wasn't built in a day."
+        },
+        {
+          "id": "iv5_tutto_e_bene",
+          "prompt": "Tutto è bene quel che finisce bene.",
+          "answer": "All's well that ends well."
+        },
+        {
+          "id": "iv5_tale_padre",
+          "prompt": "Tale padre, tale figlio.",
+          "answer": "Like father, like son."
+        },
+        {
+          "id": "iv5_bugie",
+          "prompt": "Le bugie hanno le gambe corte.",
+          "answer": "Lies will be found out."
+        }
+      ]
+    },
+    {
+      "id": "iv5_idioms",
+      "title": "More Idioms",
+      "description": "Modi di dire. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "iv5_gatta",
+          "prompt": "Qui gatta ci cova.",
+          "answer": "Something's fishy here."
+        },
+        {
+          "id": "iv5_mettere_mano",
+          "prompt": "mettere la mano sul fuoco",
+          "answer": "to vouch for something"
+        },
+        {
+          "id": "iv5_cavoli",
+          "prompt": "Sono cavoli tuoi.",
+          "answer": "That's your problem."
+        },
+        {
+          "id": "iv5_mani_bucate",
+          "prompt": "avere le mani bucate",
+          "answer": "to spend money like water"
+        },
+        {
+          "id": "iv5_strada_sbagliata",
+          "prompt": "essere fuori strada",
+          "answer": "to be on the wrong track"
+        },
+        {
+          "id": "iv5_buco",
+          "prompt": "fare un buco nell'acqua",
+          "answer": "to fail; to achieve nothing"
+        },
+        {
+          "id": "iv5_lavata",
+          "prompt": "fare una lavata di capo",
+          "answer": "to give a dressing-down"
+        },
+        {
+          "id": "iv5_arabo",
+          "prompt": "Per me è arabo.",
+          "answer": "It's all Greek to me."
+        },
+        {
+          "id": "iv5_groppo",
+          "prompt": "avere un groppo in gola",
+          "answer": "to have a lump in your throat"
+        },
+        {
+          "id": "iv5_nocciolo",
+          "prompt": "il nocciolo della questione",
+          "answer": "the heart of the matter"
+        }
+      ]
+    },
+    {
+      "id": "iv5_regional",
+      "title": "Regional Italian",
+      "description": "Rome, Naples, Milan. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "iv5_daje",
+          "prompt": "Daje!",
+          "answer": "Come on! Go! (Rome)"
+        },
+        {
+          "id": "iv5_ammazza",
+          "prompt": "Ammazza!",
+          "answer": "Wow! (Rome)"
+        },
+        {
+          "id": "iv5_uaglio",
+          "prompt": "uagliò",
+          "answer": "mate; lad (Naples)"
+        },
+        {
+          "id": "iv5_ja",
+          "prompt": "Jamme!",
+          "answer": "Let's go! (Naples)"
+        },
+        {
+          "id": "iv5_figo",
+          "prompt": "figo",
+          "answer": "cool (North)"
+        },
+        {
+          "id": "iv5_sbatti",
+          "prompt": "che sbatti",
+          "answer": "what a hassle (Milan)"
+        },
+        {
+          "id": "iv5_bella",
+          "prompt": "Bella!",
+          "answer": "Hi! Cheers! (youth slang)"
+        },
+        {
+          "id": "iv5_ue",
+          "prompt": "Uè!",
+          "answer": "Hey! (Milan, Naples)"
+        },
+        {
+          "id": "iv5_mo",
+          "prompt": "mo",
+          "answer": "now (Centre and South)"
+        },
+        {
+          "id": "iv5_cio",
+          "prompt": "ciò",
+          "answer": "hey; look (Veneto)"
+        }
+      ]
+    },
+    {
+      "id": "iv5_formal",
+      "title": "Bureaucratic Words",
+      "description": "Burocratese. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "iv5_suddetto",
+          "prompt": "suddetto",
+          "answer": "the aforementioned"
+        },
+        {
+          "id": "iv5_ivi",
+          "prompt": "ivi",
+          "answer": "therein"
+        },
+        {
+          "id": "iv5_codesto",
+          "prompt": "codesto",
+          "answer": "that (of yours, formal letters)"
+        },
+        {
+          "id": "iv5_previo",
+          "prompt": "previo",
+          "answer": "subject to; after"
+        },
+        {
+          "id": "iv5_entro",
+          "prompt": "entro e non oltre",
+          "answer": "by and no later than"
+        },
+        {
+          "id": "iv5_inoltre",
+          "prompt": "inoltre",
+          "answer": "furthermore"
+        },
+        {
+          "id": "iv5_altresi",
+          "prompt": "altresì",
+          "answer": "likewise; also"
+        },
+        {
+          "id": "iv5_pertanto_w",
+          "prompt": "ne consegue",
+          "answer": "it follows"
+        },
+        {
+          "id": "iv5_tempestivamente",
+          "prompt": "tempestivamente",
+          "answer": "promptly"
+        },
+        {
+          "id": "iv5_ottemperare",
+          "prompt": "ottemperare",
+          "answer": "to comply"
+        }
+      ]
+    },
+    {
+      "id": "iv5_feelings",
+      "title": "Untranslatable Words",
+      "description": "Parole speciali. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "iv5_dolce_far_niente",
+          "prompt": "il dolce far niente",
+          "answer": "the sweetness of doing nothing"
+        },
+        {
+          "id": "iv5_sprezzatura",
+          "prompt": "la sprezzatura",
+          "answer": "studied effortlessness"
+        },
+        {
+          "id": "iv5_abbiocco",
+          "prompt": "l'abbiocco",
+          "answer": "the drowsiness after a big meal"
+        },
+        {
+          "id": "iv5_culaccino",
+          "prompt": "il culaccino",
+          "answer": "the ring left by a wet glass"
+        },
+        {
+          "id": "iv5_menefreghista",
+          "prompt": "menefreghista",
+          "answer": "someone who couldn't care less"
+        },
+        {
+          "id": "iv5_struggimento",
+          "prompt": "lo struggimento",
+          "answer": "yearning; heartache"
+        },
+        {
+          "id": "iv5_gattara",
+          "prompt": "la gattara",
+          "answer": "a woman who feeds stray cats"
+        },
+        {
+          "id": "iv5_furbizia",
+          "prompt": "la furbizia",
+          "answer": "cunning; street smarts"
+        },
+        {
+          "id": "iv5_campanilismo",
+          "prompt": "il campanilismo",
+          "answer": "fierce loyalty to your home town"
+        },
+        {
+          "id": "iv5_magone",
+          "prompt": "il magone",
+          "answer": "a heavy heart"
+        }
+      ]
+    }
+  ]
+}

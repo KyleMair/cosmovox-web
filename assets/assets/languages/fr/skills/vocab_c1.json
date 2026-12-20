@@ -1,0 +1,603 @@
+{
+  "id": "vocab_c1",
+  "name": "Advanced Vocabulary",
+  "concept": "Abstract and expressive words (C1)",
+  "description": "The words of essays, debates and sharp conversation: l'enjeu, engendrer, incontournable, mettre le doigt dessus.",
+  "icon": "book",
+  "color": "#355070",
+  "requires": {
+    "vocab_b2": 15
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Erudite",
+      "label": "Title: Erudite"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Polyglot",
+      "label": "Title: Polyglot"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Lexicon",
+      "label": "Title: Master of the Lexicon"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fc1_nouns",
+      "title": "Abstract Nouns",
+      "description": "L'enjeu, la nuance, l'essor. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fc1_enjeu",
+          "prompt": "l'enjeu",
+          "answer": "what is at stake"
+        },
+        {
+          "id": "fc1_nuance",
+          "prompt": "la nuance",
+          "answer": "the nuance"
+        },
+        {
+          "id": "fc1_essor",
+          "prompt": "l'essor",
+          "answer": "the rise; the boom"
+        },
+        {
+          "id": "fc1_defi",
+          "prompt": "le défi",
+          "answer": "the challenge"
+        },
+        {
+          "id": "fc1_ecart",
+          "prompt": "l'écart",
+          "answer": "the gap"
+        },
+        {
+          "id": "fc1_rendement",
+          "prompt": "le rendement",
+          "answer": "the yield; the output"
+        },
+        {
+          "id": "fc1_parcours",
+          "prompt": "le parcours",
+          "answer": "the career path; the journey"
+        },
+        {
+          "id": "fc1_portee",
+          "prompt": "la portée",
+          "answer": "the scope; the reach"
+        },
+        {
+          "id": "fc1_demarche",
+          "prompt": "la démarche",
+          "answer": "the approach; the procedure"
+        },
+        {
+          "id": "fc1_bilan",
+          "prompt": "le bilan",
+          "answer": "the assessment; the outcome"
+        }
+      ]
+    },
+    {
+      "id": "fc1_verbs",
+      "title": "Precise Verbs",
+      "description": "Engendrer, favoriser, pallier. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "fc1_engendrer",
+          "prompt": "engendrer",
+          "answer": "to give rise to"
+        },
+        {
+          "id": "fc1_favoriser",
+          "prompt": "favoriser",
+          "answer": "to encourage; to favour"
+        },
+        {
+          "id": "fc1_pallier",
+          "prompt": "pallier",
+          "answer": "to compensate for"
+        },
+        {
+          "id": "fc1_englober",
+          "prompt": "englober",
+          "answer": "to encompass"
+        },
+        {
+          "id": "fc1_aggraver",
+          "prompt": "aggraver",
+          "answer": "to worsen"
+        },
+        {
+          "id": "fc1_entrainer",
+          "prompt": "entraîner",
+          "answer": "to lead to; to train"
+        },
+        {
+          "id": "fc1_susciter",
+          "prompt": "susciter",
+          "answer": "to arouse; to provoke"
+        },
+        {
+          "id": "fc1_attenuer",
+          "prompt": "atténuer",
+          "answer": "to lessen"
+        },
+        {
+          "id": "fc1_entrevoir",
+          "prompt": "entrevoir",
+          "answer": "to glimpse"
+        },
+        {
+          "id": "fc1_remettre_question",
+          "prompt": "remettre en question",
+          "answer": "to call into question"
+        }
+      ]
+    },
+    {
+      "id": "fc1_adjectives",
+      "title": "Sharp Adjectives",
+      "description": "Incontournable, éphémère. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fc1_incontournable",
+          "prompt": "incontournable",
+          "answer": "unmissable; unavoidable"
+        },
+        {
+          "id": "fc1_indispensable",
+          "prompt": "indispensable",
+          "answer": "essential"
+        },
+        {
+          "id": "fc1_percutant",
+          "prompt": "percutant",
+          "answer": "hard-hitting"
+        },
+        {
+          "id": "fc1_controverse",
+          "prompt": "controversé",
+          "answer": "controversial"
+        },
+        {
+          "id": "fc1_partial",
+          "prompt": "partial",
+          "answer": "biased"
+        },
+        {
+          "id": "fc1_vraisemblable",
+          "prompt": "vraisemblable",
+          "answer": "plausible"
+        },
+        {
+          "id": "fc1_ephemere",
+          "prompt": "éphémère",
+          "answer": "fleeting"
+        },
+        {
+          "id": "fc1_adequat",
+          "prompt": "adéquat",
+          "answer": "suitable"
+        },
+        {
+          "id": "fc1_minutieux",
+          "prompt": "minutieux",
+          "answer": "meticulous"
+        },
+        {
+          "id": "fc1_laconique",
+          "prompt": "laconique",
+          "answer": "terse"
+        }
+      ]
+    },
+    {
+      "id": "fc1_idioms",
+      "title": "Expressive Idioms",
+      "description": "Mettre le doigt dessus. (C1)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fc1_doigt",
+          "prompt": "mettre le doigt dessus",
+          "answer": "to put your finger on it"
+        },
+        {
+          "id": "fc1_pot",
+          "prompt": "tourner autour du pot",
+          "answer": "to beat around the bush"
+        },
+        {
+          "id": "fc1_langue_poche",
+          "prompt": "ne pas avoir la langue dans sa poche",
+          "answer": "to speak your mind"
+        },
+        {
+          "id": "fc1_tant_bien",
+          "prompt": "tant bien que mal",
+          "answer": "as best one can"
+        },
+        {
+          "id": "fc1_contrecoeur",
+          "prompt": "à contrecœur",
+          "answer": "reluctantly"
+        },
+        {
+          "id": "fc1_midi_14h",
+          "prompt": "chercher midi à quatorze heures",
+          "answer": "to overcomplicate things"
+        },
+        {
+          "id": "fc1_n_en_faire",
+          "prompt": "n'en faire qu'à sa tête",
+          "answer": "to do as one pleases"
+        },
+        {
+          "id": "fc1_ras_bol",
+          "prompt": "en avoir ras le bol",
+          "answer": "to be fed up"
+        },
+        {
+          "id": "fc1_sans_queue",
+          "prompt": "sans queue ni tête",
+          "answer": "making no sense"
+        },
+        {
+          "id": "fc1_du_jour",
+          "prompt": "du jour au lendemain",
+          "answer": "overnight"
+        }
+      ]
+    },
+    {
+      "id": "fc1_society",
+      "title": "Law and Politics",
+      "description": "La réforme, le scrutin. (C1)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fc1_reforme",
+          "prompt": "la réforme",
+          "answer": "the reform"
+        },
+        {
+          "id": "fc1_scrutin",
+          "prompt": "le scrutin",
+          "answer": "the ballot; the vote"
+        },
+        {
+          "id": "fc1_proces",
+          "prompt": "le procès",
+          "answer": "the trial"
+        },
+        {
+          "id": "fc1_procureur",
+          "prompt": "le procureur",
+          "answer": "the prosecutor"
+        },
+        {
+          "id": "fc1_jugement",
+          "prompt": "le jugement",
+          "answer": "the ruling"
+        },
+        {
+          "id": "fc1_abroger",
+          "prompt": "abroger",
+          "answer": "to repeal"
+        },
+        {
+          "id": "fc1_promulguer",
+          "prompt": "promulguer",
+          "answer": "to enact"
+        },
+        {
+          "id": "fc1_coalition",
+          "prompt": "la coalition",
+          "answer": "the coalition"
+        },
+        {
+          "id": "fc1_depute",
+          "prompt": "le député",
+          "answer": "the member of parliament"
+        },
+        {
+          "id": "fc1_souverainete",
+          "prompt": "la souveraineté",
+          "answer": "sovereignty"
+        }
+      ]
+    },
+    {
+      "id": "fc1_feelings",
+      "title": "Shades of Feeling",
+      "description": "La nostalgie, le malaise. (C1)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fc1_nostalgie",
+          "prompt": "la nostalgie",
+          "answer": "nostalgia"
+        },
+        {
+          "id": "fc1_malaise",
+          "prompt": "le malaise",
+          "answer": "unease"
+        },
+        {
+          "id": "fc1_soulagement",
+          "prompt": "le soulagement",
+          "answer": "relief"
+        },
+        {
+          "id": "fc1_rancune",
+          "prompt": "la rancune",
+          "answer": "resentment"
+        },
+        {
+          "id": "fc1_desillusion",
+          "prompt": "la désillusion",
+          "answer": "disillusionment"
+        },
+        {
+          "id": "fc1_engouement",
+          "prompt": "l'engouement",
+          "answer": "craze; enthusiasm"
+        },
+        {
+          "id": "fc1_gene",
+          "prompt": "la gêne",
+          "answer": "embarrassment"
+        },
+        {
+          "id": "fc1_desarroi",
+          "prompt": "le désarroi",
+          "answer": "distress; confusion"
+        },
+        {
+          "id": "fc1_lassitude",
+          "prompt": "la lassitude",
+          "answer": "weariness"
+        },
+        {
+          "id": "fc1_emerveillement",
+          "prompt": "l'émerveillement",
+          "answer": "wonder"
+        }
+      ]
+    },
+    {
+      "id": "fc1_collocations",
+      "title": "Collocations",
+      "description": "Prendre de l'ampleur, faire face. (C1)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fc1_ampleur",
+          "prompt": "prendre de l'ampleur",
+          "answer": "to gain momentum"
+        },
+        {
+          "id": "fc1_soulever",
+          "prompt": "soulever une question",
+          "answer": "to raise a question"
+        },
+        {
+          "id": "fc1_faire_connaitre",
+          "prompt": "faire connaître",
+          "answer": "to make known"
+        },
+        {
+          "id": "fc1_mettre_doute",
+          "prompt": "mettre en doute",
+          "answer": "to cast doubt on"
+        },
+        {
+          "id": "fc1_s_en_sortir",
+          "prompt": "s'en sortir",
+          "answer": "to get by; to pull through"
+        },
+        {
+          "id": "fc1_mettre_au_clair",
+          "prompt": "mettre au clair",
+          "answer": "to clear up"
+        },
+        {
+          "id": "fc1_rejeter_faute",
+          "prompt": "rejeter la faute",
+          "answer": "to shift the blame"
+        },
+        {
+          "id": "fc1_faire_face",
+          "prompt": "faire face à",
+          "answer": "to face up to"
+        },
+        {
+          "id": "fc1_tirer_profit",
+          "prompt": "tirer profit de",
+          "answer": "to benefit from"
+        },
+        {
+          "id": "fc1_prendre_mesures",
+          "prompt": "prendre des mesures",
+          "answer": "to take measures"
+        }
+      ]
+    },
+    {
+      "id": "fc1_formal",
+      "title": "Formal Words",
+      "description": "Effectuer, désormais, à l'instar de. (C1)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "fc1_demeurer",
+          "prompt": "demeurer",
+          "answer": "to remain (formal)"
+        },
+        {
+          "id": "fc1_effectuer",
+          "prompt": "effectuer",
+          "answer": "to carry out"
+        },
+        {
+          "id": "fc1_proceder",
+          "prompt": "procéder à",
+          "answer": "to proceed with"
+        },
+        {
+          "id": "fc1_s_averer",
+          "prompt": "s'avérer",
+          "answer": "to prove to be"
+        },
+        {
+          "id": "fc1_requerir",
+          "prompt": "requérir",
+          "answer": "to require"
+        },
+        {
+          "id": "fc1_parvenir",
+          "prompt": "parvenir à",
+          "answer": "to manage to; to reach"
+        },
+        {
+          "id": "fc1_dorenavant",
+          "prompt": "dorénavant",
+          "answer": "from now on"
+        },
+        {
+          "id": "fc1_auparavant",
+          "prompt": "auparavant",
+          "answer": "previously"
+        },
+        {
+          "id": "fc1_desormais",
+          "prompt": "désormais",
+          "answer": "henceforth; now"
+        },
+        {
+          "id": "fc1_nonobstant",
+          "prompt": "nonobstant",
+          "answer": "notwithstanding"
+        },
+        {
+          "id": "fc1_certes",
+          "prompt": "certes",
+          "answer": "admittedly"
+        },
+        {
+          "id": "fc1_a_l_instar",
+          "prompt": "à l'instar de",
+          "answer": "following the example of"
+        }
+      ]
+    }
+  ]
+}

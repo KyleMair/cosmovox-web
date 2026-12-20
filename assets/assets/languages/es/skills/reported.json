@@ -1,0 +1,285 @@
+{
+  "id": "reported",
+  "name": "Reported Speech",
+  "concept": "Dijo que…, me preguntó si…",
+  "description": "Pass on what someone said. Tenses shift back: \"Estoy cansado\" becomes dijo que estaba cansado.",
+  "icon": "speech",
+  "color": "#E0A84F",
+  "requires": {
+    "pluperfect": 6,
+    "hypothetical": 4
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Messenger",
+      "label": "Title: Messenger"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Correspondent",
+      "label": "Title: Correspondent"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Reports",
+      "label": "Title: Master of Reports"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "rep_statements",
+      "title": "Dijo Que…",
+      "description": "Shifting tenses back. (B2)",
+      "xpPerCard": 19,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rep_dijo_estaba",
+          "prompt": "he said he was tired",
+          "answer": "dijo que estaba cansado",
+          "audio": "dijo que estaba cansado",
+          "meaning": "estoy → estaba",
+          "example": "Dijo que estaba cansado.",
+          "exampleMeaning": "He said he was tired.",
+          "cloze": "Dijo que [estaba] cansado.",
+          "clozeOptions": [
+            "está",
+            "estuvo"
+          ],
+          "clozeMeaning": "He said he was tired."
+        },
+        {
+          "id": "rep_dijo_vendria",
+          "prompt": "she said she would come",
+          "answer": "dijo que vendría",
+          "audio": "dijo que vendría",
+          "meaning": "vendré → vendría",
+          "example": "Dijo que vendría mañana.",
+          "exampleMeaning": "She said she would come tomorrow.",
+          "cloze": "Dijo que [vendría] mañana.",
+          "clozeOptions": [
+            "vendrá",
+            "viene"
+          ],
+          "clozeMeaning": "She said she would come tomorrow."
+        },
+        {
+          "id": "rep_dijo_habia",
+          "prompt": "he said he had finished",
+          "answer": "dijo que había terminado",
+          "audio": "dijo que había terminado",
+          "meaning": "terminé → había terminado",
+          "example": "Dijo que había terminado el informe.",
+          "exampleMeaning": "He said he had finished the report.",
+          "cloze": "Dijo que [había] terminado el informe.",
+          "clozeOptions": [
+            "ha",
+            "habrá"
+          ],
+          "clozeMeaning": "He said he had finished the report."
+        },
+        {
+          "id": "rep_comento",
+          "prompt": "she mentioned that",
+          "answer": "comentó que",
+          "audio": "comentó que",
+          "example": "Comentó que se iba a mudar.",
+          "exampleMeaning": "She mentioned she was going to move.",
+          "cloze": "[Comentó] que se iba a mudar.",
+          "clozeOptions": [
+            "Preguntó",
+            "Pidió"
+          ],
+          "clozeMeaning": "She mentioned she was going to move."
+        },
+        {
+          "id": "rep_aseguro",
+          "prompt": "he assured that",
+          "answer": "aseguró que",
+          "audio": "aseguró que",
+          "example": "Aseguró que todo estaba bajo control.",
+          "exampleMeaning": "He assured us everything was under control.",
+          "cloze": "[Aseguró] que todo estaba bajo control.",
+          "clozeOptions": [
+            "Preguntó",
+            "Dudó"
+          ],
+          "clozeMeaning": "He assured us everything was under control."
+        },
+        {
+          "id": "rep_explico",
+          "prompt": "she explained that",
+          "answer": "explicó que",
+          "audio": "explicó que",
+          "example": "Explicó que el vuelo se había retrasado.",
+          "exampleMeaning": "She explained that the flight had been delayed.",
+          "cloze": "Explicó que el vuelo se [había] retrasado.",
+          "clozeOptions": [
+            "ha",
+            "habría"
+          ],
+          "clozeMeaning": "She explained that the flight had been delayed."
+        }
+      ]
+    },
+    {
+      "id": "rep_questions",
+      "title": "Questions and Orders",
+      "description": "Me preguntó si, me dijo que fuera. (B2)",
+      "xpPerCard": 19,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "rep_pregunto_si",
+          "prompt": "he asked me if",
+          "answer": "me preguntó si",
+          "audio": "me preguntó si",
+          "meaning": "yes/no questions → si",
+          "example": "Me preguntó si quería café.",
+          "exampleMeaning": "He asked me if I wanted coffee.",
+          "cloze": "Me preguntó [si] quería café.",
+          "clozeOptions": [
+            "que",
+            "cuando"
+          ],
+          "clozeMeaning": "He asked me if I wanted coffee."
+        },
+        {
+          "id": "rep_pregunto_donde",
+          "prompt": "she asked me where I lived",
+          "answer": "me preguntó dónde vivía",
+          "audio": "me preguntó dónde vivía",
+          "example": "Me preguntó dónde vivía.",
+          "exampleMeaning": "She asked me where I lived.",
+          "cloze": "Me preguntó dónde [vivía].",
+          "clozeOptions": [
+            "vivo",
+            "viviera"
+          ],
+          "clozeMeaning": "She asked me where I lived."
+        },
+        {
+          "id": "rep_dijo_que_fuera",
+          "prompt": "he told me to go",
+          "answer": "me dijo que fuera",
+          "audio": "me dijo que fuera",
+          "meaning": "a reported order → subjunctive",
+          "example": "Me dijo que fuera al médico.",
+          "exampleMeaning": "He told me to go to the doctor.",
+          "cloze": "Me dijo que [fuera] al médico.",
+          "clozeOptions": [
+            "iba",
+            "voy"
+          ],
+          "clozeMeaning": "He told me to go to the doctor."
+        },
+        {
+          "id": "rep_pidio_que",
+          "prompt": "she asked us not to talk",
+          "answer": "nos pidió que no habláramos",
+          "audio": "nos pidió que no habláramos",
+          "example": "Nos pidió que no habláramos tan alto.",
+          "exampleMeaning": "She asked us not to talk so loudly.",
+          "cloze": "Nos pidió que no [habláramos] tan alto.",
+          "clozeOptions": [
+            "hablábamos",
+            "hablemos"
+          ],
+          "clozeMeaning": "She asked us not to talk so loudly."
+        },
+        {
+          "id": "rep_quiso_saber",
+          "prompt": "wanted to know",
+          "answer": "quiso saber",
+          "audio": "quiso saber",
+          "example": "Quiso saber por qué me iba.",
+          "exampleMeaning": "He wanted to know why I was leaving.",
+          "cloze": "[Quiso] saber por qué me iba.",
+          "clozeOptions": [
+            "Quería que",
+            "Supo"
+          ],
+          "clozeMeaning": "He wanted to know why I was leaving."
+        },
+        {
+          "id": "rep_aquel_dia",
+          "prompt": "that day",
+          "answer": "aquel día",
+          "audio": "aquel día",
+          "meaning": "hoy → aquel día; mañana → al día siguiente",
+          "example": "Dijo que aquel día no podía.",
+          "exampleMeaning": "She said she couldn't that day.",
+          "cloze": "Dijo que [aquel día] no podía.",
+          "clozeOptions": [
+            "hoy",
+            "mañana"
+          ],
+          "clozeMeaning": "She said she couldn't that day."
+        }
+      ]
+    }
+  ]
+}

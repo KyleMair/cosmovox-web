@@ -1,0 +1,347 @@
+{
+  "id": "lexicon",
+  "name": "Lexicon",
+  "concept": "Everyday nouns with their article",
+  "description": "Italian nouns are masculine (often -o) or feminine (often -a). Learn each one with il or la.",
+  "icon": "book",
+  "color": "#4FB286",
+  "requires": {
+    "basics": 6
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Collector",
+      "label": "Title: Collector"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Word Hoarder",
+      "label": "Title: Word Hoarder"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Words",
+      "label": "Title: Master of Words"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lex_home",
+      "title": "At Home",
+      "description": "Rooms and things. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_la_casa",
+          "prompt": "la casa",
+          "answer": "the house; home"
+        },
+        {
+          "id": "lex_la_camera",
+          "prompt": "la camera",
+          "answer": "the bedroom",
+          "meaning": "not a camera"
+        },
+        {
+          "id": "lex_la_cucina",
+          "prompt": "la cucina",
+          "answer": "the kitchen; cooking"
+        },
+        {
+          "id": "lex_il_tavolo",
+          "prompt": "il tavolo",
+          "answer": "the table"
+        },
+        {
+          "id": "lex_la_sedia",
+          "prompt": "la sedia",
+          "answer": "the chair"
+        },
+        {
+          "id": "lex_il_letto",
+          "prompt": "il letto",
+          "answer": "the bed"
+        },
+        {
+          "id": "lex_la_finestra",
+          "prompt": "la finestra",
+          "answer": "the window"
+        },
+        {
+          "id": "lex_la_porta",
+          "prompt": "la porta",
+          "answer": "the door"
+        }
+      ]
+    },
+    {
+      "id": "lex_food",
+      "title": "Food and Drink",
+      "description": "At the table. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "lex_il_pane",
+          "prompt": "il pane",
+          "answer": "the bread"
+        },
+        {
+          "id": "lex_il_caffe",
+          "prompt": "il caffè",
+          "answer": "the coffee"
+        },
+        {
+          "id": "lex_l_acqua",
+          "prompt": "l'acqua",
+          "answer": "the water"
+        },
+        {
+          "id": "lex_il_vino",
+          "prompt": "il vino",
+          "answer": "the wine"
+        },
+        {
+          "id": "lex_il_formaggio",
+          "prompt": "il formaggio",
+          "answer": "the cheese"
+        },
+        {
+          "id": "lex_la_mela",
+          "prompt": "la mela",
+          "answer": "the apple"
+        },
+        {
+          "id": "lex_la_carne",
+          "prompt": "la carne",
+          "answer": "the meat"
+        },
+        {
+          "id": "lex_la_pasta",
+          "prompt": "la pasta",
+          "answer": "the pasta; the pastry"
+        }
+      ]
+    },
+    {
+      "id": "lex_people",
+      "title": "People",
+      "description": "Family and friends. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_l_uomo",
+          "prompt": "l'uomo",
+          "answer": "the man"
+        },
+        {
+          "id": "lex_la_donna",
+          "prompt": "la donna",
+          "answer": "the woman"
+        },
+        {
+          "id": "lex_il_bambino",
+          "prompt": "il bambino",
+          "answer": "the child (boy)"
+        },
+        {
+          "id": "lex_la_madre",
+          "prompt": "la madre",
+          "answer": "the mother"
+        },
+        {
+          "id": "lex_il_padre",
+          "prompt": "il padre",
+          "answer": "the father"
+        },
+        {
+          "id": "lex_il_fratello",
+          "prompt": "il fratello",
+          "answer": "the brother"
+        },
+        {
+          "id": "lex_la_sorella",
+          "prompt": "la sorella",
+          "answer": "the sister"
+        },
+        {
+          "id": "lex_l_amico",
+          "prompt": "l'amico",
+          "answer": "the (male) friend"
+        }
+      ]
+    },
+    {
+      "id": "lex_town",
+      "title": "In Town",
+      "description": "Places. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_la_stazione",
+          "prompt": "la stazione",
+          "answer": "the station"
+        },
+        {
+          "id": "lex_la_piazza",
+          "prompt": "la piazza",
+          "answer": "the square"
+        },
+        {
+          "id": "lex_il_negozio",
+          "prompt": "il negozio",
+          "answer": "the shop"
+        },
+        {
+          "id": "lex_la_banca",
+          "prompt": "la banca",
+          "answer": "the bank"
+        },
+        {
+          "id": "lex_la_chiesa",
+          "prompt": "la chiesa",
+          "answer": "the church"
+        },
+        {
+          "id": "lex_l_ospedale",
+          "prompt": "l'ospedale",
+          "answer": "the hospital"
+        },
+        {
+          "id": "lex_la_strada",
+          "prompt": "la strada",
+          "answer": "the road; the street"
+        },
+        {
+          "id": "lex_la_macchina",
+          "prompt": "la macchina",
+          "answer": "the car"
+        }
+      ]
+    },
+    {
+      "id": "lex_things",
+      "title": "Things and Time",
+      "description": "Everyday words. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_il_libro",
+          "prompt": "il libro",
+          "answer": "the book"
+        },
+        {
+          "id": "lex_il_telefono",
+          "prompt": "il telefono",
+          "answer": "the phone"
+        },
+        {
+          "id": "lex_il_giorno",
+          "prompt": "il giorno",
+          "answer": "the day"
+        },
+        {
+          "id": "lex_la_settimana",
+          "prompt": "la settimana",
+          "answer": "the week"
+        },
+        {
+          "id": "lex_l_anno",
+          "prompt": "l'anno",
+          "answer": "the year"
+        },
+        {
+          "id": "lex_il_lavoro",
+          "prompt": "il lavoro",
+          "answer": "the work; the job"
+        },
+        {
+          "id": "lex_i_soldi",
+          "prompt": "i soldi",
+          "answer": "the money"
+        },
+        {
+          "id": "lex_la_citta",
+          "prompt": "la città",
+          "answer": "the city"
+        }
+      ]
+    }
+  ]
+}

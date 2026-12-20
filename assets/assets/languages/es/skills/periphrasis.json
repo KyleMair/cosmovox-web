@@ -1,0 +1,392 @@
+{
+  "id": "periphrasis",
+  "name": "Verb Phrases",
+  "concept": "Llevar, seguir, andar + -ndo, and more",
+  "description": "Fine shades of time and attitude: llevo dos años aquí, sigue lloviendo, anda diciendo, estuve a punto de, tengo pensado.",
+  "icon": "motion",
+  "color": "#E56B6F",
+  "requires": {
+    "perfect": 10,
+    "future": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Fine Tuner",
+      "label": "Title: Fine Tuner"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Shade Shifter",
+      "label": "Title: Shade Shifter"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Aspect",
+      "label": "Title: Master of Aspect"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "per_gerund",
+      "title": "Ongoing Actions",
+      "description": "Llevar, seguir, ir, andar + gerund. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "per_llevo_anos",
+          "prompt": "I've been studying for two years",
+          "answer": "llevo dos años estudiando",
+          "audio": "llevo dos años estudiando",
+          "meaning": "llevar + time + -ndo",
+          "example": "Llevo dos años estudiando chino.",
+          "exampleMeaning": "I've been studying Chinese for two years.",
+          "cloze": "[Llevo] dos años estudiando chino.",
+          "clozeOptions": [
+            "Hago",
+            "Estoy"
+          ],
+          "clozeMeaning": "I've been studying Chinese for two years."
+        },
+        {
+          "id": "per_sigue_lloviendo",
+          "prompt": "it's still raining",
+          "answer": "sigue lloviendo",
+          "audio": "sigue lloviendo",
+          "meaning": "seguir + -ndo: still",
+          "example": "Sigue lloviendo, no salgas.",
+          "exampleMeaning": "It's still raining, don't go out.",
+          "cloze": "[Sigue] lloviendo, no salgas.",
+          "clozeOptions": [
+            "Lleva",
+            "Va"
+          ],
+          "clozeMeaning": "It's still raining, don't go out."
+        },
+        {
+          "id": "per_voy_entendiendo",
+          "prompt": "I'm gradually understanding",
+          "answer": "voy entendiendo",
+          "audio": "voy entendiendo",
+          "meaning": "ir + -ndo: little by little",
+          "example": "Poco a poco voy entendiendo.",
+          "exampleMeaning": "Little by little I'm starting to understand.",
+          "cloze": "Poco a poco [voy] entendiendo.",
+          "clozeOptions": [
+            "ando",
+            "sigo"
+          ],
+          "clozeMeaning": "Little by little I'm starting to understand."
+        },
+        {
+          "id": "per_anda_diciendo",
+          "prompt": "he goes around saying",
+          "answer": "anda diciendo",
+          "audio": "anda diciendo",
+          "meaning": "andar + -ndo: often with disapproval",
+          "example": "Anda diciendo que es el jefe.",
+          "exampleMeaning": "He goes around saying he's the boss.",
+          "cloze": "[Anda] diciendo que es el jefe.",
+          "clozeOptions": [
+            "Va",
+            "Lleva"
+          ],
+          "clozeMeaning": "He goes around saying he's the boss."
+        },
+        {
+          "id": "per_acabe_aceptando",
+          "prompt": "I ended up accepting",
+          "answer": "acabé aceptando",
+          "audio": "acabé aceptando",
+          "example": "Al final acabé aceptando la oferta.",
+          "exampleMeaning": "In the end I ended up accepting the offer.",
+          "cloze": "Al final [acabé] aceptando la oferta.",
+          "clozeOptions": [
+            "empecé",
+            "seguí"
+          ],
+          "clozeMeaning": "In the end I ended up accepting the offer."
+        },
+        {
+          "id": "per_vengo_diciendo",
+          "prompt": "I've been saying (all along)",
+          "answer": "vengo diciendo",
+          "audio": "vengo diciendo",
+          "meaning": "venir + -ndo: from the past up to now",
+          "example": "Es lo que vengo diciendo desde hace meses.",
+          "exampleMeaning": "It's what I've been saying for months.",
+          "cloze": "Es lo que [vengo] diciendo desde hace meses.",
+          "clozeOptions": [
+            "voy",
+            "ando"
+          ],
+          "clozeMeaning": "It's what I've been saying for months."
+        }
+      ]
+    },
+    {
+      "id": "per_infinitive",
+      "title": "About To, Supposed To",
+      "description": "Estar a punto de, deber de, tener pensado. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "per_a_punto_de",
+          "prompt": "I was about to; I almost",
+          "answer": "estuve a punto de",
+          "audio": "estuve a punto de",
+          "example": "Estuve a punto de llamarte.",
+          "exampleMeaning": "I was about to call you.",
+          "cloze": "Estuve [a punto de] llamarte.",
+          "clozeOptions": [
+            "a fin de",
+            "a cambio de"
+          ],
+          "clozeMeaning": "I was about to call you."
+        },
+        {
+          "id": "per_deber_de",
+          "prompt": "it must be (I suppose)",
+          "answer": "debe de ser",
+          "audio": "debe de ser",
+          "meaning": "deber de: probability; deber: obligation",
+          "example": "Debe de ser muy tarde.",
+          "exampleMeaning": "It must be very late.",
+          "cloze": "Debe [de] ser muy tarde.",
+          "clozeOptions": [
+            "que",
+            "a"
+          ],
+          "clozeMeaning": "It must be very late."
+        },
+        {
+          "id": "per_tengo_pensado",
+          "prompt": "I'm planning to",
+          "answer": "tengo pensado",
+          "audio": "tengo pensado",
+          "meaning": "tener + participle: something already decided",
+          "example": "Tengo pensado mudarme en verano.",
+          "exampleMeaning": "I'm planning to move in the summer.",
+          "cloze": "Tengo [pensado] mudarme en verano.",
+          "clozeOptions": [
+            "pensando",
+            "pensar"
+          ],
+          "clozeMeaning": "I'm planning to move in the summer."
+        },
+        {
+          "id": "per_quedamos_en",
+          "prompt": "we agreed to",
+          "answer": "quedamos en",
+          "audio": "quedamos en",
+          "example": "Quedamos en vernos el lunes.",
+          "exampleMeaning": "We agreed to meet on Monday.",
+          "cloze": "[Quedamos en] vernos el lunes.",
+          "clozeOptions": [
+            "Quedamos a",
+            "Acabamos de"
+          ],
+          "clozeMeaning": "We agreed to meet on Monday."
+        },
+        {
+          "id": "per_vino_a_decir",
+          "prompt": "he more or less said",
+          "answer": "vino a decir",
+          "audio": "vino a decir",
+          "meaning": "venir a + infinitive: roughly, in effect",
+          "example": "Vino a decir que no le interesaba.",
+          "exampleMeaning": "He more or less said he wasn't interested.",
+          "cloze": "[Vino a] decir que no le interesaba.",
+          "clozeOptions": [
+            "Volvió a",
+            "Acabó de"
+          ],
+          "clozeMeaning": "He more or less said he wasn't interested."
+        },
+        {
+          "id": "per_se_puso_a",
+          "prompt": "she started crying",
+          "answer": "se puso a llorar",
+          "audio": "se puso a llorar",
+          "meaning": "ponerse a: to start suddenly",
+          "example": "Al oír la noticia, se puso a llorar.",
+          "exampleMeaning": "On hearing the news, she started crying.",
+          "cloze": "Al oír la noticia, se [puso a] llorar.",
+          "clozeOptions": [
+            "volvió a",
+            "dejó de"
+          ],
+          "clozeMeaning": "On hearing the news, she started crying."
+        }
+      ]
+    },
+    {
+      "id": "per_change",
+      "title": "Starting, Stopping, Repeating",
+      "description": "Echarse a, dejar de, volver a. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "per_echarse_a_reir",
+          "prompt": "he burst out laughing",
+          "answer": "se echó a reír",
+          "audio": "se echó a reír",
+          "meaning": "echarse a: to burst into",
+          "example": "Al verme, se echó a reír.",
+          "exampleMeaning": "When he saw me, he burst out laughing.",
+          "cloze": "Al verme, se [echó a] reír.",
+          "clozeOptions": [
+            "dejó de",
+            "volvió a"
+          ],
+          "clozeMeaning": "When he saw me, he burst out laughing."
+        },
+        {
+          "id": "per_romper_a_llorar",
+          "prompt": "she burst into tears",
+          "answer": "rompió a llorar",
+          "audio": "rompió a llorar",
+          "example": "Rompió a llorar de alegría.",
+          "exampleMeaning": "She burst into tears of joy.",
+          "cloze": "[Rompió a] llorar de alegría.",
+          "clozeOptions": [
+            "Dejó de",
+            "Acabó de"
+          ],
+          "clozeMeaning": "She burst into tears of joy."
+        },
+        {
+          "id": "per_dejar_de",
+          "prompt": "stop complaining",
+          "answer": "deja de quejarte",
+          "audio": "deja de quejarte",
+          "example": "Deja de quejarte y ayúdame.",
+          "exampleMeaning": "Stop complaining and help me.",
+          "cloze": "[Deja de] quejarte y ayúdame.",
+          "clozeOptions": [
+            "Vuelve a",
+            "Acaba de"
+          ],
+          "clozeMeaning": "Stop complaining and help me."
+        },
+        {
+          "id": "per_volver_a",
+          "prompt": "it won't happen again",
+          "answer": "no volverá a pasar",
+          "audio": "no volverá a pasar",
+          "example": "Lo siento, no volverá a pasar.",
+          "exampleMeaning": "I'm sorry, it won't happen again.",
+          "cloze": "Lo siento, no [volverá a] pasar.",
+          "clozeOptions": [
+            "dejará de",
+            "acabará de"
+          ],
+          "clozeMeaning": "I'm sorry, it won't happen again."
+        },
+        {
+          "id": "per_llegar_a",
+          "prompt": "I even came to think",
+          "answer": "llegué a pensar",
+          "audio": "llegué a pensar",
+          "meaning": "llegar a: to go as far as",
+          "example": "Llegué a pensar que no vendrías.",
+          "exampleMeaning": "I even came to think you would not come.",
+          "cloze": "[Llegué a] pensar que no vendrías.",
+          "clozeOptions": [
+            "Dejé de",
+            "Acabé de"
+          ],
+          "clozeMeaning": "I even came to think you would not come."
+        },
+        {
+          "id": "per_tardar_en",
+          "prompt": "he took a long time to answer",
+          "answer": "tardó en contestar",
+          "audio": "tardó en contestar",
+          "example": "Tardó una semana en contestar.",
+          "exampleMeaning": "He took a week to answer.",
+          "cloze": "[Tardó] una semana en contestar.",
+          "clozeOptions": [
+            "Llevó",
+            "Acabó"
+          ],
+          "clozeMeaning": "He took a week to answer."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,388 @@
+{
+  "id": "prepositions",
+  "name": "Prepositions",
+  "concept": "por and para, há, desde",
+  "description": "para for purpose and destination, por for cause, route and exchange. há for \"ago\", desde for \"since\".",
+  "icon": "cube",
+  "color": "#6D597A",
+  "requires": {
+    "articles": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Navigator",
+      "label": "Title: Navigator"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Joiner",
+      "label": "Title: Joiner"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Place",
+      "label": "Title: Master of Place"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "prep_por_para",
+      "title": "por or para",
+      "description": "Two kinds of \"for\". (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "prep_para_voce",
+          "prompt": "for you",
+          "answer": "para você",
+          "audio": "para você",
+          "meaning": "para: recipient",
+          "example": "Esse presente é para você.",
+          "exampleMeaning": "This present is for you.",
+          "cloze": "Esse presente é [para] você.",
+          "clozeOptions": [
+            "por",
+            "de"
+          ],
+          "clozeMeaning": "This present is for you."
+        },
+        {
+          "id": "prep_para_aprender",
+          "prompt": "in order to learn",
+          "answer": "para aprender",
+          "audio": "para aprender",
+          "meaning": "para: purpose",
+          "example": "Estudo para aprender.",
+          "exampleMeaning": "I study in order to learn.",
+          "cloze": "Estudo [para] aprender.",
+          "clozeOptions": [
+            "por",
+            "de"
+          ],
+          "clozeMeaning": "I study in order to learn."
+        },
+        {
+          "id": "prep_por_causa",
+          "prompt": "because of",
+          "answer": "por causa de",
+          "audio": "por causa de",
+          "example": "Não saí por causa da chuva.",
+          "exampleMeaning": "I didn't go out because of the rain.",
+          "cloze": "Não saí por [causa] da chuva.",
+          "clozeOptions": [
+            "culpa",
+            "razão"
+          ],
+          "clozeMeaning": "I didn't go out because of the rain."
+        },
+        {
+          "id": "prep_pelo_parque",
+          "prompt": "through the park",
+          "answer": "pelo parque",
+          "audio": "pelo parque",
+          "meaning": "por + o → pelo",
+          "example": "Passeamos pelo parque.",
+          "exampleMeaning": "We walked through the park.",
+          "cloze": "Passeamos [pelo] parque.",
+          "clozeOptions": [
+            "para o",
+            "no"
+          ],
+          "clozeMeaning": "We walked through the park."
+        },
+        {
+          "id": "prep_obrigado_por",
+          "prompt": "thanks for",
+          "answer": "obrigado por",
+          "audio": "obrigado por",
+          "example": "Obrigado pela ajuda.",
+          "exampleMeaning": "Thanks for the help.",
+          "cloze": "Obrigado [pela] ajuda.",
+          "clozeOptions": [
+            "para a",
+            "na"
+          ],
+          "clozeMeaning": "Thanks for the help."
+        },
+        {
+          "id": "prep_para_o_rio",
+          "prompt": "to Rio",
+          "answer": "para o Rio",
+          "audio": "para o Rio",
+          "meaning": "para: destination",
+          "example": "Amanhã vou para o Rio.",
+          "exampleMeaning": "Tomorrow I'm going to Rio.",
+          "cloze": "Amanhã vou [para] o Rio.",
+          "clozeOptions": [
+            "por",
+            "em"
+          ],
+          "clozeMeaning": "Tomorrow I'm going to Rio."
+        }
+      ]
+    },
+    {
+      "id": "prep_time",
+      "title": "Time Words",
+      "description": "há, desde, daqui a. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "prep_ha_dois_anos",
+          "prompt": "two years ago",
+          "answer": "há dois anos",
+          "audio": "há dois anos",
+          "meaning": "há: ago",
+          "example": "Cheguei aqui há dois anos.",
+          "exampleMeaning": "I arrived here two years ago.",
+          "cloze": "Cheguei aqui [há] dois anos.",
+          "clozeOptions": [
+            "desde",
+            "em"
+          ],
+          "clozeMeaning": "I arrived here two years ago."
+        },
+        {
+          "id": "prep_desde",
+          "prompt": "since",
+          "answer": "desde",
+          "audio": "desde",
+          "example": "Moro aqui desde 2020.",
+          "exampleMeaning": "I've lived here since 2020.",
+          "cloze": "Moro aqui [desde] 2020.",
+          "clozeOptions": [
+            "há",
+            "para"
+          ],
+          "clozeMeaning": "I've lived here since 2020."
+        },
+        {
+          "id": "prep_daqui_a",
+          "prompt": "in (time from now)",
+          "answer": "daqui a",
+          "audio": "daqui a",
+          "example": "O ônibus sai daqui a dez minutos.",
+          "exampleMeaning": "The bus leaves in ten minutes.",
+          "cloze": "O ônibus sai [daqui a] dez minutos.",
+          "clozeOptions": [
+            "há",
+            "desde"
+          ],
+          "clozeMeaning": "The bus leaves in ten minutes."
+        },
+        {
+          "id": "prep_durante",
+          "prompt": "during",
+          "answer": "durante",
+          "audio": "durante",
+          "example": "Dormi durante o filme.",
+          "exampleMeaning": "I slept during the film.",
+          "cloze": "Dormi [durante] o filme.",
+          "clozeOptions": [
+            "desde",
+            "até"
+          ],
+          "clozeMeaning": "I slept during the film."
+        },
+        {
+          "id": "prep_ate",
+          "prompt": "until",
+          "answer": "até",
+          "audio": "até",
+          "example": "Trabalho até as seis.",
+          "exampleMeaning": "I work until six.",
+          "cloze": "Trabalho [até] as seis.",
+          "clozeOptions": [
+            "desde",
+            "há"
+          ],
+          "clozeMeaning": "I work until six."
+        },
+        {
+          "id": "prep_em_ponto",
+          "prompt": "o'clock sharp",
+          "answer": "em ponto",
+          "audio": "em ponto",
+          "example": "Chegue às oito em ponto.",
+          "exampleMeaning": "Arrive at eight o'clock sharp.",
+          "cloze": "Chegue às oito em [ponto].",
+          "clozeOptions": [
+            "hora",
+            "certo"
+          ],
+          "clozeMeaning": "Arrive at eight o'clock sharp."
+        }
+      ]
+    },
+    {
+      "id": "prep_pers_inf",
+      "title": "Personal Infinitive",
+      "description": "para nós irmos. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "prep_para_irmos",
+          "prompt": "for us to go",
+          "answer": "para irmos",
+          "audio": "para irmos",
+          "meaning": "the infinitive takes a person ending",
+          "example": "É hora de irmos.",
+          "exampleMeaning": "It's time for us to go.",
+          "cloze": "É hora de [irmos].",
+          "clozeOptions": [
+            "ir",
+            "vamos"
+          ],
+          "clozeMeaning": "It's time for us to go."
+        },
+        {
+          "id": "prep_antes_de_sairem",
+          "prompt": "before they leave",
+          "answer": "antes de saírem",
+          "audio": "antes de saírem",
+          "meaning": "-em for eles",
+          "example": "Liguem antes de saírem.",
+          "exampleMeaning": "Call before you leave.",
+          "cloze": "Liguem antes de [saírem].",
+          "clozeOptions": [
+            "sair",
+            "saem"
+          ],
+          "clozeMeaning": "Call before you leave."
+        },
+        {
+          "id": "prep_sem_eles_saberem",
+          "prompt": "without them knowing",
+          "answer": "sem eles saberem",
+          "audio": "sem eles saberem",
+          "example": "Saí sem eles saberem.",
+          "exampleMeaning": "I left without them knowing.",
+          "cloze": "Saí sem eles [saberem].",
+          "clozeOptions": [
+            "saber",
+            "sabem"
+          ],
+          "clozeMeaning": "I left without them knowing."
+        },
+        {
+          "id": "prep_apesar_de",
+          "prompt": "despite",
+          "answer": "apesar de",
+          "audio": "apesar de",
+          "example": "Apesar de estar cansado, fui.",
+          "exampleMeaning": "Despite being tired, I went.",
+          "cloze": "[Apesar] de estar cansado, fui.",
+          "clozeOptions": [
+            "Embora",
+            "Mesmo"
+          ],
+          "clozeMeaning": "Despite being tired, I went."
+        },
+        {
+          "id": "prep_ao_chegar",
+          "prompt": "on arriving",
+          "answer": "ao chegar",
+          "audio": "ao chegar",
+          "meaning": "ao + infinitive: when",
+          "example": "Ao chegar, me liga.",
+          "exampleMeaning": "Call me when you arrive.",
+          "cloze": "[Ao] chegar, me liga.",
+          "clozeOptions": [
+            "No",
+            "Em"
+          ],
+          "clozeMeaning": "Call me when you arrive."
+        },
+        {
+          "id": "prep_para_voces",
+          "prompt": "for you (all) to understand",
+          "answer": "para vocês entenderem",
+          "audio": "para vocês entenderem",
+          "example": "Vou explicar para vocês entenderem.",
+          "exampleMeaning": "I'll explain so you all understand.",
+          "cloze": "Vou explicar para vocês [entenderem].",
+          "clozeOptions": [
+            "entender",
+            "entendem"
+          ],
+          "clozeMeaning": "I'll explain so you all understand."
+        }
+      ]
+    }
+  ]
+}

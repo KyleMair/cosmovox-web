@@ -1,0 +1,236 @@
+{
+  "id": "listening",
+  "name": "Comprensión auditiva",
+  "concept": "Del oído al significado",
+  "description": "Entiende frases cotidianas de oído: en la cafetería, en la calle y en el trabajo.",
+  "icon": "ear",
+  "color": "#4FB3E0",
+  "requires": {
+    "sounds": 10
+  },
+  "instructions": {
+    "choice": "¿Qué significa?",
+    "reverse_choice": "¿Qué frase significa esto?",
+    "listen_choice": "¿Qué escuchaste?",
+    "speak": "Dilo en voz alta"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "Primer golpe: 25 fragmentos"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 fragmentos"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Buen oído",
+      "label": "Título: Buen oído"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 fragmentos"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 fragmentos"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Cazador de ecos",
+      "label": "Título: Cazador de ecos"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 fragmentos"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Maestro de la escucha",
+      "label": "Título: Maestro de la escucha"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lis_cafe",
+      "title": "En la cafetería",
+      "description": "Pedir, pagar y dar las gracias. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_can_i_get",
+          "prompt": "Can I get a coffee, please?",
+          "answer": "¿Me da un café, por favor?"
+        },
+        {
+          "id": "lis_for_here",
+          "prompt": "For here or to go?",
+          "answer": "¿Para tomar aquí o para llevar?"
+        },
+        {
+          "id": "lis_to_go",
+          "prompt": "To go, please.",
+          "answer": "Para llevar, por favor."
+        },
+        {
+          "id": "lis_how_much",
+          "prompt": "How much is it?",
+          "answer": "¿Cuánto cuesta?"
+        },
+        {
+          "id": "lis_anything_else",
+          "prompt": "Anything else?",
+          "answer": "¿Algo más?"
+        },
+        {
+          "id": "lis_thats_all",
+          "prompt": "That's all, thanks.",
+          "answer": "Nada más, gracias."
+        },
+        {
+          "id": "lis_check",
+          "prompt": "Can we get the check?",
+          "answer": "¿Nos trae la cuenta?"
+        },
+        {
+          "id": "lis_card",
+          "prompt": "Can I pay by card?",
+          "answer": "¿Puedo pagar con tarjeta?"
+        }
+      ]
+    },
+    {
+      "id": "lis_street",
+      "title": "En la calle",
+      "description": "Preguntar el camino y entender la respuesta. (A1)",
+      "xpPerCard": 13,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "lis_where_station",
+          "prompt": "Where is the subway station?",
+          "answer": "¿Dónde está la estación del metro?"
+        },
+        {
+          "id": "lis_straight",
+          "prompt": "Go straight ahead.",
+          "answer": "Siga derecho."
+        },
+        {
+          "id": "lis_turn_right",
+          "prompt": "Turn right.",
+          "answer": "Gire a la derecha."
+        },
+        {
+          "id": "lis_turn_left",
+          "prompt": "Turn left at the corner.",
+          "answer": "Gire a la izquierda en la esquina."
+        },
+        {
+          "id": "lis_close",
+          "prompt": "It's close.",
+          "answer": "Está cerca."
+        },
+        {
+          "id": "lis_far",
+          "prompt": "It's far from here.",
+          "answer": "Está lejos de aquí."
+        },
+        {
+          "id": "lis_not_from_here",
+          "prompt": "Sorry, I'm not from here.",
+          "answer": "Perdón, no soy de aquí."
+        },
+        {
+          "id": "lis_slowly",
+          "prompt": "Can you speak more slowly?",
+          "answer": "¿Puede hablar más despacio?"
+        }
+      ]
+    },
+    {
+      "id": "lis_work",
+      "title": "En el trabajo",
+      "description": "Reuniones, correos y presentaciones. (A2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_nice_to_meet",
+          "prompt": "Nice to meet you.",
+          "answer": "Mucho gusto."
+        },
+        {
+          "id": "lis_what_do_you_do",
+          "prompt": "What do you do?",
+          "answer": "¿A qué te dedicas?"
+        },
+        {
+          "id": "lis_meeting",
+          "prompt": "The meeting is at ten.",
+          "answer": "La reunión es a las diez."
+        },
+        {
+          "id": "lis_running_late",
+          "prompt": "I'm running late.",
+          "answer": "Voy con retraso."
+        },
+        {
+          "id": "lis_get_back",
+          "prompt": "I'll get back to you.",
+          "answer": "Te respondo luego."
+        },
+        {
+          "id": "lis_sounds_good",
+          "prompt": "Sounds good.",
+          "answer": "Me parece bien."
+        },
+        {
+          "id": "lis_dont_understand",
+          "prompt": "Sorry, I don't understand.",
+          "answer": "Perdón, no entiendo."
+        },
+        {
+          "id": "lis_repeat",
+          "prompt": "Could you repeat that?",
+          "answer": "¿Podría repetirlo?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,641 @@
+{
+  "id": "particles",
+  "name": "Particles",
+  "concept": "は, の, を, に, で",
+  "description": "Small words after a noun tell you its job in the sentence, the way word order does in English.",
+  "icon": "cases",
+  "color": "#E07A9B",
+  "requires": {
+    "lexicon": 6
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which Japanese matches?",
+    "tiles": "Build it from kana",
+    "typed": "Type it in Japanese (romaji works)",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Which particle fits?"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Particle Pilot",
+      "label": "Title: Particle Pilot"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Grammar Engineer",
+      "label": "Title: Grammar Engineer"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Particles",
+      "label": "Title: Master of Particles"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "par_wa_desu",
+      "title": "は, です, か",
+      "description": "I am…, is it…? (A1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "par_watashi_wa",
+          "prompt": "I (as the topic)",
+          "answer": "わたしは",
+          "audio": "わたしは",
+          "meaning": "は marks the topic and is said \"wa\"",
+          "example": "わたしはリサです。",
+          "exampleMeaning": "I'm Lisa.",
+          "cloze": "わたし[は]リサです。",
+          "clozeOptions": [
+            "が",
+            "を"
+          ],
+          "clozeMeaning": "I'm Lisa.",
+          "written": [
+            "私は"
+          ]
+        },
+        {
+          "id": "par_desu",
+          "prompt": "is, am, are (polite)",
+          "answer": "です",
+          "audio": "です",
+          "meaning": "the u is nearly silent: \"dess\"",
+          "example": "がくせいです。",
+          "exampleMeaning": "I'm a student.",
+          "cloze": "がくせい[です]。",
+          "clozeOptions": [
+            "ます",
+            "か"
+          ],
+          "clozeMeaning": "I'm a student."
+        },
+        {
+          "id": "par_ka",
+          "prompt": "(turns a sentence into a question)",
+          "answer": "か",
+          "audio": "か",
+          "meaning": "no question mark needed",
+          "example": "がくせいですか。",
+          "exampleMeaning": "Are you a student?",
+          "cloze": "がくせいです[か]。",
+          "clozeOptions": [
+            "ね",
+            "よ"
+          ],
+          "clozeMeaning": "Are you a student?"
+        },
+        {
+          "id": "par_kore",
+          "prompt": "this (thing near me)",
+          "answer": "これ",
+          "audio": "これ",
+          "example": "これはほんです。",
+          "exampleMeaning": "This is a book.",
+          "cloze": "[これ]はほんです。",
+          "clozeOptions": [
+            "ここ",
+            "この"
+          ],
+          "clozeMeaning": "This is a book."
+        },
+        {
+          "id": "par_sore",
+          "prompt": "that (thing near you)",
+          "answer": "それ",
+          "audio": "それ",
+          "example": "それはなんですか。",
+          "exampleMeaning": "What is that?",
+          "cloze": "[それ]はなんですか。",
+          "clozeOptions": [
+            "そこ",
+            "その"
+          ],
+          "clozeMeaning": "What is that?"
+        },
+        {
+          "id": "par_janai",
+          "prompt": "isn't (polite)",
+          "answer": "じゃないです",
+          "audio": "じゃないです",
+          "accept": [
+            "ではありません"
+          ],
+          "example": "がくせいじゃないです。",
+          "exampleMeaning": "I'm not a student.",
+          "cloze": "がくせい[じゃないです]。",
+          "clozeOptions": [
+            "です",
+            "ですか"
+          ],
+          "clozeMeaning": "I'm not a student."
+        }
+      ]
+    },
+    {
+      "id": "par_no",
+      "title": "の and この",
+      "description": "Whose and which: my book, this book. (A1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "par_no",
+          "prompt": "'s (belongs to); of",
+          "answer": "の",
+          "audio": "の",
+          "example": "せんせいのかさです。",
+          "exampleMeaning": "It's the teacher's umbrella.",
+          "cloze": "せんせい[の]かさです。",
+          "clozeOptions": [
+            "は",
+            "を"
+          ],
+          "clozeMeaning": "It's the teacher's umbrella."
+        },
+        {
+          "id": "par_dare_no",
+          "prompt": "whose",
+          "answer": "だれの",
+          "audio": "だれの",
+          "example": "これはだれのかばんですか。",
+          "exampleMeaning": "Whose bag is this?",
+          "cloze": "これは[だれの]かばんですか。",
+          "clozeOptions": [
+            "だれ",
+            "どこの"
+          ],
+          "clozeMeaning": "Whose bag is this?"
+        },
+        {
+          "id": "par_kono",
+          "prompt": "this (+ noun)",
+          "answer": "この",
+          "audio": "この",
+          "meaning": "この goes before a noun; これ stands alone",
+          "example": "このほんはおもしろいです。",
+          "exampleMeaning": "This book is interesting.",
+          "cloze": "[この]ほんはおもしろいです。",
+          "clozeOptions": [
+            "これ",
+            "ここ"
+          ],
+          "clozeMeaning": "This book is interesting."
+        },
+        {
+          "id": "par_ano",
+          "prompt": "that (+ noun, over there)",
+          "answer": "あの",
+          "audio": "あの",
+          "example": "あのひとはせんせいです。",
+          "exampleMeaning": "That person is a teacher.",
+          "cloze": "[あの]ひとはせんせいです。",
+          "clozeOptions": [
+            "あれ",
+            "あそこ"
+          ],
+          "clozeMeaning": "That person is a teacher."
+        },
+        {
+          "id": "par_koko",
+          "prompt": "here",
+          "answer": "ここ",
+          "audio": "ここ",
+          "example": "ここはえきです。",
+          "exampleMeaning": "This is the station.",
+          "cloze": "[ここ]はえきです。",
+          "clozeOptions": [
+            "これ",
+            "この"
+          ],
+          "clozeMeaning": "This is the station."
+        },
+        {
+          "id": "par_doko",
+          "prompt": "where",
+          "answer": "どこ",
+          "audio": "どこ",
+          "example": "トイレはどこですか。",
+          "exampleMeaning": "Where is the toilet?",
+          "cloze": "トイレは[どこ]ですか。",
+          "clozeOptions": [
+            "なに",
+            "だれ"
+          ],
+          "clozeMeaning": "Where is the toilet?"
+        }
+      ]
+    },
+    {
+      "id": "par_actions",
+      "title": "を, に, で, と, も",
+      "description": "What, where to, where at, with whom. (A1)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "par_o",
+          "prompt": "(marks what the action is done to)",
+          "answer": "を",
+          "audio": "を",
+          "meaning": "written を, said \"o\"",
+          "example": "パンをたべます。",
+          "exampleMeaning": "I eat bread.",
+          "cloze": "パン[を]たべます。",
+          "clozeOptions": [
+            "に",
+            "で"
+          ],
+          "clozeMeaning": "I eat bread."
+        },
+        {
+          "id": "par_ni",
+          "prompt": "to (a place); at (a time)",
+          "answer": "に",
+          "audio": "に",
+          "example": "がっこうにいきます。",
+          "exampleMeaning": "I go to school.",
+          "cloze": "がっこう[に]いきます。",
+          "clozeOptions": [
+            "を",
+            "で"
+          ],
+          "clozeMeaning": "I go to school."
+        },
+        {
+          "id": "par_de",
+          "prompt": "at (where it happens); by (means)",
+          "answer": "で",
+          "audio": "で",
+          "example": "えきでまちます。",
+          "exampleMeaning": "I'll wait at the station.",
+          "cloze": "えき[で]まちます。",
+          "clozeOptions": [
+            "に",
+            "を"
+          ],
+          "clozeMeaning": "I'll wait at the station."
+        },
+        {
+          "id": "par_e",
+          "prompt": "toward",
+          "answer": "へ",
+          "audio": "へ",
+          "meaning": "written へ, said \"e\"",
+          "example": "にほんへいきます。",
+          "exampleMeaning": "I'm going to Japan.",
+          "cloze": "にほん[へ]いきます。",
+          "clozeOptions": [
+            "を",
+            "で"
+          ],
+          "clozeMeaning": "I'm going to Japan."
+        },
+        {
+          "id": "par_to",
+          "prompt": "and (between nouns); with",
+          "answer": "と",
+          "audio": "と",
+          "example": "ともだちとたべます。",
+          "exampleMeaning": "I eat with a friend.",
+          "cloze": "ともだち[と]たべます。",
+          "clozeOptions": [
+            "を",
+            "は"
+          ],
+          "clozeMeaning": "I eat with a friend."
+        },
+        {
+          "id": "par_mo",
+          "prompt": "too, also",
+          "answer": "も",
+          "audio": "も",
+          "meaning": "replaces は",
+          "example": "わたしもがくせいです。",
+          "exampleMeaning": "I'm a student too.",
+          "cloze": "わたし[も]がくせいです。",
+          "clozeOptions": [
+            "は",
+            "の"
+          ],
+          "clozeMeaning": "I'm a student too."
+        },
+        {
+          "id": "par_ga",
+          "prompt": "(marks the subject: new information)",
+          "answer": "が",
+          "audio": "が",
+          "meaning": "います / あります: there is",
+          "example": "ねこがいます。",
+          "exampleMeaning": "There is a cat.",
+          "cloze": "ねこ[が]います。",
+          "clozeOptions": [
+            "を",
+            "で"
+          ],
+          "clozeMeaning": "There is a cat."
+        }
+      ]
+    },
+    {
+      "id": "par_a2",
+      "title": "More Particles",
+      "description": "が, から, まで, へ, や. (A2)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "par_ga_suki",
+          "prompt": "like (it)",
+          "answer": "がすきです",
+          "audio": "がすきです",
+          "meaning": "X がすきです: X is liked",
+          "example": "ねこがすきです。",
+          "exampleMeaning": "I like cats.",
+          "cloze": "ねこ[が]すきです。",
+          "clozeOptions": [
+            "を",
+            "に"
+          ],
+          "clozeMeaning": "I like cats.",
+          "written": [
+            "が好きです"
+          ]
+        },
+        {
+          "id": "par_ga_jouzu",
+          "prompt": "is good at",
+          "answer": "がじょうずです",
+          "audio": "がじょうずです",
+          "example": "あねはりょうりがじょうずです。",
+          "exampleMeaning": "My older sister is good at cooking.",
+          "cloze": "あねはりょうり[が]じょうずです。",
+          "clozeOptions": [
+            "を",
+            "で"
+          ],
+          "clozeMeaning": "My older sister is good at cooking.",
+          "written": [
+            "が上手です"
+          ]
+        },
+        {
+          "id": "par_kara",
+          "prompt": "from (a time or place)",
+          "answer": "から",
+          "audio": "から",
+          "example": "くじからはたらきます。",
+          "exampleMeaning": "I work from nine.",
+          "cloze": "くじ[から]はたらきます。",
+          "clozeOptions": [
+            "まで",
+            "に"
+          ],
+          "clozeMeaning": "I work from nine."
+        },
+        {
+          "id": "par_made",
+          "prompt": "until; as far as",
+          "answer": "まで",
+          "audio": "まで",
+          "meaning": "くじからごじまで: from nine to five",
+          "example": "ごじまでかいしゃにいます。",
+          "exampleMeaning": "I'm at the office until five.",
+          "cloze": "ごじ[まで]かいしゃにいます。",
+          "clozeOptions": [
+            "から",
+            "に"
+          ],
+          "clozeMeaning": "I'm at the office until five."
+        },
+        {
+          "id": "par_node",
+          "prompt": "so; because (softer)",
+          "answer": "ので",
+          "audio": "ので",
+          "meaning": "ので sounds softer and more polite than から",
+          "example": "じかんがないので、タクシーでいきます。",
+          "exampleMeaning": "I don't have time, so I'll take a taxi.",
+          "cloze": "じかんがない[ので]、タクシーでいきます。",
+          "clozeOptions": [
+            "まで",
+            "より"
+          ],
+          "clozeMeaning": "I don't have time, so I'll take a taxi."
+        },
+        {
+          "id": "par_ya",
+          "prompt": "and (among others)",
+          "answer": "や",
+          "audio": "や",
+          "meaning": "や lists examples; と lists everything",
+          "example": "つくえにほんやペンがあります。",
+          "exampleMeaning": "There are books, pens and so on on the desk.",
+          "cloze": "つくえにほん[や]ペンがあります。",
+          "clozeOptions": [
+            "を",
+            "が"
+          ],
+          "clozeMeaning": "There are books, pens and so on on the desk."
+        },
+        {
+          "id": "par_kara_desu",
+          "prompt": "it's because",
+          "answer": "からです",
+          "audio": "からです",
+          "meaning": "reason + から: because",
+          "example": "あついからです。",
+          "exampleMeaning": "It's because it's hot.",
+          "cloze": "あつい[から]です。",
+          "clozeOptions": [
+            "まで",
+            "ので"
+          ],
+          "clozeMeaning": "It's because it's hot."
+        }
+      ]
+    },
+    {
+      "id": "par_b1",
+      "title": "Even Though, In Order To",
+      "description": "のに, ために, ように, しか. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jb1_noni",
+          "prompt": "even though (sadly)",
+          "answer": "のに",
+          "audio": "のに",
+          "meaning": "のに: disappointment or surprise",
+          "example": "べんきょうしたのに、しけんにおちました。",
+          "exampleMeaning": "Even though I studied, I failed the exam.",
+          "cloze": "べんきょうした[のに]、しけんにおちました。",
+          "clozeOptions": [
+            "ので",
+            "から"
+          ],
+          "clozeMeaning": "Even though I studied, I failed the exam."
+        },
+        {
+          "id": "jb1_tame_ni",
+          "prompt": "in order to",
+          "answer": "ために",
+          "audio": "ために",
+          "meaning": "dictionary form + ために",
+          "example": "りゅうがくするために、おかねをためています。",
+          "exampleMeaning": "I'm saving money to study abroad.",
+          "cloze": "りゅうがくする[ために]、おかねをためています。",
+          "clozeOptions": [
+            "ように",
+            "のに"
+          ],
+          "clozeMeaning": "I'm saving money to study abroad."
+        },
+        {
+          "id": "jb1_you_ni",
+          "prompt": "so that",
+          "answer": "ように",
+          "audio": "ように",
+          "meaning": "can-form or ない-form + ように",
+          "example": "わすれないように、メモします。",
+          "exampleMeaning": "I'll make a note so I don't forget.",
+          "cloze": "わすれない[ように]、メモします。",
+          "clozeOptions": [
+            "ために",
+            "のに"
+          ],
+          "clozeMeaning": "I'll make a note so I don't forget."
+        },
+        {
+          "id": "jb1_dake",
+          "prompt": "only; just",
+          "answer": "だけ",
+          "audio": "だけ",
+          "example": "ひとつだけください。",
+          "exampleMeaning": "Just one, please.",
+          "cloze": "ひとつ[だけ]ください。",
+          "clozeOptions": [
+            "しか",
+            "ばかり"
+          ],
+          "clozeMeaning": "Just one, please."
+        },
+        {
+          "id": "jb1_shika",
+          "prompt": "there is only",
+          "answer": "しかありません",
+          "audio": "しかありません",
+          "meaning": "しか + negative: nothing but",
+          "example": "じかんがすこししかありません。",
+          "exampleMeaning": "There is only a little time.",
+          "cloze": "じかんがすこし[しか]ありません。",
+          "clozeOptions": [
+            "だけ",
+            "も"
+          ],
+          "clozeMeaning": "There is only a little time."
+        },
+        {
+          "id": "jb1_bakari",
+          "prompt": "nothing but",
+          "answer": "ばかり",
+          "audio": "ばかり",
+          "example": "かれはゲームばかりしています。",
+          "exampleMeaning": "He does nothing but play games.",
+          "cloze": "かれはゲーム[ばかり]しています。",
+          "clozeOptions": [
+            "しか",
+            "も"
+          ],
+          "clozeMeaning": "He does nothing but play games."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "id": "sounds",
+  "name": "Sounds",
+  "concept": "Umlauts, ei and ie, ch and the German w",
+  "description": "German is spelled as it sounds once you know a few rules: ei says \"eye\", ie says \"ee\", w says \"v\", and the umlauts ä, ö, ü.",
+  "icon": "ear",
+  "color": "#E0A84F",
+  "requires": {
+    "basics": 4
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word is it?",
+    "listen_choice": "Which word did you hear? Listen to the vowel",
+    "speak": "Say it the German way"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Sound Scout",
+      "label": "Title: Sound Scout"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Echo",
+      "label": "Title: Echo"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Sounds",
+      "label": "Title: Master of Sounds"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "snd_ei_ie",
+      "title": "ei and ie",
+      "description": "ei says \"eye\", ie says \"ee\". (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "snd_mein",
+          "prompt": "mein",
+          "answer": "my",
+          "meaning": "ei sounds like \"eye\": \"mine\""
+        },
+        {
+          "id": "snd_wein",
+          "prompt": "Wein",
+          "answer": "wine",
+          "meaning": "said \"vine\""
+        },
+        {
+          "id": "snd_bein",
+          "prompt": "Bein",
+          "answer": "leg",
+          "meaning": "said \"bine\""
+        },
+        {
+          "id": "snd_liebe",
+          "prompt": "Liebe",
+          "answer": "love",
+          "meaning": "ie sounds like \"ee\": \"leebuh\""
+        },
+        {
+          "id": "snd_bier",
+          "prompt": "Bier",
+          "answer": "beer",
+          "meaning": "said \"beer\""
+        },
+        {
+          "id": "snd_vier",
+          "prompt": "vier",
+          "answer": "four",
+          "meaning": "v sounds like f: \"feer\""
+        },
+        {
+          "id": "snd_drei",
+          "prompt": "drei",
+          "answer": "three",
+          "meaning": "said \"dry\""
+        },
+        {
+          "id": "snd_sie",
+          "prompt": "sie",
+          "answer": "she; they",
+          "meaning": "said \"zee\""
+        }
+      ]
+    },
+    {
+      "id": "snd_w_z",
+      "title": "w, v, z, s",
+      "description": "The consonants that surprise English speakers. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "snd_wasser",
+          "prompt": "Wasser",
+          "answer": "water",
+          "meaning": "w sounds like English v"
+        },
+        {
+          "id": "snd_wo",
+          "prompt": "wo",
+          "answer": "where",
+          "meaning": "said \"voh\""
+        },
+        {
+          "id": "snd_vater",
+          "prompt": "Vater",
+          "answer": "father",
+          "meaning": "v sounds like f"
+        },
+        {
+          "id": "snd_zeit",
+          "prompt": "Zeit",
+          "answer": "time",
+          "meaning": "z sounds like \"ts\""
+        },
+        {
+          "id": "snd_zug",
+          "prompt": "Zug",
+          "answer": "train",
+          "meaning": "said \"tsook\""
+        },
+        {
+          "id": "snd_sonne",
+          "prompt": "Sonne",
+          "answer": "sun",
+          "meaning": "s before a vowel sounds like z"
+        },
+        {
+          "id": "snd_spielen",
+          "prompt": "spielen",
+          "answer": "to play",
+          "meaning": "sp at the start sounds like \"shp\""
+        },
+        {
+          "id": "snd_stadt",
+          "prompt": "Stadt",
+          "answer": "city",
+          "meaning": "st at the start sounds like \"sht\""
+        }
+      ]
+    },
+    {
+      "id": "snd_umlaut",
+      "title": "Umlauts and ch",
+      "description": "ä, ö, ü and the two ch sounds. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "snd_schoen",
+          "prompt": "schön",
+          "answer": "beautiful",
+          "meaning": "ö: say \"e\" with rounded lips"
+        },
+        {
+          "id": "snd_tuer",
+          "prompt": "Tür",
+          "answer": "door",
+          "meaning": "ü: say \"ee\" with rounded lips"
+        },
+        {
+          "id": "snd_maedchen",
+          "prompt": "Mädchen",
+          "answer": "girl",
+          "meaning": "ä sounds like the e in \"bed\""
+        },
+        {
+          "id": "snd_kaese",
+          "prompt": "Käse",
+          "answer": "cheese"
+        },
+        {
+          "id": "snd_ich",
+          "prompt": "ich",
+          "answer": "I",
+          "meaning": "ch after i, e: a soft hiss"
+        },
+        {
+          "id": "snd_buch",
+          "prompt": "Buch",
+          "answer": "book",
+          "meaning": "ch after a, o, u: as in Scottish \"loch\""
+        },
+        {
+          "id": "snd_nacht",
+          "prompt": "Nacht",
+          "answer": "night"
+        },
+        {
+          "id": "snd_strasse",
+          "prompt": "Straße",
+          "answer": "street",
+          "meaning": "ß is a sharp s; you can type ss"
+        }
+      ]
+    }
+  ]
+}

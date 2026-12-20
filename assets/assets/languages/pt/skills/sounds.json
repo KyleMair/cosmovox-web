@@ -1,0 +1,251 @@
+{
+  "id": "sounds",
+  "name": "Sounds",
+  "concept": "Nasal vowels, lh and nh, final e and o",
+  "description": "Portuguese hums through its nose (ão, ã, õe), has lh and nh, and in Brazil a final e sounds like \"ee\" and di like \"jee\".",
+  "icon": "ear",
+  "color": "#E0A84F",
+  "requires": {
+    "basics": 4
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word is it?",
+    "listen_choice": "Which word did you hear? Listen to the vowel",
+    "speak": "Say it the Brazilian way"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Sound Scout",
+      "label": "Title: Sound Scout"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Echo",
+      "label": "Title: Echo"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Sounds",
+      "label": "Title: Master of Sounds"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "snd_nasal",
+      "title": "Nasal Vowels",
+      "description": "ão, ã, õe, -m. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "snd_pao",
+          "prompt": "pão",
+          "answer": "bread",
+          "meaning": "ão: a nasal \"ow\""
+        },
+        {
+          "id": "snd_mao",
+          "prompt": "mão",
+          "answer": "hand"
+        },
+        {
+          "id": "snd_irma",
+          "prompt": "irmã",
+          "answer": "sister",
+          "meaning": "ã: a nasal \"a\""
+        },
+        {
+          "id": "snd_maca",
+          "prompt": "maçã",
+          "answer": "apple"
+        },
+        {
+          "id": "snd_limoes",
+          "prompt": "limões",
+          "answer": "lemons",
+          "meaning": "õe: a nasal \"oy\""
+        },
+        {
+          "id": "snd_bom",
+          "prompt": "bom",
+          "answer": "good",
+          "meaning": "final m is not said: it makes the vowel nasal"
+        },
+        {
+          "id": "snd_sim",
+          "prompt": "sim",
+          "answer": "yes (nasal)"
+        },
+        {
+          "id": "snd_cidade",
+          "prompt": "cidade",
+          "answer": "city",
+          "meaning": "de at the end: \"jee\" in Brazil"
+        }
+      ]
+    },
+    {
+      "id": "snd_lh_nh",
+      "title": "lh, nh, ç",
+      "description": "Letters English lacks. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "snd_filho",
+          "prompt": "filho",
+          "answer": "son",
+          "meaning": "lh: like the lli in \"million\""
+        },
+        {
+          "id": "snd_trabalho",
+          "prompt": "trabalho",
+          "answer": "work"
+        },
+        {
+          "id": "snd_vinho",
+          "prompt": "vinho",
+          "answer": "wine",
+          "meaning": "nh: like the ny in \"canyon\""
+        },
+        {
+          "id": "snd_amanha",
+          "prompt": "amanhã",
+          "answer": "tomorrow"
+        },
+        {
+          "id": "snd_coracao",
+          "prompt": "coração",
+          "answer": "heart",
+          "meaning": "ç: always \"s\""
+        },
+        {
+          "id": "snd_almoco",
+          "prompt": "almoço",
+          "answer": "lunch"
+        },
+        {
+          "id": "snd_casa",
+          "prompt": "casa",
+          "answer": "house",
+          "meaning": "s between vowels: \"z\""
+        },
+        {
+          "id": "snd_rio",
+          "prompt": "rio",
+          "answer": "river",
+          "meaning": "r at the start: like English h in Brazil"
+        }
+      ]
+    },
+    {
+      "id": "snd_final",
+      "title": "Endings and t, d",
+      "description": "Final e, o and the Brazilian ti, di. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "snd_leite",
+          "prompt": "leite",
+          "answer": "milk",
+          "meaning": "final -te: \"chee\" in Brazil"
+        },
+        {
+          "id": "snd_noite",
+          "prompt": "noite",
+          "answer": "night"
+        },
+        {
+          "id": "snd_dia",
+          "prompt": "dia",
+          "answer": "day",
+          "meaning": "di: \"jee\""
+        },
+        {
+          "id": "snd_tia",
+          "prompt": "tia",
+          "answer": "aunt",
+          "meaning": "ti: \"chee\""
+        },
+        {
+          "id": "snd_carro",
+          "prompt": "carro",
+          "answer": "car",
+          "meaning": "final o: \"oo\"; rr: a throaty h"
+        },
+        {
+          "id": "snd_porta",
+          "prompt": "porta",
+          "answer": "door"
+        },
+        {
+          "id": "snd_quente",
+          "prompt": "quente",
+          "answer": "hot"
+        },
+        {
+          "id": "snd_chuva",
+          "prompt": "chuva",
+          "answer": "rain",
+          "meaning": "ch: \"sh\""
+        }
+      ]
+    }
+  ]
+}

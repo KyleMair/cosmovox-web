@@ -1,0 +1,283 @@
+{
+  "id": "compare",
+  "name": "Comparing",
+  "concept": "größer, am größten, so … wie",
+  "description": "Add -er to compare and am …-sten for the most. Short words often take an umlaut: alt, älter, am ältesten.",
+  "icon": "star",
+  "color": "#F4A261",
+  "requires": {
+    "sein_haben": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Measurer",
+      "label": "Title: Measurer"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Judge",
+      "label": "Title: Judge"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Degrees",
+      "label": "Title: Master of Degrees"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "cmp_er",
+      "title": "Bigger, Better",
+      "description": "The comparative. (A2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "cmp_groesser",
+          "prompt": "bigger",
+          "answer": "größer",
+          "audio": "größer",
+          "example": "Berlin ist größer als München.",
+          "exampleMeaning": "Berlin is bigger than Munich.",
+          "cloze": "Berlin ist [größer] als München.",
+          "clozeOptions": [
+            "groß",
+            "am größten"
+          ],
+          "clozeMeaning": "Berlin is bigger than Munich."
+        },
+        {
+          "id": "cmp_aelter",
+          "prompt": "older",
+          "answer": "älter",
+          "audio": "älter",
+          "example": "Mein Bruder ist älter als ich.",
+          "exampleMeaning": "My brother is older than me.",
+          "cloze": "Mein Bruder ist [älter] als ich.",
+          "clozeOptions": [
+            "alt",
+            "alter"
+          ],
+          "clozeMeaning": "My brother is older than me."
+        },
+        {
+          "id": "cmp_besser",
+          "prompt": "better",
+          "answer": "besser",
+          "audio": "besser",
+          "meaning": "gut → besser",
+          "example": "Das ist besser.",
+          "exampleMeaning": "That's better.",
+          "cloze": "Das ist [besser].",
+          "clozeOptions": [
+            "guter",
+            "am besten"
+          ],
+          "clozeMeaning": "That's better."
+        },
+        {
+          "id": "cmp_mehr",
+          "prompt": "more",
+          "answer": "mehr",
+          "audio": "mehr",
+          "meaning": "viel → mehr",
+          "example": "Ich brauche mehr Zeit.",
+          "exampleMeaning": "I need more time.",
+          "cloze": "Ich brauche [mehr] Zeit.",
+          "clozeOptions": [
+            "viel",
+            "meist"
+          ],
+          "clozeMeaning": "I need more time."
+        },
+        {
+          "id": "cmp_lieber",
+          "prompt": "rather; prefer",
+          "answer": "lieber",
+          "audio": "lieber",
+          "meaning": "gern → lieber",
+          "example": "Ich trinke lieber Tee.",
+          "exampleMeaning": "I'd rather drink tea.",
+          "cloze": "Ich trinke [lieber] Tee.",
+          "clozeOptions": [
+            "gerner",
+            "gern"
+          ],
+          "clozeMeaning": "I'd rather drink tea."
+        },
+        {
+          "id": "cmp_als",
+          "prompt": "than",
+          "answer": "als",
+          "audio": "als",
+          "example": "Sie ist schneller als er.",
+          "exampleMeaning": "She is faster than him.",
+          "cloze": "Sie ist schneller [als] er.",
+          "clozeOptions": [
+            "wie",
+            "dann"
+          ],
+          "clozeMeaning": "She is faster than him."
+        }
+      ]
+    },
+    {
+      "id": "cmp_sten",
+      "title": "The Best",
+      "description": "The superlative and so … wie. (A2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "cmp_am_besten",
+          "prompt": "best",
+          "answer": "am besten",
+          "audio": "am besten",
+          "meaning": "gut → am besten",
+          "example": "Dieses Café ist am besten.",
+          "exampleMeaning": "This café is the best.",
+          "cloze": "Dieses Café ist [am besten].",
+          "clozeOptions": [
+            "besser",
+            "gut"
+          ],
+          "clozeMeaning": "This café is the best."
+        },
+        {
+          "id": "cmp_am_liebsten",
+          "prompt": "most of all (I like to)",
+          "answer": "am liebsten",
+          "audio": "am liebsten",
+          "meaning": "gern → am liebsten",
+          "example": "Am liebsten esse ich Pizza.",
+          "exampleMeaning": "Most of all I like eating pizza.",
+          "cloze": "[Am liebsten] esse ich Pizza.",
+          "clozeOptions": [
+            "Lieber",
+            "Gern"
+          ],
+          "clozeMeaning": "Most of all I like eating pizza."
+        },
+        {
+          "id": "cmp_hoechste",
+          "prompt": "the highest mountain",
+          "answer": "der höchste Berg",
+          "audio": "der höchste Berg",
+          "meaning": "hoch → höher → am höchsten",
+          "example": "Die Zugspitze ist der höchste Berg Deutschlands.",
+          "exampleMeaning": "The Zugspitze is Germany's highest mountain.",
+          "cloze": "Die Zugspitze ist der [höchste] Berg Deutschlands.",
+          "clozeOptions": [
+            "hohe",
+            "höher"
+          ],
+          "clozeMeaning": "The Zugspitze is Germany's highest mountain."
+        },
+        {
+          "id": "cmp_so_wie",
+          "prompt": "as big as",
+          "answer": "so groß wie",
+          "audio": "so groß wie",
+          "meaning": "so … wie: as … as",
+          "example": "Er ist so groß wie ich.",
+          "exampleMeaning": "He's as tall as me.",
+          "cloze": "Er ist so groß [wie] ich.",
+          "clozeOptions": [
+            "als",
+            "dass"
+          ],
+          "clozeMeaning": "He's as tall as me."
+        },
+        {
+          "id": "cmp_nicht_so",
+          "prompt": "not as expensive as",
+          "answer": "nicht so teuer wie",
+          "audio": "nicht so teuer wie",
+          "example": "Das Hotel ist nicht so teuer wie das andere.",
+          "exampleMeaning": "The hotel isn't as expensive as the other one.",
+          "cloze": "Das Hotel ist nicht so teuer [wie] das andere.",
+          "clozeOptions": [
+            "als",
+            "so"
+          ],
+          "clozeMeaning": "The hotel isn't as expensive as the other one."
+        },
+        {
+          "id": "cmp_immer",
+          "prompt": "better and better",
+          "answer": "immer besser",
+          "audio": "immer besser",
+          "example": "Dein Deutsch wird immer besser.",
+          "exampleMeaning": "Your German is getting better and better.",
+          "cloze": "Dein Deutsch wird [immer] besser.",
+          "clozeOptions": [
+            "sehr",
+            "mehr"
+          ],
+          "clozeMeaning": "Your German is getting better and better."
+        }
+      ]
+    }
+  ]
+}

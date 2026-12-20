@@ -1,0 +1,520 @@
+{
+  "id": "sentences",
+  "name": "Sentences",
+  "concept": "The verb comes last",
+  "description": "Japanese puts the verb at the end and the particles after each noun. Build sentences chunk by chunk.",
+  "icon": "speech",
+  "color": "#9B7FE0",
+  "requires": {
+    "adjectives": 6
+  },
+  "instructions": {
+    "choice": "What does this sentence mean?",
+    "reverse_choice": "Which sentence says this?",
+    "listen_choice": "Which sentence did you hear?",
+    "speak": "Read the sentence aloud",
+    "word_order": "Put the chunks in order"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Phrase Builder",
+      "label": "Title: Phrase Builder"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Sentence Captain",
+      "label": "Title: Sentence Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Sentences",
+      "label": "Title: Master of Sentences"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "sen_basic",
+      "title": "X は Y です",
+      "description": "Saying what something is. (A1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sen_gakusei",
+          "prompt": "わたしはがくせいです。",
+          "answer": "I am a student.",
+          "exampleMeaning": "I am a student.",
+          "order": "わたしは がくせい です"
+        },
+        {
+          "id": "sen_watashi_no_hon",
+          "prompt": "これはわたしのほんです。",
+          "answer": "This is my book.",
+          "exampleMeaning": "This is my book.",
+          "order": "これは わたしの ほん です"
+        },
+        {
+          "id": "sen_eki_doko",
+          "prompt": "えきはどこですか。",
+          "answer": "Where is the station?",
+          "exampleMeaning": "Where is the station?",
+          "order": "えきは どこ ですか"
+        },
+        {
+          "id": "sen_neko",
+          "prompt": "ここにねこがいます。",
+          "answer": "There is a cat here.",
+          "exampleMeaning": "There is a cat here.",
+          "order": "ここに ねこが います"
+        },
+        {
+          "id": "sen_nihongo",
+          "prompt": "にほんごはむずかしいです。",
+          "answer": "Japanese is difficult.",
+          "exampleMeaning": "Japanese is difficult.",
+          "order": "にほんごは むずかしい です"
+        },
+        {
+          "id": "sen_ashita",
+          "prompt": "あしたがっこうにいきます。",
+          "answer": "I'll go to school tomorrow.",
+          "exampleMeaning": "I'll go to school tomorrow.",
+          "order": "あした がっこうに いきます"
+        }
+      ]
+    },
+    {
+      "id": "sen_verb_last",
+      "title": "The Verb Goes Last",
+      "description": "Who, what, where, then the verb. (A1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "sen_pan",
+          "prompt": "あさパンをたべます。",
+          "answer": "I eat bread in the morning.",
+          "exampleMeaning": "I eat bread in the morning.",
+          "order": "あさ パンを たべます"
+        },
+        {
+          "id": "sen_eiga",
+          "prompt": "ともだちとえいがをみました。",
+          "answer": "I watched a movie with a friend.",
+          "exampleMeaning": "I watched a movie with a friend.",
+          "order": "ともだちと えいがを みました"
+        },
+        {
+          "id": "sen_kafe",
+          "prompt": "カフェでコーヒーをのみます。",
+          "answer": "I drink coffee at a café.",
+          "exampleMeaning": "I drink coffee at a café.",
+          "order": "カフェで コーヒーを のみます"
+        },
+        {
+          "id": "sen_densha",
+          "prompt": "でんしゃでかいしゃにいきます。",
+          "answer": "I go to work by train.",
+          "exampleMeaning": "I go to work by train.",
+          "order": "でんしゃで かいしゃに いきます"
+        },
+        {
+          "id": "sen_nani",
+          "prompt": "なにをたべますか。",
+          "answer": "What will you eat?",
+          "exampleMeaning": "What will you eat?",
+          "order": "なにを たべます か"
+        },
+        {
+          "id": "sen_issho",
+          "prompt": "いっしょにいきませんか。",
+          "answer": "Would you like to go together?",
+          "exampleMeaning": "Would you like to go together?",
+          "order": "いっしょに いきません か"
+        }
+      ]
+    },
+    {
+      "id": "sen_describe",
+      "title": "Describing Things",
+      "description": "Adjectives in sentences. (A1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sen_kohii",
+          "prompt": "このコーヒーはおいしいです。",
+          "answer": "This coffee is delicious.",
+          "exampleMeaning": "This coffee is delicious.",
+          "order": "この コーヒーは おいしい です"
+        },
+        {
+          "id": "sen_heya",
+          "prompt": "わたしのへやはしずかです。",
+          "answer": "My room is quiet.",
+          "exampleMeaning": "My room is quiet.",
+          "order": "わたしの へやは しずか です"
+        },
+        {
+          "id": "sen_samukatta",
+          "prompt": "きのうはさむかったです。",
+          "answer": "It was cold yesterday.",
+          "exampleMeaning": "It was cold yesterday.",
+          "order": "きのうは さむかった です"
+        },
+        {
+          "id": "sen_nanji",
+          "prompt": "いまなんじですか。",
+          "answer": "What time is it now?",
+          "exampleMeaning": "What time is it now?",
+          "order": "いま なんじ ですか"
+        },
+        {
+          "id": "sen_sushi",
+          "prompt": "すしがすきです。",
+          "answer": "I like sushi.",
+          "exampleMeaning": "I like sushi.",
+          "order": "すしが すき です"
+        },
+        {
+          "id": "sen_chikai",
+          "prompt": "えきはちかいです。",
+          "answer": "The station is close.",
+          "exampleMeaning": "The station is close.",
+          "order": "えきは ちかい です"
+        }
+      ]
+    },
+    {
+      "id": "sen_a2",
+      "title": "Everyday Sentences",
+      "description": "て-forms and plain forms together. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sen_a2_maiasa",
+          "prompt": "まいあさコーヒーをのみます。",
+          "answer": "I drink coffee every morning.",
+          "exampleMeaning": "I drink coffee every morning.",
+          "order": "まいあさ コーヒーを のみます"
+        },
+        {
+          "id": "sen_a2_eiga",
+          "prompt": "きのうともだちとえいがをみました。",
+          "answer": "Yesterday I saw a film with a friend.",
+          "exampleMeaning": "Yesterday I saw a film with a friend.",
+          "order": "きのう ともだちと えいがを みました"
+        },
+        {
+          "id": "sen_a2_shashin",
+          "prompt": "ここでしゃしんをとってもいいですか。",
+          "answer": "May I take photos here?",
+          "exampleMeaning": "May I take photos here?",
+          "order": "ここで しゃしんを とっても いいですか"
+        },
+        {
+          "id": "sen_a2_itta_koto",
+          "prompt": "にほんにいったことがあります。",
+          "answer": "I have been to Japan.",
+          "exampleMeaning": "I have been to Japan.",
+          "order": "にほんに いった ことが あります"
+        },
+        {
+          "id": "sen_a2_kamo",
+          "prompt": "あしたはあめがふるかもしれません。",
+          "answer": "It may rain tomorrow.",
+          "exampleMeaning": "It may rain tomorrow.",
+          "order": "あしたは あめが ふるかも しれません"
+        },
+        {
+          "id": "sen_a2_takasugi",
+          "prompt": "このかばんはたかすぎます。",
+          "answer": "This bag is too expensive.",
+          "exampleMeaning": "This bag is too expensive.",
+          "order": "この かばんは たかすぎます"
+        }
+      ]
+    },
+    {
+      "id": "sen_b1",
+      "title": "Longer Sentences",
+      "description": "Ifs, cans and favours. (B1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sen_b1_futtara",
+          "prompt": "あめがふったら、いえにいます。",
+          "answer": "If it rains, I'll stay home.",
+          "exampleMeaning": "If it rains, I'll stay home.",
+          "order": "あめが ふったら いえに います"
+        },
+        {
+          "id": "sen_b1_hanaseru",
+          "prompt": "にほんごがすこしはなせます。",
+          "answer": "I can speak a little Japanese.",
+          "exampleMeaning": "I can speak a little Japanese.",
+          "order": "にほんごが すこし はなせます"
+        },
+        {
+          "id": "sen_b1_nusumareta",
+          "prompt": "でんしゃでさいふをぬすまれました。",
+          "answer": "My wallet was stolen on the train.",
+          "exampleMeaning": "My wallet was stolen on the train.",
+          "order": "でんしゃで さいふを ぬすまれました"
+        },
+        {
+          "id": "sen_b1_tetsudatte",
+          "prompt": "ともだちがてつだってくれました。",
+          "answer": "A friend helped me.",
+          "exampleMeaning": "A friend helped me.",
+          "order": "ともだちが てつだって くれました"
+        },
+        {
+          "id": "sen_b1_tsumori",
+          "prompt": "らいねんけっこんするつもりです。",
+          "answer": "I intend to get married next year.",
+          "exampleMeaning": "I intend to get married next year.",
+          "order": "らいねん けっこんする つもりです"
+        },
+        {
+          "id": "sen_b1_noni",
+          "prompt": "べんきょうしたのに、わすれました。",
+          "answer": "Even though I studied, I forgot.",
+          "exampleMeaning": "Even though I studied, I forgot.",
+          "order": "べんきょうした のに わすれました"
+        },
+        {
+          "id": "sen_b1_furisou",
+          "prompt": "あしたはあめがふりそうです。",
+          "answer": "It looks like it will rain tomorrow.",
+          "exampleMeaning": "It looks like it will rain tomorrow.",
+          "order": "あしたは あめが ふりそうです"
+        },
+        {
+          "id": "sen_b1_yasukereba",
+          "prompt": "やすければ、かいたいです。",
+          "answer": "If it's cheap, I want to buy it.",
+          "exampleMeaning": "If it's cheap, I want to buy it.",
+          "order": "やすければ かいたい です"
+        }
+      ]
+    },
+    {
+      "id": "sen_b2",
+      "title": "Complex Sentences",
+      "description": "Keigo, regrets and decisions. (B2)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sen_b2_okaeri",
+          "prompt": "しゃちょうはもうおかえりになりました。",
+          "answer": "The president has already gone home.",
+          "exampleMeaning": "The president has already gone home.",
+          "order": "しゃちょうは もう おかえりに なりました"
+        },
+        {
+          "id": "sen_b2_renraku",
+          "prompt": "のちほどごれんらくいたします。",
+          "answer": "I will contact you later.",
+          "exampleMeaning": "I will contact you later.",
+          "order": "のちほど ごれんらく いたします"
+        },
+        {
+          "id": "sen_b2_shimatta",
+          "prompt": "かさをわすれてしまいました。",
+          "answer": "I went and forgot my umbrella.",
+          "exampleMeaning": "I went and forgot my umbrella.",
+          "order": "かさを わすれて しまいました"
+        },
+        {
+          "id": "sen_b2_yameru",
+          "prompt": "かいしゃをやめることにしました。",
+          "answer": "I've decided to leave the company.",
+          "exampleMeaning": "I've decided to leave the company.",
+          "order": "かいしゃを やめる ことに しました"
+        },
+        {
+          "id": "sen_b2_futtemo",
+          "prompt": "あめがふっても、いきます。",
+          "answer": "Even if it rains, I'll go.",
+          "exampleMeaning": "Even if it rains, I'll go.",
+          "order": "あめが ふっても いきます"
+        },
+        {
+          "id": "sen_b2_yomeru",
+          "prompt": "かんじがよめるようになりました。",
+          "answer": "I've become able to read kanji.",
+          "exampleMeaning": "I've become able to read kanji.",
+          "order": "かんじが よめる ように なりました"
+        },
+        {
+          "id": "sen_b2_tokoro",
+          "prompt": "いまでかけるところです。",
+          "answer": "I'm just about to go out.",
+          "exampleMeaning": "I'm just about to go out.",
+          "order": "いま でかける ところです"
+        },
+        {
+          "id": "sen_b2_yokatta",
+          "prompt": "わたしもいけばよかった。",
+          "answer": "I wish I had gone too.",
+          "exampleMeaning": "I wish I had gone too.",
+          "order": "わたしも いけば よかった"
+        }
+      ]
+    },
+    {
+      "id": "sen_c1",
+      "title": "Advanced Sentences",
+      "description": "Everything together. (C1)",
+      "xpPerCard": 24,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sen_c1_nimokakawarazu",
+          "prompt": "あめにもかかわらず、しあいはおこなわれた。",
+          "answer": "Despite the rain, the match was held.",
+          "exampleMeaning": "Despite the rain, the match was held.",
+          "order": "あめにもかかわらず しあいは おこなわれた"
+        },
+        {
+          "id": "sen_c1_kagiranai",
+          "prompt": "たかいものがいいとはかぎらない。",
+          "answer": "Expensive things aren't necessarily good.",
+          "exampleMeaning": "Expensive things aren't necessarily good.",
+          "order": "たかいものが いいとは かぎらない"
+        },
+        {
+          "id": "sen_c1_minaosu",
+          "prompt": "このけいかくはみなおすべきである。",
+          "answer": "This plan should be reconsidered.",
+          "exampleMeaning": "This plan should be reconsidered.",
+          "order": "この けいかくは みなおすべき である"
+        },
+        {
+          "id": "sen_c1_koso",
+          "prompt": "ことしこそ、ごうかくしてみせる。",
+          "answer": "This year I'll pass, you'll see.",
+          "exampleMeaning": "This year I'll pass, you'll see.",
+          "order": "ことしこそ ごうかくして みせる"
+        },
+        {
+          "id": "sen_c1_uwasa",
+          "prompt": "それはただのうわさにすぎない。",
+          "answer": "That's nothing but a rumour.",
+          "exampleMeaning": "That's nothing but a rumour.",
+          "order": "それは ただの うわさに すぎない"
+        },
+        {
+          "id": "sen_c1_yotte",
+          "prompt": "ひとによって、かんがえかたはちがう。",
+          "answer": "Ways of thinking differ from person to person.",
+          "exampleMeaning": "Ways of thinking differ from person to person.",
+          "order": "ひとによって かんがえかたは ちがう"
+        },
+        {
+          "id": "sen_c1_tsutsu",
+          "prompt": "わるいとしりつつ、うそをついた。",
+          "answer": "I lied, knowing it was wrong.",
+          "exampleMeaning": "I lied, knowing it was wrong.",
+          "order": "わるいと しりつつ うそを ついた"
+        },
+        {
+          "id": "sen_c1_ichigo",
+          "prompt": "いちごいちえのきもちをたいせつにしたい。",
+          "answer": "I want to treasure every encounter as unique.",
+          "exampleMeaning": "I want to treasure every encounter as unique.",
+          "order": "いちごいちえの きもちを たいせつに したい"
+        }
+      ]
+    }
+  ]
+}

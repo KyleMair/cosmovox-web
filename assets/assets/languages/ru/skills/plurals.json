@@ -1,0 +1,1505 @@
+{
+  "id": "plurals",
+  "name": "Plurals",
+  "concept": "Plural nouns and adjectives in every case (A2)",
+  "description": "Form plurals, including the irregular ones, and use them in all six cases.",
+  "icon": "cases",
+  "color": "#7ED9C3",
+  "requires": {
+    "cases": 20,
+    "syntax": 10
+  },
+  "instructions": {
+    "choice": "Pick the right Russian form",
+    "reverse_choice": "What does this mean?",
+    "typed": "Type it in Russian",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Plural Picker",
+      "label": "Title: Plural Picker"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Many-Tongued",
+      "label": "Title: Many-Tongued"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2,500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Plurals",
+      "label": "Title: Master of Plurals"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pl_nominative",
+      "title": "Plural: Nominative",
+      "description": "-ы, -и, -а, -я: the spelling rule and stressed -а. (A2)",
+      "xpPerCard": 36,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pl_knigi",
+          "prompt": "books",
+          "answer": "книги",
+          "meaning": "after к, г, х, ж, ш, щ, ч: -и",
+          "example": "Книги на столе.",
+          "exampleMeaning": "The books are on the table.",
+          "audio": "книги",
+          "cloze": "Мои [книги] лежат на столе.",
+          "clozeOptions": [
+            "книга",
+            "книгу",
+            "книг"
+          ],
+          "clozeMeaning": "My books are on the table."
+        },
+        {
+          "id": "pl_stoly",
+          "prompt": "tables",
+          "answer": "столы",
+          "meaning": "masculine: + -ы",
+          "example": "Столы в классе новые.",
+          "exampleMeaning": "The desks in the classroom are new.",
+          "audio": "столы",
+          "cloze": "Новые [столы] стоят в классе.",
+          "clozeOptions": [
+            "стол",
+            "стола",
+            "столов"
+          ],
+          "clozeMeaning": "The new desks are in the classroom."
+        },
+        {
+          "id": "pl_studenty",
+          "prompt": "students",
+          "answer": "студенты",
+          "meaning": "masculine: + -ы",
+          "example": "Студенты в аудитории.",
+          "exampleMeaning": "The students are in the lecture hall.",
+          "audio": "студенты",
+          "cloze": "[Студенты] сидят в аудитории.",
+          "clozeOptions": [
+            "Студент",
+            "Студента",
+            "Студентов"
+          ],
+          "clozeMeaning": "The students are sitting in the lecture hall."
+        },
+        {
+          "id": "pl_okna",
+          "prompt": "windows",
+          "answer": "окна",
+          "meaning": "neuter -о → -а",
+          "example": "Окна открыты.",
+          "exampleMeaning": "The windows are open.",
+          "audio": "окна",
+          "cloze": "[Окна] открыты.",
+          "clozeOptions": [
+            "Окно",
+            "Окон",
+            "Окнам"
+          ],
+          "clozeMeaning": "The windows are open."
+        },
+        {
+          "id": "pl_komnaty",
+          "prompt": "rooms",
+          "answer": "комнаты",
+          "meaning": "feminine -а → -ы",
+          "example": "Комнаты большие и светлые.",
+          "exampleMeaning": "The rooms are big and bright.",
+          "audio": "комнаты",
+          "cloze": "[Комнаты] большие и светлые.",
+          "clozeOptions": [
+            "Комната",
+            "Комнату",
+            "Комнат"
+          ],
+          "clozeMeaning": "The rooms are big and bright."
+        },
+        {
+          "id": "pl_muzei",
+          "prompt": "museums",
+          "answer": "музеи",
+          "meaning": "-й → -и",
+          "example": "В Москве интересные музеи.",
+          "exampleMeaning": "Moscow has interesting museums.",
+          "audio": "музеи",
+          "cloze": "В Москве интересные [музеи].",
+          "clozeOptions": [
+            "музей",
+            "музея",
+            "музеев"
+          ],
+          "clozeMeaning": "Moscow has interesting museums."
+        },
+        {
+          "id": "pl_uroki",
+          "prompt": "lessons",
+          "answer": "уроки",
+          "meaning": "after к: -и",
+          "example": "Уроки начинаются в девять.",
+          "exampleMeaning": "Lessons start at nine.",
+          "audio": "уроки",
+          "cloze": "[Уроки] начинаются в девять.",
+          "clozeOptions": [
+            "Урок",
+            "Урока",
+            "Уроков"
+          ],
+          "clozeMeaning": "Lessons start at nine."
+        },
+        {
+          "id": "pl_dni",
+          "prompt": "days",
+          "answer": "дни",
+          "meaning": "день → дни (е drops)",
+          "example": "Дни стали короче.",
+          "exampleMeaning": "The days have got shorter.",
+          "audio": "дни",
+          "cloze": "[Дни] стали короче.",
+          "clozeOptions": [
+            "День",
+            "Дня",
+            "Дней"
+          ],
+          "clozeMeaning": "The days have got shorter."
+        },
+        {
+          "id": "pl_doma",
+          "prompt": "houses",
+          "answer": "дома",
+          "meaning": "stressed -а: дома",
+          "example": "Здесь старые дома.",
+          "exampleMeaning": "There are old houses here.",
+          "audio": "дома",
+          "cloze": "Здесь старые [дома].",
+          "clozeOptions": [
+            "дом",
+            "домов",
+            "доме"
+          ],
+          "clozeMeaning": "There are old houses here."
+        },
+        {
+          "id": "pl_goroda",
+          "prompt": "cities",
+          "answer": "города",
+          "meaning": "stressed -а: города",
+          "example": "Это большие города.",
+          "exampleMeaning": "These are big cities.",
+          "audio": "города",
+          "cloze": "Это большие [города].",
+          "clozeOptions": [
+            "город",
+            "городов",
+            "городе"
+          ],
+          "clozeMeaning": "These are big cities."
+        },
+        {
+          "id": "pl_uchitelya",
+          "prompt": "teachers",
+          "answer": "учителя",
+          "meaning": "stressed -я: учителя",
+          "example": "Учителя в школе молодые.",
+          "exampleMeaning": "The teachers at the school are young.",
+          "audio": "учителя",
+          "cloze": "[Учителя] в школе молодые.",
+          "clozeOptions": [
+            "Учитель",
+            "Учителей",
+            "Учителю"
+          ],
+          "clozeMeaning": "The teachers at the school are young."
+        },
+        {
+          "id": "pl_pisma",
+          "prompt": "letters (mail)",
+          "answer": "письма",
+          "meaning": "neuter -о → -а",
+          "example": "Письма лежат на столе.",
+          "exampleMeaning": "The letters are on the table.",
+          "audio": "письма",
+          "cloze": "[Письма] лежат на столе.",
+          "clozeOptions": [
+            "Письмо",
+            "Писем",
+            "Письмам"
+          ],
+          "clozeMeaning": "The letters are on the table."
+        }
+      ]
+    },
+    {
+      "id": "pl_irregular",
+      "title": "Irregular Plurals",
+      "description": "люди, дети, друзья, братья... (A2)",
+      "xpPerCard": 38,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "pl_lyudi",
+          "prompt": "people",
+          "answer": "люди",
+          "meaning": "человек → люди",
+          "example": "Здесь живут хорошие люди.",
+          "exampleMeaning": "Good people live here.",
+          "audio": "люди",
+          "cloze": "Здесь живут хорошие [люди].",
+          "clozeOptions": [
+            "человек",
+            "человека",
+            "людей"
+          ],
+          "clozeMeaning": "Good people live here."
+        },
+        {
+          "id": "pl_deti",
+          "prompt": "children",
+          "answer": "дети",
+          "meaning": "ребёнок → дети",
+          "example": "Дети играют в парке.",
+          "exampleMeaning": "The children are playing in the park.",
+          "audio": "дети",
+          "cloze": "[Дети] играют в парке.",
+          "clozeOptions": [
+            "Ребёнок",
+            "Детей",
+            "Детям"
+          ],
+          "clozeMeaning": "The children are playing in the park."
+        },
+        {
+          "id": "pl_druzya",
+          "prompt": "friends",
+          "answer": "друзья",
+          "meaning": "друг → друзья",
+          "example": "Мои друзья живут в Москве.",
+          "exampleMeaning": "My friends live in Moscow.",
+          "audio": "друзья",
+          "cloze": "Мои [друзья] живут в Москве.",
+          "clozeOptions": [
+            "друг",
+            "друзей",
+            "друга"
+          ],
+          "clozeMeaning": "My friends live in Moscow."
+        },
+        {
+          "id": "pl_bratya",
+          "prompt": "brothers",
+          "answer": "братья",
+          "meaning": "брат → братья",
+          "example": "Мои братья — студенты.",
+          "exampleMeaning": "My brothers are students.",
+          "audio": "братья",
+          "cloze": "Мои [братья] — студенты.",
+          "clozeOptions": [
+            "брат",
+            "брата",
+            "братьев"
+          ],
+          "clozeMeaning": "My brothers are students."
+        },
+        {
+          "id": "pl_stulya",
+          "prompt": "chairs",
+          "answer": "стулья",
+          "meaning": "стул → стулья",
+          "example": "Стулья стоят у стены.",
+          "exampleMeaning": "The chairs are by the wall.",
+          "audio": "стулья",
+          "cloze": "[Стулья] стоят у стены.",
+          "clozeOptions": [
+            "Стул",
+            "Стула",
+            "Стульев"
+          ],
+          "clozeMeaning": "The chairs are by the wall."
+        },
+        {
+          "id": "pl_synovya",
+          "prompt": "sons",
+          "answer": "сыновья",
+          "meaning": "сын → сыновья",
+          "example": "У неё два сына. Сыновья уже взрослые.",
+          "exampleMeaning": "She has two sons. The sons are grown up now.",
+          "audio": "сыновья",
+          "cloze": "[Сыновья] уже взрослые.",
+          "clozeOptions": [
+            "Сын",
+            "Сына",
+            "Сыновей"
+          ],
+          "clozeMeaning": "The sons are grown up now."
+        },
+        {
+          "id": "pl_docheri",
+          "prompt": "daughters",
+          "answer": "дочери",
+          "meaning": "дочь → дочери",
+          "example": "Его дочери учатся в школе.",
+          "exampleMeaning": "His daughters go to school.",
+          "audio": "дочери",
+          "cloze": "Его [дочери] учатся в школе.",
+          "clozeOptions": [
+            "дочь",
+            "дочерей",
+            "дочерью"
+          ],
+          "clozeMeaning": "His daughters go to school."
+        },
+        {
+          "id": "pl_materi",
+          "prompt": "mothers",
+          "answer": "матери",
+          "meaning": "мать → матери",
+          "example": "Матери ждут детей у школы.",
+          "exampleMeaning": "The mothers are waiting for their children by the school.",
+          "audio": "матери",
+          "cloze": "[Матери] ждут детей у школы.",
+          "clozeOptions": [
+            "Мать",
+            "Матерей",
+            "Матерям"
+          ],
+          "clozeMeaning": "The mothers are waiting for their children by the school."
+        },
+        {
+          "id": "pl_derevya",
+          "prompt": "trees",
+          "answer": "деревья",
+          "meaning": "дерево → деревья",
+          "example": "В парке высокие деревья.",
+          "exampleMeaning": "There are tall trees in the park.",
+          "audio": "деревья",
+          "cloze": "В парке высокие [деревья].",
+          "clozeOptions": [
+            "дерево",
+            "деревьев",
+            "дерева"
+          ],
+          "clozeMeaning": "There are tall trees in the park."
+        },
+        {
+          "id": "pl_imena",
+          "prompt": "names",
+          "answer": "имена",
+          "meaning": "имя → имена",
+          "example": "Какие красивые имена!",
+          "exampleMeaning": "What beautiful names!",
+          "audio": "имена",
+          "cloze": "Какие красивые [имена]!",
+          "clozeOptions": [
+            "имя",
+            "имён",
+            "имени"
+          ],
+          "clozeMeaning": "What beautiful names!"
+        },
+        {
+          "id": "pl_glaza",
+          "prompt": "eyes",
+          "answer": "глаза",
+          "meaning": "глаз → глаза",
+          "example": "У неё голубые глаза.",
+          "exampleMeaning": "She has blue eyes.",
+          "audio": "глаза",
+          "cloze": "У неё голубые [глаза].",
+          "clozeOptions": [
+            "глаз",
+            "глазами",
+            "глазах"
+          ],
+          "clozeMeaning": "She has blue eyes."
+        },
+        {
+          "id": "pl_ushi",
+          "prompt": "ears",
+          "answer": "уши",
+          "meaning": "ухо → уши",
+          "example": "У кошки большие уши.",
+          "exampleMeaning": "The cat has big ears.",
+          "audio": "уши",
+          "cloze": "У кошки большие [уши].",
+          "clozeOptions": [
+            "ухо",
+            "ушей",
+            "уха"
+          ],
+          "clozeMeaning": "The cat has big ears."
+        }
+      ]
+    },
+    {
+      "id": "pl_adjectives",
+      "title": "Plural Adjectives",
+      "description": "-ые / -ие, мои, наши, эти: one plural form for every gender. (A2)",
+      "xpPerCard": 40,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pl_novye_knigi",
+          "prompt": "new books",
+          "answer": "новые книги",
+          "meaning": "-ые",
+          "confusables": [
+            "pl_knigi"
+          ],
+          "example": "Вот новые книги.",
+          "exampleMeaning": "Here are the new books.",
+          "audio": "новые книги",
+          "cloze": "Вот [новые] книги.",
+          "clozeOptions": [
+            "новая",
+            "новых",
+            "новую"
+          ],
+          "clozeMeaning": "Here are the new books."
+        },
+        {
+          "id": "pl_moi_druzya",
+          "prompt": "my friends",
+          "answer": "мои друзья",
+          "meaning": "мой → мои",
+          "confusables": [
+            "pl_druzya"
+          ],
+          "example": "Это мои друзья.",
+          "exampleMeaning": "These are my friends.",
+          "audio": "мои друзья",
+          "cloze": "Это [мои] друзья.",
+          "clozeOptions": [
+            "мой",
+            "моих",
+            "моя"
+          ],
+          "clozeMeaning": "These are my friends."
+        },
+        {
+          "id": "pl_eti_studenty",
+          "prompt": "these students",
+          "answer": "эти студенты",
+          "meaning": "этот → эти",
+          "example": "Эти студенты из Китая.",
+          "exampleMeaning": "These students are from China.",
+          "audio": "эти студенты",
+          "cloze": "[Эти] студенты из Китая.",
+          "clozeOptions": [
+            "Этот",
+            "Этих",
+            "Эта"
+          ],
+          "clozeMeaning": "These students are from China."
+        },
+        {
+          "id": "pl_nashi_deti",
+          "prompt": "our children",
+          "answer": "наши дети",
+          "meaning": "наш → наши",
+          "example": "Наши дети уже большие.",
+          "exampleMeaning": "Our children are already big.",
+          "audio": "наши дети",
+          "cloze": "[Наши] дети уже большие.",
+          "clozeOptions": [
+            "Наш",
+            "Наших",
+            "Наша"
+          ],
+          "clozeMeaning": "Our children are already big."
+        },
+        {
+          "id": "pl_krasivye_goroda",
+          "prompt": "beautiful cities",
+          "answer": "красивые города",
+          "meaning": "-ые",
+          "example": "Это очень красивые города.",
+          "exampleMeaning": "These are very beautiful cities.",
+          "audio": "красивые города",
+          "cloze": "Это очень [красивые] города.",
+          "clozeOptions": [
+            "красивый",
+            "красивых",
+            "красивое"
+          ],
+          "clozeMeaning": "These are very beautiful cities."
+        },
+        {
+          "id": "pl_bolshie_okna",
+          "prompt": "big windows",
+          "answer": "большие окна",
+          "meaning": "after ш: -ие",
+          "example": "В квартире большие окна.",
+          "exampleMeaning": "The flat has big windows.",
+          "audio": "большие окна",
+          "cloze": "В квартире [большие] окна.",
+          "clozeOptions": [
+            "большое",
+            "большой",
+            "больших"
+          ],
+          "clozeMeaning": "The flat has big windows."
+        },
+        {
+          "id": "pl_khoroshie_lyudi",
+          "prompt": "good people",
+          "answer": "хорошие люди",
+          "meaning": "after ш: -ие",
+          "example": "Они хорошие люди.",
+          "exampleMeaning": "They are good people.",
+          "audio": "хорошие люди",
+          "cloze": "Они [хорошие] люди.",
+          "clozeOptions": [
+            "хороший",
+            "хороших",
+            "хорошая"
+          ],
+          "clozeMeaning": "They are good people."
+        },
+        {
+          "id": "pl_russkie_slova",
+          "prompt": "Russian words",
+          "answer": "русские слова",
+          "meaning": "after к: -ие",
+          "example": "Я учу русские слова.",
+          "exampleMeaning": "I'm learning Russian words.",
+          "audio": "русские слова",
+          "cloze": "Я учу [русские] слова.",
+          "clozeOptions": [
+            "русское",
+            "русских",
+            "русский"
+          ],
+          "clozeMeaning": "I'm learning Russian words."
+        },
+        {
+          "id": "pl_kakie_tsvety",
+          "prompt": "what beautiful flowers!",
+          "answer": "какие красивые цветы",
+          "meaning": "какой → какие",
+          "example": "Какие красивые цветы!",
+          "exampleMeaning": "What beautiful flowers!",
+          "audio": "какие красивые цветы",
+          "cloze": "[Какие] красивые цветы!",
+          "clozeOptions": [
+            "Какой",
+            "Каких",
+            "Какая"
+          ],
+          "clozeMeaning": "What beautiful flowers!"
+        },
+        {
+          "id": "pl_vashi_veshchi",
+          "prompt": "your things (formal)",
+          "answer": "ваши вещи",
+          "meaning": "ваш → ваши",
+          "example": "Где ваши вещи?",
+          "exampleMeaning": "Where are your things?",
+          "audio": "ваши вещи",
+          "cloze": "Где [ваши] вещи?",
+          "clozeOptions": [
+            "ваш",
+            "ваших",
+            "ваша"
+          ],
+          "clozeMeaning": "Where are your things?"
+        }
+      ]
+    },
+    {
+      "id": "pl_gen_1",
+      "title": "Genitive Plural I",
+      "description": "-ов, -ей and zero endings after много, мало, нет. (A2)",
+      "xpPerCard": 42,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pl_mnogo_studentov",
+          "prompt": "a lot of students",
+          "answer": "много студентов",
+          "meaning": "masculine: + -ов",
+          "confusables": [
+            "pl_studenty"
+          ],
+          "example": "В университете много студентов.",
+          "exampleMeaning": "There are a lot of students at the university.",
+          "audio": "много студентов",
+          "cloze": "В университете много [студентов].",
+          "clozeOptions": [
+            "студенты",
+            "студента",
+            "студентам"
+          ],
+          "clozeMeaning": "There are a lot of students at the university."
+        },
+        {
+          "id": "pl_mnogo_knig",
+          "prompt": "a lot of books",
+          "answer": "много книг",
+          "meaning": "feminine -а: zero ending",
+          "confusables": [
+            "pl_knigi"
+          ],
+          "example": "У меня много книг.",
+          "exampleMeaning": "I have a lot of books.",
+          "audio": "много книг",
+          "cloze": "У меня много [книг].",
+          "clozeOptions": [
+            "книги",
+            "книга",
+            "книгам"
+          ],
+          "clozeMeaning": "I have a lot of books."
+        },
+        {
+          "id": "pl_mnogo_lyudey",
+          "prompt": "a lot of people",
+          "answer": "много людей",
+          "meaning": "люди → людей",
+          "confusables": [
+            "pl_lyudi"
+          ],
+          "example": "На улице много людей.",
+          "exampleMeaning": "There are a lot of people in the street.",
+          "audio": "много людей",
+          "cloze": "На улице много [людей].",
+          "clozeOptions": [
+            "люди",
+            "людям",
+            "людьми"
+          ],
+          "clozeMeaning": "There are a lot of people in the street."
+        },
+        {
+          "id": "pl_malo_druzey",
+          "prompt": "few friends",
+          "answer": "мало друзей",
+          "meaning": "друзья → друзей",
+          "confusables": [
+            "pl_druzya"
+          ],
+          "example": "У него мало друзей.",
+          "exampleMeaning": "He has few friends.",
+          "audio": "мало друзей",
+          "cloze": "У него мало [друзей].",
+          "clozeOptions": [
+            "друзья",
+            "друга",
+            "друзьям"
+          ],
+          "clozeMeaning": "He has few friends."
+        },
+        {
+          "id": "pl_net_biletov",
+          "prompt": "no tickets",
+          "answer": "нет билетов",
+          "meaning": "masculine: + -ов",
+          "example": "Извините, билетов нет.",
+          "exampleMeaning": "Sorry, there are no tickets.",
+          "audio": "нет билетов",
+          "cloze": "Извините, [билетов] нет.",
+          "clozeOptions": [
+            "билеты",
+            "билетам",
+            "билетами"
+          ],
+          "clozeMeaning": "Sorry, there are no tickets."
+        },
+        {
+          "id": "pl_mnogo_muzeev",
+          "prompt": "a lot of museums",
+          "answer": "много музеев",
+          "meaning": "-й → -ев",
+          "example": "В Петербурге много музеев.",
+          "exampleMeaning": "There are a lot of museums in St Petersburg.",
+          "audio": "много музеев",
+          "cloze": "В Петербурге много [музеев].",
+          "clozeOptions": [
+            "музеи",
+            "музея",
+            "музеям"
+          ],
+          "clozeMeaning": "There are a lot of museums in St Petersburg."
+        },
+        {
+          "id": "pl_net_mest",
+          "prompt": "no seats",
+          "answer": "нет мест",
+          "meaning": "neuter -о: zero ending",
+          "example": "В зале нет мест.",
+          "exampleMeaning": "There are no seats in the hall.",
+          "audio": "нет мест",
+          "cloze": "В зале нет [мест].",
+          "clozeOptions": [
+            "место",
+            "местам",
+            "местах"
+          ],
+          "clozeMeaning": "There are no seats in the hall."
+        },
+        {
+          "id": "pl_mnogo_slov",
+          "prompt": "a lot of words",
+          "answer": "много слов",
+          "meaning": "neuter -о: zero ending",
+          "example": "Я знаю много слов.",
+          "exampleMeaning": "I know a lot of words.",
+          "audio": "много слов",
+          "cloze": "Я знаю много [слов].",
+          "clozeOptions": [
+            "слова",
+            "слово",
+            "словам"
+          ],
+          "clozeMeaning": "I know a lot of words."
+        },
+        {
+          "id": "pl_mnogo_detey",
+          "prompt": "a lot of children",
+          "answer": "много детей",
+          "meaning": "дети → детей",
+          "confusables": [
+            "pl_deti"
+          ],
+          "example": "В парке много детей.",
+          "exampleMeaning": "There are a lot of children in the park.",
+          "audio": "много детей",
+          "cloze": "В парке много [детей].",
+          "clozeOptions": [
+            "дети",
+            "ребёнка",
+            "детям"
+          ],
+          "clozeMeaning": "There are a lot of children in the park."
+        },
+        {
+          "id": "pl_mnogo_gorodov",
+          "prompt": "a lot of cities",
+          "answer": "много городов",
+          "meaning": "masculine: + -ов",
+          "example": "Я видел много городов.",
+          "exampleMeaning": "I've seen a lot of cities.",
+          "audio": "много городов",
+          "cloze": "Я видел много [городов].",
+          "clozeOptions": [
+            "города",
+            "город",
+            "городам"
+          ],
+          "clozeMeaning": "I've seen a lot of cities."
+        },
+        {
+          "id": "pl_mnogo_veshchey",
+          "prompt": "a lot of things",
+          "answer": "много вещей",
+          "meaning": "-ь (f.): -ей",
+          "example": "У тебя слишком много вещей.",
+          "exampleMeaning": "You have too many things.",
+          "audio": "много вещей",
+          "cloze": "У тебя слишком много [вещей].",
+          "clozeOptions": [
+            "вещи",
+            "вещь",
+            "вещам"
+          ],
+          "clozeMeaning": "You have too many things."
+        },
+        {
+          "id": "pl_mnogo_problem",
+          "prompt": "a lot of problems",
+          "answer": "много проблем",
+          "meaning": "feminine -а: zero ending",
+          "example": "У нас много проблем.",
+          "exampleMeaning": "We have a lot of problems.",
+          "audio": "много проблем",
+          "cloze": "У нас много [проблем].",
+          "clozeOptions": [
+            "проблемы",
+            "проблема",
+            "проблемам"
+          ],
+          "clozeMeaning": "We have a lot of problems."
+        }
+      ]
+    },
+    {
+      "id": "pl_gen_2",
+      "title": "Genitive Plural II",
+      "description": "Fleeting vowels, -ей after soft and hushing consonants, plural-only nouns. (A2)",
+      "xpPerCard": 44,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pl_net_okon",
+          "prompt": "there are no windows",
+          "answer": "нет окон",
+          "meaning": "окно → окон (vowel inserted)",
+          "confusables": [
+            "pl_okna"
+          ],
+          "example": "В этой комнате нет окон.",
+          "exampleMeaning": "This room has no windows.",
+          "audio": "нет окон",
+          "cloze": "В этой комнате нет [окон].",
+          "clozeOptions": [
+            "окно",
+            "окнам",
+            "окнах"
+          ],
+          "clozeMeaning": "This room has no windows."
+        },
+        {
+          "id": "pl_mnogo_devushek",
+          "prompt": "a lot of girls",
+          "answer": "много девушек",
+          "meaning": "девушка → девушек",
+          "example": "В группе много девушек.",
+          "exampleMeaning": "There are a lot of girls in the group.",
+          "audio": "много девушек",
+          "cloze": "В группе много [девушек].",
+          "clozeOptions": [
+            "девушки",
+            "девушка",
+            "девушкам"
+          ],
+          "clozeMeaning": "There are a lot of girls in the group."
+        },
+        {
+          "id": "pl_kilogramm_yablok",
+          "prompt": "a kilo of apples",
+          "answer": "килограмм яблок",
+          "meaning": "яблоко → яблок",
+          "example": "Дайте килограмм яблок, пожалуйста.",
+          "exampleMeaning": "A kilo of apples, please.",
+          "audio": "килограмм яблок",
+          "cloze": "Дайте килограмм [яблок], пожалуйста.",
+          "clozeOptions": [
+            "яблоки",
+            "яблоко",
+            "яблокам"
+          ],
+          "clozeMeaning": "A kilo of apples, please."
+        },
+        {
+          "id": "pl_mnogo_sestyor",
+          "prompt": "a lot of sisters",
+          "answer": "много сестёр",
+          "accept": [
+            "много сестер"
+          ],
+          "meaning": "сестра → сестёр",
+          "example": "У неё много сестёр.",
+          "exampleMeaning": "She has a lot of sisters.",
+          "audio": "много сестёр",
+          "cloze": "У неё много [сестёр].",
+          "clozeOptions": [
+            "сёстры",
+            "сестра",
+            "сёстрам"
+          ],
+          "clozeMeaning": "She has a lot of sisters."
+        },
+        {
+          "id": "pl_korobka_karandashey",
+          "prompt": "a box of pencils",
+          "answer": "коробка карандашей",
+          "meaning": "after ш: -ей",
+          "example": "Я купил коробку карандашей.",
+          "exampleMeaning": "I bought a box of pencils.",
+          "audio": "коробка карандашей",
+          "cloze": "Я купил коробку [карандашей].",
+          "clozeOptions": [
+            "карандаши",
+            "карандаш",
+            "карандашам"
+          ],
+          "clozeMeaning": "I bought a box of pencils."
+        },
+        {
+          "id": "pl_mnogo_oshibok",
+          "prompt": "a lot of mistakes",
+          "answer": "много ошибок",
+          "meaning": "ошибка → ошибок",
+          "example": "В диктанте много ошибок.",
+          "exampleMeaning": "There are a lot of mistakes in the dictation.",
+          "audio": "много ошибок",
+          "cloze": "В диктанте много [ошибок].",
+          "clozeOptions": [
+            "ошибки",
+            "ошибка",
+            "ошибкам"
+          ],
+          "clozeMeaning": "There are a lot of mistakes in the dictation."
+        },
+        {
+          "id": "pl_neskolko_ruchek",
+          "prompt": "a few pens",
+          "answer": "несколько ручек",
+          "meaning": "ручка → ручек",
+          "example": "Дай мне несколько ручек.",
+          "exampleMeaning": "Give me a few pens.",
+          "audio": "несколько ручек",
+          "cloze": "Дай мне несколько [ручек].",
+          "clozeOptions": [
+            "ручки",
+            "ручка",
+            "ручкам"
+          ],
+          "clozeMeaning": "Give me a few pens."
+        },
+        {
+          "id": "pl_bez_deneg",
+          "prompt": "without money",
+          "answer": "без денег",
+          "meaning": "деньги → денег",
+          "example": "Я вышел из дома без денег.",
+          "exampleMeaning": "I left home without money.",
+          "audio": "без денег",
+          "cloze": "Я вышел из дома без [денег].",
+          "clozeOptions": [
+            "деньги",
+            "деньгам",
+            "деньгами"
+          ],
+          "clozeMeaning": "I left home without money."
+        },
+        {
+          "id": "pl_mnogo_pesen",
+          "prompt": "a lot of songs",
+          "answer": "много песен",
+          "meaning": "песня → песен",
+          "example": "Он знает много песен.",
+          "exampleMeaning": "He knows a lot of songs.",
+          "audio": "много песен",
+          "cloze": "Он знает много [песен].",
+          "clozeOptions": [
+            "песни",
+            "песня",
+            "песням"
+          ],
+          "clozeMeaning": "He knows a lot of songs."
+        },
+        {
+          "id": "pl_mnogo_pisem",
+          "prompt": "a lot of letters (mail)",
+          "answer": "много писем",
+          "meaning": "письмо → писем",
+          "confusables": [
+            "pl_pisma"
+          ],
+          "example": "Я получил много писем.",
+          "exampleMeaning": "I got a lot of letters.",
+          "audio": "много писем",
+          "cloze": "Я получил много [писем].",
+          "clozeOptions": [
+            "письма",
+            "письмо",
+            "письмам"
+          ],
+          "clozeMeaning": "I got a lot of letters."
+        },
+        {
+          "id": "pl_mnogo_dney",
+          "prompt": "a lot of days",
+          "answer": "много дней",
+          "meaning": "день → дней",
+          "confusables": [
+            "pl_dni"
+          ],
+          "example": "Прошло много дней.",
+          "exampleMeaning": "Many days passed.",
+          "audio": "много дней",
+          "cloze": "Прошло много [дней].",
+          "clozeOptions": [
+            "дни",
+            "день",
+            "дням"
+          ],
+          "clozeMeaning": "Many days passed."
+        }
+      ]
+    },
+    {
+      "id": "pl_prep_dat",
+      "title": "Prepositional & Dative Plural",
+      "description": "-ах / -ях and -ам / -ям for every gender. (A2)",
+      "xpPerCard": 46,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "pl_v_magazinakh",
+          "prompt": "in the shops",
+          "answer": "в магазинах",
+          "meaning": "prep. pl.: -ах",
+          "example": "В магазинах много людей.",
+          "exampleMeaning": "There are a lot of people in the shops.",
+          "audio": "в магазинах",
+          "cloze": "В [магазинах] много людей.",
+          "clozeOptions": [
+            "магазины",
+            "магазинам",
+            "магазинами"
+          ],
+          "clozeMeaning": "There are a lot of people in the shops."
+        },
+        {
+          "id": "pl_o_detyakh",
+          "prompt": "about the children",
+          "answer": "о детях",
+          "meaning": "prep. pl.: -ях",
+          "confusables": [
+            "pl_deti"
+          ],
+          "example": "Мы говорили о детях.",
+          "exampleMeaning": "We talked about the children.",
+          "audio": "о детях",
+          "cloze": "Мы говорили о [детях].",
+          "clozeOptions": [
+            "дети",
+            "детям",
+            "детьми"
+          ],
+          "clozeMeaning": "We talked about the children."
+        },
+        {
+          "id": "pl_v_gorakh",
+          "prompt": "in the mountains",
+          "answer": "в горах",
+          "meaning": "prep. pl.: -ах",
+          "example": "Летом мы отдыхали в горах.",
+          "exampleMeaning": "In summer we had a holiday in the mountains.",
+          "audio": "в горах",
+          "cloze": "Летом мы отдыхали в [горах].",
+          "clozeOptions": [
+            "горы",
+            "горам",
+            "горами"
+          ],
+          "clozeMeaning": "In summer we had a holiday in the mountains."
+        },
+        {
+          "id": "pl_na_urokakh",
+          "prompt": "in lessons",
+          "answer": "на уроках",
+          "meaning": "prep. pl.: -ах",
+          "example": "На уроках мы говорим по-русски.",
+          "exampleMeaning": "In lessons we speak Russian.",
+          "audio": "на уроках",
+          "cloze": "На [уроках] мы говорим по-русски.",
+          "clozeOptions": [
+            "уроки",
+            "урокам",
+            "уроками"
+          ],
+          "clozeMeaning": "In lessons we speak Russian."
+        },
+        {
+          "id": "pl_v_bolshikh_gorodakh",
+          "prompt": "in big cities",
+          "answer": "в больших городах",
+          "meaning": "adjective prep. pl.: -их",
+          "example": "В больших городах дорогие квартиры.",
+          "exampleMeaning": "Flats are expensive in big cities.",
+          "audio": "в больших городах",
+          "cloze": "В [больших] городах дорогие квартиры.",
+          "clozeOptions": [
+            "большие",
+            "большим",
+            "большими"
+          ],
+          "clozeMeaning": "Flats are expensive in big cities."
+        },
+        {
+          "id": "pl_detyam",
+          "prompt": "to the children",
+          "answer": "детям",
+          "meaning": "dat. pl.: -ям",
+          "example": "Я читаю детям сказку.",
+          "exampleMeaning": "I'm reading the children a story.",
+          "audio": "детям",
+          "cloze": "Я читаю [детям] сказку.",
+          "clozeOptions": [
+            "дети",
+            "детей",
+            "детьми"
+          ],
+          "clozeMeaning": "I'm reading the children a story."
+        },
+        {
+          "id": "pl_moim_druzyam",
+          "prompt": "to my friends",
+          "answer": "моим друзьям",
+          "meaning": "dat. pl.: -ам, мои → моим",
+          "example": "Я пишу моим друзьям.",
+          "exampleMeaning": "I'm writing to my friends.",
+          "audio": "моим друзьям",
+          "cloze": "Я пишу моим [друзьям].",
+          "clozeOptions": [
+            "друзья",
+            "друзей",
+            "друзьями"
+          ],
+          "clozeMeaning": "I'm writing to my friends."
+        },
+        {
+          "id": "pl_pishu_roditelyam",
+          "prompt": "I'm writing to my parents",
+          "answer": "я пишу родителям",
+          "accept": [
+            "пишу родителям"
+          ],
+          "meaning": "dat. pl.: -ям",
+          "example": "Я часто пишу родителям.",
+          "exampleMeaning": "I often write to my parents.",
+          "audio": "я пишу родителям",
+          "cloze": "Я часто пишу [родителям].",
+          "clozeOptions": [
+            "родители",
+            "родителей",
+            "родителями"
+          ],
+          "clozeMeaning": "I often write to my parents."
+        },
+        {
+          "id": "pl_po_ponedelnikam",
+          "prompt": "on Mondays",
+          "answer": "по понедельникам",
+          "meaning": "по + dat. pl.: repeated time",
+          "example": "По понедельникам у меня английский.",
+          "exampleMeaning": "On Mondays I have English.",
+          "audio": "по понедельникам",
+          "cloze": "По [понедельникам] у меня английский.",
+          "clozeOptions": [
+            "понедельники",
+            "понедельников",
+            "понедельниками"
+          ],
+          "clozeMeaning": "On Mondays I have English."
+        },
+        {
+          "id": "pl_po_ulitsam",
+          "prompt": "around the streets",
+          "answer": "по улицам",
+          "meaning": "по + dat. pl.",
+          "example": "Мы гуляли по улицам.",
+          "exampleMeaning": "We walked around the streets.",
+          "audio": "по улицам",
+          "cloze": "Мы гуляли по [улицам].",
+          "clozeOptions": [
+            "улицы",
+            "улиц",
+            "улицами"
+          ],
+          "clozeMeaning": "We walked around the streets."
+        },
+        {
+          "id": "pl_studentam",
+          "prompt": "to the students",
+          "answer": "студентам",
+          "meaning": "dat. pl.: -ам",
+          "example": "Учитель объясняет студентам грамматику.",
+          "exampleMeaning": "The teacher is explaining grammar to the students.",
+          "audio": "студентам",
+          "cloze": "Учитель объясняет [студентам] грамматику.",
+          "clozeOptions": [
+            "студенты",
+            "студентов",
+            "студентами"
+          ],
+          "clozeMeaning": "The teacher is explaining grammar to the students."
+        }
+      ]
+    },
+    {
+      "id": "pl_acc_ins",
+      "title": "Accusative & Instrumental Plural",
+      "description": "Animate accusative = genitive; instrumental -ами / -ями. (A2)",
+      "xpPerCard": 48,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pl_vizhu_studentov",
+          "prompt": "I see the students",
+          "answer": "я вижу студентов",
+          "accept": [
+            "вижу студентов"
+          ],
+          "meaning": "animate acc. pl. = gen. pl.",
+          "confusables": [
+            "pl_mnogo_studentov"
+          ],
+          "example": "Я вижу студентов в коридоре.",
+          "exampleMeaning": "I see the students in the corridor.",
+          "audio": "я вижу студентов",
+          "cloze": "Я вижу [студентов] в коридоре.",
+          "clozeOptions": [
+            "студенты",
+            "студентам",
+            "студентами"
+          ],
+          "clozeMeaning": "I see the students in the corridor."
+        },
+        {
+          "id": "pl_lyublyu_detey",
+          "prompt": "I love children",
+          "answer": "я люблю детей",
+          "accept": [
+            "люблю детей"
+          ],
+          "meaning": "animate acc. pl. = gen. pl.",
+          "confusables": [
+            "pl_mnogo_detey"
+          ],
+          "example": "Я очень люблю детей.",
+          "exampleMeaning": "I really love children.",
+          "audio": "я люблю детей",
+          "cloze": "Я очень люблю [детей].",
+          "clozeOptions": [
+            "дети",
+            "детям",
+            "детьми"
+          ],
+          "clozeMeaning": "I really love children."
+        },
+        {
+          "id": "pl_chitayu_knigi",
+          "prompt": "I'm reading books",
+          "answer": "я читаю книги",
+          "accept": [
+            "читаю книги"
+          ],
+          "meaning": "inanimate acc. pl. = nom. pl.",
+          "confusables": [
+            "pl_knigi"
+          ],
+          "example": "Я читаю книги на русском.",
+          "exampleMeaning": "I read books in Russian.",
+          "audio": "я читаю книги",
+          "cloze": "Я читаю [книги] на русском.",
+          "clozeOptions": [
+            "книг",
+            "книгам",
+            "книгами"
+          ],
+          "clozeMeaning": "I read books in Russian."
+        },
+        {
+          "id": "pl_lyublyu_tsvety",
+          "prompt": "I love flowers",
+          "answer": "я люблю цветы",
+          "accept": [
+            "люблю цветы"
+          ],
+          "meaning": "inanimate acc. pl. = nom. pl.",
+          "example": "Я люблю цветы.",
+          "exampleMeaning": "I love flowers.",
+          "audio": "я люблю цветы",
+          "cloze": "Я люблю [цветы].",
+          "clozeOptions": [
+            "цветов",
+            "цветам",
+            "цветами"
+          ],
+          "clozeMeaning": "I love flowers."
+        },
+        {
+          "id": "pl_s_druzyami",
+          "prompt": "with friends",
+          "answer": "с друзьями",
+          "meaning": "instr. pl.: -ями",
+          "example": "Я иду в кино с друзьями.",
+          "exampleMeaning": "I'm going to the cinema with friends.",
+          "audio": "с друзьями",
+          "cloze": "Я иду в кино с [друзьями].",
+          "clozeOptions": [
+            "друзья",
+            "друзей",
+            "друзьям"
+          ],
+          "clozeMeaning": "I'm going to the cinema with friends."
+        },
+        {
+          "id": "pl_s_detmi",
+          "prompt": "with the children",
+          "answer": "с детьми",
+          "meaning": "irregular: детьми",
+          "example": "Она гуляет с детьми.",
+          "exampleMeaning": "She's walking with the children.",
+          "audio": "с детьми",
+          "cloze": "Она гуляет с [детьми].",
+          "clozeOptions": [
+            "дети",
+            "детей",
+            "детям"
+          ],
+          "clozeMeaning": "She's walking with the children."
+        },
+        {
+          "id": "pl_s_roditelyami",
+          "prompt": "with my parents",
+          "answer": "с родителями",
+          "meaning": "instr. pl.: -ями",
+          "example": "Я живу с родителями.",
+          "exampleMeaning": "I live with my parents.",
+          "audio": "с родителями",
+          "cloze": "Я живу с [родителями].",
+          "clozeOptions": [
+            "родители",
+            "родителей",
+            "родителям"
+          ],
+          "clozeMeaning": "I live with my parents."
+        },
+        {
+          "id": "pl_mezhdu_domami",
+          "prompt": "between the houses",
+          "answer": "между домами",
+          "meaning": "между + instr.",
+          "example": "Между домами есть сад.",
+          "exampleMeaning": "There's a garden between the houses.",
+          "audio": "между домами",
+          "cloze": "Между [домами] есть сад.",
+          "clozeOptions": [
+            "дома",
+            "домов",
+            "домам"
+          ],
+          "clozeMeaning": "There's a garden between the houses."
+        },
+        {
+          "id": "pl_interesuyus_yazykami",
+          "prompt": "I'm interested in languages",
+          "answer": "я интересуюсь языками",
+          "accept": [
+            "интересуюсь языками"
+          ],
+          "meaning": "instr. pl.: -ами",
+          "example": "Я интересуюсь иностранными языками.",
+          "exampleMeaning": "I'm interested in foreign languages.",
+          "audio": "я интересуюсь языками",
+          "cloze": "Я интересуюсь иностранными [языками].",
+          "clozeOptions": [
+            "языки",
+            "языков",
+            "языкам"
+          ],
+          "clozeMeaning": "I'm interested in foreign languages."
+        },
+        {
+          "id": "pl_za_derevyami",
+          "prompt": "behind the trees",
+          "answer": "за деревьями",
+          "meaning": "за + instr. pl.",
+          "example": "Дом стоит за деревьями.",
+          "exampleMeaning": "The house stands behind the trees.",
+          "audio": "за деревьями",
+          "cloze": "Дом стоит за [деревьями].",
+          "clozeOptions": [
+            "деревья",
+            "деревьев",
+            "деревьям"
+          ],
+          "clozeMeaning": "The house stands behind the trees."
+        }
+      ]
+    }
+  ]
+}

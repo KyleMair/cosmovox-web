@@ -1,0 +1,455 @@
+{
+  "id": "present",
+  "name": "Present Tense",
+  "concept": "-ar, -er, -ir verbs",
+  "description": "Drop the ending and add the right one: falo, fala, falamos, falam. Você and a gente take the ele form.",
+  "icon": "verb",
+  "color": "#3FA7D6",
+  "requires": {
+    "ser_estar": 6
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Doer",
+      "label": "Title: Doer"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Conjugator",
+      "label": "Title: Conjugator"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Present",
+      "label": "Title: Master of the Present"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pres_ar",
+      "title": "-ar Verbs",
+      "description": "falar, morar, trabalhar. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pres_falo",
+          "prompt": "I speak",
+          "answer": "eu falo",
+          "audio": "eu falo",
+          "meaning": "eu: -o",
+          "example": "Falo um pouco de português.",
+          "exampleMeaning": "I speak a little Portuguese.",
+          "cloze": "[Falo] um pouco de português.",
+          "clozeOptions": [
+            "Fala",
+            "Falam"
+          ],
+          "clozeMeaning": "I speak a little Portuguese."
+        },
+        {
+          "id": "pres_mora",
+          "prompt": "you live",
+          "answer": "você mora",
+          "audio": "você mora",
+          "meaning": "você: -a",
+          "example": "Onde você mora?",
+          "exampleMeaning": "Where do you live?",
+          "cloze": "Onde você [mora]?",
+          "clozeOptions": [
+            "moro",
+            "moram"
+          ],
+          "clozeMeaning": "Where do you live?"
+        },
+        {
+          "id": "pres_trabalha",
+          "prompt": "he works",
+          "answer": "ele trabalha",
+          "audio": "ele trabalha",
+          "example": "Ele trabalha num banco.",
+          "exampleMeaning": "He works in a bank.",
+          "cloze": "Ele [trabalha] num banco.",
+          "clozeOptions": [
+            "trabalho",
+            "trabalhamos"
+          ],
+          "clozeMeaning": "He works in a bank."
+        },
+        {
+          "id": "pres_estudamos",
+          "prompt": "we study",
+          "answer": "nós estudamos",
+          "audio": "nós estudamos",
+          "meaning": "nós: -amos",
+          "example": "Estudamos juntos.",
+          "exampleMeaning": "We study together.",
+          "cloze": "[Estudamos] juntos.",
+          "clozeOptions": [
+            "Estudam",
+            "Estudo"
+          ],
+          "clozeMeaning": "We study together."
+        },
+        {
+          "id": "pres_compram",
+          "prompt": "they buy",
+          "answer": "eles compram",
+          "audio": "eles compram",
+          "meaning": "eles: -am",
+          "example": "Eles compram pão.",
+          "exampleMeaning": "They buy bread.",
+          "cloze": "Eles [compram] pão.",
+          "clozeOptions": [
+            "compra",
+            "compramos"
+          ],
+          "clozeMeaning": "They buy bread."
+        },
+        {
+          "id": "pres_a_gente",
+          "prompt": "we like (casual)",
+          "answer": "a gente gosta",
+          "audio": "a gente gosta",
+          "meaning": "a gente = nós, with the ele form",
+          "example": "A gente gosta de praia.",
+          "exampleMeaning": "We like the beach.",
+          "cloze": "A gente [gosta] de praia.",
+          "clozeOptions": [
+            "gostamos",
+            "gostam"
+          ],
+          "clozeMeaning": "We like the beach."
+        }
+      ]
+    },
+    {
+      "id": "pres_er_ir",
+      "title": "-er and -ir Verbs",
+      "description": "comer, beber, abrir. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "pres_como",
+          "prompt": "I eat",
+          "answer": "eu como",
+          "audio": "eu como",
+          "meaning": "-er: -o, -e, -emos, -em",
+          "example": "Como arroz todo dia.",
+          "exampleMeaning": "I eat rice every day.",
+          "cloze": "[Como] arroz todo dia.",
+          "clozeOptions": [
+            "Come",
+            "Comem"
+          ],
+          "clozeMeaning": "I eat rice every day."
+        },
+        {
+          "id": "pres_bebe",
+          "prompt": "you drink",
+          "answer": "você bebe",
+          "audio": "você bebe",
+          "example": "Você bebe café?",
+          "exampleMeaning": "Do you drink coffee?",
+          "cloze": "Você [bebe] café?",
+          "clozeOptions": [
+            "bebo",
+            "bebem"
+          ],
+          "clozeMeaning": "Do you drink coffee?"
+        },
+        {
+          "id": "pres_vendemos",
+          "prompt": "we sell",
+          "answer": "vendemos",
+          "audio": "vendemos",
+          "example": "Vendemos frutas.",
+          "exampleMeaning": "We sell fruit.",
+          "cloze": "[Vendemos] frutas.",
+          "clozeOptions": [
+            "Vendem",
+            "Vendo"
+          ],
+          "clozeMeaning": "We sell fruit."
+        },
+        {
+          "id": "pres_abro",
+          "prompt": "I open",
+          "answer": "eu abro",
+          "audio": "eu abro",
+          "meaning": "-ir: -o, -e, -imos, -em",
+          "example": "Abro a janela.",
+          "exampleMeaning": "I open the window.",
+          "cloze": "[Abro] a janela.",
+          "clozeOptions": [
+            "Abre",
+            "Abrimos"
+          ],
+          "clozeMeaning": "I open the window."
+        },
+        {
+          "id": "pres_partem",
+          "prompt": "they leave",
+          "answer": "eles partem",
+          "audio": "eles partem",
+          "example": "Eles partem amanhã.",
+          "exampleMeaning": "They're leaving tomorrow.",
+          "cloze": "Eles [partem] amanhã.",
+          "clozeOptions": [
+            "parte",
+            "partimos"
+          ],
+          "clozeMeaning": "They're leaving tomorrow."
+        },
+        {
+          "id": "pres_gosto_de",
+          "prompt": "I like",
+          "answer": "gosto de",
+          "audio": "gosto de",
+          "meaning": "gostar de: always with de",
+          "example": "Gosto de música.",
+          "exampleMeaning": "I like music.",
+          "cloze": "Gosto [de] música.",
+          "clozeOptions": [
+            "a",
+            "em"
+          ],
+          "clozeMeaning": "I like music."
+        }
+      ]
+    },
+    {
+      "id": "pres_vocab",
+      "title": "Verbs to Know",
+      "description": "Infinitives. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pres_dormir",
+          "prompt": "dormir",
+          "answer": "to sleep"
+        },
+        {
+          "id": "pres_procurar",
+          "prompt": "procurar",
+          "answer": "to look for"
+        },
+        {
+          "id": "pres_encontrar",
+          "prompt": "encontrar",
+          "answer": "to find; to meet"
+        },
+        {
+          "id": "pres_pagar",
+          "prompt": "pagar",
+          "answer": "to pay"
+        },
+        {
+          "id": "pres_esperar",
+          "prompt": "esperar",
+          "answer": "to wait; to hope"
+        },
+        {
+          "id": "pres_entender",
+          "prompt": "entender",
+          "answer": "to understand"
+        },
+        {
+          "id": "pres_perguntar",
+          "prompt": "perguntar",
+          "answer": "to ask"
+        },
+        {
+          "id": "pres_precisar",
+          "prompt": "precisar de",
+          "answer": "to need"
+        },
+        {
+          "id": "pres_fechar",
+          "prompt": "fechar",
+          "answer": "to close"
+        },
+        {
+          "id": "pres_ouvir",
+          "prompt": "ouvir",
+          "answer": "to hear"
+        }
+      ]
+    },
+    {
+      "id": "pres_gerund",
+      "title": "Right Now",
+      "description": "estar + gerúndio. (A2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pres_estou_comendo",
+          "prompt": "I'm eating (right now)",
+          "answer": "estou comendo",
+          "audio": "estou comendo",
+          "meaning": "Brazil: estar + -ndo",
+          "example": "Agora não posso, estou comendo.",
+          "exampleMeaning": "I can't now, I'm eating.",
+          "cloze": "Agora não posso, estou [comendo].",
+          "clozeOptions": [
+            "comer",
+            "comi"
+          ],
+          "clozeMeaning": "I can't now, I'm eating."
+        },
+        {
+          "id": "pres_esta_fazendo",
+          "prompt": "is doing",
+          "answer": "está fazendo",
+          "audio": "está fazendo",
+          "example": "O que você está fazendo?",
+          "exampleMeaning": "What are you doing?",
+          "cloze": "O que você está [fazendo]?",
+          "clozeOptions": [
+            "fazer",
+            "faz"
+          ],
+          "clozeMeaning": "What are you doing?"
+        },
+        {
+          "id": "pres_esta_chovendo",
+          "prompt": "it's raining",
+          "answer": "está chovendo",
+          "audio": "está chovendo",
+          "example": "Leva o guarda-chuva, está chovendo.",
+          "exampleMeaning": "Take an umbrella, it's raining.",
+          "cloze": "Leva o guarda-chuva, está [chovendo].",
+          "clozeOptions": [
+            "chove",
+            "choveu"
+          ],
+          "clozeMeaning": "Take an umbrella, it's raining."
+        },
+        {
+          "id": "pres_estava_dormindo",
+          "prompt": "was sleeping",
+          "answer": "estava dormindo",
+          "audio": "estava dormindo",
+          "example": "Eu estava dormindo quando você ligou.",
+          "exampleMeaning": "I was sleeping when you called.",
+          "cloze": "Eu [estava] dormindo quando você ligou.",
+          "clozeOptions": [
+            "estou",
+            "estive"
+          ],
+          "clozeMeaning": "I was sleeping when you called."
+        },
+        {
+          "id": "pres_a_comer",
+          "prompt": "I'm eating (Portugal)",
+          "answer": "estou a comer",
+          "audio": "estou a comer",
+          "meaning": "Portugal: estar a + infinitive",
+          "example": "Em Lisboa diz-se: estou a comer.",
+          "exampleMeaning": "In Lisbon they say: estou a comer.",
+          "cloze": "Em Lisboa diz-se: estou [a] comer.",
+          "clozeOptions": [
+            "de",
+            "em"
+          ],
+          "clozeMeaning": "In Lisbon they say: estou a comer."
+        },
+        {
+          "id": "pres_vai_dormir",
+          "prompt": "is going to sleep",
+          "answer": "vai dormir",
+          "audio": "vai dormir",
+          "example": "Ela vai dormir cedo hoje.",
+          "exampleMeaning": "She's going to sleep early today.",
+          "cloze": "Ela [vai] dormir cedo hoje.",
+          "clozeOptions": [
+            "está",
+            "foi"
+          ],
+          "clozeMeaning": "She's going to sleep early today."
+        }
+      ]
+    }
+  ]
+}

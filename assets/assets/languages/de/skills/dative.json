@@ -1,0 +1,419 @@
+{
+  "id": "dative",
+  "name": "Dative",
+  "concept": "dem, der, den: to whom, with what",
+  "description": "The dative case answers \"to whom?\" and follows mit, bei, zu, von, nach, aus, seit. der/das → dem, die → der, plural → den.",
+  "icon": "cube",
+  "color": "#2A9D8F",
+  "requires": {
+    "articles": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Giver",
+      "label": "Title: Giver"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Case Cracker",
+      "label": "Title: Case Cracker"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Dative",
+      "label": "Title: Master of the Dative"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "dat_articles",
+      "title": "dem and der",
+      "description": "The dative articles. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "dat_mit_dem_bus",
+          "prompt": "by bus",
+          "answer": "mit dem Bus",
+          "audio": "mit dem Bus",
+          "meaning": "mit + dative: der Bus → dem Bus",
+          "example": "Ich fahre mit dem Bus.",
+          "exampleMeaning": "I go by bus.",
+          "cloze": "Ich fahre mit [dem] Bus.",
+          "clozeOptions": [
+            "den",
+            "der"
+          ],
+          "clozeMeaning": "I go by bus."
+        },
+        {
+          "id": "dat_mit_der_bahn",
+          "prompt": "by train",
+          "answer": "mit der Bahn",
+          "audio": "mit der Bahn",
+          "meaning": "die → der",
+          "example": "Wir fahren mit der Bahn.",
+          "exampleMeaning": "We go by train.",
+          "cloze": "Wir fahren mit [der] Bahn.",
+          "clozeOptions": [
+            "die",
+            "dem"
+          ],
+          "clozeMeaning": "We go by train."
+        },
+        {
+          "id": "dat_bei_dem_arzt",
+          "prompt": "at the doctor's",
+          "answer": "beim Arzt",
+          "audio": "beim Arzt",
+          "meaning": "bei dem → beim",
+          "example": "Ich war beim Arzt.",
+          "exampleMeaning": "I was at the doctor's.",
+          "cloze": "Ich war [beim] Arzt.",
+          "clozeOptions": [
+            "zum",
+            "im"
+          ],
+          "clozeMeaning": "I was at the doctor's."
+        },
+        {
+          "id": "dat_zur_schule",
+          "prompt": "to school",
+          "answer": "zur Schule",
+          "audio": "zur Schule",
+          "meaning": "zu der → zur",
+          "example": "Die Kinder gehen zur Schule.",
+          "exampleMeaning": "The children go to school.",
+          "cloze": "Die Kinder gehen [zur] Schule.",
+          "clozeOptions": [
+            "zum",
+            "in"
+          ],
+          "clozeMeaning": "The children go to school."
+        },
+        {
+          "id": "dat_zum_bahnhof",
+          "prompt": "to the station",
+          "answer": "zum Bahnhof",
+          "audio": "zum Bahnhof",
+          "meaning": "zu dem → zum",
+          "example": "Wie komme ich zum Bahnhof?",
+          "exampleMeaning": "How do I get to the station?",
+          "cloze": "Wie komme ich [zum] Bahnhof?",
+          "clozeOptions": [
+            "zur",
+            "nach"
+          ],
+          "clozeMeaning": "How do I get to the station?"
+        },
+        {
+          "id": "dat_aus_dem_haus",
+          "prompt": "out of the house",
+          "answer": "aus dem Haus",
+          "audio": "aus dem Haus",
+          "example": "Er kommt aus dem Haus.",
+          "exampleMeaning": "He comes out of the house.",
+          "cloze": "Er kommt aus [dem] Haus.",
+          "clozeOptions": [
+            "das",
+            "den"
+          ],
+          "clozeMeaning": "He comes out of the house."
+        },
+        {
+          "id": "dat_den_kindern",
+          "prompt": "with the children",
+          "answer": "mit den Kindern",
+          "audio": "mit den Kindern",
+          "meaning": "plural: den + -n",
+          "example": "Ich spiele mit den Kindern.",
+          "exampleMeaning": "I'm playing with the children.",
+          "cloze": "Ich spiele mit den [Kindern].",
+          "clozeOptions": [
+            "Kinder",
+            "Kinds"
+          ],
+          "clozeMeaning": "I'm playing with the children."
+        }
+      ]
+    },
+    {
+      "id": "dat_pronouns",
+      "title": "mir and dir",
+      "description": "Dative pronouns. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "dat_mir",
+          "prompt": "to me; me (dative)",
+          "answer": "mir",
+          "audio": "mir",
+          "example": "Kannst du mir helfen?",
+          "exampleMeaning": "Can you help me?",
+          "cloze": "Kannst du [mir] helfen?",
+          "clozeOptions": [
+            "mich",
+            "ich"
+          ],
+          "clozeMeaning": "Can you help me?"
+        },
+        {
+          "id": "dat_dir",
+          "prompt": "to you; you (dative, du)",
+          "answer": "dir",
+          "audio": "dir",
+          "example": "Ich gebe dir das Buch.",
+          "exampleMeaning": "I'll give you the book.",
+          "cloze": "Ich gebe [dir] das Buch.",
+          "clozeOptions": [
+            "dich",
+            "du"
+          ],
+          "clozeMeaning": "I'll give you the book."
+        },
+        {
+          "id": "dat_ihm",
+          "prompt": "to him",
+          "answer": "ihm",
+          "audio": "ihm",
+          "example": "Ich danke ihm.",
+          "exampleMeaning": "I thank him.",
+          "cloze": "Ich danke [ihm].",
+          "clozeOptions": [
+            "ihn",
+            "er"
+          ],
+          "clozeMeaning": "I thank him."
+        },
+        {
+          "id": "dat_ihr",
+          "prompt": "to her",
+          "answer": "ihr",
+          "audio": "ihr",
+          "example": "Das Kleid gefällt ihr.",
+          "exampleMeaning": "She likes the dress.",
+          "cloze": "Das Kleid gefällt [ihr].",
+          "clozeOptions": [
+            "sie",
+            "ihn"
+          ],
+          "clozeMeaning": "She likes the dress."
+        },
+        {
+          "id": "dat_uns",
+          "prompt": "to us",
+          "answer": "uns",
+          "audio": "uns",
+          "example": "Er schreibt uns oft.",
+          "exampleMeaning": "He often writes to us.",
+          "cloze": "Er schreibt [uns] oft.",
+          "clozeOptions": [
+            "wir",
+            "euch"
+          ],
+          "clozeMeaning": "He often writes to us."
+        },
+        {
+          "id": "dat_gefaellt",
+          "prompt": "I like it (it pleases me)",
+          "answer": "gefällt mir",
+          "audio": "gefällt mir",
+          "meaning": "gefallen + dative",
+          "example": "Die Stadt gefällt mir sehr.",
+          "exampleMeaning": "I really like the city.",
+          "cloze": "Die Stadt [gefällt] mir sehr.",
+          "clozeOptions": [
+            "mag",
+            "liebt"
+          ],
+          "clozeMeaning": "I really like the city."
+        },
+        {
+          "id": "dat_schmeckt",
+          "prompt": "do you like the taste (du)",
+          "answer": "schmeckt dir",
+          "audio": "schmeckt dir",
+          "meaning": "schmecken + dative",
+          "example": "Schmeckt dir die Suppe?",
+          "exampleMeaning": "Do you like the soup?",
+          "cloze": "[Schmeckt] dir die Suppe?",
+          "clozeOptions": [
+            "Magst",
+            "Gefallen"
+          ],
+          "clozeMeaning": "Do you like the soup?"
+        }
+      ]
+    },
+    {
+      "id": "dat_wechsel",
+      "title": "In, An, Auf",
+      "description": "Where (dative) or where to (accusative). (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "dat_im_park",
+          "prompt": "in the park (location)",
+          "answer": "im Park",
+          "audio": "im Park",
+          "meaning": "wo? → dative: in dem → im",
+          "example": "Wir sind im Park.",
+          "exampleMeaning": "We're in the park.",
+          "cloze": "Wir sind [im] Park.",
+          "clozeOptions": [
+            "in den",
+            "ins"
+          ],
+          "clozeMeaning": "We're in the park."
+        },
+        {
+          "id": "dat_in_den_park",
+          "prompt": "into the park (movement)",
+          "answer": "in den Park",
+          "audio": "in den Park",
+          "meaning": "wohin? → accusative",
+          "example": "Wir gehen in den Park.",
+          "exampleMeaning": "We're going to the park.",
+          "cloze": "Wir gehen [in den] Park.",
+          "clozeOptions": [
+            "im",
+            "in dem"
+          ],
+          "clozeMeaning": "We're going to the park."
+        },
+        {
+          "id": "dat_auf_dem_tisch",
+          "prompt": "on the table",
+          "answer": "auf dem Tisch",
+          "audio": "auf dem Tisch",
+          "example": "Das Buch liegt auf dem Tisch.",
+          "exampleMeaning": "The book is lying on the table.",
+          "cloze": "Das Buch liegt auf [dem] Tisch.",
+          "clozeOptions": [
+            "den",
+            "der"
+          ],
+          "clozeMeaning": "The book is lying on the table."
+        },
+        {
+          "id": "dat_auf_den_tisch",
+          "prompt": "onto the table",
+          "answer": "auf den Tisch",
+          "audio": "auf den Tisch",
+          "example": "Ich lege das Buch auf den Tisch.",
+          "exampleMeaning": "I put the book on the table.",
+          "cloze": "Ich lege das Buch auf [den] Tisch.",
+          "clozeOptions": [
+            "dem",
+            "der"
+          ],
+          "clozeMeaning": "I put the book on the table."
+        },
+        {
+          "id": "dat_an_der_wand",
+          "prompt": "on the wall",
+          "answer": "an der Wand",
+          "audio": "an der Wand",
+          "example": "Das Bild hängt an der Wand.",
+          "exampleMeaning": "The picture hangs on the wall.",
+          "cloze": "Das Bild hängt an [der] Wand.",
+          "clozeOptions": [
+            "die",
+            "dem"
+          ],
+          "clozeMeaning": "The picture hangs on the wall."
+        },
+        {
+          "id": "dat_ins_kino",
+          "prompt": "to the cinema",
+          "answer": "ins Kino",
+          "audio": "ins Kino",
+          "meaning": "in das → ins",
+          "example": "Gehen wir ins Kino?",
+          "exampleMeaning": "Shall we go to the cinema?",
+          "cloze": "Gehen wir [ins] Kino?",
+          "clozeOptions": [
+            "im",
+            "zum"
+          ],
+          "clozeMeaning": "Shall we go to the cinema?"
+        }
+      ]
+    }
+  ]
+}

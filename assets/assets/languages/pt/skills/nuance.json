@@ -1,0 +1,387 @@
+{
+  "id": "nuance",
+  "name": "Spoken Nuance",
+  "concept": "né, aliás, tá, emphasis",
+  "description": "What makes Portuguese sound native: the tags and fillers of speech, emphasis with é que, and how Brazilians soften everything.",
+  "icon": "speech",
+  "color": "#6D597A",
+  "requires": {
+    "connectors": 10,
+    "portugal": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Mood Reader",
+      "label": "Title: Mood Reader"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Native Ear",
+      "label": "Title: Native Ear"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Tone",
+      "label": "Title: Master of Tone"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "nua_tags",
+      "title": "Tags and Fillers",
+      "description": "né, então, aliás. (C1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "nua_ne",
+          "prompt": "isn't it; right",
+          "answer": "né",
+          "audio": "né",
+          "meaning": "não é → né",
+          "example": "Está quente, né?",
+          "exampleMeaning": "It's hot, isn't it?",
+          "cloze": "Está quente, [né]?",
+          "clozeOptions": [
+            "então",
+            "tá"
+          ],
+          "clozeMeaning": "It's hot, isn't it?"
+        },
+        {
+          "id": "nua_entao",
+          "prompt": "so; well then",
+          "answer": "então",
+          "audio": "então",
+          "example": "Então, vamos começar?",
+          "exampleMeaning": "So, shall we start?",
+          "cloze": "[Então], vamos começar?",
+          "clozeOptions": [
+            "Né",
+            "Aliás"
+          ],
+          "clozeMeaning": "So, shall we start?"
+        },
+        {
+          "id": "nua_alias",
+          "prompt": "actually; by the way",
+          "answer": "aliás",
+          "audio": "aliás",
+          "meaning": "aliás corrects or adds",
+          "example": "Ele é médico, aliás, um ótimo médico.",
+          "exampleMeaning": "He's a doctor, a great doctor in fact.",
+          "cloze": "Ele é médico, [aliás], um ótimo médico.",
+          "clozeOptions": [
+            "então",
+            "né"
+          ],
+          "clozeMeaning": "He's a doctor, a great doctor in fact."
+        },
+        {
+          "id": "nua_ta",
+          "prompt": "OK; is (casual)",
+          "answer": "tá",
+          "audio": "tá",
+          "meaning": "está → tá in speech",
+          "example": "Tá bom, pode ir.",
+          "exampleMeaning": "OK, you can go.",
+          "cloze": "[Tá] bom, pode ir.",
+          "clozeOptions": [
+            "Né",
+            "Então"
+          ],
+          "clozeMeaning": "OK, you can go."
+        },
+        {
+          "id": "nua_sei_la",
+          "prompt": "who knows; dunno",
+          "answer": "sei lá",
+          "audio": "sei lá",
+          "example": "Sei lá, talvez amanhã.",
+          "exampleMeaning": "Who knows, maybe tomorrow.",
+          "cloze": "Sei [lá], talvez amanhã.",
+          "clozeOptions": [
+            "cá",
+            "aí"
+          ],
+          "clozeMeaning": "Who knows, maybe tomorrow."
+        },
+        {
+          "id": "nua_pois_e",
+          "prompt": "exactly; yeah, I know",
+          "answer": "pois é",
+          "audio": "pois é",
+          "example": "Pois é, a vida é assim.",
+          "exampleMeaning": "Yeah, that's life.",
+          "cloze": "Pois [é], a vida é assim.",
+          "clozeOptions": [
+            "não",
+            "sim"
+          ],
+          "clozeMeaning": "Yeah, that's life."
+        }
+      ]
+    },
+    {
+      "id": "nua_emphasis",
+      "title": "Emphasis",
+      "description": "é que, mesmo, sim. (C1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "nua_e_que",
+          "prompt": "it is … that (emphasis)",
+          "answer": "é que",
+          "audio": "é que",
+          "meaning": "cleft: quem é que, o que é que",
+          "example": "O que é que você quer?",
+          "exampleMeaning": "What is it that you want?",
+          "cloze": "O que [é que] você quer?",
+          "clozeOptions": [
+            "que é",
+            "é se"
+          ],
+          "clozeMeaning": "What is it that you want?"
+        },
+        {
+          "id": "nua_foi_ele_que",
+          "prompt": "it was him who",
+          "answer": "foi ele que",
+          "audio": "foi ele que",
+          "example": "Foi ele que quebrou o vaso.",
+          "exampleMeaning": "It was him who broke the vase.",
+          "cloze": "Foi ele [que] quebrou o vaso.",
+          "clozeOptions": [
+            "quem",
+            "qual"
+          ],
+          "clozeMeaning": "It was him who broke the vase."
+        },
+        {
+          "id": "nua_mesmo",
+          "prompt": "really; indeed",
+          "answer": "mesmo",
+          "audio": "mesmo",
+          "example": "Você vem mesmo?",
+          "exampleMeaning": "Are you really coming?",
+          "cloze": "Você vem [mesmo]?",
+          "clozeOptions": [
+            "também",
+            "logo"
+          ],
+          "clozeMeaning": "Are you really coming?"
+        },
+        {
+          "id": "nua_sim_emph",
+          "prompt": "I do like it",
+          "answer": "gosto sim",
+          "audio": "gosto sim",
+          "meaning": "sim after the verb: emphasis",
+          "example": "Gosto sim, muito!",
+          "exampleMeaning": "I do like it, a lot!",
+          "cloze": "Gosto [sim], muito!",
+          "clozeOptions": [
+            "não",
+            "né"
+          ],
+          "clozeMeaning": "I do like it, a lot!"
+        },
+        {
+          "id": "nua_nem",
+          "prompt": "not even",
+          "answer": "nem",
+          "audio": "nem",
+          "example": "Nem sei o que dizer.",
+          "exampleMeaning": "I don't even know what to say.",
+          "cloze": "[Nem] sei o que dizer.",
+          "clozeOptions": [
+            "Não",
+            "Mas"
+          ],
+          "clozeMeaning": "I don't even know what to say."
+        },
+        {
+          "id": "nua_e_tanto",
+          "prompt": "a huge (Brazil)",
+          "answer": "um baita",
+          "audio": "um baita",
+          "example": "Foi um baita susto!",
+          "exampleMeaning": "It was a huge fright!",
+          "cloze": "Foi um [baita] susto!",
+          "clozeOptions": [
+            "grande",
+            "muito"
+          ],
+          "clozeMeaning": "It was a huge fright!"
+        }
+      ]
+    },
+    {
+      "id": "nua_softening",
+      "title": "Softening",
+      "description": "Diminutives and politeness. (C1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "nua_cafezinho",
+          "prompt": "a little coffee (friendly)",
+          "answer": "um cafezinho",
+          "audio": "um cafezinho",
+          "meaning": "diminutives soften and warm",
+          "example": "Aceita um cafezinho?",
+          "exampleMeaning": "Would you like a coffee?",
+          "cloze": "Aceita um [cafezinho]?",
+          "clozeOptions": [
+            "cafezão",
+            "café-zito"
+          ],
+          "clozeMeaning": "Would you like a coffee?"
+        },
+        {
+          "id": "nua_rapidinho",
+          "prompt": "real quick",
+          "answer": "rapidinho",
+          "audio": "rapidinho",
+          "example": "Volto rapidinho.",
+          "exampleMeaning": "I'll be right back.",
+          "cloze": "Volto [rapidinho].",
+          "clozeOptions": [
+            "rapidão",
+            "rápido-inho"
+          ],
+          "clozeMeaning": "I'll be right back."
+        },
+        {
+          "id": "nua_sera_que",
+          "prompt": "I wonder if",
+          "answer": "será que",
+          "audio": "será que",
+          "example": "Será que vai chover?",
+          "exampleMeaning": "I wonder if it will rain.",
+          "cloze": "[Será] que vai chover?",
+          "clozeOptions": [
+            "Seria",
+            "É"
+          ],
+          "clozeMeaning": "I wonder if it will rain."
+        },
+        {
+          "id": "nua_por_acaso",
+          "prompt": "by any chance",
+          "answer": "por acaso",
+          "audio": "por acaso",
+          "example": "Você tem, por acaso, uma caneta?",
+          "exampleMeaning": "Do you have a pen, by any chance?",
+          "cloze": "Você tem, por [acaso], uma caneta?",
+          "clozeOptions": [
+            "caso",
+            "sorte"
+          ],
+          "clozeMeaning": "Do you have a pen, by any chance?"
+        },
+        {
+          "id": "nua_se_nao_for",
+          "prompt": "if it's no trouble",
+          "answer": "se não for incômodo",
+          "audio": "se não for incômodo",
+          "example": "Se não for incômodo, pode me ajudar?",
+          "exampleMeaning": "If it's no trouble, could you help me?",
+          "cloze": "Se não [for] incômodo, pode me ajudar?",
+          "clozeOptions": [
+            "é",
+            "seja"
+          ],
+          "clozeMeaning": "If it's no trouble, could you help me?"
+        },
+        {
+          "id": "nua_poxa",
+          "prompt": "gosh; oh no (mild)",
+          "answer": "poxa",
+          "audio": "poxa",
+          "example": "Poxa, que pena!",
+          "exampleMeaning": "Oh no, what a shame!",
+          "cloze": "[Poxa], que pena!",
+          "clozeOptions": [
+            "Nossa",
+            "Então"
+          ],
+          "clozeMeaning": "Oh no, what a shame!"
+        }
+      ]
+    }
+  ]
+}

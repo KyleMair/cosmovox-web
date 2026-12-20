@@ -1,0 +1,572 @@
+{
+  "id": "ser_estar",
+  "name": "Ser & Estar",
+  "concept": "Two verbs for \"to be\"",
+  "description": "Ser is for what something is; estar is for where it is and how it is right now. Plus hay: \"there is\".",
+  "icon": "verb",
+  "color": "#5BC0EB",
+  "requires": {
+    "gender": 5
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which Spanish matches?",
+    "typed": "Type it in Spanish",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Ser or estar?"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Twin Star",
+      "label": "Title: Twin Star"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Mood Reader",
+      "label": "Title: Mood Reader"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2,500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Being",
+      "label": "Title: Master of Being"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "se_ser",
+      "title": "Ser: Who and What",
+      "description": "Soy, eres, es, somos, son: identity, origin, jobs. (A1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "se_soy",
+          "prompt": "I am",
+          "answer": "soy",
+          "meaning": "yo soy",
+          "example": "Soy estudiante.",
+          "exampleMeaning": "I'm a student.",
+          "audio": "soy",
+          "cloze": "[Soy] estudiante.",
+          "clozeOptions": [
+            "Estoy",
+            "Es"
+          ],
+          "clozeMeaning": "I'm a student."
+        },
+        {
+          "id": "se_eres",
+          "prompt": "you are (informal)",
+          "answer": "eres",
+          "meaning": "tú eres",
+          "example": "¿Eres de México?",
+          "exampleMeaning": "Are you from Mexico?",
+          "audio": "eres",
+          "cloze": "¿[Eres] de México?",
+          "clozeOptions": [
+            "Estás",
+            "Es"
+          ],
+          "clozeMeaning": "Are you from Mexico?"
+        },
+        {
+          "id": "se_es",
+          "prompt": "he / she is",
+          "answer": "es",
+          "meaning": "also \"you are\" with usted",
+          "example": "Ella es doctora.",
+          "exampleMeaning": "She's a doctor.",
+          "audio": "es",
+          "cloze": "Ella [es] doctora.",
+          "clozeOptions": [
+            "está",
+            "soy"
+          ],
+          "clozeMeaning": "She's a doctor."
+        },
+        {
+          "id": "se_somos",
+          "prompt": "we are",
+          "answer": "somos",
+          "meaning": "nosotros somos",
+          "example": "Somos amigos.",
+          "exampleMeaning": "We're friends.",
+          "audio": "somos",
+          "cloze": "[Somos] amigos.",
+          "clozeOptions": [
+            "Estamos",
+            "Son"
+          ],
+          "clozeMeaning": "We're friends."
+        },
+        {
+          "id": "se_son",
+          "prompt": "they are",
+          "answer": "son",
+          "meaning": "also \"you all are\"",
+          "example": "Son de Colombia.",
+          "exampleMeaning": "They're from Colombia.",
+          "audio": "son",
+          "cloze": "[Son] de Colombia.",
+          "clozeOptions": [
+            "Están",
+            "Somos"
+          ],
+          "clozeMeaning": "They're from Colombia."
+        },
+        {
+          "id": "se_de_donde",
+          "prompt": "Where are you from?",
+          "answer": "¿De dónde eres?",
+          "accept": [
+            "de donde eres"
+          ],
+          "meaning": "ser + de: origin",
+          "example": "¿De dónde eres? Soy de Chile.",
+          "exampleMeaning": "Where are you from? I'm from Chile.",
+          "audio": "¿De dónde eres?",
+          "cloze": "¿De dónde [eres]?",
+          "clozeOptions": [
+            "estás",
+            "es"
+          ],
+          "clozeMeaning": "Where are you from? I'm from Chile."
+        },
+        {
+          "id": "se_que_hora",
+          "prompt": "What time is it?",
+          "answer": "¿Qué hora es?",
+          "accept": [
+            "que hora es"
+          ],
+          "meaning": "time uses ser",
+          "example": "Son las tres.",
+          "exampleMeaning": "It's three o'clock.",
+          "audio": "¿Qué hora es?",
+          "cloze": "¿Qué hora [es]?",
+          "clozeOptions": [
+            "está",
+            "son"
+          ],
+          "clozeMeaning": "It's three o'clock."
+        }
+      ]
+    },
+    {
+      "id": "se_estar",
+      "title": "Estar: Where and How",
+      "description": "Estoy, estás, está, estamos, están: place and feelings. (A1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "se_estoy",
+          "prompt": "I am (feeling / located)",
+          "answer": "estoy",
+          "meaning": "yo estoy",
+          "example": "Estoy cansado.",
+          "exampleMeaning": "I'm tired.",
+          "audio": "estoy",
+          "cloze": "[Estoy] cansado.",
+          "clozeOptions": [
+            "Soy",
+            "Está"
+          ],
+          "clozeMeaning": "I'm tired."
+        },
+        {
+          "id": "se_estas",
+          "prompt": "you are (feeling / located)",
+          "answer": "estás",
+          "meaning": "tú estás",
+          "example": "¿Cómo estás?",
+          "exampleMeaning": "How are you?",
+          "audio": "estás",
+          "cloze": "¿Cómo [estás]?",
+          "clozeOptions": [
+            "eres",
+            "está"
+          ],
+          "clozeMeaning": "How are you?"
+        },
+        {
+          "id": "se_esta",
+          "prompt": "he / she is (feeling / located)",
+          "answer": "está",
+          "example": "Ana está en casa.",
+          "exampleMeaning": "Ana is at home.",
+          "audio": "está",
+          "cloze": "Ana [está] en casa.",
+          "clozeOptions": [
+            "es",
+            "estás"
+          ],
+          "clozeMeaning": "Ana is at home."
+        },
+        {
+          "id": "se_estamos",
+          "prompt": "we are (feeling / located)",
+          "answer": "estamos",
+          "example": "Estamos en el parque.",
+          "exampleMeaning": "We're in the park.",
+          "audio": "estamos",
+          "cloze": "[Estamos] en el parque.",
+          "clozeOptions": [
+            "Somos",
+            "Están"
+          ],
+          "clozeMeaning": "We're in the park."
+        },
+        {
+          "id": "se_estan",
+          "prompt": "they are (feeling / located)",
+          "answer": "están",
+          "example": "Los niños están felices.",
+          "exampleMeaning": "The children are happy.",
+          "audio": "están",
+          "cloze": "Los niños [están] felices.",
+          "clozeOptions": [
+            "son",
+            "estamos"
+          ],
+          "clozeMeaning": "The children are happy."
+        },
+        {
+          "id": "se_donde_esta",
+          "prompt": "Where is the bank?",
+          "answer": "¿Dónde está el banco?",
+          "accept": [
+            "donde esta el banco"
+          ],
+          "meaning": "location: always estar",
+          "example": "¿Dónde está el banco?",
+          "exampleMeaning": "Where is the bank?",
+          "audio": "¿Dónde está el banco?",
+          "cloze": "¿Dónde [está] el banco?",
+          "clozeOptions": [
+            "es",
+            "hay"
+          ],
+          "clozeMeaning": "Where is the bank?"
+        },
+        {
+          "id": "se_como_estas",
+          "prompt": "How are you?",
+          "answer": "¿Cómo estás?",
+          "accept": [
+            "como estas"
+          ],
+          "meaning": "how you feel: estar",
+          "example": "¿Cómo estás? Muy bien.",
+          "exampleMeaning": "How are you? Very well.",
+          "audio": "¿Cómo estás?",
+          "cloze": "¿Cómo [estás]? Muy bien.",
+          "clozeOptions": [
+            "eres",
+            "es"
+          ],
+          "clozeMeaning": "How are you? Very well."
+        }
+      ]
+    },
+    {
+      "id": "se_contrast",
+      "title": "Ser or Estar?",
+      "description": "Same adjective, different meaning: es aburrido vs está aburrido. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "se_es_aburrido",
+          "prompt": "he is boring",
+          "answer": "es aburrido",
+          "meaning": "ser: what he is like",
+          "example": "La película es aburrida.",
+          "exampleMeaning": "The film is boring.",
+          "audio": "es aburrido",
+          "cloze": "Pablo [es] aburrido: nunca habla.",
+          "clozeOptions": [
+            "está",
+            "estás"
+          ],
+          "clozeMeaning": "The film is boring."
+        },
+        {
+          "id": "se_esta_aburrido",
+          "prompt": "he is bored",
+          "answer": "está aburrido",
+          "meaning": "estar: how he feels now",
+          "example": "Pablo está aburrido hoy.",
+          "exampleMeaning": "Pablo is bored today.",
+          "audio": "está aburrido",
+          "cloze": "Pablo [está] aburrido hoy.",
+          "clozeOptions": [
+            "es",
+            "eres"
+          ],
+          "clozeMeaning": "Pablo is bored today."
+        },
+        {
+          "id": "se_es_listo",
+          "prompt": "she is clever",
+          "answer": "es lista",
+          "meaning": "ser listo: clever",
+          "example": "Mi hermana es muy lista.",
+          "exampleMeaning": "My sister is very clever.",
+          "audio": "es lista",
+          "cloze": "Mi hermana [es] muy lista.",
+          "clozeOptions": [
+            "está",
+            "estás"
+          ],
+          "clozeMeaning": "My sister is very clever."
+        },
+        {
+          "id": "se_esta_listo",
+          "prompt": "she is ready",
+          "answer": "está lista",
+          "meaning": "estar listo: ready",
+          "example": "La cena está lista.",
+          "exampleMeaning": "Dinner is ready.",
+          "audio": "está lista",
+          "cloze": "La cena [está] lista.",
+          "clozeOptions": [
+            "es",
+            "son"
+          ],
+          "clozeMeaning": "Dinner is ready."
+        },
+        {
+          "id": "se_es_malo",
+          "prompt": "it is bad (quality)",
+          "answer": "es malo",
+          "example": "Este café es malo.",
+          "exampleMeaning": "This coffee is bad.",
+          "audio": "es malo",
+          "cloze": "Este café [es] malo.",
+          "clozeOptions": [
+            "está",
+            "estoy"
+          ],
+          "clozeMeaning": "This coffee is bad."
+        },
+        {
+          "id": "se_esta_malo",
+          "prompt": "he is ill",
+          "answer": "está malo",
+          "meaning": "estar malo: sick",
+          "example": "Mi padre está malo.",
+          "exampleMeaning": "My father is ill.",
+          "audio": "está malo",
+          "cloze": "Mi padre [está] malo.",
+          "clozeOptions": [
+            "es",
+            "eres"
+          ],
+          "clozeMeaning": "My father is ill."
+        },
+        {
+          "id": "se_es_joven",
+          "prompt": "she is young",
+          "answer": "es joven",
+          "meaning": "age and traits: ser",
+          "example": "Mi abuela es joven.",
+          "exampleMeaning": "My grandmother is young.",
+          "audio": "es joven",
+          "cloze": "Mi abuela [es] joven.",
+          "clozeOptions": [
+            "está",
+            "estás"
+          ],
+          "clozeMeaning": "My grandmother is young."
+        },
+        {
+          "id": "se_esta_cerrada",
+          "prompt": "it is closed",
+          "answer": "está cerrada",
+          "meaning": "a state: estar",
+          "example": "La tienda está cerrada.",
+          "exampleMeaning": "The shop is closed.",
+          "audio": "está cerrada",
+          "cloze": "La tienda [está] cerrada.",
+          "clozeOptions": [
+            "es",
+            "son"
+          ],
+          "clozeMeaning": "The shop is closed."
+        }
+      ]
+    },
+    {
+      "id": "se_hay",
+      "title": "Hay: There Is",
+      "description": "Hay un banco, hay dos parques. One word for \"there is\" and \"there are\". (A1)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "se_hay_banco",
+          "prompt": "there is a bank",
+          "answer": "hay un banco",
+          "meaning": "hay never changes",
+          "example": "Hay un banco en la esquina.",
+          "exampleMeaning": "There's a bank on the corner.",
+          "audio": "hay un banco",
+          "cloze": "[Hay] un banco en la esquina.",
+          "clozeOptions": [
+            "Está",
+            "Es"
+          ],
+          "clozeMeaning": "There's a bank on the corner."
+        },
+        {
+          "id": "se_hay_parques",
+          "prompt": "there are two parks",
+          "answer": "hay dos parques",
+          "meaning": "same word for plural",
+          "example": "Hay dos parques cerca.",
+          "exampleMeaning": "There are two parks nearby.",
+          "audio": "hay dos parques",
+          "cloze": "[Hay] dos parques cerca.",
+          "clozeOptions": [
+            "Están",
+            "Son"
+          ],
+          "clozeMeaning": "There are two parks nearby."
+        },
+        {
+          "id": "se_no_hay",
+          "prompt": "there is no milk",
+          "answer": "no hay leche",
+          "example": "No hay leche en casa.",
+          "exampleMeaning": "There's no milk at home.",
+          "audio": "no hay leche",
+          "cloze": "No [hay] leche en casa.",
+          "clozeOptions": [
+            "está",
+            "es"
+          ],
+          "clozeMeaning": "There's no milk at home."
+        },
+        {
+          "id": "se_hay_algo",
+          "prompt": "is there a pharmacy?",
+          "answer": "¿hay una farmacia?",
+          "accept": [
+            "hay una farmacia"
+          ],
+          "example": "¿Hay una farmacia aquí?",
+          "exampleMeaning": "Is there a pharmacy here?",
+          "audio": "¿hay una farmacia?",
+          "cloze": "¿[Hay] una farmacia aquí?",
+          "clozeOptions": [
+            "Está",
+            "Es"
+          ],
+          "clozeMeaning": "Is there a pharmacy here?"
+        },
+        {
+          "id": "se_cuantos_hay",
+          "prompt": "how many are there?",
+          "answer": "¿cuántos hay?",
+          "accept": [
+            "cuantos hay"
+          ],
+          "example": "¿Cuántos estudiantes hay?",
+          "exampleMeaning": "How many students are there?",
+          "audio": "¿cuántos hay?",
+          "cloze": "¿Cuántos estudiantes [hay]?",
+          "clozeOptions": [
+            "están",
+            "son"
+          ],
+          "clozeMeaning": "How many students are there?"
+        },
+        {
+          "id": "se_hay_vs_esta",
+          "prompt": "the bank is on the corner",
+          "answer": "el banco está en la esquina",
+          "meaning": "a specific thing's place: estar",
+          "example": "El banco está en la esquina.",
+          "exampleMeaning": "The bank is on the corner.",
+          "audio": "el banco está en la esquina",
+          "cloze": "El banco [está] en la esquina.",
+          "clozeOptions": [
+            "hay",
+            "es"
+          ],
+          "clozeMeaning": "The bank is on the corner."
+        }
+      ]
+    }
+  ]
+}

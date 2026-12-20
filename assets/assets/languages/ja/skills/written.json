@@ -1,0 +1,337 @@
+{
+  "id": "written",
+  "name": "Written Style",
+  "concept": "The grammar of essays and reports",
+  "description": "Formal written Japanese: である for だ, and the compound particles of reports — にとって, に関して, によって, に対して, において, にもかかわらず.",
+  "icon": "reading",
+  "color": "#355070",
+  "requires": {
+    "reading": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Scribe",
+      "label": "Title: Scribe"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Essayist",
+      "label": "Title: Essayist"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Written Word",
+      "label": "Title: Master of the Written Word"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "wri_relations",
+      "title": "Formal Particles",
+      "description": "にとって, に関して, によって. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jc1_ni_totte",
+          "prompt": "for (someone)",
+          "answer": "にとって",
+          "audio": "にとって",
+          "meaning": "にとって: from the point of view of",
+          "example": "わたしにとって、かぞくがいちばんたいせつです。",
+          "exampleMeaning": "For me, family is the most important thing.",
+          "cloze": "わたし[にとって]、かぞくがいちばんたいせつです。",
+          "clozeOptions": [
+            "によって",
+            "において"
+          ],
+          "clozeMeaning": "For me, family is the most important thing."
+        },
+        {
+          "id": "jc1_ni_kanshite",
+          "prompt": "regarding",
+          "answer": "にかんして",
+          "audio": "にかんして",
+          "meaning": "formal について",
+          "example": "このもんだいにかんして、いけんをください。",
+          "exampleMeaning": "Please give your opinion regarding this issue.",
+          "cloze": "このもんだい[にかんして]、いけんをください。",
+          "clozeOptions": [
+            "にとって",
+            "によって"
+          ],
+          "clozeMeaning": "Please give your opinion regarding this issue.",
+          "written": [
+            "に関して"
+          ]
+        },
+        {
+          "id": "jc1_ni_yotte",
+          "prompt": "depending on; by",
+          "answer": "によって",
+          "audio": "によって",
+          "meaning": "によって: varies with; by means of",
+          "example": "ひとによって、かんがえかたがちがいます。",
+          "exampleMeaning": "Ways of thinking differ from person to person.",
+          "cloze": "ひと[によって]、かんがえかたがちがいます。",
+          "clozeOptions": [
+            "にとって",
+            "にたいして"
+          ],
+          "clozeMeaning": "Ways of thinking differ from person to person."
+        },
+        {
+          "id": "jc1_ni_taishite",
+          "prompt": "towards; in contrast to",
+          "answer": "にたいして",
+          "audio": "にたいして",
+          "meaning": "に対して: directed at; whereas",
+          "example": "おきゃくさまにたいして、ていねいにはなしてください。",
+          "exampleMeaning": "Please speak politely to customers.",
+          "cloze": "おきゃくさま[にたいして]、ていねいにはなしてください。",
+          "clozeOptions": [
+            "にとって",
+            "において"
+          ],
+          "clozeMeaning": "Please speak politely to customers.",
+          "written": [
+            "に対して"
+          ]
+        },
+        {
+          "id": "jc1_ni_oite",
+          "prompt": "in; at (formal)",
+          "answer": "において",
+          "audio": "において",
+          "meaning": "において: formal で",
+          "example": "かいぎはだいいちかいぎしつにおいておこなわれます。",
+          "exampleMeaning": "The meeting will be held in Conference Room 1.",
+          "cloze": "かいぎはだいいちかいぎしつ[において]おこなわれます。",
+          "clozeOptions": [
+            "にとって",
+            "によって"
+          ],
+          "clozeMeaning": "The meeting will be held in Conference Room 1."
+        },
+        {
+          "id": "jc1_wo_hajime",
+          "prompt": "starting with; including",
+          "answer": "をはじめ",
+          "audio": "をはじめ",
+          "example": "とうきょうをはじめ、おおくのとしでイベントがあります。",
+          "exampleMeaning": "There are events in many cities, starting with Tokyo.",
+          "cloze": "とうきょう[をはじめ]、おおくのとしでイベントがあります。",
+          "clozeOptions": [
+            "にとって",
+            "によって"
+          ],
+          "clozeMeaning": "There are events in many cities, starting with Tokyo.",
+          "written": [
+            "を始め"
+          ]
+        },
+        {
+          "id": "jc1_ni_tsurete",
+          "prompt": "as (something changes)",
+          "answer": "につれて",
+          "audio": "につれて",
+          "meaning": "につれて: as one thing changes, so does another",
+          "example": "じかんがたつにつれて、わすれていく。",
+          "exampleMeaning": "As time passes, we forget.",
+          "cloze": "じかんがたつ[につれて]、わすれていく。",
+          "clozeOptions": [
+            "にとって",
+            "によって"
+          ],
+          "clozeMeaning": "As time passes, we forget."
+        }
+      ]
+    },
+    {
+      "id": "wri_style",
+      "title": "Essay Style",
+      "description": "である, にもかかわらず, つつ. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jc1_de_aru",
+          "prompt": "is (written style)",
+          "answer": "である",
+          "audio": "である",
+          "meaning": "だ/です → である in essays",
+          "example": "これはおおきなもんだいである。",
+          "exampleMeaning": "This is a major problem.",
+          "cloze": "これはおおきなもんだい[である]。",
+          "clozeOptions": [
+            "でござる",
+            "でいる"
+          ],
+          "clozeMeaning": "This is a major problem."
+        },
+        {
+          "id": "jc1_nimokakawarazu",
+          "prompt": "despite",
+          "answer": "にもかかわらず",
+          "audio": "にもかかわらず",
+          "meaning": "formal のに",
+          "example": "あめにもかかわらず、おおくのひとがあつまった。",
+          "exampleMeaning": "Despite the rain, many people gathered.",
+          "cloze": "あめ[にもかかわらず]、おおくのひとがあつまった。",
+          "clozeOptions": [
+            "によって",
+            "にとって"
+          ],
+          "clozeMeaning": "Despite the rain, many people gathered.",
+          "written": [
+            "にも関わらず"
+          ]
+        },
+        {
+          "id": "jc1_bakarika",
+          "prompt": "not only … but also",
+          "answer": "ばかりか",
+          "audio": "ばかりか",
+          "example": "かれはえいごばかりか、ちゅうごくごもはなせる。",
+          "exampleMeaning": "He can speak not only English but also Chinese.",
+          "cloze": "かれはえいご[ばかりか]、ちゅうごくごもはなせる。",
+          "clozeOptions": [
+            "しか",
+            "さえ"
+          ],
+          "clozeMeaning": "He can speak not only English but also Chinese."
+        },
+        {
+          "id": "jc1_totomoni",
+          "prompt": "together with; along with",
+          "answer": "とともに",
+          "audio": "とともに",
+          "meaning": "formal といっしょに",
+          "example": "けいざいのはってんとともに、せいかつがかわった。",
+          "exampleMeaning": "Life changed along with economic development.",
+          "cloze": "けいざいのはってん[とともに]、せいかつがかわった。",
+          "clozeOptions": [
+            "によって",
+            "において"
+          ],
+          "clozeMeaning": "Life changed along with economic development.",
+          "written": [
+            "と共に"
+          ]
+        },
+        {
+          "id": "jc1_uede",
+          "prompt": "when (doing); in doing",
+          "answer": "うえで",
+          "audio": "うえで",
+          "meaning": "dictionary form + うえで",
+          "example": "しごとをするうえで、たいせつなことがある。",
+          "exampleMeaning": "There are important things to keep in mind when working.",
+          "cloze": "しごとをする[うえで]、たいせつなことがある。",
+          "clozeOptions": [
+            "あとで",
+            "まえで"
+          ],
+          "clozeMeaning": "There are important things to keep in mind when working.",
+          "written": [
+            "上で"
+          ]
+        },
+        {
+          "id": "jc1_tsutsu",
+          "prompt": "while (knowing)",
+          "answer": "つつ",
+          "audio": "つつ",
+          "meaning": "ます-stem + つつ: formal ながら",
+          "example": "わるいとしりつつ、やってしまった。",
+          "exampleMeaning": "I did it, knowing full well it was wrong.",
+          "cloze": "わるいとしり[つつ]、やってしまった。",
+          "clozeOptions": [
+            "ので",
+            "から"
+          ],
+          "clozeMeaning": "I did it, knowing full well it was wrong."
+        },
+        {
+          "id": "jc1_toieru",
+          "prompt": "it can be said",
+          "answer": "といえる",
+          "audio": "といえる",
+          "meaning": "といえる: a written conclusion",
+          "example": "これはせいこうだったといえる。",
+          "exampleMeaning": "This can be called a success.",
+          "cloze": "これはせいこうだった[といえる]。",
+          "clozeOptions": [
+            "とおもう",
+            "という"
+          ],
+          "clozeMeaning": "This can be called a success.",
+          "written": [
+            "と言える"
+          ]
+        }
+      ]
+    }
+  ]
+}

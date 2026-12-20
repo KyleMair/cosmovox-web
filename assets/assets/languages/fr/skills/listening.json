@@ -1,0 +1,512 @@
+{
+  "id": "listening",
+  "name": "Listening",
+  "concept": "Everyday phrases by ear",
+  "description": "Spoken French runs words together and drops letters. Learn the phrases you will hear in cafés, shops and the street.",
+  "icon": "ear",
+  "color": "#3B86C4",
+  "requires": {
+    "lexicon": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which phrase means this?",
+    "listen_choice": "What did you hear?",
+    "speak": "Say it aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Sharp Ear",
+      "label": "Title: Sharp Ear"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Echo Hunter",
+      "label": "Title: Echo Hunter"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Listening",
+      "label": "Title: Master of Listening"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lis_cafe",
+      "title": "At the Café",
+      "description": "Ordering and paying. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_vous_desirez",
+          "prompt": "Vous désirez ?",
+          "answer": "What would you like?"
+        },
+        {
+          "id": "lis_un_cafe_svp",
+          "prompt": "Un café, s'il vous plaît.",
+          "answer": "A coffee, please."
+        },
+        {
+          "id": "lis_sur_place",
+          "prompt": "Sur place ou à emporter ?",
+          "answer": "For here or to take away?"
+        },
+        {
+          "id": "lis_l_addition",
+          "prompt": "L'addition, s'il vous plaît.",
+          "answer": "The bill, please."
+        },
+        {
+          "id": "lis_par_carte",
+          "prompt": "Je peux payer par carte ?",
+          "answer": "Can I pay by card?"
+        },
+        {
+          "id": "lis_c_est_tout",
+          "prompt": "Ce sera tout ?",
+          "answer": "Will that be all?"
+        },
+        {
+          "id": "lis_bon_appetit",
+          "prompt": "Bon appétit !",
+          "answer": "Enjoy your meal!"
+        },
+        {
+          "id": "lis_la_carte",
+          "prompt": "La carte, s'il vous plaît.",
+          "answer": "The menu, please.",
+          "meaning": "le menu is a set meal"
+        }
+      ]
+    },
+    {
+      "id": "lis_street",
+      "title": "In the Street",
+      "description": "Asking the way. (A1)",
+      "xpPerCard": 13,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "lis_c_est_loin",
+          "prompt": "C'est loin ?",
+          "answer": "Is it far?"
+        },
+        {
+          "id": "lis_tout_droit",
+          "prompt": "Allez tout droit.",
+          "answer": "Go straight ahead."
+        },
+        {
+          "id": "lis_a_droite",
+          "prompt": "Tournez à droite.",
+          "answer": "Turn right."
+        },
+        {
+          "id": "lis_a_gauche",
+          "prompt": "C'est à gauche.",
+          "answer": "It's on the left."
+        },
+        {
+          "id": "lis_a_cote",
+          "prompt": "C'est juste à côté.",
+          "answer": "It's right next door."
+        },
+        {
+          "id": "lis_vous_pouvez_repeter",
+          "prompt": "Vous pouvez répéter ?",
+          "answer": "Can you repeat that?"
+        },
+        {
+          "id": "lis_plus_lentement",
+          "prompt": "Plus lentement, s'il vous plaît.",
+          "answer": "More slowly, please."
+        },
+        {
+          "id": "lis_je_suis_perdu",
+          "prompt": "Je suis perdu.",
+          "answer": "I'm lost."
+        }
+      ]
+    },
+    {
+      "id": "lis_meeting",
+      "title": "Meeting People",
+      "description": "Names, origins, small talk. (A1)",
+      "xpPerCard": 13,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_je_m_appelle",
+          "prompt": "Je m'appelle Léa.",
+          "answer": "My name's Léa."
+        },
+        {
+          "id": "lis_enchante",
+          "prompt": "Enchanté !",
+          "answer": "Nice to meet you!",
+          "meaning": "enchantée if you are a woman"
+        },
+        {
+          "id": "lis_vous_venez_d_ou",
+          "prompt": "Vous venez d'où ?",
+          "answer": "Where are you from?"
+        },
+        {
+          "id": "lis_je_suis_americain",
+          "prompt": "Je suis américain.",
+          "answer": "I'm American.",
+          "meaning": "américaine for a woman"
+        },
+        {
+          "id": "lis_vous_faites_quoi",
+          "prompt": "Vous faites quoi dans la vie ?",
+          "answer": "What do you do for a living?"
+        },
+        {
+          "id": "lis_tu_as_quel_age",
+          "prompt": "Tu as quel âge ?",
+          "answer": "How old are you?"
+        },
+        {
+          "id": "lis_on_se_tutoie",
+          "prompt": "On se tutoie ?",
+          "answer": "Shall we use tu?",
+          "meaning": "an offer to be less formal"
+        }
+      ]
+    },
+    {
+      "id": "lis_a2_phone",
+      "title": "Shops and the Phone",
+      "description": "Everyday exchanges. (A2)",
+      "xpPerCard": 13,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_a2_allo",
+          "prompt": "Allô, qui est à l'appareil ?",
+          "answer": "Hello, who's speaking?"
+        },
+        {
+          "id": "lis_a2_ne_quittez_pas",
+          "prompt": "Ne quittez pas.",
+          "answer": "Hold the line."
+        },
+        {
+          "id": "lis_a2_rappeler",
+          "prompt": "Je vous rappelle plus tard.",
+          "answer": "I'll call you back later."
+        },
+        {
+          "id": "lis_a2_message",
+          "prompt": "Vous voulez laisser un message ?",
+          "answer": "Would you like to leave a message?"
+        },
+        {
+          "id": "lis_a2_essayer",
+          "prompt": "Je peux l'essayer ?",
+          "answer": "Can I try it on?"
+        },
+        {
+          "id": "lis_a2_taille",
+          "prompt": "Vous faites quelle taille ?",
+          "answer": "What size are you?"
+        },
+        {
+          "id": "lis_a2_en_solde",
+          "prompt": "C'est en solde.",
+          "answer": "It's on sale."
+        },
+        {
+          "id": "lis_a2_autre_chose",
+          "prompt": "Et avec ceci ?",
+          "answer": "Anything else?"
+        },
+        {
+          "id": "lis_a2_carte",
+          "prompt": "Vous payez par carte ?",
+          "answer": "Are you paying by card?"
+        },
+        {
+          "id": "lis_a2_ticket",
+          "prompt": "Vous voulez le ticket ?",
+          "answer": "Do you want the receipt?"
+        }
+      ]
+    },
+    {
+      "id": "lis_b1",
+      "title": "Real Conversations",
+      "description": "Spoken French. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_b1_chais_pas",
+          "prompt": "Chais pas.",
+          "answer": "Dunno.",
+          "meaning": "spoken je ne sais pas"
+        },
+        {
+          "id": "lis_b1_t_inquiete",
+          "prompt": "T'inquiète.",
+          "answer": "Don't worry about it."
+        },
+        {
+          "id": "lis_b1_c_est_pas_grave",
+          "prompt": "C'est pas grave.",
+          "answer": "It's no big deal.",
+          "meaning": "spoken French often drops ne"
+        },
+        {
+          "id": "lis_b1_ca_marche",
+          "prompt": "Ça marche.",
+          "answer": "Sounds good. Deal."
+        },
+        {
+          "id": "lis_b1_j_en_ai_marre",
+          "prompt": "J'en ai marre.",
+          "answer": "I'm fed up."
+        },
+        {
+          "id": "lis_b1_tant_pis",
+          "prompt": "Tant pis.",
+          "answer": "Too bad. Oh well."
+        },
+        {
+          "id": "lis_b1_tant_mieux",
+          "prompt": "Tant mieux.",
+          "answer": "So much the better."
+        },
+        {
+          "id": "lis_b1_bref",
+          "prompt": "Bref…",
+          "answer": "Anyway… In short…"
+        },
+        {
+          "id": "lis_b1_du_coup",
+          "prompt": "Du coup, on y va ?",
+          "answer": "So, shall we go?"
+        },
+        {
+          "id": "lis_b1_carrement",
+          "prompt": "Carrément !",
+          "answer": "Totally! Absolutely!"
+        },
+        {
+          "id": "lis_b1_n_importe_quoi",
+          "prompt": "N'importe quoi !",
+          "answer": "Nonsense!"
+        },
+        {
+          "id": "lis_b1_ca_vaut_le_coup",
+          "prompt": "Ça vaut le coup.",
+          "answer": "It's worth it."
+        },
+        {
+          "id": "lis_b1_on_verra",
+          "prompt": "On verra.",
+          "answer": "We'll see."
+        }
+      ]
+    },
+    {
+      "id": "flis_b2",
+      "title": "Colloquial French",
+      "description": "Spoken shortcuts. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "flis_b2_aucune_idee",
+          "prompt": "Aucune idée.",
+          "answer": "No idea."
+        },
+        {
+          "id": "flis_b2_pas_du_tout",
+          "prompt": "Pas du tout !",
+          "answer": "Not at all!"
+        },
+        {
+          "id": "flis_b2_ouf",
+          "prompt": "Ouf, heureusement.",
+          "answer": "Phew, thank goodness."
+        },
+        {
+          "id": "flis_b2_peu_importe",
+          "prompt": "Peu importe.",
+          "answer": "It doesn't matter."
+        },
+        {
+          "id": "flis_b2_y_a_pas_de_souci",
+          "prompt": "Y a pas de souci.",
+          "answer": "No worries."
+        },
+        {
+          "id": "flis_b2_allez",
+          "prompt": "Allez, viens !",
+          "answer": "Come on, come!"
+        },
+        {
+          "id": "flis_b2_serieux",
+          "prompt": "Sérieux ?",
+          "answer": "Seriously?"
+        },
+        {
+          "id": "flis_b2_c_est_clair",
+          "prompt": "C'est clair.",
+          "answer": "Totally. For sure."
+        },
+        {
+          "id": "flis_b2_laisse_tomber",
+          "prompt": "Laisse tomber.",
+          "answer": "Forget it."
+        },
+        {
+          "id": "flis_b2_trop_bien",
+          "prompt": "C'était trop bien !",
+          "answer": "It was so good!"
+        }
+      ]
+    },
+    {
+      "id": "flis_c1",
+      "title": "Across the French-Speaking World",
+      "description": "Regional French. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "flis_c1_septante",
+          "prompt": "septante",
+          "answer": "seventy (Belgium, Switzerland)"
+        },
+        {
+          "id": "flis_c1_nonante",
+          "prompt": "nonante",
+          "answer": "ninety (Belgium, Switzerland)"
+        },
+        {
+          "id": "flis_c1_char",
+          "prompt": "J'ai pris mon char.",
+          "answer": "I took my car. (Quebec)"
+        },
+        {
+          "id": "flis_c1_magasiner",
+          "prompt": "On va magasiner ?",
+          "answer": "Shall we go shopping? (Quebec)"
+        },
+        {
+          "id": "flis_c1_blonde",
+          "prompt": "C'est ma blonde.",
+          "answer": "She's my girlfriend. (Quebec)"
+        },
+        {
+          "id": "flis_c1_tantot",
+          "prompt": "À tantôt !",
+          "answer": "See you later! (Belgium)"
+        },
+        {
+          "id": "flis_c1_dejeuner_qc",
+          "prompt": "Le déjeuner est servi à sept heures.",
+          "answer": "Breakfast is served at seven. (Quebec, Belgium, Switzerland)"
+        },
+        {
+          "id": "flis_c1_courriel",
+          "prompt": "Envoie-moi un courriel.",
+          "answer": "Send me an email. (Quebec)"
+        },
+        {
+          "id": "flis_c1_fin_de_semaine",
+          "prompt": "Bonne fin de semaine !",
+          "answer": "Have a good weekend! (Quebec)"
+        },
+        {
+          "id": "flis_c1_ca_joue",
+          "prompt": "Ça joue ?",
+          "answer": "Is that OK? (Switzerland)"
+        }
+      ]
+    }
+  ]
+}

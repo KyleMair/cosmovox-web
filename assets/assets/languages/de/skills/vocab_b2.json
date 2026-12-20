@@ -1,0 +1,461 @@
+{
+  "id": "vocab_b2",
+  "name": "Precise Words",
+  "concept": "Economy, science, politics, health, idioms (B2)",
+  "description": "Vocabulary for discussions and the news, plus the idioms that make German colourful.",
+  "icon": "book",
+  "color": "#7E64C9",
+  "requires": {
+    "vocab_b1": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Wordsmith",
+      "label": "Title: Wordsmith"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Lexicographer",
+      "label": "Title: Lexicographer"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Nuance",
+      "label": "Title: Master of Nuance"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "dv4_economy",
+      "title": "Economy",
+      "description": "Wirtschaft. (B2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "dv4_wirtschaft",
+          "prompt": "die Wirtschaft",
+          "answer": "the economy"
+        },
+        {
+          "id": "dv4_unternehmen",
+          "prompt": "das Unternehmen",
+          "answer": "the company; the enterprise"
+        },
+        {
+          "id": "dv4_umsatz",
+          "prompt": "der Umsatz",
+          "answer": "the turnover"
+        },
+        {
+          "id": "dv4_gewinn",
+          "prompt": "der Gewinn",
+          "answer": "the profit"
+        },
+        {
+          "id": "dv4_verlust",
+          "prompt": "der Verlust",
+          "answer": "the loss"
+        },
+        {
+          "id": "dv4_arbeitslosigkeit",
+          "prompt": "die Arbeitslosigkeit",
+          "answer": "unemployment"
+        },
+        {
+          "id": "dv4_wachstum",
+          "prompt": "das Wachstum",
+          "answer": "the growth"
+        },
+        {
+          "id": "dv4_preis",
+          "prompt": "der Preisanstieg",
+          "answer": "the price rise"
+        },
+        {
+          "id": "dv4_kunde",
+          "prompt": "der Kunde",
+          "answer": "the customer"
+        },
+        {
+          "id": "dv4_vertrag",
+          "prompt": "der Vertrag",
+          "answer": "the contract"
+        }
+      ]
+    },
+    {
+      "id": "dv4_science",
+      "title": "Science and Technology",
+      "description": "Wissenschaft. (B2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "dv4_forschung",
+          "prompt": "die Forschung",
+          "answer": "the research"
+        },
+        {
+          "id": "dv4_ergebnis",
+          "prompt": "das Ergebnis",
+          "answer": "the result"
+        },
+        {
+          "id": "dv4_versuch",
+          "prompt": "der Versuch",
+          "answer": "the experiment; the attempt"
+        },
+        {
+          "id": "dv4_entdeckung",
+          "prompt": "die Entdeckung",
+          "answer": "the discovery"
+        },
+        {
+          "id": "dv4_erfindung",
+          "prompt": "die Erfindung",
+          "answer": "the invention"
+        },
+        {
+          "id": "dv4_entwicklung",
+          "prompt": "die Entwicklung",
+          "answer": "the development"
+        },
+        {
+          "id": "dv4_daten",
+          "prompt": "die Daten",
+          "answer": "the data"
+        },
+        {
+          "id": "dv4_kuenstliche",
+          "prompt": "künstliche Intelligenz",
+          "answer": "artificial intelligence"
+        },
+        {
+          "id": "dv4_beweisen",
+          "prompt": "beweisen",
+          "answer": "to prove"
+        },
+        {
+          "id": "dv4_untersuchen",
+          "prompt": "untersuchen",
+          "answer": "to examine; to investigate"
+        }
+      ]
+    },
+    {
+      "id": "dv4_politics",
+      "title": "Politics",
+      "description": "Politik. (B2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "dv4_regierung",
+          "prompt": "die Regierung",
+          "answer": "the government"
+        },
+        {
+          "id": "dv4_wahl",
+          "prompt": "die Wahl",
+          "answer": "the election; the choice"
+        },
+        {
+          "id": "dv4_partei",
+          "prompt": "die Partei",
+          "answer": "the (political) party"
+        },
+        {
+          "id": "dv4_gesetz",
+          "prompt": "das Gesetz",
+          "answer": "the law"
+        },
+        {
+          "id": "dv4_buergermeister",
+          "prompt": "der Bürgermeister",
+          "answer": "the mayor"
+        },
+        {
+          "id": "dv4_bundestag",
+          "prompt": "der Bundestag",
+          "answer": "the German parliament"
+        },
+        {
+          "id": "dv4_demokratie",
+          "prompt": "die Demokratie",
+          "answer": "democracy"
+        },
+        {
+          "id": "dv4_abstimmen",
+          "prompt": "abstimmen",
+          "answer": "to vote (on something)"
+        },
+        {
+          "id": "dv4_forderung",
+          "prompt": "die Forderung",
+          "answer": "the demand"
+        },
+        {
+          "id": "dv4_massnahme",
+          "prompt": "die Maßnahme",
+          "answer": "the measure"
+        }
+      ]
+    },
+    {
+      "id": "dv4_health",
+      "title": "Health and Body",
+      "description": "Gesundheit. (B2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "dv4_gesundheit",
+          "prompt": "die Gesundheit",
+          "answer": "health"
+        },
+        {
+          "id": "dv4_behandlung",
+          "prompt": "die Behandlung",
+          "answer": "the treatment"
+        },
+        {
+          "id": "dv4_operation",
+          "prompt": "die Operation",
+          "answer": "the operation"
+        },
+        {
+          "id": "dv4_krankenkasse",
+          "prompt": "die Krankenkasse",
+          "answer": "the health insurer"
+        },
+        {
+          "id": "dv4_rezept",
+          "prompt": "das Rezept",
+          "answer": "the prescription; the recipe"
+        },
+        {
+          "id": "dv4_nebenwirkung",
+          "prompt": "die Nebenwirkung",
+          "answer": "the side effect"
+        },
+        {
+          "id": "dv4_impfung",
+          "prompt": "die Impfung",
+          "answer": "the vaccination"
+        },
+        {
+          "id": "dv4_verletzung",
+          "prompt": "die Verletzung",
+          "answer": "the injury"
+        },
+        {
+          "id": "dv4_erholen",
+          "prompt": "sich erholen",
+          "answer": "to recover; to relax"
+        },
+        {
+          "id": "dv4_vorbeugen",
+          "prompt": "vorbeugen",
+          "answer": "to prevent"
+        }
+      ]
+    },
+    {
+      "id": "dv4_idioms",
+      "title": "Idioms",
+      "description": "Redewendungen. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "dv4_tomaten",
+          "prompt": "Tomaten auf den Augen haben",
+          "answer": "to be blind to the obvious"
+        },
+        {
+          "id": "dv4_daumen",
+          "prompt": "die Daumen drücken",
+          "answer": "to keep your fingers crossed"
+        },
+        {
+          "id": "dv4_wurst",
+          "prompt": "Das ist mir Wurst.",
+          "answer": "I couldn't care less."
+        },
+        {
+          "id": "dv4_baer",
+          "prompt": "jemandem einen Bären aufbinden",
+          "answer": "to pull someone's leg"
+        },
+        {
+          "id": "dv4_schwein",
+          "prompt": "Schwein haben",
+          "answer": "to be lucky"
+        },
+        {
+          "id": "dv4_ende",
+          "prompt": "Alles hat ein Ende, nur die Wurst hat zwei.",
+          "answer": "Everything comes to an end."
+        },
+        {
+          "id": "dv4_kopf",
+          "prompt": "den Kopf verlieren",
+          "answer": "to lose your head"
+        },
+        {
+          "id": "dv4_nase",
+          "prompt": "die Nase voll haben",
+          "answer": "to be fed up"
+        },
+        {
+          "id": "dv4_ei",
+          "prompt": "wie aus dem Ei gepellt",
+          "answer": "dressed to the nines"
+        },
+        {
+          "id": "dv4_fisch",
+          "prompt": "weder Fisch noch Fleisch",
+          "answer": "neither one thing nor the other"
+        }
+      ]
+    },
+    {
+      "id": "dv4_abstract",
+      "title": "Abstract Words",
+      "description": "Begriffe. (B2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "dv4_zusammenhang",
+          "prompt": "der Zusammenhang",
+          "answer": "the connection; the context"
+        },
+        {
+          "id": "dv4_voraussetzung",
+          "prompt": "die Voraussetzung",
+          "answer": "the prerequisite"
+        },
+        {
+          "id": "dv4_auswirkung",
+          "prompt": "die Auswirkung",
+          "answer": "the effect; the impact"
+        },
+        {
+          "id": "dv4_ursache",
+          "prompt": "die Ursache",
+          "answer": "the cause"
+        },
+        {
+          "id": "dv4_ziel",
+          "prompt": "das Ziel",
+          "answer": "the goal"
+        },
+        {
+          "id": "dv4_herausforderung",
+          "prompt": "die Herausforderung",
+          "answer": "the challenge"
+        },
+        {
+          "id": "dv4_moeglichkeit",
+          "prompt": "die Möglichkeit",
+          "answer": "the possibility"
+        },
+        {
+          "id": "dv4_verantwortung",
+          "prompt": "die Verantwortung",
+          "answer": "the responsibility"
+        },
+        {
+          "id": "dv4_entscheidung",
+          "prompt": "die Entscheidung",
+          "answer": "the decision"
+        },
+        {
+          "id": "dv4_bedeutung",
+          "prompt": "die Bedeutung",
+          "answer": "the meaning; the importance"
+        }
+      ]
+    }
+  ]
+}

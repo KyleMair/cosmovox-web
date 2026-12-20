@@ -1,0 +1,419 @@
+{
+  "id": "subjonctif",
+  "name": "The Subjunctive",
+  "concept": "Il faut que, bien que, pour que",
+  "description": "The subjunctive follows necessity, wishes, feelings and doubt: il faut que tu viennes. Many forms sound like the present; a few are irregular (fasse, aille, soit, ait).",
+  "icon": "verb",
+  "color": "#E07A9B",
+  "requires": {
+    "future": 6,
+    "pronouns": 6
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Wisher",
+      "label": "Title: Wisher"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Mood Reader",
+      "label": "Title: Mood Reader"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Subjunctive",
+      "label": "Title: Master of the Subjunctive"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "subj_il_faut",
+      "title": "Il Faut Que",
+      "description": "Necessity and irregular forms. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "subj_que_je_parle",
+          "prompt": "I have to speak",
+          "answer": "il faut que je parle",
+          "audio": "il faut que je parle",
+          "meaning": "stem from ils parlent + -e, -es, -e, -ions, -iez, -ent",
+          "example": "Il faut que je parle au directeur.",
+          "exampleMeaning": "I need to speak to the director.",
+          "cloze": "Il faut que je [parle] au directeur.",
+          "clozeOptions": [
+            "parlais",
+            "parlerai"
+          ],
+          "clozeMeaning": "I need to speak to the director."
+        },
+        {
+          "id": "subj_que_tu_viennes",
+          "prompt": "you have to come",
+          "answer": "il faut que tu viennes",
+          "audio": "il faut que tu viennes",
+          "example": "Il faut que tu viennes ce soir.",
+          "exampleMeaning": "You have to come tonight.",
+          "cloze": "Il faut que tu [viennes] ce soir.",
+          "clozeOptions": [
+            "viens",
+            "viendras"
+          ],
+          "clozeMeaning": "You have to come tonight."
+        },
+        {
+          "id": "subj_que_je_fasse",
+          "prompt": "that I do",
+          "answer": "que je fasse",
+          "audio": "que je fasse",
+          "meaning": "faire → fasse",
+          "example": "Il faut que je fasse mes valises.",
+          "exampleMeaning": "I have to pack my bags.",
+          "cloze": "Il faut que je [fasse] mes valises.",
+          "clozeOptions": [
+            "fais",
+            "ferai"
+          ],
+          "clozeMeaning": "I have to pack my bags."
+        },
+        {
+          "id": "subj_que_tu_ailles",
+          "prompt": "that you go",
+          "answer": "que tu ailles",
+          "audio": "que tu ailles",
+          "meaning": "aller → aille",
+          "example": "Il faut que tu ailles chez le médecin.",
+          "exampleMeaning": "You need to go to the doctor.",
+          "cloze": "Il faut que tu [ailles] chez le médecin.",
+          "clozeOptions": [
+            "vas",
+            "iras"
+          ],
+          "clozeMeaning": "You need to go to the doctor."
+        },
+        {
+          "id": "subj_qu_il_soit",
+          "prompt": "that he is",
+          "answer": "qu'il soit",
+          "audio": "qu'il soit",
+          "meaning": "être → sois, soit, soyons",
+          "example": "Il faut qu'il soit à l'heure.",
+          "exampleMeaning": "He has to be on time.",
+          "cloze": "Il faut qu'il [soit] à l'heure.",
+          "clozeOptions": [
+            "est",
+            "sera"
+          ],
+          "clozeMeaning": "He has to be on time."
+        },
+        {
+          "id": "subj_que_nous_ayons",
+          "prompt": "that we have",
+          "answer": "que nous ayons",
+          "audio": "que nous ayons",
+          "meaning": "avoir → aie, ait, ayons",
+          "example": "Il faut que nous ayons du courage.",
+          "exampleMeaning": "We must have courage.",
+          "cloze": "Il faut que nous [ayons] du courage.",
+          "clozeOptions": [
+            "avons",
+            "aurons"
+          ],
+          "clozeMeaning": "We must have courage."
+        },
+        {
+          "id": "subj_que_vous_puissiez",
+          "prompt": "that you can",
+          "answer": "que vous puissiez",
+          "audio": "que vous puissiez",
+          "meaning": "pouvoir → puisse",
+          "example": "Il faut que vous puissiez entrer.",
+          "exampleMeaning": "You need to be able to get in.",
+          "cloze": "Il faut que vous [puissiez] entrer.",
+          "clozeOptions": [
+            "pouvez",
+            "pourrez"
+          ],
+          "clozeMeaning": "You need to be able to get in."
+        }
+      ]
+    },
+    {
+      "id": "subj_feelings",
+      "title": "Wishes and Feelings",
+      "description": "Je veux que, je suis content que. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "subj_je_veux_que",
+          "prompt": "I want you to stay",
+          "answer": "je veux que tu restes",
+          "audio": "je veux que tu restes",
+          "meaning": "vouloir que + subjunctive",
+          "example": "Je veux que tu restes.",
+          "exampleMeaning": "I want you to stay.",
+          "cloze": "Je veux que tu [restes].",
+          "clozeOptions": [
+            "restes là",
+            "resteras"
+          ],
+          "clozeMeaning": "I want you to stay."
+        },
+        {
+          "id": "subj_je_souhaite",
+          "prompt": "I hope that; I wish that",
+          "answer": "je souhaite que",
+          "audio": "je souhaite que",
+          "example": "Je souhaite que tout aille bien.",
+          "exampleMeaning": "I hope everything goes well.",
+          "cloze": "Je souhaite que tout [aille] bien.",
+          "clozeOptions": [
+            "va",
+            "ira"
+          ],
+          "clozeMeaning": "I hope everything goes well."
+        },
+        {
+          "id": "subj_content_que",
+          "prompt": "I'm glad you're here",
+          "answer": "je suis content que tu sois là",
+          "audio": "je suis content que tu sois là",
+          "example": "Je suis content que tu sois là.",
+          "exampleMeaning": "I'm glad you're here.",
+          "cloze": "Je suis content que tu [sois] là.",
+          "clozeOptions": [
+            "es",
+            "seras"
+          ],
+          "clozeMeaning": "I'm glad you're here."
+        },
+        {
+          "id": "subj_dommage",
+          "prompt": "it's a shame he's leaving",
+          "answer": "c'est dommage qu'il parte",
+          "audio": "c'est dommage qu'il parte",
+          "example": "C'est dommage qu'il parte si tôt.",
+          "exampleMeaning": "It's a shame he's leaving so early.",
+          "cloze": "C'est dommage qu'il [parte] si tôt.",
+          "clozeOptions": [
+            "part",
+            "partira"
+          ],
+          "clozeMeaning": "It's a shame he's leaving so early."
+        },
+        {
+          "id": "subj_j_ai_peur",
+          "prompt": "I'm afraid it'll rain",
+          "answer": "j'ai peur qu'il pleuve",
+          "audio": "j'ai peur qu'il pleuve",
+          "example": "J'ai peur qu'il pleuve demain.",
+          "exampleMeaning": "I'm afraid it'll rain tomorrow.",
+          "cloze": "J'ai peur qu'il [pleuve] demain.",
+          "clozeOptions": [
+            "pleut",
+            "pleuvra"
+          ],
+          "clozeMeaning": "I'm afraid it'll rain tomorrow."
+        },
+        {
+          "id": "subj_je_doute",
+          "prompt": "I doubt it is true",
+          "answer": "je doute que ce soit vrai",
+          "audio": "je doute que ce soit vrai",
+          "meaning": "doubt → subjunctive",
+          "example": "Je doute que ce soit vrai.",
+          "exampleMeaning": "I doubt that is true.",
+          "cloze": "Je doute que ce [soit] vrai.",
+          "clozeOptions": [
+            "est",
+            "sera"
+          ],
+          "clozeMeaning": "I doubt that is true."
+        },
+        {
+          "id": "subj_je_pense_que",
+          "prompt": "I think it is true",
+          "answer": "je pense que c'est vrai",
+          "audio": "je pense que c'est vrai",
+          "meaning": "thinking → indicative; je ne pense pas que → subjunctive",
+          "example": "Je pense que c'est vrai.",
+          "exampleMeaning": "I think it is true.",
+          "cloze": "Je pense que c'[est] vrai.",
+          "clozeOptions": [
+            "soit",
+            "serait"
+          ],
+          "clozeMeaning": "I think it is true."
+        }
+      ]
+    },
+    {
+      "id": "subj_conjunctions",
+      "title": "Bien Que, Pour Que, Avant Que",
+      "description": "Conjunctions with the subjunctive. (B1)",
+      "xpPerCard": 19,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "subj_bien_que",
+          "prompt": "although",
+          "answer": "bien que",
+          "audio": "bien que",
+          "example": "Bien qu'il soit fatigué, il travaille.",
+          "exampleMeaning": "Although he is tired, he is working.",
+          "cloze": "[Bien qu']il soit fatigué, il travaille.",
+          "clozeOptions": [
+            "Parce qu",
+            "Puisqu"
+          ],
+          "clozeMeaning": "Although he is tired, he is working."
+        },
+        {
+          "id": "subj_pour_que",
+          "prompt": "so that",
+          "answer": "pour que",
+          "audio": "pour que",
+          "example": "Je parle lentement pour que tu comprennes.",
+          "exampleMeaning": "I speak slowly so that you understand.",
+          "cloze": "Je parle lentement [pour que] tu comprennes.",
+          "clozeOptions": [
+            "parce que",
+            "bien que"
+          ],
+          "clozeMeaning": "I speak slowly so that you understand."
+        },
+        {
+          "id": "subj_avant_que",
+          "prompt": "before",
+          "answer": "avant que",
+          "audio": "avant que",
+          "meaning": "après que takes the indicative",
+          "example": "Rentre avant qu'il fasse nuit.",
+          "exampleMeaning": "Come home before it gets dark.",
+          "cloze": "Rentre [avant qu']il fasse nuit.",
+          "clozeOptions": [
+            "après qu",
+            "pendant qu"
+          ],
+          "clozeMeaning": "Come home before it gets dark."
+        },
+        {
+          "id": "subj_a_condition",
+          "prompt": "provided that",
+          "answer": "à condition que",
+          "audio": "à condition que",
+          "example": "Tu peux sortir à condition que tu rentres tôt.",
+          "exampleMeaning": "You can go out provided you come back early.",
+          "cloze": "Tu peux sortir [à condition que] tu rentres tôt.",
+          "clozeOptions": [
+            "parce que",
+            "alors que"
+          ],
+          "clozeMeaning": "You can go out provided you come back early."
+        },
+        {
+          "id": "subj_sans_que",
+          "prompt": "without",
+          "answer": "sans que",
+          "audio": "sans que",
+          "example": "Il est parti sans que je le voie.",
+          "exampleMeaning": "He left without my seeing him.",
+          "cloze": "Il est parti [sans que] je le voie.",
+          "clozeOptions": [
+            "avant que",
+            "pour que"
+          ],
+          "clozeMeaning": "He left without my seeing him."
+        },
+        {
+          "id": "subj_jusqu_a_ce_que",
+          "prompt": "until",
+          "answer": "jusqu'à ce que",
+          "audio": "jusqu'à ce que",
+          "example": "Attends jusqu'à ce qu'il revienne.",
+          "exampleMeaning": "Wait until he comes back.",
+          "cloze": "Attends [jusqu'à ce qu']il revienne.",
+          "clozeOptions": [
+            "avant qu",
+            "pour qu"
+          ],
+          "clozeMeaning": "Wait until he comes back."
+        }
+      ]
+    }
+  ]
+}

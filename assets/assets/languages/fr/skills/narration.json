@@ -1,0 +1,386 @@
+{
+  "id": "narration",
+  "name": "Telling Stories",
+  "concept": "Plus-que-parfait, gérondif, story words",
+  "description": "What had already happened (j'avais déjà mangé), doing two things at once (en marchant), and the words that move a story along.",
+  "icon": "speech",
+  "color": "#9B7FE0",
+  "requires": {
+    "imparfait": 6
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Storyteller",
+      "label": "Title: Storyteller"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Narrator",
+      "label": "Title: Narrator"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Tales",
+      "label": "Title: Master of Tales"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "nar_pqp",
+      "title": "Plus-que-parfait",
+      "description": "J'avais déjà mangé. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "nar_avais_mange",
+          "prompt": "I had already eaten",
+          "answer": "j'avais déjà mangé",
+          "audio": "j'avais déjà mangé",
+          "meaning": "imparfait of avoir/être + participle",
+          "example": "Quand il est arrivé, j'avais déjà mangé.",
+          "exampleMeaning": "When he arrived, I had already eaten.",
+          "cloze": "Quand il est arrivé, j'[avais] déjà mangé.",
+          "clozeOptions": [
+            "ai",
+            "aurais"
+          ],
+          "clozeMeaning": "When he arrived, I had already eaten."
+        },
+        {
+          "id": "nar_etait_parti",
+          "prompt": "he had already left",
+          "answer": "il était déjà parti",
+          "audio": "il était déjà parti",
+          "example": "Le train était déjà parti.",
+          "exampleMeaning": "The train had already left.",
+          "cloze": "Le train [était] déjà parti.",
+          "clozeOptions": [
+            "est",
+            "avait"
+          ],
+          "clozeMeaning": "The train had already left."
+        },
+        {
+          "id": "nar_n_avais_jamais",
+          "prompt": "I had never seen",
+          "answer": "je n'avais jamais vu",
+          "audio": "je n'avais jamais vu",
+          "example": "Je n'avais jamais vu la mer.",
+          "exampleMeaning": "I'd never seen the sea.",
+          "cloze": "Je n'avais jamais [vu] la mer.",
+          "clozeOptions": [
+            "voir",
+            "vois"
+          ],
+          "clozeMeaning": "I'd never seen the sea."
+        },
+        {
+          "id": "nar_m_avait_dit",
+          "prompt": "he had told me",
+          "answer": "il m'avait dit",
+          "audio": "il m'avait dit",
+          "example": "Il m'avait dit que c'était facile.",
+          "exampleMeaning": "He had told me it was easy.",
+          "cloze": "Il m'[avait] dit que c'était facile.",
+          "clozeOptions": [
+            "a",
+            "aurait"
+          ],
+          "clozeMeaning": "He had told me it was easy."
+        },
+        {
+          "id": "nar_avions_oublie",
+          "prompt": "we had forgotten",
+          "answer": "nous avions oublié",
+          "audio": "nous avions oublié",
+          "example": "Nous avions oublié les clés.",
+          "exampleMeaning": "We had forgotten the keys.",
+          "cloze": "Nous [avions] oublié les clés.",
+          "clozeOptions": [
+            "avons",
+            "aurions"
+          ],
+          "clozeMeaning": "We had forgotten the keys."
+        },
+        {
+          "id": "nar_s_etait_perdue",
+          "prompt": "she had got lost",
+          "answer": "elle s'était perdue",
+          "audio": "elle s'était perdue",
+          "example": "Elle s'était perdue dans la forêt.",
+          "exampleMeaning": "She had got lost in the forest.",
+          "cloze": "Elle s'[était] perdue dans la forêt.",
+          "clozeOptions": [
+            "est",
+            "avait"
+          ],
+          "clozeMeaning": "She had got lost in the forest."
+        }
+      ]
+    },
+    {
+      "id": "nar_gerondif",
+      "title": "The Gérondif",
+      "description": "En marchant, en arrivant. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "nar_en_marchant",
+          "prompt": "while walking",
+          "answer": "en marchant",
+          "audio": "en marchant",
+          "meaning": "en + -ant: two actions at the same time",
+          "example": "J'écoute de la musique en marchant.",
+          "exampleMeaning": "I listen to music while walking.",
+          "cloze": "J'écoute de la musique [en marchant].",
+          "clozeOptions": [
+            "marchant",
+            "en marcher"
+          ],
+          "clozeMeaning": "I listen to music while walking."
+        },
+        {
+          "id": "nar_en_arrivant",
+          "prompt": "on arriving; when I arrived",
+          "answer": "en arrivant",
+          "audio": "en arrivant",
+          "example": "En arrivant, j'ai vu le problème.",
+          "exampleMeaning": "On arriving, I saw the problem.",
+          "cloze": "[En arrivant], j'ai vu le problème.",
+          "clozeOptions": [
+            "Arrivé",
+            "En arriver"
+          ],
+          "clozeMeaning": "On arriving, I saw the problem."
+        },
+        {
+          "id": "nar_en_travaillant",
+          "prompt": "by working",
+          "answer": "en travaillant",
+          "audio": "en travaillant",
+          "meaning": "how something is done",
+          "example": "On réussit en travaillant.",
+          "exampleMeaning": "You succeed by working.",
+          "cloze": "On réussit [en travaillant].",
+          "clozeOptions": [
+            "travaillant",
+            "à travailler"
+          ],
+          "clozeMeaning": "You succeed by working."
+        },
+        {
+          "id": "nar_en_faisant",
+          "prompt": "while doing; by doing",
+          "answer": "en faisant",
+          "audio": "en faisant",
+          "meaning": "faire → faisant",
+          "example": "Il s'est blessé en faisant du sport.",
+          "exampleMeaning": "He hurt himself doing sport.",
+          "cloze": "Il s'est blessé [en faisant] du sport.",
+          "clozeOptions": [
+            "en fait",
+            "à faire"
+          ],
+          "clozeMeaning": "He hurt himself doing sport."
+        },
+        {
+          "id": "nar_en_sachant",
+          "prompt": "knowing",
+          "answer": "en sachant",
+          "audio": "en sachant",
+          "meaning": "savoir → sachant",
+          "example": "Il a accepté en sachant les risques.",
+          "exampleMeaning": "He accepted knowing the risks.",
+          "cloze": "Il a accepté [en sachant] les risques.",
+          "clozeOptions": [
+            "en savant",
+            "sachant que"
+          ],
+          "clozeMeaning": "He accepted knowing the risks."
+        },
+        {
+          "id": "nar_tout_en",
+          "prompt": "while still smiling",
+          "answer": "tout en souriant",
+          "audio": "tout en souriant",
+          "meaning": "tout en: at the same time, despite",
+          "example": "Elle a refusé tout en souriant.",
+          "exampleMeaning": "She refused while still smiling.",
+          "cloze": "Elle a refusé [tout en] souriant.",
+          "clozeOptions": [
+            "tout",
+            "en tout"
+          ],
+          "clozeMeaning": "She refused while still smiling."
+        }
+      ]
+    },
+    {
+      "id": "nar_words",
+      "title": "Story Words",
+      "description": "D'abord, ensuite, finalement. (B1)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "nar_d_abord",
+          "prompt": "first",
+          "answer": "d'abord",
+          "audio": "d'abord",
+          "example": "D'abord, on a visité le musée.",
+          "exampleMeaning": "First, we visited the museum.",
+          "cloze": "[D'abord], on a visité le musée.",
+          "clozeOptions": [
+            "Enfin",
+            "Ensuite"
+          ],
+          "clozeMeaning": "First, we visited the museum."
+        },
+        {
+          "id": "nar_ensuite",
+          "prompt": "then; next",
+          "answer": "ensuite",
+          "audio": "ensuite",
+          "example": "Ensuite, on a déjeuné.",
+          "exampleMeaning": "Then we had lunch.",
+          "cloze": "[Ensuite], on a déjeuné.",
+          "clozeOptions": [
+            "D'abord",
+            "Soudain"
+          ],
+          "clozeMeaning": "Then we had lunch."
+        },
+        {
+          "id": "nar_finalement",
+          "prompt": "in the end",
+          "answer": "finalement",
+          "audio": "finalement",
+          "example": "Finalement, tout s'est bien passé.",
+          "exampleMeaning": "In the end, everything went well.",
+          "cloze": "[Finalement], tout s'est bien passé.",
+          "clozeOptions": [
+            "D'abord",
+            "Pendant"
+          ],
+          "clozeMeaning": "In the end, everything went well."
+        },
+        {
+          "id": "nar_tout_a_coup",
+          "prompt": "all of a sudden",
+          "answer": "tout à coup",
+          "audio": "tout à coup",
+          "example": "Tout à coup, quelqu'un a frappé.",
+          "exampleMeaning": "All of a sudden, someone knocked.",
+          "cloze": "[Tout à coup], quelqu'un a frappé.",
+          "clozeOptions": [
+            "Ensuite",
+            "Enfin"
+          ],
+          "clozeMeaning": "All of a sudden, someone knocked."
+        },
+        {
+          "id": "nar_au_debut",
+          "prompt": "at first",
+          "answer": "au début",
+          "audio": "au début",
+          "example": "Au début, je ne comprenais rien.",
+          "exampleMeaning": "At first, I didn't understand anything.",
+          "cloze": "[Au début], je ne comprenais rien.",
+          "clozeOptions": [
+            "À la fin",
+            "Enfin"
+          ],
+          "clozeMeaning": "At first, I didn't understand anything."
+        },
+        {
+          "id": "nar_enfin",
+          "prompt": "at last; finally",
+          "answer": "enfin",
+          "audio": "enfin",
+          "example": "Enfin, nous sommes arrivés.",
+          "exampleMeaning": "At last, we arrived.",
+          "cloze": "[Enfin], nous sommes arrivés.",
+          "clozeOptions": [
+            "Au début",
+            "Soudain"
+          ],
+          "clozeMeaning": "At last, we arrived."
+        }
+      ]
+    }
+  ]
+}

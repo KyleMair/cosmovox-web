@@ -1,0 +1,925 @@
+{
+  "id": "reading",
+  "name": "Reading",
+  "concept": "Graded texts (A1-A2)",
+  "description": "Read signs, sentences, notes and short stories, from single words to mini-texts.",
+  "icon": "reading",
+  "color": "#E08FB4",
+  "requires": {
+    "script": 15,
+    "lexicon": 10
+  },
+  "instructions": {
+    "choice": "What does it say?",
+    "reverse_choice": "Which text says this?",
+    "listen_choice": "Which text did you hear?",
+    "speak": "Read it aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Page Turner",
+      "label": "Title: Page Turner"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Archive Reader",
+      "label": "Title: Archive Reader"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2,500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Reading",
+      "label": "Title: Master of Reading"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "read_signs",
+      "title": "Signs",
+      "description": "Words you see on doors and walls. (A1)",
+      "instructions": {
+        "choice": "What does it say?",
+        "reverse_choice": "Which text says this?",
+        "listen_choice": "Which text did you hear?",
+        "speak": "Read it aloud"
+      },
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "read_vkhod",
+          "prompt": "ВХОД",
+          "answer": "entrance",
+          "confusables": [
+            "read_vykhod"
+          ],
+          "example": "Вход в метро",
+          "exampleMeaning": "Metro entrance"
+        },
+        {
+          "id": "read_vykhod",
+          "prompt": "ВЫХОД",
+          "answer": "exit",
+          "confusables": [
+            "read_vkhod"
+          ],
+          "example": "Выход в город",
+          "exampleMeaning": "Exit to the city"
+        },
+        {
+          "id": "read_otkryto",
+          "prompt": "ОТКРЫТО",
+          "answer": "open",
+          "confusables": [
+            "read_zakryto"
+          ],
+          "example": "Магазин открыт.",
+          "exampleMeaning": "The shop is open."
+        },
+        {
+          "id": "read_zakryto",
+          "prompt": "ЗАКРЫТО",
+          "answer": "closed",
+          "confusables": [
+            "read_otkryto"
+          ],
+          "example": "Музей закрыт.",
+          "exampleMeaning": "The museum is closed."
+        },
+        {
+          "id": "read_k_sebe",
+          "prompt": "К СЕБЕ",
+          "answer": "pull",
+          "meaning": "literally: towards yourself",
+          "confusables": [
+            "read_ot_sebya"
+          ]
+        },
+        {
+          "id": "read_ot_sebya",
+          "prompt": "ОТ СЕБЯ",
+          "answer": "push",
+          "meaning": "literally: away from yourself",
+          "confusables": [
+            "read_k_sebe"
+          ]
+        },
+        {
+          "id": "read_kassa",
+          "prompt": "КАССА",
+          "answer": "ticket office; till",
+          "example": "Где касса?",
+          "exampleMeaning": "Where is the ticket office?"
+        },
+        {
+          "id": "read_ne_kurit",
+          "prompt": "НЕ КУРИТЬ",
+          "answer": "no smoking"
+        },
+        {
+          "id": "read_pereryv",
+          "prompt": "ПЕРЕРЫВ",
+          "answer": "break (closed for lunch)",
+          "example": "Перерыв с часу до двух.",
+          "exampleMeaning": "Closed from one to two."
+        },
+        {
+          "id": "read_svobodno",
+          "prompt": "СВОБОДНО",
+          "answer": "vacant, free",
+          "confusables": [
+            "read_zanyato"
+          ],
+          "example": "Это место свободно?",
+          "exampleMeaning": "Is this seat free?"
+        },
+        {
+          "id": "read_zanyato",
+          "prompt": "ЗАНЯТО",
+          "answer": "occupied",
+          "confusables": [
+            "read_svobodno"
+          ],
+          "example": "Извините, здесь занято.",
+          "exampleMeaning": "Sorry, this seat is taken."
+        }
+      ]
+    },
+    {
+      "id": "read_sentences_1",
+      "title": "First Sentences",
+      "description": "Short sentences with words you know. (A1)",
+      "instructions": {
+        "choice": "What does it say?",
+        "reverse_choice": "Which text says this?",
+        "listen_choice": "Which text did you hear?",
+        "speak": "Read it aloud"
+      },
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "read_eto_moy_dom",
+          "prompt": "Это мой дом.",
+          "answer": "This is my house.",
+          "exampleMeaning": "This is my house.",
+          "order": "Это мой дом."
+        },
+        {
+          "id": "read_mama_doma",
+          "prompt": "Мама дома.",
+          "answer": "Mum is at home."
+        },
+        {
+          "id": "read_zhivu_v_moskve",
+          "prompt": "Я живу в Москве.",
+          "answer": "I live in Moscow.",
+          "exampleMeaning": "I live in Moscow.",
+          "order": "Я живу в Москве.",
+          "orderAccept": [
+            "Живу я в Москве",
+            "В Москве я живу"
+          ]
+        },
+        {
+          "id": "read_brat_vrach",
+          "prompt": "Мой брат — врач.",
+          "answer": "My brother is a doctor.",
+          "meaning": "the dash stands for 'is'",
+          "exampleMeaning": "My brother is a doctor.",
+          "order": "Мой брат — врач."
+        },
+        {
+          "id": "read_est_sobaka",
+          "prompt": "У меня есть собака.",
+          "answer": "I have a dog.",
+          "exampleMeaning": "I have a dog.",
+          "order": "У меня есть собака.",
+          "orderAccept": [
+            "У меня собака есть"
+          ]
+        },
+        {
+          "id": "read_segodnya_kholodno",
+          "prompt": "Сегодня холодно.",
+          "answer": "It's cold today."
+        },
+        {
+          "id": "read_gde_metro",
+          "prompt": "Где здесь метро?",
+          "answer": "Where is the metro around here?",
+          "exampleMeaning": "Where is the metro around here?",
+          "order": "Где здесь метро?",
+          "orderAccept": [
+            "Где метро здесь"
+          ]
+        },
+        {
+          "id": "read_lyublyu_chitat",
+          "prompt": "Я люблю читать.",
+          "answer": "I love reading.",
+          "exampleMeaning": "I love reading.",
+          "order": "Я люблю читать.",
+          "orderAccept": [
+            "Я читать люблю",
+            "Читать я люблю"
+          ]
+        },
+        {
+          "id": "read_magazin_zakryt",
+          "prompt": "Магазин закрыт.",
+          "answer": "The shop is closed."
+        },
+        {
+          "id": "read_idyom_v_park",
+          "prompt": "Мы идём в парк.",
+          "answer": "We're going to the park.",
+          "exampleMeaning": "We're going to the park.",
+          "order": "Мы идём в парк.",
+          "orderAccept": [
+            "Мы в парк идём",
+            "В парк мы идём"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "read_sentences_2",
+      "title": "Everyday Sentences",
+      "description": "Sentences with cases and tenses. (A1)",
+      "instructions": {
+        "choice": "What does it say?",
+        "reverse_choice": "Which text says this?",
+        "listen_choice": "Which text did you hear?",
+        "speak": "Read it aloud"
+      },
+      "xpPerCard": 24,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "read_skolko_bilet",
+          "prompt": "Сколько стоит этот билет?",
+          "answer": "How much is this ticket?",
+          "exampleMeaning": "How much is this ticket?",
+          "order": "Сколько стоит этот билет?",
+          "orderAccept": [
+            "Этот билет сколько стоит",
+            "Сколько этот билет стоит"
+          ]
+        },
+        {
+          "id": "read_ne_govoryu",
+          "prompt": "Я не говорю по-русски.",
+          "answer": "I don't speak Russian.",
+          "exampleMeaning": "I don't speak Russian.",
+          "order": "Я не говорю по-русски.",
+          "orderAccept": [
+            "Я по-русски не говорю"
+          ]
+        },
+        {
+          "id": "read_nravitsya_kniga",
+          "prompt": "Мне нравится эта книга.",
+          "answer": "I like this book.",
+          "exampleMeaning": "I like this book.",
+          "order": "Мне нравится эта книга.",
+          "orderAccept": [
+            "Эта книга мне нравится",
+            "Мне эта книга нравится"
+          ]
+        },
+        {
+          "id": "read_byli_v_teatre",
+          "prompt": "Вчера мы были в театре.",
+          "answer": "Yesterday we were at the theatre.",
+          "exampleMeaning": "Yesterday we were at the theatre.",
+          "order": "Вчера мы были в театре.",
+          "orderAccept": [
+            "Мы вчера были в театре",
+            "Мы были в театре вчера",
+            "Вчера мы в театре были"
+          ]
+        },
+        {
+          "id": "read_budu_rabotat",
+          "prompt": "Завтра я буду работать.",
+          "answer": "Tomorrow I'll be working.",
+          "exampleMeaning": "Tomorrow I'll be working.",
+          "order": "Завтра я буду работать.",
+          "orderAccept": [
+            "Я завтра буду работать",
+            "Я буду работать завтра"
+          ]
+        },
+        {
+          "id": "read_net_vremeni",
+          "prompt": "У нас нет времени.",
+          "answer": "We don't have time.",
+          "exampleMeaning": "We don't have time.",
+          "order": "У нас нет времени.",
+          "orderAccept": [
+            "Времени у нас нет",
+            "У нас времени нет"
+          ]
+        },
+        {
+          "id": "read_rabotaet_v_banke",
+          "prompt": "Он работает в банке.",
+          "answer": "He works in a bank.",
+          "exampleMeaning": "He works in a bank.",
+          "order": "Он работает в банке.",
+          "orderAccept": [
+            "Он в банке работает"
+          ]
+        },
+        {
+          "id": "read_pishet_drugu",
+          "prompt": "Она пишет письмо другу.",
+          "answer": "She's writing a letter to a friend.",
+          "exampleMeaning": "She's writing a letter to a friend.",
+          "order": "Она пишет письмо другу.",
+          "orderAccept": [
+            "Она пишет другу письмо"
+          ]
+        },
+        {
+          "id": "read_za_khlebom",
+          "prompt": "Я иду в магазин за хлебом.",
+          "answer": "I'm going to the shop for bread.",
+          "exampleMeaning": "I'm going to the shop for bread.",
+          "order": "Я иду в магазин за хлебом.",
+          "orderAccept": [
+            "Я иду за хлебом в магазин"
+          ]
+        },
+        {
+          "id": "read_chto_vecherom",
+          "prompt": "Что ты делаешь вечером?",
+          "answer": "What are you doing tonight?",
+          "exampleMeaning": "What are you doing tonight?",
+          "order": "Что ты делаешь вечером?",
+          "orderAccept": [
+            "Что ты вечером делаешь",
+            "Ты что делаешь вечером"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "read_messages",
+      "title": "Notes & Messages",
+      "description": "Texts, notes and greetings cards. (A1-A2)",
+      "instructions": {
+        "choice": "What does it say?",
+        "reverse_choice": "Which text says this?",
+        "listen_choice": "Which text did you hear?",
+        "speak": "Read it aloud"
+      },
+      "xpPerCard": 26,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "read_msg_v_sem",
+          "prompt": "Привет! Буду дома в семь. Мама",
+          "answer": "Hi! I'll be home at seven. Mum"
+        },
+        {
+          "id": "read_msg_opazdyvayu",
+          "prompt": "Извините, я опаздываю на десять минут.",
+          "answer": "Sorry, I'm running ten minutes late.",
+          "exampleMeaning": "Sorry, I'm running ten minutes late.",
+          "order": "Извините, я опаздываю на десять минут.",
+          "orderAccept": [
+            "Извините я на десять минут опаздываю"
+          ]
+        },
+        {
+          "id": "read_msg_u_metro",
+          "prompt": "Встречаемся у метро в шесть.",
+          "answer": "Let's meet by the metro at six.",
+          "exampleMeaning": "Let's meet by the metro at six.",
+          "order": "Встречаемся у метро в шесть.",
+          "orderAccept": [
+            "Встречаемся в шесть у метро"
+          ]
+        },
+        {
+          "id": "read_msg_kupi",
+          "prompt": "Купи, пожалуйста, молоко и хлеб.",
+          "answer": "Please buy milk and bread."
+        },
+        {
+          "id": "read_msg_pozvoni",
+          "prompt": "Позвони мне, когда будешь свободен.",
+          "answer": "Call me when you're free.",
+          "exampleMeaning": "Call me when you're free.",
+          "order": "Позвони мне, когда будешь свободен.",
+          "orderAccept": [
+            "Когда будешь свободен позвони мне"
+          ]
+        },
+        {
+          "id": "read_msg_dr",
+          "prompt": "С днём рождения! Желаю счастья!",
+          "answer": "Happy birthday! Wishing you happiness!"
+        },
+        {
+          "id": "read_msg_urok",
+          "prompt": "Урок начинается в девять часов.",
+          "answer": "The lesson starts at nine o'clock.",
+          "exampleMeaning": "The lesson starts at nine o'clock.",
+          "order": "Урок начинается в девять часов.",
+          "orderAccept": [
+            "В девять часов начинается урок"
+          ]
+        },
+        {
+          "id": "read_msg_rezhim",
+          "prompt": "Магазин работает с девяти до девяти.",
+          "answer": "The shop is open from nine to nine.",
+          "exampleMeaning": "The shop is open from nine to nine.",
+          "order": "Магазин работает с девяти до девяти."
+        },
+        {
+          "id": "read_msg_spasibo",
+          "prompt": "Спасибо за помощь!",
+          "answer": "Thanks for your help!",
+          "exampleMeaning": "Thanks for your help!",
+          "order": "Спасибо за помощь!"
+        },
+        {
+          "id": "read_msg_klyuchi",
+          "prompt": "Не забудь ключи!",
+          "answer": "Don't forget the keys!",
+          "exampleMeaning": "Don't forget the keys!",
+          "order": "Не забудь ключи!",
+          "orderAccept": [
+            "Ключи не забудь"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "read_texts_1",
+      "title": "Mini-Texts: About Me",
+      "description": "Two or three sentences in the present tense. (A1)",
+      "instructions": {
+        "choice": "What does it say?",
+        "reverse_choice": "Which text says this?",
+        "listen_choice": "Which text did you hear?",
+        "speak": "Read it aloud"
+      },
+      "xpPerCard": 28,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "read_t_anna",
+          "prompt": "Меня зовут Анна. Я живу в Москве. Я студентка.",
+          "answer": "My name is Anna. I live in Moscow. I'm a student."
+        },
+        {
+          "id": "read_t_semya",
+          "prompt": "У меня большая семья: мама, папа, брат и две сестры.",
+          "answer": "I have a big family: mum, dad, a brother and two sisters."
+        },
+        {
+          "id": "read_t_utro",
+          "prompt": "Утром я встаю в семь часов, завтракаю и иду на работу.",
+          "answer": "In the morning I get up at seven, have breakfast and go to work."
+        },
+        {
+          "id": "read_t_vykhodnye",
+          "prompt": "В субботу я отдыхаю. Я гуляю в парке или читаю дома.",
+          "answer": "On Saturday I rest. I walk in the park or read at home."
+        },
+        {
+          "id": "read_t_gorod",
+          "prompt": "Мой город небольшой, но очень красивый. Здесь есть река и старый парк.",
+          "answer": "My town is small but very beautiful. There's a river and an old park."
+        },
+        {
+          "id": "read_t_pogoda",
+          "prompt": "Сегодня холодно и идёт снег. Я не хочу выходить из дома.",
+          "answer": "It's cold and snowing today. I don't want to leave the house."
+        },
+        {
+          "id": "read_t_eda",
+          "prompt": "Я люблю русскую кухню, особенно борщ и блины.",
+          "answer": "I love Russian food, especially borscht and pancakes."
+        },
+        {
+          "id": "read_t_rabota",
+          "prompt": "Мой папа работает инженером. Он много работает и мало отдыхает.",
+          "answer": "My dad works as an engineer. He works a lot and rests little."
+        }
+      ]
+    },
+    {
+      "id": "read_texts_2",
+      "title": "Mini-Texts: Stories",
+      "description": "Short stories in the past tense, with both aspects. (A2)",
+      "instructions": {
+        "choice": "What does it say?",
+        "reverse_choice": "Which text says this?",
+        "listen_choice": "Which text did you hear?",
+        "speak": "Read it aloud"
+      },
+      "xpPerCard": 32,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "arcology"
+      ],
+      "cards": [
+        {
+          "id": "read_s_moskva",
+          "prompt": "Летом мы ездили в Москву. Мы были на Красной площади и в Кремле.",
+          "answer": "In summer we went to Moscow. We visited Red Square and the Kremlin."
+        },
+        {
+          "id": "read_s_vstrecha",
+          "prompt": "Вчера я встретил старого друга. Мы долго говорили и пили кофе.",
+          "answer": "Yesterday I met an old friend. We talked for a long time and drank coffee."
+        },
+        {
+          "id": "read_s_magazin",
+          "prompt": "Она пошла в магазин, купила хлеб и вернулась домой.",
+          "answer": "She went to the shop, bought bread and came back home."
+        },
+        {
+          "id": "read_s_kniga",
+          "prompt": "Всю неделю я читал эту книгу и наконец прочитал её.",
+          "answer": "I was reading this book all week and finally finished it."
+        },
+        {
+          "id": "read_s_dozhd",
+          "prompt": "Мы хотели погулять, но пошёл дождь, и мы остались дома.",
+          "answer": "We wanted to go for a walk, but it started raining and we stayed home."
+        },
+        {
+          "id": "read_s_ekzamen",
+          "prompt": "Он долго готовился к экзамену и сдал его на «отлично».",
+          "answer": "He prepared for the exam for a long time and passed with top marks."
+        },
+        {
+          "id": "read_s_detstvo",
+          "prompt": "Когда я был маленьким, я жил у бабушки в деревне.",
+          "answer": "When I was little, I lived with my grandmother in a village."
+        },
+        {
+          "id": "read_s_poezd",
+          "prompt": "Поезд опоздал на час, поэтому мы приехали поздно ночью.",
+          "answer": "The train was an hour late, so we arrived late at night."
+        }
+      ]
+    },
+    {
+      "id": "rb1_email",
+      "title": "A Formal Letter",
+      "description": "Уважаемый… (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rb1_uvazhaemy",
+          "prompt": "Уважаемый Иван Петрович!",
+          "answer": "Dear Ivan Petrovich,",
+          "exampleMeaning": "Dear Ivan Petrovich,",
+          "order": "Уважаемый Иван Петрович!"
+        },
+        {
+          "id": "rb1_pishu_vam",
+          "prompt": "Пишу вам, чтобы узнать о курсах русского языка.",
+          "answer": "I am writing to you to find out about the Russian courses.",
+          "exampleMeaning": "I am writing to you to find out about the Russian courses."
+        },
+        {
+          "id": "rb1_skolko_stoit",
+          "prompt": "Подскажите, пожалуйста, сколько стоит обучение.",
+          "answer": "Could you please tell me how much the tuition costs.",
+          "exampleMeaning": "Could you please tell me how much the tuition costs.",
+          "order": "Подскажите, пожалуйста, сколько стоит обучение."
+        },
+        {
+          "id": "rb1_prilagayu",
+          "prompt": "Прилагаю своё резюме.",
+          "answer": "I attach my CV.",
+          "exampleMeaning": "I attach my CV.",
+          "order": "Прилагаю своё резюме."
+        },
+        {
+          "id": "rb1_zaranee",
+          "prompt": "Заранее спасибо за ответ.",
+          "answer": "Thank you in advance for your reply.",
+          "exampleMeaning": "Thank you in advance for your reply.",
+          "order": "Заранее спасибо за ответ."
+        },
+        {
+          "id": "rb1_s_uvazheniem",
+          "prompt": "С уважением, Анна Смирнова",
+          "answer": "Yours sincerely, Anna Smirnova",
+          "exampleMeaning": "Yours sincerely, Anna Smirnova",
+          "order": "С уважением, Анна Смирнова"
+        }
+      ]
+    },
+    {
+      "id": "rb2_news",
+      "title": "A News Report",
+      "description": "Читаем новости. (B2)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "rb2_po_dannym",
+          "prompt": "По официальным данным, безработица снизилась на два процента.",
+          "answer": "According to official data, unemployment has fallen by two percent.",
+          "exampleMeaning": "According to official data, unemployment has fallen by two percent."
+        },
+        {
+          "id": "rb2_zakon_prinyat",
+          "prompt": "Закон был принят на прошлой неделе.",
+          "answer": "The law was passed last week.",
+          "exampleMeaning": "The law was passed last week.",
+          "order": "Закон был принят на прошлой неделе."
+        },
+        {
+          "id": "rb2_eksperty",
+          "prompt": "Эксперты считают, что восстановление будет медленным.",
+          "answer": "Experts believe the recovery will be slow.",
+          "exampleMeaning": "Experts believe the recovery will be slow.",
+          "order": "Эксперты считают, что восстановление будет медленным."
+        },
+        {
+          "id": "rb2_odnako_profsoyuzy",
+          "prompt": "Однако профсоюзы требуют повышения зарплат.",
+          "answer": "However, the unions are demanding pay rises.",
+          "exampleMeaning": "However, the unions are demanding pay rises.",
+          "order": "Однако профсоюзы требуют повышения зарплат."
+        },
+        {
+          "id": "rb2_ozhidaetsya",
+          "prompt": "Ожидается, что правительство объявит о новых мерах.",
+          "answer": "The government is expected to announce new measures.",
+          "exampleMeaning": "The government is expected to announce new measures.",
+          "order": "Ожидается, что правительство объявит о новых мерах."
+        },
+        {
+          "id": "rb2_otkazalsya",
+          "prompt": "Представитель министерства отказался от комментариев.",
+          "answer": "A ministry spokesperson declined to comment.",
+          "exampleMeaning": "A ministry spokesperson declined to comment.",
+          "order": "Представитель министерства отказался от комментариев."
+        }
+      ]
+    },
+    {
+      "id": "rb2_column",
+      "title": "An Opinion Column",
+      "description": "Читаем мнение. (B2)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rb2_vsyo_bolshe",
+          "prompt": "Всё больше молодых людей живут с родителями.",
+          "answer": "More and more young people live with their parents.",
+          "exampleMeaning": "More and more young people live with their parents.",
+          "order": "Всё больше молодых людей живут с родителями."
+        },
+        {
+          "id": "rb2_delo_ne_v_tom",
+          "prompt": "Дело не в том, что они не хотят уезжать, а в том, что не могут.",
+          "answer": "It's not that they don't want to leave, it's that they can't.",
+          "exampleMeaning": "It's not that they don't want to leave, it's that they can't."
+        },
+        {
+          "id": "rb2_tseny",
+          "prompt": "Цены на жильё растут быстрее, чем зарплаты.",
+          "answer": "Housing prices are rising faster than salaries.",
+          "exampleMeaning": "Housing prices are rising faster than salaries.",
+          "order": "Цены на жильё растут быстрее, чем зарплаты."
+        },
+        {
+          "id": "rb2_nado_by",
+          "prompt": "Надо было бы строить больше доступного жилья.",
+          "answer": "More affordable housing ought to be built.",
+          "exampleMeaning": "More affordable housing ought to be built.",
+          "order": "Надо было бы строить больше доступного жилья."
+        },
+        {
+          "id": "rb2_poka_chto",
+          "prompt": "Пока что многие вынуждены снимать комнату.",
+          "answer": "For now, many are forced to rent a room.",
+          "exampleMeaning": "For now, many are forced to rent a room.",
+          "order": "Пока что многие вынуждены снимать комнату."
+        },
+        {
+          "id": "rb2_koroche",
+          "prompt": "Короче говоря, это проблема всех нас.",
+          "answer": "In short, it's a problem for all of us.",
+          "exampleMeaning": "In short, it's a problem for all of us.",
+          "order": "Короче говоря, это проблема всех нас."
+        }
+      ]
+    },
+    {
+      "id": "rc1_essay",
+      "title": "An Essay",
+      "description": "Академический текст. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rc1_vstaet_vopros",
+          "prompt": "Встаёт вопрос: ведёт ли технический прогресс к прогрессу социальному?",
+          "answer": "The question arises: does technical progress lead to social progress?",
+          "exampleMeaning": "The question arises: does technical progress lead to social progress?"
+        },
+        {
+          "id": "rc1_bezuslovno_s",
+          "prompt": "Безусловно, технологии улучшили качество нашей жизни.",
+          "answer": "Undoubtedly, technology has improved our quality of life.",
+          "exampleMeaning": "Undoubtedly, technology has improved our quality of life.",
+          "order": "Безусловно, технологии улучшили качество нашей жизни."
+        },
+        {
+          "id": "rc1_vmeste_s_tem",
+          "prompt": "Вместе с тем они усугубили некоторые виды неравенства.",
+          "answer": "At the same time, it has aggravated certain kinds of inequality.",
+          "exampleMeaning": "At the same time, it has aggravated certain kinds of inequality."
+        },
+        {
+          "id": "rc1_bylo_by",
+          "prompt": "Было бы несправедливо винить их во всех бедах нашего времени.",
+          "answer": "It would be unfair to blame it for all the ills of our time.",
+          "exampleMeaning": "It would be unfair to blame it for all the ills of our time."
+        },
+        {
+          "id": "rc1_sleduet",
+          "prompt": "Следовательно, каждый случай следует рассматривать отдельно.",
+          "answer": "Consequently, each case should be considered separately.",
+          "exampleMeaning": "Consequently, each case should be considered separately.",
+          "order": "Следовательно, каждый случай следует рассматривать отдельно."
+        },
+        {
+          "id": "rc1_v_konechnom",
+          "prompt": "В конечном счёте всё зависит от того, как их использовать.",
+          "answer": "Ultimately, it all depends on how it is used.",
+          "exampleMeaning": "Ultimately, it all depends on how it is used."
+        }
+      ]
+    },
+    {
+      "id": "rc1_literary",
+      "title": "A Literary Passage",
+      "description": "Художественный текст. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rc1_v_tot_vecher",
+          "prompt": "В тот вечер деревня словно застыла во времени.",
+          "answer": "That evening the village seemed frozen in time.",
+          "exampleMeaning": "That evening the village seemed frozen in time."
+        },
+        {
+          "id": "rc1_nikto",
+          "prompt": "Никто не говорил, будто боялся нарушить тишину.",
+          "answer": "Nobody spoke, as if afraid to break the silence.",
+          "exampleMeaning": "Nobody spoke, as if afraid to break the silence.",
+          "order": "Никто не говорил, будто боялся нарушить тишину."
+        },
+        {
+          "id": "rc1_babushka",
+          "prompt": "Бабушка, пережившая две войны, даже не вздрогнула.",
+          "answer": "Grandmother, who had lived through two wars, did not even flinch.",
+          "exampleMeaning": "Grandmother, who had lived through two wars, did not even flinch.",
+          "order": "Бабушка, пережившая две войны, даже не вздрогнула."
+        },
+        {
+          "id": "rc1_vyazala",
+          "prompt": "Она продолжала вязать у окна, ни на что не обращая внимания.",
+          "answer": "She kept knitting by the window, paying no attention to anything.",
+          "exampleMeaning": "She kept knitting by the window, paying no attention to anything."
+        },
+        {
+          "id": "rc1_vdrug",
+          "prompt": "Вдруг она подняла глаза и улыбнулась без всякой причины.",
+          "answer": "Suddenly she looked up and smiled for no reason at all.",
+          "exampleMeaning": "Suddenly she looked up and smiled for no reason at all."
+        },
+        {
+          "id": "rc1_tak_i_ne",
+          "prompt": "Я так и не узнал, что она тогда увидела.",
+          "answer": "I never did find out what she saw then.",
+          "exampleMeaning": "I never did find out what she saw then."
+        }
+      ]
+    }
+  ]
+}

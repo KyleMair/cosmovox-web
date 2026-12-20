@@ -1,0 +1,461 @@
+{
+  "id": "vocab_a2",
+  "name": "Everyday Words",
+  "concept": "Weather, body, clothes, travel, work (A2)",
+  "description": "The words for talking about your life: the weather, your health, what you wear, where you go and what you do.",
+  "icon": "book",
+  "color": "#7CB518",
+  "requires": {
+    "lexicon": 20
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Gatherer",
+      "label": "Title: Gatherer"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Wordsmith",
+      "label": "Title: Wordsmith"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Everyday",
+      "label": "Title: Master of the Everyday"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "iv2_weather",
+      "title": "Weather and Seasons",
+      "description": "Il tempo. (A2)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "iv2_tempo",
+          "prompt": "il tempo",
+          "answer": "the weather; time"
+        },
+        {
+          "id": "iv2_pioggia",
+          "prompt": "la pioggia",
+          "answer": "the rain"
+        },
+        {
+          "id": "iv2_neve",
+          "prompt": "la neve",
+          "answer": "the snow"
+        },
+        {
+          "id": "iv2_vento",
+          "prompt": "il vento",
+          "answer": "the wind"
+        },
+        {
+          "id": "iv2_nuvola",
+          "prompt": "la nuvola",
+          "answer": "the cloud"
+        },
+        {
+          "id": "iv2_estate",
+          "prompt": "l'estate",
+          "answer": "the summer"
+        },
+        {
+          "id": "iv2_inverno",
+          "prompt": "l'inverno",
+          "answer": "the winter"
+        },
+        {
+          "id": "iv2_primavera",
+          "prompt": "la primavera",
+          "answer": "the spring"
+        },
+        {
+          "id": "iv2_autunno",
+          "prompt": "l'autunno",
+          "answer": "the autumn"
+        },
+        {
+          "id": "iv2_sole",
+          "prompt": "il sole",
+          "answer": "the sun"
+        }
+      ]
+    },
+    {
+      "id": "iv2_body",
+      "title": "Body and Health",
+      "description": "Il corpo. (A2)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "iv2_testa",
+          "prompt": "la testa",
+          "answer": "the head"
+        },
+        {
+          "id": "iv2_mano",
+          "prompt": "la mano",
+          "answer": "the hand"
+        },
+        {
+          "id": "iv2_gamba",
+          "prompt": "la gamba",
+          "answer": "the leg"
+        },
+        {
+          "id": "iv2_occhio",
+          "prompt": "l'occhio",
+          "answer": "the eye"
+        },
+        {
+          "id": "iv2_pancia",
+          "prompt": "la pancia",
+          "answer": "the belly"
+        },
+        {
+          "id": "iv2_schiena",
+          "prompt": "la schiena",
+          "answer": "the back"
+        },
+        {
+          "id": "iv2_mal_di_testa",
+          "prompt": "il mal di testa",
+          "answer": "the headache"
+        },
+        {
+          "id": "iv2_febbre",
+          "prompt": "la febbre",
+          "answer": "the fever"
+        },
+        {
+          "id": "iv2_medico",
+          "prompt": "il medico",
+          "answer": "the doctor"
+        },
+        {
+          "id": "iv2_farmacia",
+          "prompt": "la farmacia",
+          "answer": "the pharmacy"
+        }
+      ]
+    },
+    {
+      "id": "iv2_clothes",
+      "title": "Clothes",
+      "description": "L'abbigliamento. (A2)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "iv2_pantaloni",
+          "prompt": "i pantaloni",
+          "answer": "the trousers"
+        },
+        {
+          "id": "iv2_camicia",
+          "prompt": "la camicia",
+          "answer": "the shirt"
+        },
+        {
+          "id": "iv2_vestito",
+          "prompt": "il vestito",
+          "answer": "the dress; the suit"
+        },
+        {
+          "id": "iv2_giacca",
+          "prompt": "la giacca",
+          "answer": "the jacket"
+        },
+        {
+          "id": "iv2_scarpe",
+          "prompt": "le scarpe",
+          "answer": "the shoes"
+        },
+        {
+          "id": "iv2_gonna",
+          "prompt": "la gonna",
+          "answer": "the skirt"
+        },
+        {
+          "id": "iv2_cappello",
+          "prompt": "il cappello",
+          "answer": "the hat"
+        },
+        {
+          "id": "iv2_cappotto",
+          "prompt": "il cappotto",
+          "answer": "the coat"
+        },
+        {
+          "id": "iv2_mettersi",
+          "prompt": "mettersi",
+          "answer": "to put on (clothes)"
+        },
+        {
+          "id": "iv2_taglia",
+          "prompt": "la taglia",
+          "answer": "the size"
+        }
+      ]
+    },
+    {
+      "id": "iv2_travel",
+      "title": "Travel",
+      "description": "Viaggiare. (A2)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "iv2_vacanza",
+          "prompt": "la vacanza",
+          "answer": "the holiday"
+        },
+        {
+          "id": "iv2_viaggio",
+          "prompt": "il viaggio",
+          "answer": "the trip; the journey"
+        },
+        {
+          "id": "iv2_valigia",
+          "prompt": "la valigia",
+          "answer": "the suitcase"
+        },
+        {
+          "id": "iv2_biglietto",
+          "prompt": "il biglietto",
+          "answer": "the ticket"
+        },
+        {
+          "id": "iv2_aeroporto",
+          "prompt": "l'aeroporto",
+          "answer": "the airport"
+        },
+        {
+          "id": "iv2_albergo",
+          "prompt": "l'albergo",
+          "answer": "the hotel"
+        },
+        {
+          "id": "iv2_spiaggia",
+          "prompt": "la spiaggia",
+          "answer": "the beach"
+        },
+        {
+          "id": "iv2_montagna",
+          "prompt": "la montagna",
+          "answer": "the mountain"
+        },
+        {
+          "id": "iv2_estero",
+          "prompt": "l'estero",
+          "answer": "abroad"
+        },
+        {
+          "id": "iv2_partenza",
+          "prompt": "la partenza",
+          "answer": "the departure"
+        }
+      ]
+    },
+    {
+      "id": "iv2_work",
+      "title": "Work and Study",
+      "description": "Lavoro e scuola. (A2)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "iv2_mestiere",
+          "prompt": "il mestiere",
+          "answer": "the trade; the job"
+        },
+        {
+          "id": "iv2_ufficio",
+          "prompt": "l'ufficio",
+          "answer": "the office"
+        },
+        {
+          "id": "iv2_collega",
+          "prompt": "il collega",
+          "answer": "the colleague"
+        },
+        {
+          "id": "iv2_riunione",
+          "prompt": "la riunione",
+          "answer": "the meeting"
+        },
+        {
+          "id": "iv2_universita",
+          "prompt": "l'università",
+          "answer": "the university"
+        },
+        {
+          "id": "iv2_esame",
+          "prompt": "l'esame",
+          "answer": "the exam"
+        },
+        {
+          "id": "iv2_stipendio",
+          "prompt": "lo stipendio",
+          "answer": "the salary"
+        },
+        {
+          "id": "iv2_capo",
+          "prompt": "il capo",
+          "answer": "the boss"
+        },
+        {
+          "id": "iv2_ferie",
+          "prompt": "le ferie",
+          "answer": "the paid holidays"
+        },
+        {
+          "id": "iv2_colloquio",
+          "prompt": "il colloquio",
+          "answer": "the interview"
+        }
+      ]
+    },
+    {
+      "id": "iv2_house",
+      "title": "House and Home",
+      "description": "La casa. (A2)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "iv2_affitto",
+          "prompt": "l'affitto",
+          "answer": "the rent"
+        },
+        {
+          "id": "iv2_vicino",
+          "prompt": "il vicino",
+          "answer": "the neighbour"
+        },
+        {
+          "id": "iv2_giardino",
+          "prompt": "il giardino",
+          "answer": "the garden"
+        },
+        {
+          "id": "iv2_chiave",
+          "prompt": "la chiave",
+          "answer": "the key"
+        },
+        {
+          "id": "iv2_scale",
+          "prompt": "le scale",
+          "answer": "the stairs"
+        },
+        {
+          "id": "iv2_frigorifero",
+          "prompt": "il frigorifero",
+          "answer": "the fridge"
+        },
+        {
+          "id": "iv2_divano",
+          "prompt": "il divano",
+          "answer": "the sofa"
+        },
+        {
+          "id": "iv2_balcone",
+          "prompt": "il balcone",
+          "answer": "the balcony"
+        },
+        {
+          "id": "iv2_traslocare",
+          "prompt": "traslocare",
+          "answer": "to move house"
+        },
+        {
+          "id": "iv2_pulire",
+          "prompt": "pulire",
+          "answer": "to clean"
+        }
+      ]
+    }
+  ]
+}

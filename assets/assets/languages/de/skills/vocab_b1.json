@@ -1,0 +1,396 @@
+{
+  "id": "vocab_b1",
+  "name": "Wider Words",
+  "concept": "Media, environment, feelings, society (B1)",
+  "description": "Words to give opinions and talk about the world: news, nature, relationships and the town hall.",
+  "icon": "book",
+  "color": "#588157",
+  "requires": {
+    "vocab_a2": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Reader",
+      "label": "Title: Reader"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Commentator",
+      "label": "Title: Commentator"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Topics",
+      "label": "Title: Master of Topics"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "dv3_media",
+      "title": "Media",
+      "description": "Medien. (B1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "dv3_nachrichten",
+          "prompt": "die Nachrichten",
+          "answer": "the news"
+        },
+        {
+          "id": "dv3_sendung",
+          "prompt": "die Sendung",
+          "answer": "the programme (TV)"
+        },
+        {
+          "id": "dv3_artikel",
+          "prompt": "der Artikel",
+          "answer": "the article"
+        },
+        {
+          "id": "dv3_werbung",
+          "prompt": "die Werbung",
+          "answer": "the advertising"
+        },
+        {
+          "id": "dv3_zuschauer",
+          "prompt": "der Zuschauer",
+          "answer": "the viewer"
+        },
+        {
+          "id": "dv3_bericht",
+          "prompt": "der Bericht",
+          "answer": "the report"
+        },
+        {
+          "id": "dv3_meinung",
+          "prompt": "die Meinung",
+          "answer": "the opinion"
+        },
+        {
+          "id": "dv3_ueberschrift",
+          "prompt": "die Überschrift",
+          "answer": "the headline"
+        },
+        {
+          "id": "dv3_veroeffentlichen",
+          "prompt": "veröffentlichen",
+          "answer": "to publish"
+        },
+        {
+          "id": "dv3_herunterladen",
+          "prompt": "herunterladen",
+          "answer": "to download"
+        }
+      ]
+    },
+    {
+      "id": "dv3_nature",
+      "title": "Environment",
+      "description": "Umwelt. (B1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "dv3_umwelt",
+          "prompt": "die Umwelt",
+          "answer": "the environment"
+        },
+        {
+          "id": "dv3_klima",
+          "prompt": "das Klima",
+          "answer": "the climate"
+        },
+        {
+          "id": "dv3_muell",
+          "prompt": "der Müll",
+          "answer": "the rubbish"
+        },
+        {
+          "id": "dv3_energie",
+          "prompt": "die Energie",
+          "answer": "the energy"
+        },
+        {
+          "id": "dv3_wald",
+          "prompt": "der Wald",
+          "answer": "the forest"
+        },
+        {
+          "id": "dv3_fluss",
+          "prompt": "der Fluss",
+          "answer": "the river"
+        },
+        {
+          "id": "dv3_tier",
+          "prompt": "das Tier",
+          "answer": "the animal"
+        },
+        {
+          "id": "dv3_trennen",
+          "prompt": "Müll trennen",
+          "answer": "to sort rubbish for recycling"
+        },
+        {
+          "id": "dv3_schuetzen",
+          "prompt": "schützen",
+          "answer": "to protect"
+        },
+        {
+          "id": "dv3_verschmutzung",
+          "prompt": "die Verschmutzung",
+          "answer": "the pollution"
+        }
+      ]
+    },
+    {
+      "id": "dv3_feelings",
+      "title": "Feelings and Relationships",
+      "description": "Gefühle. (B1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "dv3_gefuehl",
+          "prompt": "das Gefühl",
+          "answer": "the feeling"
+        },
+        {
+          "id": "dv3_angst",
+          "prompt": "die Angst",
+          "answer": "the fear"
+        },
+        {
+          "id": "dv3_sorge",
+          "prompt": "die Sorge",
+          "answer": "the worry"
+        },
+        {
+          "id": "dv3_stolz",
+          "prompt": "stolz",
+          "answer": "proud"
+        },
+        {
+          "id": "dv3_eifersuechtig",
+          "prompt": "eifersüchtig",
+          "answer": "jealous"
+        },
+        {
+          "id": "dv3_enttaeuscht",
+          "prompt": "enttäuscht",
+          "answer": "disappointed"
+        },
+        {
+          "id": "dv3_verliebt",
+          "prompt": "verliebt",
+          "answer": "in love"
+        },
+        {
+          "id": "dv3_streiten",
+          "prompt": "sich streiten",
+          "answer": "to argue"
+        },
+        {
+          "id": "dv3_vertrauen",
+          "prompt": "vertrauen",
+          "answer": "to trust"
+        },
+        {
+          "id": "dv3_heiraten",
+          "prompt": "heiraten",
+          "answer": "to marry"
+        }
+      ]
+    },
+    {
+      "id": "dv3_society",
+      "title": "Society and Officialdom",
+      "description": "Ämter. (B1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "dv3_amt",
+          "prompt": "das Amt",
+          "answer": "the (government) office"
+        },
+        {
+          "id": "dv3_formular",
+          "prompt": "das Formular",
+          "answer": "the form"
+        },
+        {
+          "id": "dv3_antrag",
+          "prompt": "der Antrag",
+          "answer": "the application"
+        },
+        {
+          "id": "dv3_ausweis",
+          "prompt": "der Ausweis",
+          "answer": "the ID card"
+        },
+        {
+          "id": "dv3_termin",
+          "prompt": "der Termin",
+          "answer": "the appointment"
+        },
+        {
+          "id": "dv3_anmelden",
+          "prompt": "sich anmelden",
+          "answer": "to register"
+        },
+        {
+          "id": "dv3_unterschreiben",
+          "prompt": "unterschreiben",
+          "answer": "to sign"
+        },
+        {
+          "id": "dv3_versicherung",
+          "prompt": "die Versicherung",
+          "answer": "the insurance"
+        },
+        {
+          "id": "dv3_steuer",
+          "prompt": "die Steuer",
+          "answer": "the tax"
+        },
+        {
+          "id": "dv3_buerger",
+          "prompt": "der Bürger",
+          "answer": "the citizen"
+        }
+      ]
+    },
+    {
+      "id": "dv3_opinion",
+      "title": "Giving Opinions",
+      "description": "Meinungen. (B1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "dv3_meiner_meinung",
+          "prompt": "meiner Meinung nach",
+          "answer": "in my opinion"
+        },
+        {
+          "id": "dv3_ich_finde",
+          "prompt": "ich finde, dass",
+          "answer": "I think that"
+        },
+        {
+          "id": "dv3_einverstanden",
+          "prompt": "einverstanden",
+          "answer": "agreed"
+        },
+        {
+          "id": "dv3_vorteil",
+          "prompt": "der Vorteil",
+          "answer": "the advantage"
+        },
+        {
+          "id": "dv3_nachteil",
+          "prompt": "der Nachteil",
+          "answer": "the disadvantage"
+        },
+        {
+          "id": "dv3_einerseits",
+          "prompt": "einerseits … andererseits",
+          "answer": "on the one hand … on the other"
+        },
+        {
+          "id": "dv3_es_kommt_darauf_an",
+          "prompt": "es kommt darauf an",
+          "answer": "it depends"
+        },
+        {
+          "id": "dv3_ueberzeugt",
+          "prompt": "überzeugt",
+          "answer": "convinced"
+        },
+        {
+          "id": "dv3_zustimmen",
+          "prompt": "zustimmen",
+          "answer": "to agree"
+        },
+        {
+          "id": "dv3_ablehnen",
+          "prompt": "ablehnen",
+          "answer": "to reject"
+        }
+      ]
+    }
+  ]
+}

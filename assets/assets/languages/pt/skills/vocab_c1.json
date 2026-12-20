@@ -1,0 +1,593 @@
+{
+  "id": "vocab_c1",
+  "name": "Advanced Vocabulary",
+  "concept": "Abstract words, proverbs and regional Portuguese (C1)",
+  "description": "The words of essays and sharp conversation, the proverbs everyone knows, and how Rio, São Paulo, the Northeast and Lisbon talk.",
+  "icon": "book",
+  "color": "#1A6B5C",
+  "requires": {
+    "vocab_b2": 15
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Erudite",
+      "label": "Title: Erudite"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Polyglot",
+      "label": "Title: Polyglot"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Lexicon",
+      "label": "Title: Master of the Lexicon"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pv5_abstract",
+      "title": "Abstract Nouns",
+      "description": "Conceitos. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pv5_abordagem",
+          "prompt": "a abordagem",
+          "answer": "the approach"
+        },
+        {
+          "id": "pv5_contexto",
+          "prompt": "o contexto",
+          "answer": "the context"
+        },
+        {
+          "id": "pv5_reivindicacao",
+          "prompt": "a reivindicação",
+          "answer": "the demand; the claim"
+        },
+        {
+          "id": "pv5_criterio",
+          "prompt": "o critério",
+          "answer": "the criterion"
+        },
+        {
+          "id": "pv5_alcance",
+          "prompt": "o alcance",
+          "answer": "the scope; the reach"
+        },
+        {
+          "id": "pv5_contradicao",
+          "prompt": "a contradição",
+          "answer": "the contradiction"
+        },
+        {
+          "id": "pv5_ressalva",
+          "prompt": "a ressalva",
+          "answer": "the reservation; the caveat"
+        },
+        {
+          "id": "pv5_ponto_de_vista",
+          "prompt": "o ponto de vista",
+          "answer": "the point of view"
+        },
+        {
+          "id": "pv5_pressuposto",
+          "prompt": "o pressuposto",
+          "answer": "the premise"
+        },
+        {
+          "id": "pv5_transformacao",
+          "prompt": "a transformação",
+          "answer": "the transformation"
+        }
+      ]
+    },
+    {
+      "id": "pv5_verbs",
+      "title": "Precise Verbs",
+      "description": "Verbos. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "pv5_enfrentar",
+          "prompt": "enfrentar",
+          "answer": "to face; to tackle"
+        },
+        {
+          "id": "pv5_levar_em_conta",
+          "prompt": "levar em conta",
+          "answer": "to take into account"
+        },
+        {
+          "id": "pv5_comprometer",
+          "prompt": "comprometer",
+          "answer": "to compromise; to jeopardise"
+        },
+        {
+          "id": "pv5_salientar",
+          "prompt": "salientar",
+          "answer": "to emphasise"
+        },
+        {
+          "id": "pv5_esclarecer",
+          "prompt": "esclarecer",
+          "answer": "to clarify"
+        },
+        {
+          "id": "pv5_acarretar",
+          "prompt": "acarretar",
+          "answer": "to entail; to bring about"
+        },
+        {
+          "id": "pv5_assegurar",
+          "prompt": "assegurar",
+          "answer": "to ensure"
+        },
+        {
+          "id": "pv5_abrir_mao",
+          "prompt": "abrir mão de",
+          "answer": "to give up; to forgo"
+        },
+        {
+          "id": "pv5_defender",
+          "prompt": "defender",
+          "answer": "to advocate; to defend"
+        },
+        {
+          "id": "pv5_admitir",
+          "prompt": "admitir",
+          "answer": "to admit"
+        }
+      ]
+    },
+    {
+      "id": "pv5_adj",
+      "title": "Sharp Adjectives",
+      "description": "Adjetivos. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pv5_sustentavel",
+          "prompt": "sustentável",
+          "answer": "sustainable"
+        },
+        {
+          "id": "pv5_inequivoco",
+          "prompt": "inequívoco",
+          "answer": "unequivocal"
+        },
+        {
+          "id": "pv5_ambiguo",
+          "prompt": "ambíguo",
+          "answer": "ambiguous"
+        },
+        {
+          "id": "pv5_imprescindivel",
+          "prompt": "imprescindível",
+          "answer": "indispensable"
+        },
+        {
+          "id": "pv5_questionavel",
+          "prompt": "questionável",
+          "answer": "questionable"
+        },
+        {
+          "id": "pv5_decisivo",
+          "prompt": "decisivo",
+          "answer": "decisive"
+        },
+        {
+          "id": "pv5_consideravel",
+          "prompt": "considerável",
+          "answer": "considerable"
+        },
+        {
+          "id": "pv5_provisorio",
+          "prompt": "provisório",
+          "answer": "provisional"
+        },
+        {
+          "id": "pv5_polemico",
+          "prompt": "polêmico",
+          "answer": "controversial"
+        },
+        {
+          "id": "pv5_imparcial",
+          "prompt": "imparcial",
+          "answer": "impartial"
+        }
+      ]
+    },
+    {
+      "id": "pv5_proverbs",
+      "title": "Proverbs",
+      "description": "Provérbios. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pv5_errando",
+          "prompt": "É errando que se aprende.",
+          "answer": "You learn from your mistakes."
+        },
+        {
+          "id": "pv5_deus_ajuda",
+          "prompt": "Deus ajuda quem cedo madruga.",
+          "answer": "The early bird catches the worm."
+        },
+        {
+          "id": "pv5_devagar",
+          "prompt": "Devagar se vai ao longe.",
+          "answer": "Slow and steady wins the race."
+        },
+        {
+          "id": "pv5_falar_e_facil",
+          "prompt": "Falar é fácil, fazer é que são elas.",
+          "answer": "Easier said than done."
+        },
+        {
+          "id": "pv5_antes_tarde",
+          "prompt": "Antes tarde do que nunca.",
+          "answer": "Better late than never."
+        },
+        {
+          "id": "pv5_cao_que_ladra",
+          "prompt": "Cão que ladra não morde.",
+          "answer": "His bark is worse than his bite."
+        },
+        {
+          "id": "pv5_agua_mole",
+          "prompt": "Água mole em pedra dura, tanto bate até que fura.",
+          "answer": "Persistence pays off."
+        },
+        {
+          "id": "pv5_quem_ve_cara",
+          "prompt": "Quem vê cara não vê coração.",
+          "answer": "Don't judge a book by its cover."
+        },
+        {
+          "id": "pv5_filho_de_peixe",
+          "prompt": "Filho de peixe, peixinho é.",
+          "answer": "Like father, like son."
+        },
+        {
+          "id": "pv5_mentira",
+          "prompt": "A mentira tem perna curta.",
+          "answer": "Lies will be found out."
+        }
+      ]
+    },
+    {
+      "id": "pv5_idioms",
+      "title": "More Idioms",
+      "description": "Expressões. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pv5_gato_por_lebre",
+          "prompt": "comprar gato por lebre",
+          "answer": "to be swindled"
+        },
+        {
+          "id": "pv5_por_a_mao",
+          "prompt": "pôr a mão no fogo",
+          "answer": "to vouch for someone"
+        },
+        {
+          "id": "pv5_problema_seu",
+          "prompt": "Isso é problema seu.",
+          "answer": "That's your problem."
+        },
+        {
+          "id": "pv5_dar_com_os_burros",
+          "prompt": "dar com os burros n'água",
+          "answer": "to fail; to come to nothing"
+        },
+        {
+          "id": "pv5_lavar_roupa_suja",
+          "prompt": "lavar a roupa suja",
+          "answer": "to air dirty laundry"
+        },
+        {
+          "id": "pv5_engolir_sapo",
+          "prompt": "engolir sapo",
+          "answer": "to swallow your pride"
+        },
+        {
+          "id": "pv5_grego",
+          "prompt": "Isso para mim é grego.",
+          "answer": "It's all Greek to me."
+        },
+        {
+          "id": "pv5_no_ar",
+          "prompt": "ficar a ver navios",
+          "answer": "to be left empty-handed"
+        },
+        {
+          "id": "pv5_no_nó",
+          "prompt": "ter um nó na garganta",
+          "answer": "to have a lump in your throat"
+        },
+        {
+          "id": "pv5_x_da_questao",
+          "prompt": "o x da questão",
+          "answer": "the heart of the matter"
+        }
+      ]
+    },
+    {
+      "id": "pv5_regional",
+      "title": "Regional Portuguese",
+      "description": "Rio, São Paulo, Nordeste, Lisboa. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pv5_mermao",
+          "prompt": "mermão",
+          "answer": "mate; bro (Rio)"
+        },
+        {
+          "id": "pv5_maneiro",
+          "prompt": "maneiro",
+          "answer": "cool (Rio)"
+        },
+        {
+          "id": "pv5_meu",
+          "prompt": "meu",
+          "answer": "dude (São Paulo)"
+        },
+        {
+          "id": "pv5_mano",
+          "prompt": "mano",
+          "answer": "bro (São Paulo)"
+        },
+        {
+          "id": "pv5_oxe",
+          "prompt": "Oxe!",
+          "answer": "Huh? Whoa! (Northeast)"
+        },
+        {
+          "id": "pv5_arretado",
+          "prompt": "arretado",
+          "answer": "great; awesome (Northeast)"
+        },
+        {
+          "id": "pv5_bah",
+          "prompt": "Bah!",
+          "answer": "Wow! Gosh! (South)"
+        },
+        {
+          "id": "pv5_tche",
+          "prompt": "tchê",
+          "answer": "mate (South)"
+        },
+        {
+          "id": "pv5_gajo",
+          "prompt": "o gajo",
+          "answer": "the guy (Portugal)"
+        },
+        {
+          "id": "pv5_porreiro",
+          "prompt": "porreiro",
+          "answer": "great; cool (Portugal)"
+        }
+      ]
+    },
+    {
+      "id": "pv5_formal",
+      "title": "Bureaucratic Words",
+      "description": "Juridiquês. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "pv5_supracitado",
+          "prompt": "supracitado",
+          "answer": "the aforementioned"
+        },
+        {
+          "id": "pv5_mediante",
+          "prompt": "mediante",
+          "answer": "upon; by means of"
+        },
+        {
+          "id": "pv5_conforme",
+          "prompt": "conforme",
+          "answer": "in accordance with"
+        },
+        {
+          "id": "pv5_tendo_em_vista",
+          "prompt": "tendo em vista",
+          "answer": "in view of"
+        },
+        {
+          "id": "pv5_impreterivelmente",
+          "prompt": "impreterivelmente",
+          "answer": "without fail"
+        },
+        {
+          "id": "pv5_ademais",
+          "prompt": "ademais",
+          "answer": "furthermore"
+        },
+        {
+          "id": "pv5_outrossim",
+          "prompt": "outrossim",
+          "answer": "likewise; moreover"
+        },
+        {
+          "id": "pv5_destarte",
+          "prompt": "destarte",
+          "answer": "thus; in this way"
+        },
+        {
+          "id": "pv5_prazo",
+          "prompt": "o prazo",
+          "answer": "the deadline"
+        },
+        {
+          "id": "pv5_deferir",
+          "prompt": "deferir",
+          "answer": "to grant (a request)"
+        }
+      ]
+    },
+    {
+      "id": "pv5_feelings",
+      "title": "Untranslatable Words",
+      "description": "Palavras especiais. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pv5_saudade_c1",
+          "prompt": "matar a saudade",
+          "answer": "to catch up after missing someone"
+        },
+        {
+          "id": "pv5_cafune",
+          "prompt": "o cafuné",
+          "answer": "running fingers through someone's hair"
+        },
+        {
+          "id": "pv5_desenrascar",
+          "prompt": "desenrascar",
+          "answer": "to improvise your way out (Portugal)"
+        },
+        {
+          "id": "pv5_jeitinho",
+          "prompt": "o jeitinho",
+          "answer": "a clever way round the rules (Brazil)"
+        },
+        {
+          "id": "pv5_xodo",
+          "prompt": "o xodó",
+          "answer": "sweetheart; favourite"
+        },
+        {
+          "id": "pv5_fossa",
+          "prompt": "estar na fossa",
+          "answer": "to be down in the dumps"
+        },
+        {
+          "id": "pv5_cafona",
+          "prompt": "cafona",
+          "answer": "tacky"
+        },
+        {
+          "id": "pv5_desbundar",
+          "prompt": "desbundar",
+          "answer": "to let loose"
+        },
+        {
+          "id": "pv5_gambiarra",
+          "prompt": "a gambiarra",
+          "answer": "a makeshift fix"
+        },
+        {
+          "id": "pv5_sobremesa_c1",
+          "prompt": "a lombeira",
+          "answer": "the sleepiness after a big meal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,565 @@
+{
+  "id": "present",
+  "name": "Present Tense",
+  "concept": "Regular verbs: -e, -st, -t, -en",
+  "description": "Take the -en off and add the ending: ich spiele, du spielst, er spielt, wir spielen.",
+  "icon": "verb",
+  "color": "#3FA7D6",
+  "requires": {
+    "sein_haben": 6
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Doer",
+      "label": "Title: Doer"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Conjugator",
+      "label": "Title: Conjugator"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Present",
+      "label": "Title: Master of the Present"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pres_endings",
+      "title": "The Endings",
+      "description": "spielen, wohnen, machen. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pres_ich_spiele",
+          "prompt": "I play",
+          "answer": "ich spiele",
+          "audio": "ich spiele",
+          "meaning": "ich: -e",
+          "example": "Ich spiele Fußball.",
+          "exampleMeaning": "I play football.",
+          "cloze": "Ich [spiele] Fußball.",
+          "clozeOptions": [
+            "spielst",
+            "spielt"
+          ],
+          "clozeMeaning": "I play football."
+        },
+        {
+          "id": "pres_du_wohnst",
+          "prompt": "you live (du)",
+          "answer": "du wohnst",
+          "audio": "du wohnst",
+          "meaning": "du: -st",
+          "example": "Wo wohnst du?",
+          "exampleMeaning": "Where do you live?",
+          "cloze": "Wo [wohnst] du?",
+          "clozeOptions": [
+            "wohne",
+            "wohnt"
+          ],
+          "clozeMeaning": "Where do you live?"
+        },
+        {
+          "id": "pres_er_macht",
+          "prompt": "he does; he makes",
+          "answer": "er macht",
+          "audio": "er macht",
+          "meaning": "er, sie, es: -t",
+          "example": "Was macht er?",
+          "exampleMeaning": "What is he doing?",
+          "cloze": "Was [macht] er?",
+          "clozeOptions": [
+            "machst",
+            "mache"
+          ],
+          "clozeMeaning": "What is he doing?"
+        },
+        {
+          "id": "pres_wir_lernen",
+          "prompt": "we learn",
+          "answer": "wir lernen",
+          "audio": "wir lernen",
+          "meaning": "wir: -en",
+          "example": "Wir lernen Deutsch.",
+          "exampleMeaning": "We're learning German.",
+          "cloze": "Wir [lernen] Deutsch.",
+          "clozeOptions": [
+            "lernt",
+            "lerne"
+          ],
+          "clozeMeaning": "We're learning German."
+        },
+        {
+          "id": "pres_ihr_kauft",
+          "prompt": "you buy (you all)",
+          "answer": "ihr kauft",
+          "audio": "ihr kauft",
+          "meaning": "ihr: -t",
+          "example": "Was kauft ihr?",
+          "exampleMeaning": "What are you buying?",
+          "cloze": "Was [kauft] ihr?",
+          "clozeOptions": [
+            "kaufen",
+            "kaufst"
+          ],
+          "clozeMeaning": "What are you buying?"
+        },
+        {
+          "id": "pres_sie_arbeiten",
+          "prompt": "they work",
+          "answer": "sie arbeiten",
+          "audio": "sie arbeiten",
+          "meaning": "sie (they): -en",
+          "example": "Sie arbeiten viel.",
+          "exampleMeaning": "They work a lot.",
+          "cloze": "Sie [arbeiten] viel.",
+          "clozeOptions": [
+            "arbeitet",
+            "arbeite"
+          ],
+          "clozeMeaning": "They work a lot."
+        }
+      ]
+    },
+    {
+      "id": "pres_verbs",
+      "title": "Common Verbs",
+      "description": "Everyday actions. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "pres_trinke",
+          "prompt": "I drink",
+          "answer": "ich trinke",
+          "audio": "ich trinke",
+          "example": "Ich trinke Wasser.",
+          "exampleMeaning": "I drink water.",
+          "cloze": "Ich [trinke] Wasser.",
+          "clozeOptions": [
+            "trinkt",
+            "trinken"
+          ],
+          "clozeMeaning": "I drink water."
+        },
+        {
+          "id": "pres_kommst",
+          "prompt": "you come (du)",
+          "answer": "du kommst",
+          "audio": "du kommst",
+          "example": "Woher kommst du?",
+          "exampleMeaning": "Where are you from?",
+          "cloze": "Woher [kommst] du?",
+          "clozeOptions": [
+            "komme",
+            "kommt"
+          ],
+          "clozeMeaning": "Where are you from?"
+        },
+        {
+          "id": "pres_geht",
+          "prompt": "she goes",
+          "answer": "sie geht",
+          "audio": "sie geht",
+          "example": "Sie geht nach Hause.",
+          "exampleMeaning": "She's going home.",
+          "cloze": "Sie [geht] nach Hause.",
+          "clozeOptions": [
+            "gehst",
+            "gehe"
+          ],
+          "clozeMeaning": "She's going home."
+        },
+        {
+          "id": "pres_hoeren",
+          "prompt": "we listen; we hear",
+          "answer": "wir hören",
+          "audio": "wir hören",
+          "example": "Wir hören Musik.",
+          "exampleMeaning": "We listen to music.",
+          "cloze": "Wir [hören] Musik.",
+          "clozeOptions": [
+            "hört",
+            "höre"
+          ],
+          "clozeMeaning": "We listen to music."
+        },
+        {
+          "id": "pres_kocht",
+          "prompt": "he cooks",
+          "answer": "er kocht",
+          "audio": "er kocht",
+          "example": "Er kocht gern.",
+          "exampleMeaning": "He likes cooking.",
+          "cloze": "Er [kocht] gern.",
+          "clozeOptions": [
+            "kochst",
+            "koche"
+          ],
+          "clozeMeaning": "He likes cooking."
+        },
+        {
+          "id": "pres_gern",
+          "prompt": "gladly (to like doing)",
+          "answer": "gern",
+          "audio": "gern",
+          "meaning": "verb + gern: to like doing it",
+          "example": "Ich lese gern.",
+          "exampleMeaning": "I like reading.",
+          "cloze": "Ich lese [gern].",
+          "clozeOptions": [
+            "viel",
+            "sehr"
+          ],
+          "clozeMeaning": "I like reading."
+        }
+      ]
+    },
+    {
+      "id": "pres_vocab",
+      "title": "Verbs to Know",
+      "description": "Infinitives. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pres_schlafen",
+          "prompt": "schlafen",
+          "answer": "to sleep"
+        },
+        {
+          "id": "pres_essen",
+          "prompt": "essen",
+          "answer": "to eat"
+        },
+        {
+          "id": "pres_sagen",
+          "prompt": "sagen",
+          "answer": "to say"
+        },
+        {
+          "id": "pres_fragen",
+          "prompt": "fragen",
+          "answer": "to ask"
+        },
+        {
+          "id": "pres_suchen",
+          "prompt": "suchen",
+          "answer": "to look for"
+        },
+        {
+          "id": "pres_finden",
+          "prompt": "finden",
+          "answer": "to find"
+        },
+        {
+          "id": "pres_brauchen",
+          "prompt": "brauchen",
+          "answer": "to need"
+        },
+        {
+          "id": "pres_verstehen",
+          "prompt": "verstehen",
+          "answer": "to understand"
+        },
+        {
+          "id": "pres_bezahlen",
+          "prompt": "bezahlen",
+          "answer": "to pay"
+        },
+        {
+          "id": "pres_warten",
+          "prompt": "warten",
+          "answer": "to wait"
+        }
+      ]
+    },
+    {
+      "id": "pres_trennbar",
+      "title": "Separable Verbs",
+      "description": "The prefix goes to the end. (A2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pres_rufe_an",
+          "prompt": "I call (on the phone)",
+          "answer": "ich rufe an",
+          "audio": "ich rufe an",
+          "meaning": "anrufen: ich rufe … an",
+          "example": "Ich rufe dich morgen an.",
+          "exampleMeaning": "I'll call you tomorrow.",
+          "cloze": "Ich rufe dich morgen [an].",
+          "clozeOptions": [
+            "auf",
+            "ein"
+          ],
+          "clozeMeaning": "I'll call you tomorrow."
+        },
+        {
+          "id": "pres_kaufe_ein",
+          "prompt": "I go shopping",
+          "answer": "ich kaufe ein",
+          "audio": "ich kaufe ein",
+          "meaning": "einkaufen",
+          "example": "Ich kaufe im Supermarkt ein.",
+          "exampleMeaning": "I do my shopping at the supermarket.",
+          "cloze": "Ich kaufe im Supermarkt [ein].",
+          "clozeOptions": [
+            "an",
+            "mit"
+          ],
+          "clozeMeaning": "I do my shopping at the supermarket."
+        },
+        {
+          "id": "pres_kommst_mit",
+          "prompt": "are you coming along (du)",
+          "answer": "kommst du mit",
+          "audio": "kommst du mit",
+          "meaning": "mitkommen",
+          "example": "Wir gehen ins Kino. Kommst du mit?",
+          "exampleMeaning": "We're going to the cinema. Are you coming?",
+          "cloze": "Wir gehen ins Kino. Kommst du [mit]?",
+          "clozeOptions": [
+            "an",
+            "zu"
+          ],
+          "clozeMeaning": "We're going to the cinema. Are you coming?"
+        },
+        {
+          "id": "pres_faengt_an",
+          "prompt": "starts",
+          "answer": "fängt an",
+          "audio": "fängt an",
+          "meaning": "anfangen: a → ä",
+          "example": "Der Film fängt um acht an.",
+          "exampleMeaning": "The film starts at eight.",
+          "cloze": "Der Film [fängt] um acht an.",
+          "clozeOptions": [
+            "fangt",
+            "fange"
+          ],
+          "clozeMeaning": "The film starts at eight."
+        },
+        {
+          "id": "pres_macht_zu",
+          "prompt": "closes",
+          "answer": "macht zu",
+          "audio": "macht zu",
+          "meaning": "zumachen",
+          "example": "Der Laden macht um sechs zu.",
+          "exampleMeaning": "The shop closes at six.",
+          "cloze": "Der Laden macht um sechs [zu].",
+          "clozeOptions": [
+            "auf",
+            "an"
+          ],
+          "clozeMeaning": "The shop closes at six."
+        },
+        {
+          "id": "pres_sieht_fern",
+          "prompt": "watches TV",
+          "answer": "sieht fern",
+          "audio": "sieht fern",
+          "meaning": "fernsehen",
+          "example": "Mein Vater sieht jeden Abend fern.",
+          "exampleMeaning": "My father watches TV every evening.",
+          "cloze": "Mein Vater sieht jeden Abend [fern].",
+          "clozeOptions": [
+            "an",
+            "zu"
+          ],
+          "clozeMeaning": "My father watches TV every evening."
+        }
+      ]
+    },
+    {
+      "id": "pres_reflexiv",
+      "title": "Reflexive Verbs",
+      "description": "sich freuen, sich fühlen. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pres_freue_mich",
+          "prompt": "I'm glad; I'm looking forward",
+          "answer": "ich freue mich",
+          "audio": "ich freue mich",
+          "meaning": "sich freuen auf: look forward to",
+          "example": "Ich freue mich auf den Urlaub.",
+          "exampleMeaning": "I'm looking forward to the holiday.",
+          "cloze": "Ich freue [mich] auf den Urlaub.",
+          "clozeOptions": [
+            "mir",
+            "sich"
+          ],
+          "clozeMeaning": "I'm looking forward to the holiday."
+        },
+        {
+          "id": "pres_fuehlst_dich",
+          "prompt": "do you feel (du)",
+          "answer": "fühlst du dich",
+          "audio": "fühlst du dich",
+          "example": "Wie fühlst du dich heute?",
+          "exampleMeaning": "How do you feel today?",
+          "cloze": "Wie fühlst du [dich] heute?",
+          "clozeOptions": [
+            "dir",
+            "sich"
+          ],
+          "clozeMeaning": "How do you feel today?"
+        },
+        {
+          "id": "pres_sich_erinnern",
+          "prompt": "he remembers",
+          "answer": "er erinnert sich",
+          "audio": "er erinnert sich",
+          "meaning": "sich erinnern an",
+          "example": "Er erinnert sich an seine Kindheit.",
+          "exampleMeaning": "He remembers his childhood.",
+          "cloze": "Er erinnert [sich] an seine Kindheit.",
+          "clozeOptions": [
+            "ihn",
+            "ihm"
+          ],
+          "clozeMeaning": "He remembers his childhood."
+        },
+        {
+          "id": "pres_beeilen",
+          "prompt": "Hurry up! (du)",
+          "answer": "Beeil dich",
+          "audio": "Beeil dich",
+          "meaning": "sich beeilen",
+          "example": "Beeil dich, der Zug fährt gleich!",
+          "exampleMeaning": "Hurry up, the train's about to leave!",
+          "cloze": "Beeil [dich], der Zug fährt gleich!",
+          "clozeOptions": [
+            "dir",
+            "sich"
+          ],
+          "clozeMeaning": "Hurry up, the train's about to leave!"
+        },
+        {
+          "id": "pres_wir_treffen_uns",
+          "prompt": "we're meeting",
+          "answer": "wir treffen uns",
+          "audio": "wir treffen uns",
+          "meaning": "sich treffen: meet up",
+          "example": "Wir treffen uns um acht.",
+          "exampleMeaning": "We're meeting at eight.",
+          "cloze": "Wir treffen [uns] um acht.",
+          "clozeOptions": [
+            "euch",
+            "sich"
+          ],
+          "clozeMeaning": "We're meeting at eight."
+        },
+        {
+          "id": "pres_putze_mir",
+          "prompt": "I brush my teeth",
+          "answer": "ich putze mir die Zähne",
+          "audio": "ich putze mir die Zähne",
+          "meaning": "with an object: mir",
+          "example": "Ich putze mir die Zähne.",
+          "exampleMeaning": "I brush my teeth.",
+          "cloze": "Ich putze [mir] die Zähne.",
+          "clozeOptions": [
+            "mich",
+            "sich"
+          ],
+          "clozeMeaning": "I brush my teeth."
+        }
+      ]
+    }
+  ]
+}

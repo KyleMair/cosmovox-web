@@ -1,0 +1,301 @@
+{
+  "id": "numbers",
+  "name": "Numbers and Time",
+  "concept": "Counting, days and clock times",
+  "description": "Numbers, the days of the week (segunda-feira: \"second fair\") and telling the time.",
+  "icon": "star",
+  "color": "#F4A261",
+  "requires": {
+    "basics": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Counter",
+      "label": "Title: Counter"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Timekeeper",
+      "label": "Title: Timekeeper"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Numbers",
+      "label": "Title: Master of Numbers"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "num_1_10",
+      "title": "One to Ten",
+      "description": "Counting. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "num_um",
+          "prompt": "um",
+          "answer": "one"
+        },
+        {
+          "id": "num_dois",
+          "prompt": "dois",
+          "answer": "two"
+        },
+        {
+          "id": "num_tres",
+          "prompt": "três",
+          "answer": "three"
+        },
+        {
+          "id": "num_quatro",
+          "prompt": "quatro",
+          "answer": "four"
+        },
+        {
+          "id": "num_cinco",
+          "prompt": "cinco",
+          "answer": "five"
+        },
+        {
+          "id": "num_seis",
+          "prompt": "seis",
+          "answer": "six"
+        },
+        {
+          "id": "num_sete",
+          "prompt": "sete",
+          "answer": "seven"
+        },
+        {
+          "id": "num_dez",
+          "prompt": "dez",
+          "answer": "ten"
+        }
+      ]
+    },
+    {
+      "id": "num_big",
+      "title": "Bigger Numbers",
+      "description": "From eleven up. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "num_onze",
+          "prompt": "onze",
+          "answer": "eleven"
+        },
+        {
+          "id": "num_doze",
+          "prompt": "doze",
+          "answer": "twelve"
+        },
+        {
+          "id": "num_vinte",
+          "prompt": "vinte",
+          "answer": "twenty"
+        },
+        {
+          "id": "num_vinte_e_um",
+          "prompt": "vinte e um",
+          "answer": "twenty-one"
+        },
+        {
+          "id": "num_trinta",
+          "prompt": "trinta",
+          "answer": "thirty"
+        },
+        {
+          "id": "num_cinquenta",
+          "prompt": "cinquenta",
+          "answer": "fifty"
+        },
+        {
+          "id": "num_cem",
+          "prompt": "cem",
+          "answer": "a hundred"
+        },
+        {
+          "id": "num_mil",
+          "prompt": "mil",
+          "answer": "a thousand"
+        }
+      ]
+    },
+    {
+      "id": "num_days",
+      "title": "Days of the Week",
+      "description": "segunda to domingo. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "num_segunda",
+          "prompt": "segunda-feira",
+          "answer": "Monday"
+        },
+        {
+          "id": "num_terca",
+          "prompt": "terça-feira",
+          "answer": "Tuesday"
+        },
+        {
+          "id": "num_quarta",
+          "prompt": "quarta-feira",
+          "answer": "Wednesday"
+        },
+        {
+          "id": "num_quinta",
+          "prompt": "quinta-feira",
+          "answer": "Thursday"
+        },
+        {
+          "id": "num_sexta",
+          "prompt": "sexta-feira",
+          "answer": "Friday"
+        },
+        {
+          "id": "num_sabado",
+          "prompt": "sábado",
+          "answer": "Saturday"
+        },
+        {
+          "id": "num_domingo",
+          "prompt": "domingo",
+          "answer": "Sunday"
+        },
+        {
+          "id": "num_fim_de_semana",
+          "prompt": "o fim de semana",
+          "answer": "the weekend"
+        }
+      ]
+    },
+    {
+      "id": "num_time",
+      "title": "Telling the Time",
+      "description": "Que horas são? (A1)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "num_sao_tres",
+          "prompt": "It's three o'clock",
+          "answer": "São três horas",
+          "audio": "São três horas"
+        },
+        {
+          "id": "num_e_uma",
+          "prompt": "It's one o'clock",
+          "answer": "É uma hora",
+          "audio": "É uma hora"
+        },
+        {
+          "id": "num_e_meia",
+          "prompt": "half past two",
+          "answer": "duas e meia",
+          "audio": "duas e meia"
+        },
+        {
+          "id": "num_e_quinze",
+          "prompt": "quarter past four",
+          "answer": "quatro e quinze",
+          "audio": "quatro e quinze"
+        },
+        {
+          "id": "num_quinze_para",
+          "prompt": "quarter to five",
+          "answer": "quinze para as cinco",
+          "audio": "quinze para as cinco"
+        },
+        {
+          "id": "num_as_oito",
+          "prompt": "at eight o'clock",
+          "answer": "às oito horas",
+          "audio": "às oito horas"
+        },
+        {
+          "id": "num_meio_dia",
+          "prompt": "midday",
+          "answer": "meio-dia",
+          "audio": "meio-dia"
+        },
+        {
+          "id": "num_dez_reais",
+          "prompt": "ten reais",
+          "answer": "dez reais",
+          "audio": "dez reais"
+        }
+      ]
+    }
+  ]
+}

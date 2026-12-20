@@ -1,0 +1,461 @@
+{
+  "id": "vocab_a2",
+  "name": "Everyday Words",
+  "concept": "Weather, body, clothes, travel, work (A2)",
+  "description": "The words for talking about your life: the weather, your health, what you wear, where you go and what you do.",
+  "icon": "book",
+  "color": "#7CB518",
+  "requires": {
+    "lexicon": 20
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Gatherer",
+      "label": "Title: Gatherer"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Wordsmith",
+      "label": "Title: Wordsmith"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Everyday",
+      "label": "Title: Master of the Everyday"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pv2_weather",
+      "title": "Weather and Seasons",
+      "description": "O tempo. (A2)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pv2_tempo",
+          "prompt": "o tempo",
+          "answer": "the weather; time"
+        },
+        {
+          "id": "pv2_chuva",
+          "prompt": "a chuva",
+          "answer": "the rain"
+        },
+        {
+          "id": "pv2_sol",
+          "prompt": "o sol",
+          "answer": "the sun"
+        },
+        {
+          "id": "pv2_vento",
+          "prompt": "o vento",
+          "answer": "the wind"
+        },
+        {
+          "id": "pv2_nuvem",
+          "prompt": "a nuvem",
+          "answer": "the cloud"
+        },
+        {
+          "id": "pv2_verao",
+          "prompt": "o verão",
+          "answer": "the summer"
+        },
+        {
+          "id": "pv2_inverno",
+          "prompt": "o inverno",
+          "answer": "the winter"
+        },
+        {
+          "id": "pv2_primavera",
+          "prompt": "a primavera",
+          "answer": "the spring"
+        },
+        {
+          "id": "pv2_outono",
+          "prompt": "o outono",
+          "answer": "the autumn"
+        },
+        {
+          "id": "pv2_calor",
+          "prompt": "o calor",
+          "answer": "the heat"
+        }
+      ]
+    },
+    {
+      "id": "pv2_body",
+      "title": "Body and Health",
+      "description": "O corpo. (A2)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "pv2_cabeca",
+          "prompt": "a cabeça",
+          "answer": "the head"
+        },
+        {
+          "id": "pv2_mao",
+          "prompt": "a mão",
+          "answer": "the hand"
+        },
+        {
+          "id": "pv2_perna",
+          "prompt": "a perna",
+          "answer": "the leg"
+        },
+        {
+          "id": "pv2_olho",
+          "prompt": "o olho",
+          "answer": "the eye"
+        },
+        {
+          "id": "pv2_barriga",
+          "prompt": "a barriga",
+          "answer": "the belly"
+        },
+        {
+          "id": "pv2_costas",
+          "prompt": "as costas",
+          "answer": "the back"
+        },
+        {
+          "id": "pv2_dor_de_cabeca",
+          "prompt": "a dor de cabeça",
+          "answer": "the headache"
+        },
+        {
+          "id": "pv2_febre",
+          "prompt": "a febre",
+          "answer": "the fever"
+        },
+        {
+          "id": "pv2_medico",
+          "prompt": "o médico",
+          "answer": "the doctor"
+        },
+        {
+          "id": "pv2_farmacia",
+          "prompt": "a farmácia",
+          "answer": "the pharmacy"
+        }
+      ]
+    },
+    {
+      "id": "pv2_clothes",
+      "title": "Clothes",
+      "description": "A roupa. (A2)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pv2_calca",
+          "prompt": "a calça",
+          "answer": "the trousers"
+        },
+        {
+          "id": "pv2_camisa",
+          "prompt": "a camisa",
+          "answer": "the shirt"
+        },
+        {
+          "id": "pv2_vestido",
+          "prompt": "o vestido",
+          "answer": "the dress"
+        },
+        {
+          "id": "pv2_jaqueta",
+          "prompt": "a jaqueta",
+          "answer": "the jacket"
+        },
+        {
+          "id": "pv2_sapatos",
+          "prompt": "os sapatos",
+          "answer": "the shoes"
+        },
+        {
+          "id": "pv2_saia",
+          "prompt": "a saia",
+          "answer": "the skirt"
+        },
+        {
+          "id": "pv2_bone",
+          "prompt": "o boné",
+          "answer": "the cap"
+        },
+        {
+          "id": "pv2_chinelo",
+          "prompt": "o chinelo",
+          "answer": "the flip-flop"
+        },
+        {
+          "id": "pv2_vestir",
+          "prompt": "vestir",
+          "answer": "to put on; to wear"
+        },
+        {
+          "id": "pv2_tamanho",
+          "prompt": "o tamanho",
+          "answer": "the size"
+        }
+      ]
+    },
+    {
+      "id": "pv2_travel",
+      "title": "Travel",
+      "description": "Viajar. (A2)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pv2_ferias",
+          "prompt": "as férias",
+          "answer": "the holidays"
+        },
+        {
+          "id": "pv2_viagem",
+          "prompt": "a viagem",
+          "answer": "the trip; the journey"
+        },
+        {
+          "id": "pv2_mala",
+          "prompt": "a mala",
+          "answer": "the suitcase"
+        },
+        {
+          "id": "pv2_passagem",
+          "prompt": "a passagem",
+          "answer": "the ticket"
+        },
+        {
+          "id": "pv2_aeroporto",
+          "prompt": "o aeroporto",
+          "answer": "the airport"
+        },
+        {
+          "id": "pv2_hotel",
+          "prompt": "o hotel",
+          "answer": "the hotel"
+        },
+        {
+          "id": "pv2_ilha",
+          "prompt": "a ilha",
+          "answer": "the island"
+        },
+        {
+          "id": "pv2_montanha",
+          "prompt": "a montanha",
+          "answer": "the mountain"
+        },
+        {
+          "id": "pv2_exterior",
+          "prompt": "o exterior",
+          "answer": "abroad"
+        },
+        {
+          "id": "pv2_saida",
+          "prompt": "a saída",
+          "answer": "the exit; the departure"
+        }
+      ]
+    },
+    {
+      "id": "pv2_work",
+      "title": "Work and Study",
+      "description": "Trabalho e escola. (A2)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pv2_profissao",
+          "prompt": "a profissão",
+          "answer": "the profession"
+        },
+        {
+          "id": "pv2_escritorio",
+          "prompt": "o escritório",
+          "answer": "the office"
+        },
+        {
+          "id": "pv2_colega",
+          "prompt": "o colega",
+          "answer": "the colleague"
+        },
+        {
+          "id": "pv2_reuniao",
+          "prompt": "a reunião",
+          "answer": "the meeting"
+        },
+        {
+          "id": "pv2_faculdade",
+          "prompt": "a faculdade",
+          "answer": "university; college"
+        },
+        {
+          "id": "pv2_prova",
+          "prompt": "a prova",
+          "answer": "the test; the exam"
+        },
+        {
+          "id": "pv2_salario",
+          "prompt": "o salário",
+          "answer": "the salary"
+        },
+        {
+          "id": "pv2_chefe",
+          "prompt": "o chefe",
+          "answer": "the boss"
+        },
+        {
+          "id": "pv2_emprego",
+          "prompt": "o emprego",
+          "answer": "the job; employment"
+        },
+        {
+          "id": "pv2_entrevista",
+          "prompt": "a entrevista",
+          "answer": "the interview"
+        }
+      ]
+    },
+    {
+      "id": "pv2_house",
+      "title": "House and Home",
+      "description": "A casa. (A2)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pv2_aluguel",
+          "prompt": "o aluguel",
+          "answer": "the rent"
+        },
+        {
+          "id": "pv2_vizinho",
+          "prompt": "o vizinho",
+          "answer": "the neighbour"
+        },
+        {
+          "id": "pv2_jardim",
+          "prompt": "o jardim",
+          "answer": "the garden"
+        },
+        {
+          "id": "pv2_chave",
+          "prompt": "a chave",
+          "answer": "the key"
+        },
+        {
+          "id": "pv2_escada",
+          "prompt": "a escada",
+          "answer": "the stairs"
+        },
+        {
+          "id": "pv2_geladeira",
+          "prompt": "a geladeira",
+          "answer": "the fridge"
+        },
+        {
+          "id": "pv2_sofa",
+          "prompt": "o sofá",
+          "answer": "the sofa"
+        },
+        {
+          "id": "pv2_varanda",
+          "prompt": "a varanda",
+          "answer": "the balcony"
+        },
+        {
+          "id": "pv2_mudar",
+          "prompt": "mudar de casa",
+          "answer": "to move house"
+        },
+        {
+          "id": "pv2_limpar",
+          "prompt": "limpar",
+          "answer": "to clean"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "id": "pluperfect",
+  "name": "Past Perfect & Telling Stories",
+  "concept": "Había comido, and narrating",
+  "description": "Había + participle for what had already happened, and the tools of a good story: de repente, mientras, al final.",
+  "icon": "verb",
+  "color": "#9B7FE0",
+  "requires": {
+    "perfect": 6
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Storyteller",
+      "label": "Title: Storyteller"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Narrator",
+      "label": "Title: Narrator"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Tales",
+      "label": "Title: Master of Tales"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "plu_forms",
+      "title": "Había + Participle",
+      "description": "Ya había salido. (B1)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "plu_habia_salido",
+          "prompt": "had already left",
+          "answer": "ya había salido",
+          "audio": "ya había salido",
+          "example": "Cuando llegué, el tren ya había salido.",
+          "exampleMeaning": "When I arrived, the train had already left.",
+          "cloze": "Cuando llegué, el tren ya [había] salido.",
+          "clozeOptions": [
+            "ha",
+            "hubo"
+          ],
+          "clozeMeaning": "When I arrived, the train had already left."
+        },
+        {
+          "id": "plu_habias_visto",
+          "prompt": "you had seen",
+          "answer": "habías visto",
+          "audio": "habías visto",
+          "example": "¿Nunca habías visto el mar?",
+          "exampleMeaning": "You'd never seen the sea?",
+          "cloze": "¿Nunca [habías] visto el mar?",
+          "clozeOptions": [
+            "has",
+            "habrás"
+          ],
+          "clozeMeaning": "You'd never seen the sea?"
+        },
+        {
+          "id": "plu_habiamos_comido",
+          "prompt": "we had eaten",
+          "answer": "habíamos comido",
+          "audio": "habíamos comido",
+          "example": "Ya habíamos comido cuando llamaste.",
+          "exampleMeaning": "We had already eaten when you called.",
+          "cloze": "Ya [habíamos] comido cuando llamaste.",
+          "clozeOptions": [
+            "hemos",
+            "habremos"
+          ],
+          "clozeMeaning": "We had already eaten when you called."
+        },
+        {
+          "id": "plu_habian_dicho",
+          "prompt": "they had told me",
+          "answer": "me habían dicho",
+          "audio": "me habían dicho",
+          "example": "Me habían dicho que era fácil.",
+          "exampleMeaning": "They had told me it was easy.",
+          "cloze": "Me habían [dicho] que era fácil.",
+          "clozeOptions": [
+            "decido",
+            "dicen"
+          ],
+          "clozeMeaning": "They had told me it was easy."
+        },
+        {
+          "id": "plu_nunca_habia",
+          "prompt": "had never been",
+          "answer": "nunca había estado",
+          "audio": "nunca había estado",
+          "example": "Nunca había estado tan nervioso.",
+          "exampleMeaning": "I'd never been so nervous.",
+          "cloze": "Nunca había [estado] tan nervioso.",
+          "clozeOptions": [
+            "sido",
+            "estaba"
+          ],
+          "clozeMeaning": "I'd never been so nervous."
+        },
+        {
+          "id": "plu_habia_olvidado",
+          "prompt": "I had forgotten",
+          "answer": "se me había olvidado",
+          "audio": "se me había olvidado",
+          "meaning": "olvidarse: it slipped my mind",
+          "example": "Se me había olvidado su nombre.",
+          "exampleMeaning": "I'd forgotten her name.",
+          "cloze": "Se me había [olvidado] su nombre.",
+          "clozeOptions": [
+            "olvidó",
+            "olvida"
+          ],
+          "clozeMeaning": "I'd forgotten her name."
+        }
+      ]
+    },
+    {
+      "id": "plu_story",
+      "title": "Storytelling Words",
+      "description": "De repente, mientras, al final. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "plu_de_repente",
+          "prompt": "suddenly",
+          "answer": "de repente",
+          "audio": "de repente",
+          "example": "De repente, se apagó la luz.",
+          "exampleMeaning": "Suddenly, the light went out.",
+          "cloze": "[De repente], se apagó la luz.",
+          "clozeOptions": [
+            "Al final",
+            "Mientras"
+          ],
+          "clozeMeaning": "Suddenly, the light went out."
+        },
+        {
+          "id": "plu_mientras",
+          "prompt": "while",
+          "answer": "mientras",
+          "audio": "mientras",
+          "meaning": "mientras + imperfect for the background",
+          "example": "Mientras cocinaba, sonó el teléfono.",
+          "exampleMeaning": "While I was cooking, the phone rang.",
+          "cloze": "[Mientras] cocinaba, sonó el teléfono.",
+          "clozeOptions": [
+            "De repente",
+            "Después"
+          ],
+          "clozeMeaning": "While I was cooking, the phone rang."
+        },
+        {
+          "id": "plu_al_final",
+          "prompt": "in the end",
+          "answer": "al final",
+          "audio": "al final",
+          "example": "Al final, todo salió bien.",
+          "exampleMeaning": "In the end, everything turned out fine.",
+          "cloze": "[Al final], todo salió bien.",
+          "clozeOptions": [
+            "De repente",
+            "Mientras"
+          ],
+          "clozeMeaning": "In the end, everything turned out fine."
+        },
+        {
+          "id": "plu_al_principio",
+          "prompt": "at first",
+          "answer": "al principio",
+          "audio": "al principio",
+          "example": "Al principio no entendía nada.",
+          "exampleMeaning": "At first I didn't understand anything.",
+          "cloze": "[Al principio] no entendía nada.",
+          "clozeOptions": [
+            "Al final",
+            "Por fin"
+          ],
+          "clozeMeaning": "At first I didn't understand anything."
+        },
+        {
+          "id": "plu_luego",
+          "prompt": "then; later",
+          "answer": "luego",
+          "audio": "luego",
+          "example": "Cenamos y luego fuimos al cine.",
+          "exampleMeaning": "We had dinner and then went to the cinema.",
+          "cloze": "Cenamos y [luego] fuimos al cine.",
+          "clozeOptions": [
+            "mientras",
+            "antes"
+          ],
+          "clozeMeaning": "We had dinner and then went to the cinema."
+        },
+        {
+          "id": "plu_por_fin",
+          "prompt": "finally; at last",
+          "answer": "por fin",
+          "audio": "por fin",
+          "example": "Por fin llegamos a casa.",
+          "exampleMeaning": "We finally got home.",
+          "cloze": "[Por fin] llegamos a casa.",
+          "clozeOptions": [
+            "Al principio",
+            "Mientras"
+          ],
+          "clozeMeaning": "We finally got home."
+        }
+      ]
+    }
+  ]
+}

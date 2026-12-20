@@ -1,0 +1,384 @@
+{
+  "id": "subj_c1",
+  "name": "Subjunctive Mastery",
+  "concept": "Relative clauses and fixed expressions",
+  "description": "The subjunctive at its subtlest: busco a alguien que sepa, pase lo que pase, el hecho de que, no es que… sino que.",
+  "icon": "verb",
+  "color": "#6D597A",
+  "requires": {
+    "hypothetical": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Mood Reader",
+      "label": "Title: Mood Reader"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Subtle Speaker",
+      "label": "Title: Subtle Speaker"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Moods",
+      "label": "Title: Master of Moods"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "sc1_relative",
+      "title": "Someone Who Might…",
+      "description": "Busco a alguien que sepa. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sc1_busco_alguien",
+          "prompt": "I'm looking for someone who knows",
+          "answer": "busco a alguien que sepa",
+          "audio": "busco a alguien que sepa",
+          "meaning": "an unknown or hypothetical person → subjunctive",
+          "example": "Busco a alguien que sepa alemán.",
+          "exampleMeaning": "I'm looking for someone who knows German.",
+          "cloze": "Busco a alguien que [sepa] alemán.",
+          "clozeOptions": [
+            "sabe",
+            "supo"
+          ],
+          "clozeMeaning": "I'm looking for someone who knows German."
+        },
+        {
+          "id": "sc1_no_hay_nadie",
+          "prompt": "there is nobody who",
+          "answer": "no hay nadie que",
+          "audio": "no hay nadie que",
+          "example": "No hay nadie que lo entienda.",
+          "exampleMeaning": "There is nobody who understands it.",
+          "cloze": "No hay nadie que lo [entienda].",
+          "clozeOptions": [
+            "entiende",
+            "entendió"
+          ],
+          "clozeMeaning": "There is nobody who understands it."
+        },
+        {
+          "id": "sc1_conozco_alguien",
+          "prompt": "I know someone who knows",
+          "answer": "conozco a alguien que sabe",
+          "audio": "conozco a alguien que sabe",
+          "meaning": "a real, known person → indicative",
+          "example": "Conozco a alguien que sabe alemán.",
+          "exampleMeaning": "I know someone who knows German.",
+          "cloze": "Conozco a alguien que [sabe] alemán.",
+          "clozeOptions": [
+            "sepa",
+            "supiera"
+          ],
+          "clozeMeaning": "I know someone who knows German."
+        },
+        {
+          "id": "sc1_lo_que_digas",
+          "prompt": "whatever you say",
+          "answer": "lo que tú digas",
+          "audio": "lo que tú digas",
+          "example": "Vale, lo que tú digas.",
+          "exampleMeaning": "OK, whatever you say.",
+          "cloze": "Vale, lo que tú [digas].",
+          "clozeOptions": [
+            "dices",
+            "dirás"
+          ],
+          "clozeMeaning": "OK, whatever you say."
+        },
+        {
+          "id": "sc1_quien_sea",
+          "prompt": "whoever it is",
+          "answer": "quien sea",
+          "audio": "quien sea",
+          "example": "Que pase, quien sea.",
+          "exampleMeaning": "Let them in, whoever it is.",
+          "cloze": "Que pase, quien [sea].",
+          "clozeOptions": [
+            "es",
+            "fue"
+          ],
+          "clozeMeaning": "Let them in, whoever it is."
+        },
+        {
+          "id": "sc1_donde_quieras",
+          "prompt": "wherever you want",
+          "answer": "donde quieras",
+          "audio": "donde quieras",
+          "example": "Siéntate donde quieras.",
+          "exampleMeaning": "Sit wherever you want.",
+          "cloze": "Siéntate donde [quieras].",
+          "clozeOptions": [
+            "quieres",
+            "querías"
+          ],
+          "clozeMeaning": "Sit wherever you want."
+        }
+      ]
+    },
+    {
+      "id": "sc1_fixed",
+      "title": "Fixed Expressions",
+      "description": "Pase lo que pase, el hecho de que. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "sc1_pase_lo_que_pase",
+          "prompt": "whatever happens",
+          "answer": "pase lo que pase",
+          "audio": "pase lo que pase",
+          "example": "Pase lo que pase, estaré contigo.",
+          "exampleMeaning": "Whatever happens, I'll be with you.",
+          "cloze": "[Pase] lo que pase, estaré contigo.",
+          "clozeOptions": [
+            "Pasa",
+            "Pasó"
+          ],
+          "clozeMeaning": "Whatever happens, I'll be with you."
+        },
+        {
+          "id": "sc1_sea_como_sea",
+          "prompt": "be that as it may; one way or another",
+          "answer": "sea como sea",
+          "audio": "sea como sea",
+          "example": "Sea como sea, hay que terminarlo hoy.",
+          "exampleMeaning": "One way or another, it has to be finished today.",
+          "cloze": "[Sea] como sea, hay que terminarlo hoy.",
+          "clozeOptions": [
+            "Es",
+            "Fue"
+          ],
+          "clozeMeaning": "One way or another, it has to be finished today."
+        },
+        {
+          "id": "sc1_digan_lo_que",
+          "prompt": "whatever they say",
+          "answer": "digan lo que digan",
+          "audio": "digan lo que digan",
+          "example": "Digan lo que digan, voy a seguir.",
+          "exampleMeaning": "Whatever they say, I'm going to carry on.",
+          "cloze": "[Digan] lo que digan, voy a seguir.",
+          "clozeOptions": [
+            "Dicen",
+            "Dijeron"
+          ],
+          "clozeMeaning": "Whatever they say, I'm going to carry on."
+        },
+        {
+          "id": "sc1_el_hecho_de_que",
+          "prompt": "the fact that",
+          "answer": "el hecho de que",
+          "audio": "el hecho de que",
+          "meaning": "usually + subjunctive, even for facts",
+          "example": "El hecho de que no llamara me preocupa.",
+          "exampleMeaning": "The fact that he didn't call worries me.",
+          "cloze": "El hecho de que no [llamara] me preocupa.",
+          "clozeOptions": [
+            "llamó",
+            "llama"
+          ],
+          "clozeMeaning": "The fact that he didn't call worries me."
+        },
+        {
+          "id": "sc1_no_es_que",
+          "prompt": "it's not that… but that",
+          "answer": "no es que… sino que",
+          "audio": "no es que… sino que",
+          "example": "No es que no quiera, sino que no puedo.",
+          "exampleMeaning": "It's not that I don't want to, but that I can't.",
+          "cloze": "No es que no [quiera], sino que no puedo.",
+          "clozeOptions": [
+            "quiero",
+            "querré"
+          ],
+          "clozeMeaning": "It's not that I don't want to, but that I can't."
+        },
+        {
+          "id": "sc1_que_yo_sepa",
+          "prompt": "as far as I know",
+          "answer": "que yo sepa",
+          "audio": "que yo sepa",
+          "example": "Que yo sepa, sigue viviendo allí.",
+          "exampleMeaning": "As far as I know, he still lives there.",
+          "cloze": "Que yo [sepa], sigue viviendo allí.",
+          "clozeOptions": [
+            "sé",
+            "supe"
+          ],
+          "clozeMeaning": "As far as I know, he still lives there."
+        }
+      ]
+    },
+    {
+      "id": "sc1_concessive",
+      "title": "Even Though, Even If",
+      "description": "Si bien, aun cuando, por más que. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sc1_si_bien",
+          "prompt": "although; while",
+          "answer": "si bien",
+          "audio": "si bien",
+          "meaning": "formal; + indicative",
+          "example": "Si bien es caro, merece la pena.",
+          "exampleMeaning": "Although it is expensive, it is worth it.",
+          "cloze": "[Si bien] es caro, merece la pena.",
+          "clozeOptions": [
+            "Si acaso",
+            "Así que"
+          ],
+          "clozeMeaning": "Although it is expensive, it is worth it."
+        },
+        {
+          "id": "sc1_aun_cuando",
+          "prompt": "even when; even if",
+          "answer": "aun cuando",
+          "audio": "aun cuando",
+          "example": "Aun cuando tenga razón, no debe gritar.",
+          "exampleMeaning": "Even if he's right, he shouldn't shout.",
+          "cloze": "[Aun cuando] tenga razón, no debe gritar.",
+          "clozeOptions": [
+            "Ya que",
+            "Puesto que"
+          ],
+          "clozeMeaning": "Even if he's right, he shouldn't shout."
+        },
+        {
+          "id": "sc1_por_mas_que",
+          "prompt": "no matter how much",
+          "answer": "por más que",
+          "audio": "por más que",
+          "example": "Por más que lo intento, no lo consigo.",
+          "exampleMeaning": "No matter how hard I try, I can't do it.",
+          "cloze": "[Por más que] lo intento, no lo consigo.",
+          "clozeOptions": [
+            "Ya que",
+            "Con tal de que"
+          ],
+          "clozeMeaning": "No matter how hard I try, I can't do it."
+        },
+        {
+          "id": "sc1_aun_asi",
+          "prompt": "even so",
+          "answer": "aun así",
+          "audio": "aun así",
+          "example": "Llovía mucho; aun así, salimos.",
+          "exampleMeaning": "It was raining hard; even so, we went out.",
+          "cloze": "Llovía mucho; [aun así], salimos.",
+          "clozeOptions": [
+            "por eso",
+            "así que"
+          ],
+          "clozeMeaning": "It was raining hard; even so, we went out."
+        },
+        {
+          "id": "sc1_a_sabiendas",
+          "prompt": "knowing full well that",
+          "answer": "a sabiendas de que",
+          "audio": "a sabiendas de que",
+          "example": "Lo hizo a sabiendas de que estaba prohibido.",
+          "exampleMeaning": "He did it knowing full well it was forbidden.",
+          "cloze": "Lo hizo [a sabiendas de que] estaba prohibido.",
+          "clozeOptions": [
+            "a pesar de",
+            "a fin de que"
+          ],
+          "clozeMeaning": "He did it knowing full well it was forbidden."
+        },
+        {
+          "id": "sc1_mal_que_me_pese",
+          "prompt": "much as it pains me",
+          "answer": "mal que me pese",
+          "audio": "mal que me pese",
+          "example": "Mal que me pese, tienes razón.",
+          "exampleMeaning": "Much as it pains me, you're right.",
+          "cloze": "[Mal que me pese], tienes razón.",
+          "clozeOptions": [
+            "Ojalá",
+            "Sea como sea"
+          ],
+          "clozeMeaning": "Much as it pains me, you're right."
+        }
+      ]
+    }
+  ]
+}

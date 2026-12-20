@@ -1,0 +1,336 @@
+{
+  "id": "sein_haben",
+  "name": "Sein and Haben",
+  "concept": "To be and to have",
+  "description": "The two verbs you need for everything else: ich bin, du bist, er ist; ich habe, du hast, er hat.",
+  "icon": "verb",
+  "color": "#9B7EDE",
+  "requires": {
+    "articles": 6
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Existent",
+      "label": "Title: Existent"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Owner",
+      "label": "Title: Owner"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Being",
+      "label": "Title: Master of Being"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "sh_sein",
+      "title": "sein",
+      "description": "I am, you are. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sh_ich_bin",
+          "prompt": "I am",
+          "answer": "ich bin",
+          "audio": "ich bin",
+          "example": "Ich bin müde.",
+          "exampleMeaning": "I'm tired.",
+          "cloze": "Ich [bin] müde.",
+          "clozeOptions": [
+            "bist",
+            "ist"
+          ],
+          "clozeMeaning": "I'm tired."
+        },
+        {
+          "id": "sh_du_bist",
+          "prompt": "you are (du)",
+          "answer": "du bist",
+          "audio": "du bist",
+          "example": "Du bist nett.",
+          "exampleMeaning": "You're nice.",
+          "cloze": "Du [bist] nett.",
+          "clozeOptions": [
+            "bin",
+            "seid"
+          ],
+          "clozeMeaning": "You're nice."
+        },
+        {
+          "id": "sh_er_ist",
+          "prompt": "he is",
+          "answer": "er ist",
+          "audio": "er ist",
+          "example": "Er ist Arzt.",
+          "exampleMeaning": "He's a doctor.",
+          "cloze": "Er [ist] Arzt.",
+          "clozeOptions": [
+            "bist",
+            "sind"
+          ],
+          "clozeMeaning": "He's a doctor."
+        },
+        {
+          "id": "sh_wir_sind",
+          "prompt": "we are",
+          "answer": "wir sind",
+          "audio": "wir sind",
+          "example": "Wir sind hier.",
+          "exampleMeaning": "We're here.",
+          "cloze": "Wir [sind] hier.",
+          "clozeOptions": [
+            "seid",
+            "ist"
+          ],
+          "clozeMeaning": "We're here."
+        },
+        {
+          "id": "sh_ihr_seid",
+          "prompt": "you are (you all)",
+          "answer": "ihr seid",
+          "audio": "ihr seid",
+          "meaning": "ihr: you, more than one friend",
+          "example": "Ihr seid spät.",
+          "exampleMeaning": "You're late.",
+          "cloze": "Ihr [seid] spät.",
+          "clozeOptions": [
+            "sind",
+            "seit"
+          ],
+          "clozeMeaning": "You're late."
+        },
+        {
+          "id": "sh_sie_sind",
+          "prompt": "you are (polite)",
+          "answer": "Sie sind",
+          "audio": "Sie sind",
+          "meaning": "Sie and sie (they) both take sind",
+          "example": "Sind Sie Frau Müller?",
+          "exampleMeaning": "Are you Ms Müller?",
+          "cloze": "[Sind] Sie Frau Müller?",
+          "clozeOptions": [
+            "Seid",
+            "Ist"
+          ],
+          "clozeMeaning": "Are you Ms Müller?"
+        }
+      ]
+    },
+    {
+      "id": "sh_haben",
+      "title": "haben",
+      "description": "I have, you have. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "sh_ich_habe",
+          "prompt": "I have",
+          "answer": "ich habe",
+          "audio": "ich habe",
+          "example": "Ich habe einen Hund.",
+          "exampleMeaning": "I have a dog.",
+          "cloze": "Ich [habe] einen Hund.",
+          "clozeOptions": [
+            "hat",
+            "hast"
+          ],
+          "clozeMeaning": "I have a dog."
+        },
+        {
+          "id": "sh_du_hast",
+          "prompt": "you have (du)",
+          "answer": "du hast",
+          "audio": "du hast",
+          "example": "Du hast Zeit.",
+          "exampleMeaning": "You have time.",
+          "cloze": "Du [hast] Zeit.",
+          "clozeOptions": [
+            "hat",
+            "habt"
+          ],
+          "clozeMeaning": "You have time."
+        },
+        {
+          "id": "sh_sie_hat",
+          "prompt": "she has",
+          "answer": "sie hat",
+          "audio": "sie hat",
+          "example": "Sie hat zwei Kinder.",
+          "exampleMeaning": "She has two children.",
+          "cloze": "Sie [hat] zwei Kinder.",
+          "clozeOptions": [
+            "hast",
+            "haben"
+          ],
+          "clozeMeaning": "She has two children."
+        },
+        {
+          "id": "sh_wir_haben",
+          "prompt": "we have",
+          "answer": "wir haben",
+          "audio": "wir haben",
+          "example": "Wir haben Hunger.",
+          "exampleMeaning": "We're hungry.",
+          "cloze": "Wir [haben] Hunger.",
+          "clozeOptions": [
+            "habt",
+            "hat"
+          ],
+          "clozeMeaning": "We're hungry."
+        },
+        {
+          "id": "sh_ihr_habt",
+          "prompt": "you have (you all)",
+          "answer": "ihr habt",
+          "audio": "ihr habt",
+          "example": "Habt ihr Fragen?",
+          "exampleMeaning": "Do you have questions?",
+          "cloze": "[Habt] ihr Fragen?",
+          "clozeOptions": [
+            "Haben",
+            "Hast"
+          ],
+          "clozeMeaning": "Do you have questions?"
+        },
+        {
+          "id": "sh_durst",
+          "prompt": "to be thirsty",
+          "answer": "Durst haben",
+          "audio": "Durst haben",
+          "meaning": "German \"has\" hunger and thirst",
+          "example": "Ich habe Durst.",
+          "exampleMeaning": "I'm thirsty.",
+          "cloze": "Ich habe [Durst].",
+          "clozeOptions": [
+            "Hunger",
+            "Zeit"
+          ],
+          "clozeMeaning": "I'm thirsty."
+        }
+      ]
+    },
+    {
+      "id": "sh_describe",
+      "title": "Describing People",
+      "description": "Adjectives after sein. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sh_gross",
+          "prompt": "groß",
+          "answer": "big; tall"
+        },
+        {
+          "id": "sh_klein",
+          "prompt": "klein",
+          "answer": "small"
+        },
+        {
+          "id": "sh_alt",
+          "prompt": "alt",
+          "answer": "old"
+        },
+        {
+          "id": "sh_jung",
+          "prompt": "jung",
+          "answer": "young"
+        },
+        {
+          "id": "sh_nett",
+          "prompt": "nett",
+          "answer": "nice; kind"
+        },
+        {
+          "id": "sh_muede",
+          "prompt": "müde",
+          "answer": "tired"
+        },
+        {
+          "id": "sh_gluecklich",
+          "prompt": "glücklich",
+          "answer": "happy"
+        },
+        {
+          "id": "sh_krank",
+          "prompt": "krank",
+          "answer": "ill"
+        }
+      ]
+    }
+  ]
+}

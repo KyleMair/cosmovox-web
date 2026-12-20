@@ -1,0 +1,391 @@
+{
+  "id": "futuro",
+  "name": "Future and Conditional",
+  "concept": "farò, farei",
+  "description": "The future (parlerò) for plans and guesses, and the conditional (parlerei) for wishes and polite requests.",
+  "icon": "star",
+  "color": "#9D4EDD",
+  "requires": {
+    "passato": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Planner",
+      "label": "Title: Planner"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Dreamer",
+      "label": "Title: Dreamer"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Possibility",
+      "label": "Title: Master of Possibility"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fut_forms",
+      "title": "The Future",
+      "description": "-erò, -irò. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fut_parlero",
+          "prompt": "I will speak",
+          "answer": "parlerò",
+          "audio": "parlerò",
+          "meaning": "-are → -erò",
+          "example": "Domani parlerò con il capo.",
+          "exampleMeaning": "Tomorrow I'll speak to the boss.",
+          "cloze": "Domani [parlerò] con il capo.",
+          "clozeOptions": [
+            "parlo",
+            "parlerei"
+          ],
+          "clozeMeaning": "Tomorrow I'll speak to the boss."
+        },
+        {
+          "id": "fut_partirai",
+          "prompt": "you will leave (tu)",
+          "answer": "partirai",
+          "audio": "partirai",
+          "example": "Quando partirai?",
+          "exampleMeaning": "When will you leave?",
+          "cloze": "Quando [partirai]?",
+          "clozeOptions": [
+            "parti",
+            "partiresti"
+          ],
+          "clozeMeaning": "When will you leave?"
+        },
+        {
+          "id": "fut_sara",
+          "prompt": "it will be",
+          "answer": "sarà",
+          "audio": "sarà",
+          "meaning": "essere → sarò",
+          "example": "Sarà una bella giornata.",
+          "exampleMeaning": "It will be a lovely day.",
+          "cloze": "[Sarà] una bella giornata.",
+          "clozeOptions": [
+            "È",
+            "Sarebbe"
+          ],
+          "clozeMeaning": "It will be a lovely day."
+        },
+        {
+          "id": "fut_avremo",
+          "prompt": "we will have",
+          "answer": "avremo",
+          "audio": "avremo",
+          "meaning": "avere → avrò",
+          "example": "Avremo più tempo.",
+          "exampleMeaning": "We'll have more time.",
+          "cloze": "[Avremo] più tempo.",
+          "clozeOptions": [
+            "Abbiamo",
+            "Avremmo"
+          ],
+          "clozeMeaning": "We'll have more time."
+        },
+        {
+          "id": "fut_andranno",
+          "prompt": "they will go",
+          "answer": "andranno",
+          "audio": "andranno",
+          "meaning": "andare → andrò",
+          "example": "Andranno in Sicilia.",
+          "exampleMeaning": "They'll go to Sicily.",
+          "cloze": "[Andranno] in Sicilia.",
+          "clozeOptions": [
+            "Vanno",
+            "Andrebbero"
+          ],
+          "clozeMeaning": "They'll go to Sicily."
+        },
+        {
+          "id": "fut_saranno",
+          "prompt": "it's probably ten o'clock",
+          "answer": "saranno le dieci",
+          "audio": "saranno le dieci",
+          "meaning": "the future for guesses",
+          "example": "Che ore sono? Saranno le dieci.",
+          "exampleMeaning": "What time is it? It must be about ten.",
+          "cloze": "Che ore sono? [Saranno] le dieci.",
+          "clozeOptions": [
+            "Sono",
+            "Erano"
+          ],
+          "clozeMeaning": "What time is it? It must be about ten."
+        }
+      ]
+    },
+    {
+      "id": "fut_irregular",
+      "title": "Irregular Futures",
+      "description": "farò, verrò, vorrò. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "fut_faro",
+          "prompt": "I will do",
+          "answer": "farò",
+          "audio": "farò",
+          "meaning": "fare → farò",
+          "example": "Lo farò domani.",
+          "exampleMeaning": "I'll do it tomorrow.",
+          "cloze": "Lo [farò] domani.",
+          "clozeOptions": [
+            "faccio",
+            "farei"
+          ],
+          "clozeMeaning": "I'll do it tomorrow."
+        },
+        {
+          "id": "fut_verrai",
+          "prompt": "you will come (tu)",
+          "answer": "verrai",
+          "audio": "verrai",
+          "meaning": "venire → verrò",
+          "example": "Verrai alla festa?",
+          "exampleMeaning": "Will you come to the party?",
+          "cloze": "[Verrai] alla festa?",
+          "clozeOptions": [
+            "Vieni",
+            "Verresti"
+          ],
+          "clozeMeaning": "Will you come to the party?"
+        },
+        {
+          "id": "fut_potro",
+          "prompt": "I will be able to",
+          "answer": "potrò",
+          "audio": "potrò",
+          "meaning": "potere → potrò",
+          "example": "Non potrò venire.",
+          "exampleMeaning": "I won't be able to come.",
+          "cloze": "Non [potrò] venire.",
+          "clozeOptions": [
+            "posso",
+            "potrei"
+          ],
+          "clozeMeaning": "I won't be able to come."
+        },
+        {
+          "id": "fut_dovra",
+          "prompt": "he will have to",
+          "answer": "dovrà",
+          "audio": "dovrà",
+          "meaning": "dovere → dovrò",
+          "example": "Dovrà aspettare.",
+          "exampleMeaning": "He'll have to wait.",
+          "cloze": "[Dovrà] aspettare.",
+          "clozeOptions": [
+            "Deve",
+            "Dovrebbe"
+          ],
+          "clozeMeaning": "He'll have to wait."
+        },
+        {
+          "id": "fut_vedremo",
+          "prompt": "we'll see",
+          "answer": "vedremo",
+          "audio": "vedremo",
+          "meaning": "vedere → vedrò",
+          "example": "Vedremo cosa succede.",
+          "exampleMeaning": "We'll see what happens.",
+          "cloze": "[Vedremo] cosa succede.",
+          "clozeOptions": [
+            "Vediamo",
+            "Vedremmo"
+          ],
+          "clozeMeaning": "We'll see what happens."
+        },
+        {
+          "id": "fut_quando_avro",
+          "prompt": "when I have (future)",
+          "answer": "quando avrò",
+          "audio": "quando avrò",
+          "meaning": "quando + future",
+          "example": "Quando avrò soldi, viaggerò.",
+          "exampleMeaning": "When I have money, I'll travel.",
+          "cloze": "Quando [avrò] soldi, viaggerò.",
+          "clozeOptions": [
+            "ho",
+            "avrei"
+          ],
+          "clozeMeaning": "When I have money, I'll travel."
+        }
+      ]
+    },
+    {
+      "id": "fut_cond",
+      "title": "The Conditional",
+      "description": "Would. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fut_vorrei_b1",
+          "prompt": "I'd like to go",
+          "answer": "vorrei andare",
+          "audio": "vorrei andare",
+          "example": "Vorrei andare in Giappone.",
+          "exampleMeaning": "I'd like to go to Japan.",
+          "cloze": "[Vorrei] andare in Giappone.",
+          "clozeOptions": [
+            "Voglio",
+            "Vorrò"
+          ],
+          "clozeMeaning": "I'd like to go to Japan."
+        },
+        {
+          "id": "fut_potresti",
+          "prompt": "could you (tu)",
+          "answer": "potresti",
+          "audio": "potresti",
+          "example": "Potresti aiutarmi?",
+          "exampleMeaning": "Could you help me?",
+          "cloze": "[Potresti] aiutarmi?",
+          "clozeOptions": [
+            "Puoi",
+            "Potrai"
+          ],
+          "clozeMeaning": "Could you help me?"
+        },
+        {
+          "id": "fut_dovresti",
+          "prompt": "you should (tu)",
+          "answer": "dovresti",
+          "audio": "dovresti",
+          "example": "Dovresti dormire di più.",
+          "exampleMeaning": "You should sleep more.",
+          "cloze": "[Dovresti] dormire di più.",
+          "clozeOptions": [
+            "Devi",
+            "Dovrai"
+          ],
+          "clozeMeaning": "You should sleep more."
+        },
+        {
+          "id": "fut_sarebbe",
+          "prompt": "it would be nice",
+          "answer": "sarebbe bello",
+          "audio": "sarebbe bello",
+          "example": "Sarebbe bello vederti.",
+          "exampleMeaning": "It would be nice to see you.",
+          "cloze": "[Sarebbe] bello vederti.",
+          "clozeOptions": [
+            "Sarà",
+            "È"
+          ],
+          "clozeMeaning": "It would be nice to see you."
+        },
+        {
+          "id": "fut_al_tuo_posto",
+          "prompt": "if I were you",
+          "answer": "al tuo posto",
+          "audio": "al tuo posto",
+          "example": "Al tuo posto non lo farei.",
+          "exampleMeaning": "If I were you, I wouldn't do it.",
+          "cloze": "Al tuo [posto] non lo farei.",
+          "clozeOptions": [
+            "luogo",
+            "parte"
+          ],
+          "clozeMeaning": "If I were you, I wouldn't do it."
+        },
+        {
+          "id": "fut_mi_piacerebbe",
+          "prompt": "I'd like; I'd love",
+          "answer": "mi piacerebbe",
+          "audio": "mi piacerebbe",
+          "example": "Mi piacerebbe imparare a cucinare.",
+          "exampleMeaning": "I'd love to learn to cook.",
+          "cloze": "Mi [piacerebbe] imparare a cucinare.",
+          "clozeOptions": [
+            "piace",
+            "piacerà"
+          ],
+          "clozeMeaning": "I'd love to learn to cook."
+        }
+      ]
+    }
+  ]
+}

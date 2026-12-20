@@ -1,0 +1,289 @@
+{
+  "id": "prepositions",
+  "name": "Prepositions",
+  "concept": "a, di, da, in, su + the article",
+  "description": "Prepositions merge with the article: a + il = al, in + la = nella, da + il = dal, su + il = sul.",
+  "icon": "cube",
+  "color": "#6D597A",
+  "requires": {
+    "articles": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Navigator",
+      "label": "Title: Navigator"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Joiner",
+      "label": "Title: Joiner"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Place",
+      "label": "Title: Master of Place"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "prep_articles",
+      "title": "al, nel, dal, sul",
+      "description": "Merged forms. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "prep_al",
+          "prompt": "to the cinema",
+          "answer": "al cinema",
+          "audio": "al cinema",
+          "meaning": "a + il → al",
+          "example": "Andiamo al cinema?",
+          "exampleMeaning": "Shall we go to the cinema?",
+          "cloze": "Andiamo [al] cinema?",
+          "clozeOptions": [
+            "nel",
+            "del"
+          ],
+          "clozeMeaning": "Shall we go to the cinema?"
+        },
+        {
+          "id": "prep_alla",
+          "prompt": "to the station; at the station",
+          "answer": "alla stazione",
+          "audio": "alla stazione",
+          "meaning": "a + la → alla",
+          "example": "Ci vediamo alla stazione.",
+          "exampleMeaning": "We'll meet at the station.",
+          "cloze": "Ci vediamo [alla] stazione.",
+          "clozeOptions": [
+            "nella",
+            "della"
+          ],
+          "clozeMeaning": "We'll meet at the station."
+        },
+        {
+          "id": "prep_nel",
+          "prompt": "in the drawer",
+          "answer": "nel cassetto",
+          "audio": "nel cassetto",
+          "meaning": "in + il → nel",
+          "example": "Le chiavi sono nel cassetto.",
+          "exampleMeaning": "The keys are in the drawer.",
+          "cloze": "Le chiavi sono [nel] cassetto.",
+          "clozeOptions": [
+            "al",
+            "sul"
+          ],
+          "clozeMeaning": "The keys are in the drawer."
+        },
+        {
+          "id": "prep_sul",
+          "prompt": "on the table",
+          "answer": "sul tavolo",
+          "audio": "sul tavolo",
+          "meaning": "su + il → sul",
+          "example": "Il libro è sul tavolo.",
+          "exampleMeaning": "The book is on the table.",
+          "cloze": "Il libro è [sul] tavolo.",
+          "clozeOptions": [
+            "nel",
+            "al"
+          ],
+          "clozeMeaning": "The book is on the table."
+        },
+        {
+          "id": "prep_dal",
+          "prompt": "at the doctor's",
+          "answer": "dal medico",
+          "audio": "dal medico",
+          "meaning": "da + il → dal: at someone's",
+          "example": "Vado dal medico.",
+          "exampleMeaning": "I'm going to the doctor's.",
+          "cloze": "Vado [dal] medico.",
+          "clozeOptions": [
+            "al",
+            "del"
+          ],
+          "clozeMeaning": "I'm going to the doctor's."
+        },
+        {
+          "id": "prep_della",
+          "prompt": "mum's (of mum)",
+          "answer": "della mamma",
+          "audio": "della mamma",
+          "meaning": "di + la → della",
+          "example": "È la macchina della mamma.",
+          "exampleMeaning": "It's mum's car.",
+          "cloze": "È la macchina [della] mamma.",
+          "clozeOptions": [
+            "alla",
+            "dalla"
+          ],
+          "clozeMeaning": "It's mum's car."
+        }
+      ]
+    },
+    {
+      "id": "prep_use",
+      "title": "Which Preposition",
+      "description": "a, in, da, per. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "prep_a_roma",
+          "prompt": "in Rome; to Rome",
+          "answer": "a Roma",
+          "audio": "a Roma",
+          "meaning": "cities: a",
+          "example": "Abito a Roma.",
+          "exampleMeaning": "I live in Rome.",
+          "cloze": "Abito [a] Roma.",
+          "clozeOptions": [
+            "in",
+            "da"
+          ],
+          "clozeMeaning": "I live in Rome."
+        },
+        {
+          "id": "prep_in_italia",
+          "prompt": "in Italy; to Italy",
+          "answer": "in Italia",
+          "audio": "in Italia",
+          "meaning": "countries: in",
+          "example": "Vado in Italia.",
+          "exampleMeaning": "I'm going to Italy.",
+          "cloze": "Vado [in] Italia.",
+          "clozeOptions": [
+            "a",
+            "da"
+          ],
+          "clozeMeaning": "I'm going to Italy."
+        },
+        {
+          "id": "prep_da_tre_anni",
+          "prompt": "for three years (and still)",
+          "answer": "da tre anni",
+          "audio": "da tre anni",
+          "meaning": "da + present: since",
+          "example": "Studio italiano da tre anni.",
+          "exampleMeaning": "I've been studying Italian for three years.",
+          "cloze": "Studio italiano [da] tre anni.",
+          "clozeOptions": [
+            "per",
+            "fra"
+          ],
+          "clozeMeaning": "I've been studying Italian for three years."
+        },
+        {
+          "id": "prep_fra",
+          "prompt": "in two days",
+          "answer": "fra due giorni",
+          "audio": "fra due giorni",
+          "meaning": "fra/tra: in (future)",
+          "example": "Parto fra due giorni.",
+          "exampleMeaning": "I'm leaving in two days.",
+          "cloze": "Parto [fra] due giorni.",
+          "clozeOptions": [
+            "in",
+            "da"
+          ],
+          "clozeMeaning": "I'm leaving in two days."
+        },
+        {
+          "id": "prep_in_treno",
+          "prompt": "by train",
+          "answer": "in treno",
+          "audio": "in treno",
+          "meaning": "transport: in",
+          "example": "Viaggio in treno.",
+          "exampleMeaning": "I travel by train.",
+          "cloze": "Viaggio [in] treno.",
+          "clozeOptions": [
+            "a",
+            "con"
+          ],
+          "clozeMeaning": "I travel by train."
+        },
+        {
+          "id": "prep_a_piedi",
+          "prompt": "on foot",
+          "answer": "a piedi",
+          "audio": "a piedi",
+          "example": "Vado a scuola a piedi.",
+          "exampleMeaning": "I walk to school.",
+          "cloze": "Vado a scuola [a] piedi.",
+          "clozeOptions": [
+            "in",
+            "con"
+          ],
+          "clozeMeaning": "I walk to school."
+        }
+      ]
+    }
+  ]
+}

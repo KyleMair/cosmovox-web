@@ -1,0 +1,738 @@
+{
+  "id": "present",
+  "name": "Present Tense",
+  "concept": "Verbs in the present (A1)",
+  "description": "Conjugate -ar, -er and -ir verbs, then the everyday irregulars: tener, ir, hacer, querer and poder.",
+  "icon": "verb",
+  "color": "#E0C84F",
+  "requires": {
+    "ser_estar": 5
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which Spanish form matches?",
+    "typed": "Type it in Spanish",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Pick the right form"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Verb Runner",
+      "label": "Title: Verb Runner"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Tense Pilot",
+      "label": "Title: Tense Pilot"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2,500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Verbs",
+      "label": "Title: Master of Verbs"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pre_ar",
+      "title": "-ar Verbs",
+      "description": "Hablar: hablo, hablas, habla, hablamos, hablan. (A1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pre_hablo",
+          "prompt": "I speak",
+          "answer": "hablo",
+          "meaning": "yo: -o",
+          "example": "Hablo español.",
+          "exampleMeaning": "I speak Spanish.",
+          "audio": "hablo",
+          "cloze": "Yo [hablo] español.",
+          "clozeOptions": [
+            "habla",
+            "hablas"
+          ],
+          "clozeMeaning": "I speak Spanish."
+        },
+        {
+          "id": "pre_hablas",
+          "prompt": "you speak (informal)",
+          "answer": "hablas",
+          "meaning": "tú: -as",
+          "example": "¿Hablas inglés?",
+          "exampleMeaning": "Do you speak English?",
+          "audio": "hablas",
+          "cloze": "¿Tú [hablas] inglés?",
+          "clozeOptions": [
+            "hablo",
+            "hablan"
+          ],
+          "clozeMeaning": "Do you speak English?"
+        },
+        {
+          "id": "pre_habla",
+          "prompt": "she speaks",
+          "answer": "habla",
+          "meaning": "él / ella / usted: -a",
+          "example": "Ella habla rápido.",
+          "exampleMeaning": "She speaks fast.",
+          "audio": "habla",
+          "cloze": "Ella [habla] rápido.",
+          "clozeOptions": [
+            "hablo",
+            "hablamos"
+          ],
+          "clozeMeaning": "She speaks fast."
+        },
+        {
+          "id": "pre_hablamos",
+          "prompt": "we speak",
+          "answer": "hablamos",
+          "meaning": "nosotros: -amos",
+          "example": "Hablamos mucho.",
+          "exampleMeaning": "We talk a lot.",
+          "audio": "hablamos",
+          "cloze": "Nosotros [hablamos] mucho.",
+          "clozeOptions": [
+            "hablan",
+            "hablas"
+          ],
+          "clozeMeaning": "We talk a lot."
+        },
+        {
+          "id": "pre_hablan",
+          "prompt": "they speak",
+          "answer": "hablan",
+          "meaning": "ellos / ustedes: -an",
+          "example": "Hablan francés.",
+          "exampleMeaning": "They speak French.",
+          "audio": "hablan",
+          "cloze": "Ellos [hablan] francés.",
+          "clozeOptions": [
+            "hablamos",
+            "habla"
+          ],
+          "clozeMeaning": "They speak French."
+        },
+        {
+          "id": "pre_trabajo",
+          "prompt": "I work",
+          "answer": "trabajo",
+          "example": "Trabajo en un banco.",
+          "exampleMeaning": "I work in a bank.",
+          "audio": "trabajo",
+          "cloze": "Yo [trabajo] en un banco.",
+          "clozeOptions": [
+            "trabaja",
+            "trabajas"
+          ],
+          "clozeMeaning": "I work in a bank."
+        },
+        {
+          "id": "pre_estudias",
+          "prompt": "you study",
+          "answer": "estudias",
+          "example": "¿Estudias o trabajas?",
+          "exampleMeaning": "Do you study or work?",
+          "audio": "estudias",
+          "cloze": "¿Tú [estudias] o trabajas?",
+          "clozeOptions": [
+            "estudio",
+            "estudian"
+          ],
+          "clozeMeaning": "Do you study or work?"
+        },
+        {
+          "id": "pre_compramos",
+          "prompt": "we buy",
+          "answer": "compramos",
+          "example": "Compramos pan.",
+          "exampleMeaning": "We buy bread.",
+          "audio": "compramos",
+          "cloze": "Nosotros [compramos] pan.",
+          "clozeOptions": [
+            "compran",
+            "compro"
+          ],
+          "clozeMeaning": "We buy bread."
+        }
+      ]
+    },
+    {
+      "id": "pre_er_ir",
+      "title": "-er and -ir Verbs",
+      "description": "Comer and vivir: como, comes, come; vivo, vives, vive. (A1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "pre_como",
+          "prompt": "I eat",
+          "answer": "como",
+          "meaning": "yo: -o",
+          "example": "Como a las dos.",
+          "exampleMeaning": "I eat at two.",
+          "audio": "como",
+          "cloze": "Yo [como] a las dos.",
+          "clozeOptions": [
+            "come",
+            "comes"
+          ],
+          "clozeMeaning": "I eat at two."
+        },
+        {
+          "id": "pre_comes",
+          "prompt": "you eat",
+          "answer": "comes",
+          "meaning": "tú: -es",
+          "example": "¿Comes carne?",
+          "exampleMeaning": "Do you eat meat?",
+          "audio": "comes",
+          "cloze": "¿Tú [comes] carne?",
+          "clozeOptions": [
+            "como",
+            "comen"
+          ],
+          "clozeMeaning": "Do you eat meat?"
+        },
+        {
+          "id": "pre_comemos",
+          "prompt": "we eat",
+          "answer": "comemos",
+          "meaning": "nosotros: -emos",
+          "example": "Comemos juntos.",
+          "exampleMeaning": "We eat together.",
+          "audio": "comemos",
+          "cloze": "Nosotros [comemos] juntos.",
+          "clozeOptions": [
+            "comimos",
+            "comen"
+          ],
+          "clozeMeaning": "We eat together."
+        },
+        {
+          "id": "pre_vivo",
+          "prompt": "I live",
+          "answer": "vivo",
+          "example": "Vivo en Bogotá.",
+          "exampleMeaning": "I live in Bogotá.",
+          "audio": "vivo",
+          "cloze": "Yo [vivo] en Bogotá.",
+          "clozeOptions": [
+            "vive",
+            "vives"
+          ],
+          "clozeMeaning": "I live in Bogotá."
+        },
+        {
+          "id": "pre_vive",
+          "prompt": "he lives",
+          "answer": "vive",
+          "example": "Él vive solo.",
+          "exampleMeaning": "He lives alone.",
+          "audio": "vive",
+          "cloze": "Él [vive] solo.",
+          "clozeOptions": [
+            "vivo",
+            "viven"
+          ],
+          "clozeMeaning": "He lives alone."
+        },
+        {
+          "id": "pre_vivimos",
+          "prompt": "we live",
+          "answer": "vivimos",
+          "meaning": "-ir: nosotros -imos (not -emos)",
+          "example": "Vivimos cerca.",
+          "exampleMeaning": "We live nearby.",
+          "audio": "vivimos",
+          "cloze": "Nosotros [vivimos] cerca.",
+          "clozeOptions": [
+            "vivemos",
+            "viven"
+          ],
+          "clozeMeaning": "We live nearby."
+        },
+        {
+          "id": "pre_leen",
+          "prompt": "they read",
+          "answer": "leen",
+          "example": "Leen el periódico.",
+          "exampleMeaning": "They read the newspaper.",
+          "audio": "leen",
+          "cloze": "Ellos [leen] el periódico.",
+          "clozeOptions": [
+            "lee",
+            "leemos"
+          ],
+          "clozeMeaning": "They read the newspaper."
+        },
+        {
+          "id": "pre_escribes",
+          "prompt": "you write",
+          "answer": "escribes",
+          "example": "¿Escribes mucho?",
+          "exampleMeaning": "Do you write a lot?",
+          "audio": "escribes",
+          "cloze": "¿Tú [escribes] mucho?",
+          "clozeOptions": [
+            "escribo",
+            "escriben"
+          ],
+          "clozeMeaning": "Do you write a lot?"
+        }
+      ]
+    },
+    {
+      "id": "pre_tener_ir",
+      "title": "Tener and Ir",
+      "description": "Tengo, tienes, tiene; voy, vas, va: two irregulars you use every day. (A1)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pre_tengo",
+          "prompt": "I have",
+          "answer": "tengo",
+          "meaning": "tener is irregular",
+          "example": "Tengo hambre.",
+          "exampleMeaning": "I'm hungry. (I have hunger)",
+          "audio": "tengo",
+          "cloze": "Yo [tengo] hambre.",
+          "clozeOptions": [
+            "tiene",
+            "tienes"
+          ],
+          "clozeMeaning": "I'm hungry. (I have hunger)"
+        },
+        {
+          "id": "pre_tienes",
+          "prompt": "you have",
+          "answer": "tienes",
+          "meaning": "e → ie",
+          "example": "¿Tienes tiempo?",
+          "exampleMeaning": "Do you have time?",
+          "audio": "tienes",
+          "cloze": "¿Tú [tienes] tiempo?",
+          "clozeOptions": [
+            "tengo",
+            "tenemos"
+          ],
+          "clozeMeaning": "Do you have time?"
+        },
+        {
+          "id": "pre_tiene",
+          "prompt": "she has",
+          "answer": "tiene",
+          "example": "Tiene veinte años.",
+          "exampleMeaning": "She's twenty. (She has twenty years)",
+          "audio": "tiene",
+          "cloze": "Ella [tiene] veinte años.",
+          "clozeOptions": [
+            "tengo",
+            "tienen"
+          ],
+          "clozeMeaning": "She's twenty. (She has twenty years)"
+        },
+        {
+          "id": "pre_tenemos",
+          "prompt": "we have",
+          "answer": "tenemos",
+          "meaning": "no change for nosotros",
+          "example": "Tenemos un perro.",
+          "exampleMeaning": "We have a dog.",
+          "audio": "tenemos",
+          "cloze": "Nosotros [tenemos] un perro.",
+          "clozeOptions": [
+            "tienen",
+            "tienemos"
+          ],
+          "clozeMeaning": "We have a dog."
+        },
+        {
+          "id": "pre_voy",
+          "prompt": "I go",
+          "answer": "voy",
+          "meaning": "ir is fully irregular",
+          "example": "Voy al trabajo.",
+          "exampleMeaning": "I'm going to work.",
+          "audio": "voy",
+          "cloze": "Yo [voy] al trabajo.",
+          "clozeOptions": [
+            "va",
+            "vas"
+          ],
+          "clozeMeaning": "I'm going to work."
+        },
+        {
+          "id": "pre_vas",
+          "prompt": "you go",
+          "answer": "vas",
+          "example": "¿Adónde vas?",
+          "exampleMeaning": "Where are you going?",
+          "audio": "vas",
+          "cloze": "¿Adónde [vas]?",
+          "clozeOptions": [
+            "voy",
+            "van"
+          ],
+          "clozeMeaning": "Where are you going?"
+        },
+        {
+          "id": "pre_vamos",
+          "prompt": "we go",
+          "answer": "vamos",
+          "meaning": "also \"let's go!\"",
+          "example": "¡Vamos a la playa!",
+          "exampleMeaning": "Let's go to the beach!",
+          "audio": "vamos",
+          "cloze": "¡[Vamos] a la playa!",
+          "clozeOptions": [
+            "Van",
+            "Voy"
+          ],
+          "clozeMeaning": "Let's go to the beach!"
+        },
+        {
+          "id": "pre_voy_a",
+          "prompt": "I'm going to eat",
+          "answer": "voy a comer",
+          "meaning": "ir a + infinitive: the near future",
+          "example": "Voy a comer en casa.",
+          "exampleMeaning": "I'm going to eat at home.",
+          "audio": "voy a comer",
+          "cloze": "Voy [a] comer en casa.",
+          "clozeOptions": [
+            "de",
+            "en"
+          ],
+          "clozeMeaning": "I'm going to eat at home."
+        }
+      ]
+    },
+    {
+      "id": "pre_stem",
+      "title": "Stem Changes",
+      "description": "Querer → quiero, poder → puedo, pedir → pido. (A1-A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pre_quiero",
+          "prompt": "I want",
+          "answer": "quiero",
+          "meaning": "e → ie",
+          "example": "Quiero un té.",
+          "exampleMeaning": "I want a tea.",
+          "audio": "quiero",
+          "cloze": "Yo [quiero] un té.",
+          "clozeOptions": [
+            "quero",
+            "quiere"
+          ],
+          "clozeMeaning": "I want a tea."
+        },
+        {
+          "id": "pre_quieres",
+          "prompt": "do you want?",
+          "answer": "¿quieres?",
+          "accept": [
+            "quieres"
+          ],
+          "example": "¿Quieres venir?",
+          "exampleMeaning": "Do you want to come?",
+          "audio": "¿quieres?",
+          "cloze": "¿[Quieres] venir?",
+          "clozeOptions": [
+            "Queres",
+            "Quiero"
+          ],
+          "clozeMeaning": "Do you want to come?"
+        },
+        {
+          "id": "pre_queremos",
+          "prompt": "we want",
+          "answer": "queremos",
+          "meaning": "no change for nosotros",
+          "example": "Queremos ir.",
+          "exampleMeaning": "We want to go.",
+          "audio": "queremos",
+          "cloze": "Nosotros [queremos] ir.",
+          "clozeOptions": [
+            "quieremos",
+            "quieren"
+          ],
+          "clozeMeaning": "We want to go."
+        },
+        {
+          "id": "pre_puedo",
+          "prompt": "I can",
+          "answer": "puedo",
+          "meaning": "o → ue",
+          "example": "No puedo dormir.",
+          "exampleMeaning": "I can't sleep.",
+          "audio": "puedo",
+          "cloze": "No [puedo] dormir.",
+          "clozeOptions": [
+            "podo",
+            "puede"
+          ],
+          "clozeMeaning": "I can't sleep."
+        },
+        {
+          "id": "pre_puedes",
+          "prompt": "can you?",
+          "answer": "¿puedes?",
+          "accept": [
+            "puedes"
+          ],
+          "example": "¿Puedes ayudarme?",
+          "exampleMeaning": "Can you help me?",
+          "audio": "¿puedes?",
+          "cloze": "¿[Puedes] ayudarme?",
+          "clozeOptions": [
+            "Podes",
+            "Puedo"
+          ],
+          "clozeMeaning": "Can you help me?"
+        },
+        {
+          "id": "pre_duermo",
+          "prompt": "I sleep",
+          "answer": "duermo",
+          "meaning": "dormir: o → ue",
+          "example": "Duermo ocho horas.",
+          "exampleMeaning": "I sleep eight hours.",
+          "audio": "duermo",
+          "cloze": "Yo [duermo] ocho horas.",
+          "clozeOptions": [
+            "dormo",
+            "duerme"
+          ],
+          "clozeMeaning": "I sleep eight hours."
+        },
+        {
+          "id": "pre_pido",
+          "prompt": "I order",
+          "answer": "pido",
+          "meaning": "pedir: e → i",
+          "example": "Siempre pido pescado.",
+          "exampleMeaning": "I always order fish.",
+          "audio": "pido",
+          "cloze": "Siempre [pido] pescado.",
+          "clozeOptions": [
+            "pedo",
+            "pide"
+          ],
+          "clozeMeaning": "I always order fish."
+        },
+        {
+          "id": "pre_juegan",
+          "prompt": "they play",
+          "answer": "juegan",
+          "meaning": "jugar: u → ue",
+          "example": "Los niños juegan fútbol.",
+          "exampleMeaning": "The children play football.",
+          "audio": "juegan",
+          "cloze": "Los niños [juegan] fútbol.",
+          "clozeOptions": [
+            "jugan",
+            "juega"
+          ],
+          "clozeMeaning": "The children play football."
+        }
+      ]
+    },
+    {
+      "id": "pre_yo_irregular",
+      "title": "Irregular \"I\" Forms",
+      "description": "Hago, pongo, salgo, conozco, sé: odd only in the yo form. (A2)",
+      "xpPerCard": 19,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pre_hago",
+          "prompt": "I do",
+          "answer": "hago",
+          "meaning": "hacer: yo hago",
+          "example": "Hago la tarea.",
+          "exampleMeaning": "I'm doing my homework.",
+          "audio": "hago",
+          "cloze": "Yo [hago] la tarea.",
+          "clozeOptions": [
+            "haco",
+            "hace"
+          ],
+          "clozeMeaning": "I'm doing my homework."
+        },
+        {
+          "id": "pre_pongo",
+          "prompt": "I put",
+          "answer": "pongo",
+          "meaning": "poner: yo pongo",
+          "example": "Pongo la mesa.",
+          "exampleMeaning": "I'm setting the table.",
+          "audio": "pongo",
+          "cloze": "Yo [pongo] la mesa.",
+          "clozeOptions": [
+            "pono",
+            "pone"
+          ],
+          "clozeMeaning": "I'm setting the table."
+        },
+        {
+          "id": "pre_salgo",
+          "prompt": "I go out",
+          "answer": "salgo",
+          "meaning": "salir: yo salgo",
+          "example": "Salgo a las ocho.",
+          "exampleMeaning": "I leave at eight.",
+          "audio": "salgo",
+          "cloze": "Yo [salgo] a las ocho.",
+          "clozeOptions": [
+            "salo",
+            "sale"
+          ],
+          "clozeMeaning": "I leave at eight."
+        },
+        {
+          "id": "pre_conozco",
+          "prompt": "I know (a person or place)",
+          "answer": "conozco",
+          "meaning": "conocer: yo conozco",
+          "example": "Conozco a tu hermano.",
+          "exampleMeaning": "I know your brother.",
+          "audio": "conozco",
+          "cloze": "Yo [conozco] a tu hermano.",
+          "clozeOptions": [
+            "conoco",
+            "conoce"
+          ],
+          "clozeMeaning": "I know your brother."
+        },
+        {
+          "id": "pre_se",
+          "prompt": "I know (a fact)",
+          "answer": "sé",
+          "meaning": "saber: yo sé",
+          "example": "Sé nadar.",
+          "exampleMeaning": "I can swim. (I know how to)",
+          "audio": "sé",
+          "cloze": "Yo [sé] nadar.",
+          "clozeOptions": [
+            "sabo",
+            "sabe"
+          ],
+          "clozeMeaning": "I can swim. (I know how to)"
+        },
+        {
+          "id": "pre_digo",
+          "prompt": "I say",
+          "answer": "digo",
+          "meaning": "decir: yo digo, tú dices",
+          "example": "Digo la verdad.",
+          "exampleMeaning": "I'm telling the truth.",
+          "audio": "digo",
+          "cloze": "Yo [digo] la verdad.",
+          "clozeOptions": [
+            "dico",
+            "dice"
+          ],
+          "clozeMeaning": "I'm telling the truth."
+        },
+        {
+          "id": "pre_vengo",
+          "prompt": "I come",
+          "answer": "vengo",
+          "meaning": "venir: yo vengo, tú vienes",
+          "example": "Vengo mañana.",
+          "exampleMeaning": "I'm coming tomorrow.",
+          "audio": "vengo",
+          "cloze": "Yo [vengo] mañana.",
+          "clozeOptions": [
+            "veno",
+            "viene"
+          ],
+          "clozeMeaning": "I'm coming tomorrow."
+        }
+      ]
+    }
+  ]
+}

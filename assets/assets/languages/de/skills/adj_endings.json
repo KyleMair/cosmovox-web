@@ -1,0 +1,392 @@
+{
+  "id": "adj_endings",
+  "name": "Adjective Endings",
+  "concept": "der gute Mann, ein guter Mann",
+  "description": "An adjective before a noun takes an ending that shows the case and gender, when the article does not already show it.",
+  "icon": "cube",
+  "color": "#E9C46A",
+  "requires": {
+    "dative": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Decorator",
+      "label": "Title: Decorator"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Ending Expert",
+      "label": "Title: Ending Expert"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Agreement",
+      "label": "Title: Master of Agreement"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "adj_der",
+      "title": "After der, die, das",
+      "description": "Weak endings: -e and -en. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "adj_der_alte",
+          "prompt": "the old man",
+          "answer": "der alte Mann",
+          "audio": "der alte Mann",
+          "meaning": "after der: -e",
+          "example": "Der alte Mann sitzt im Park.",
+          "exampleMeaning": "The old man is sitting in the park.",
+          "cloze": "Der [alte] Mann sitzt im Park.",
+          "clozeOptions": [
+            "alter",
+            "alten"
+          ],
+          "clozeMeaning": "The old man is sitting in the park."
+        },
+        {
+          "id": "adj_die_neue",
+          "prompt": "the new flat",
+          "answer": "die neue Wohnung",
+          "audio": "die neue Wohnung",
+          "example": "Die neue Wohnung ist schön.",
+          "exampleMeaning": "The new flat is nice.",
+          "cloze": "Die [neue] Wohnung ist schön.",
+          "clozeOptions": [
+            "neuen",
+            "neuer"
+          ],
+          "clozeMeaning": "The new flat is nice."
+        },
+        {
+          "id": "adj_das_kleine",
+          "prompt": "the small child",
+          "answer": "das kleine Kind",
+          "audio": "das kleine Kind",
+          "example": "Das kleine Kind weint.",
+          "exampleMeaning": "The small child is crying.",
+          "cloze": "Das [kleine] Kind weint.",
+          "clozeOptions": [
+            "kleines",
+            "kleinen"
+          ],
+          "clozeMeaning": "The small child is crying."
+        },
+        {
+          "id": "adj_den_roten",
+          "prompt": "the red jumper (object)",
+          "answer": "den roten Pullover",
+          "audio": "den roten Pullover",
+          "meaning": "accusative der: -en",
+          "example": "Ich nehme den roten Pullover.",
+          "exampleMeaning": "I'll take the red jumper.",
+          "cloze": "Ich nehme den [roten] Pullover.",
+          "clozeOptions": [
+            "rote",
+            "roter"
+          ],
+          "clozeMeaning": "I'll take the red jumper."
+        },
+        {
+          "id": "adj_dem_grossen",
+          "prompt": "in the big house",
+          "answer": "in dem großen Haus",
+          "audio": "in dem großen Haus",
+          "meaning": "dative: always -en",
+          "example": "Sie wohnt in dem großen Haus.",
+          "exampleMeaning": "She lives in the big house.",
+          "cloze": "Sie wohnt in dem [großen] Haus.",
+          "clozeOptions": [
+            "große",
+            "großes"
+          ],
+          "clozeMeaning": "She lives in the big house."
+        },
+        {
+          "id": "adj_die_jungen",
+          "prompt": "the young people",
+          "answer": "die jungen Leute",
+          "audio": "die jungen Leute",
+          "meaning": "plural: -en",
+          "example": "Die jungen Leute tanzen.",
+          "exampleMeaning": "The young people are dancing.",
+          "cloze": "Die [jungen] Leute tanzen.",
+          "clozeOptions": [
+            "junge",
+            "junger"
+          ],
+          "clozeMeaning": "The young people are dancing."
+        }
+      ]
+    },
+    {
+      "id": "adj_ein",
+      "title": "After ein and No Article",
+      "description": "Strong endings show the gender. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "adj_ein_guter",
+          "prompt": "a good friend",
+          "answer": "ein guter Freund",
+          "audio": "ein guter Freund",
+          "meaning": "ein + der word: -er",
+          "example": "Er ist ein guter Freund.",
+          "exampleMeaning": "He's a good friend.",
+          "cloze": "Er ist ein [guter] Freund.",
+          "clozeOptions": [
+            "gute",
+            "gutes"
+          ],
+          "clozeMeaning": "He's a good friend."
+        },
+        {
+          "id": "adj_ein_schoenes",
+          "prompt": "a beautiful house",
+          "answer": "ein schönes Haus",
+          "audio": "ein schönes Haus",
+          "meaning": "ein + das word: -es",
+          "example": "Sie haben ein schönes Haus.",
+          "exampleMeaning": "They have a beautiful house.",
+          "cloze": "Sie haben ein [schönes] Haus.",
+          "clozeOptions": [
+            "schöne",
+            "schöner"
+          ],
+          "clozeMeaning": "They have a beautiful house."
+        },
+        {
+          "id": "adj_eine_gute",
+          "prompt": "a good idea",
+          "answer": "eine gute Idee",
+          "audio": "eine gute Idee",
+          "meaning": "eine: -e",
+          "example": "Das ist eine gute Idee.",
+          "exampleMeaning": "That's a good idea.",
+          "cloze": "Das ist eine [gute] Idee.",
+          "clozeOptions": [
+            "guter",
+            "guten"
+          ],
+          "clozeMeaning": "That's a good idea."
+        },
+        {
+          "id": "adj_einen_neuen",
+          "prompt": "a new job (object)",
+          "answer": "einen neuen Job",
+          "audio": "einen neuen Job",
+          "example": "Ich suche einen neuen Job.",
+          "exampleMeaning": "I'm looking for a new job.",
+          "cloze": "Ich suche einen [neuen] Job.",
+          "clozeOptions": [
+            "neuer",
+            "neue"
+          ],
+          "clozeMeaning": "I'm looking for a new job."
+        },
+        {
+          "id": "adj_kalter",
+          "prompt": "cold coffee",
+          "answer": "kalter Kaffee",
+          "audio": "kalter Kaffee",
+          "meaning": "no article: the adjective shows der",
+          "example": "Ich mag keinen kalten Kaffee, aber kalter Tee ist gut.",
+          "exampleMeaning": "I don't like cold coffee, but cold tea is good.",
+          "cloze": "Ich mag keinen kalten Kaffee, aber [kalter] Tee ist gut.",
+          "clozeOptions": [
+            "kalte",
+            "kaltes"
+          ],
+          "clozeMeaning": "I don't like cold coffee, but cold tea is good."
+        },
+        {
+          "id": "adj_frisches",
+          "prompt": "fresh bread",
+          "answer": "frisches Brot",
+          "audio": "frisches Brot",
+          "example": "Hier gibt es frisches Brot.",
+          "exampleMeaning": "There is fresh bread here.",
+          "cloze": "Hier gibt es [frisches] Brot.",
+          "clozeOptions": [
+            "frische",
+            "frischer"
+          ],
+          "clozeMeaning": "There is fresh bread here."
+        }
+      ]
+    },
+    {
+      "id": "adj_mixed",
+      "title": "Endings in Use",
+      "description": "Possessives and dative. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "adj_mein_bester",
+          "prompt": "my best friend",
+          "answer": "mein bester Freund",
+          "audio": "mein bester Freund",
+          "meaning": "mein works like ein",
+          "example": "Das ist mein bester Freund.",
+          "exampleMeaning": "This is my best friend.",
+          "cloze": "Das ist mein [bester] Freund.",
+          "clozeOptions": [
+            "beste",
+            "besten"
+          ],
+          "clozeMeaning": "This is my best friend."
+        },
+        {
+          "id": "adj_mit_meiner",
+          "prompt": "with my little sister",
+          "answer": "mit meiner kleinen Schwester",
+          "audio": "mit meiner kleinen Schwester",
+          "meaning": "dative: -en",
+          "example": "Ich gehe mit meiner kleinen Schwester ins Kino.",
+          "exampleMeaning": "I'm going to the cinema with my little sister.",
+          "cloze": "Ich gehe mit meiner [kleinen] Schwester ins Kino.",
+          "clozeOptions": [
+            "kleine",
+            "kleiner"
+          ],
+          "clozeMeaning": "I'm going to the cinema with my little sister."
+        },
+        {
+          "id": "adj_viele_neue",
+          "prompt": "many new words",
+          "answer": "viele neue Wörter",
+          "audio": "viele neue Wörter",
+          "example": "Ich habe viele neue Wörter gelernt.",
+          "exampleMeaning": "I've learned many new words.",
+          "cloze": "Ich habe viele [neue] Wörter gelernt.",
+          "clozeOptions": [
+            "neuen",
+            "neues"
+          ],
+          "clozeMeaning": "I've learned many new words."
+        },
+        {
+          "id": "adj_alles_gute",
+          "prompt": "All the best",
+          "answer": "Alles Gute",
+          "audio": "Alles Gute",
+          "meaning": "an adjective as a noun",
+          "example": "Alles Gute zum Geburtstag!",
+          "exampleMeaning": "Happy birthday!",
+          "cloze": "Alles [Gute] zum Geburtstag!",
+          "clozeOptions": [
+            "Guten",
+            "Gutes"
+          ],
+          "clozeMeaning": "Happy birthday!"
+        },
+        {
+          "id": "adj_etwas_neues",
+          "prompt": "something new",
+          "answer": "etwas Neues",
+          "audio": "etwas Neues",
+          "meaning": "etwas + adjective as noun: -es",
+          "example": "Ich möchte etwas Neues lernen.",
+          "exampleMeaning": "I'd like to learn something new.",
+          "cloze": "Ich möchte etwas [Neues] lernen.",
+          "clozeOptions": [
+            "Neue",
+            "Neuen"
+          ],
+          "clozeMeaning": "I'd like to learn something new."
+        },
+        {
+          "id": "adj_der_naechste",
+          "prompt": "the next train",
+          "answer": "der nächste Zug",
+          "audio": "der nächste Zug",
+          "example": "Wann fährt der nächste Zug?",
+          "exampleMeaning": "When does the next train leave?",
+          "cloze": "Wann fährt der [nächste] Zug?",
+          "clozeOptions": [
+            "nächsten",
+            "nächster"
+          ],
+          "clozeMeaning": "When does the next train leave?"
+        }
+      ]
+    }
+  ]
+}

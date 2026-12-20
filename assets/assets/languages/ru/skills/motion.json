@@ -1,0 +1,1506 @@
+{
+  "id": "motion",
+  "name": "Verbs of Motion",
+  "concept": "Unidirectional and multidirectional motion verbs, prefixes (A2-B1)",
+  "description": "Go, ride, fly, carry and lead: choose the right motion verb and prefix.",
+  "icon": "motion",
+  "color": "#FF8A5B",
+  "requires": {
+    "aspect": 20,
+    "numerals": 5
+  },
+  "instructions": {
+    "choice": "Pick the right Russian form",
+    "reverse_choice": "What does this mean?",
+    "typed": "Type it in Russian",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Wayfarer",
+      "label": "Title: Wayfarer"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Pathfinder",
+      "label": "Title: Pathfinder"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2,500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Motion",
+      "label": "Title: Master of Motion"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "mot_on_foot",
+      "title": "Going on Foot",
+      "description": "идти (one way, now) versus ходить (round trips, habits, ability). (A2)",
+      "xpPerCard": 44,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "mot_idu_v_shkolu",
+          "prompt": "I'm walking to school (now)",
+          "answer": "я иду в школу",
+          "accept": [
+            "иду в школу"
+          ],
+          "meaning": "идти: one direction, now",
+          "confusables": [
+            "mot_khozhu_v_shkolu"
+          ],
+          "example": "Сейчас я иду в школу.",
+          "exampleMeaning": "I'm on my way to school now.",
+          "audio": "я иду в школу",
+          "cloze": "Сейчас я [иду] в школу.",
+          "clozeOptions": [
+            "ходит",
+            "идут",
+            "идёшь"
+          ],
+          "clozeMeaning": "I'm on my way to school now."
+        },
+        {
+          "id": "mot_khozhu_v_shkolu",
+          "prompt": "I go to school (regularly)",
+          "answer": "я хожу в школу",
+          "accept": [
+            "хожу в школу"
+          ],
+          "meaning": "ходить: habit",
+          "confusables": [
+            "mot_idu_v_shkolu"
+          ],
+          "example": "Я хожу в школу каждый день.",
+          "exampleMeaning": "I go to school every day.",
+          "audio": "я хожу в школу",
+          "cloze": "Я [хожу] в школу каждый день.",
+          "clozeOptions": [
+            "иду",
+            "ходят",
+            "ходит"
+          ],
+          "clozeMeaning": "I go to school every day."
+        },
+        {
+          "id": "mot_kuda_ty_idyosh",
+          "prompt": "where are you going? (informal)",
+          "answer": "куда ты идёшь",
+          "accept": [
+            "куда ты идешь"
+          ],
+          "meaning": "идёшь: right now",
+          "example": "Привет! Куда ты идёшь?",
+          "exampleMeaning": "Hi! Where are you going?",
+          "audio": "куда ты идёшь",
+          "cloze": "Привет! Куда ты [идёшь]?",
+          "clozeOptions": [
+            "идёт",
+            "идут",
+            "иду"
+          ],
+          "clozeMeaning": "Hi! Where are you going?"
+        },
+        {
+          "id": "mot_on_idyot_domoy",
+          "prompt": "he's walking home",
+          "answer": "он идёт домой",
+          "accept": [
+            "он идет домой"
+          ],
+          "meaning": "домой: (to) home",
+          "example": "Уже поздно, он идёт домой.",
+          "exampleMeaning": "It's late, he's walking home.",
+          "audio": "он идёт домой",
+          "cloze": "Уже поздно, он [идёт] домой.",
+          "clozeOptions": [
+            "ходит",
+            "идут",
+            "иду"
+          ],
+          "clozeMeaning": "It's late, he's walking home."
+        },
+        {
+          "id": "mot_khodim_v_teatr",
+          "prompt": "we often go to the theatre",
+          "answer": "мы часто ходим в театр",
+          "meaning": "часто → ходить",
+          "example": "Мы часто ходим в театр.",
+          "exampleMeaning": "We often go to the theatre.",
+          "audio": "мы часто ходим в театр",
+          "cloze": "Мы часто [ходим] в театр.",
+          "clozeOptions": [
+            "идём",
+            "ходят",
+            "ходит"
+          ],
+          "clozeMeaning": "We often go to the theatre."
+        },
+        {
+          "id": "mot_uchitsya_khodit",
+          "prompt": "the child is learning to walk",
+          "answer": "ребёнок учится ходить",
+          "accept": [
+            "ребенок учится ходить"
+          ],
+          "meaning": "ходить: the ability to walk",
+          "example": "Наш ребёнок учится ходить.",
+          "exampleMeaning": "Our child is learning to walk.",
+          "audio": "ребёнок учится ходить",
+          "cloze": "Наш ребёнок учится [ходить].",
+          "clozeOptions": [
+            "идти",
+            "ходит",
+            "ходил"
+          ],
+          "clozeMeaning": "Our child is learning to walk."
+        },
+        {
+          "id": "mot_idyot_dozhd",
+          "prompt": "it's raining",
+          "answer": "идёт дождь",
+          "accept": [
+            "идет дождь"
+          ],
+          "meaning": "rain and snow 'go'",
+          "example": "На улице идёт дождь.",
+          "exampleMeaning": "It's raining outside.",
+          "audio": "идёт дождь",
+          "cloze": "На улице [идёт] дождь.",
+          "clozeOptions": [
+            "ходит",
+            "идут",
+            "идти"
+          ],
+          "clozeMeaning": "It's raining outside."
+        },
+        {
+          "id": "mot_idyot_sneg",
+          "prompt": "it's snowing",
+          "answer": "идёт снег",
+          "accept": [
+            "идет снег"
+          ],
+          "meaning": "rain and snow 'go'",
+          "example": "Всю ночь идёт снег.",
+          "exampleMeaning": "It's been snowing all night.",
+          "audio": "идёт снег",
+          "cloze": "Всю ночь [идёт] снег.",
+          "clozeOptions": [
+            "ходит",
+            "едет",
+            "идут"
+          ],
+          "clozeMeaning": "It's been snowing all night."
+        },
+        {
+          "id": "mot_chto_idyot_v_kino",
+          "prompt": "what's on at the cinema?",
+          "answer": "что идёт в кино",
+          "accept": [
+            "что идет в кино"
+          ],
+          "meaning": "films 'go' too",
+          "example": "Что сегодня идёт в кино?",
+          "exampleMeaning": "What's on at the cinema today?",
+          "audio": "что идёт в кино",
+          "cloze": "Что сегодня [идёт] в кино?",
+          "clozeOptions": [
+            "ходит",
+            "едет",
+            "идут"
+          ],
+          "clozeMeaning": "What's on at the cinema today?"
+        },
+        {
+          "id": "mot_lyublyu_khodit_peshkom",
+          "prompt": "I like walking",
+          "answer": "я люблю ходить пешком",
+          "accept": [
+            "люблю ходить пешком"
+          ],
+          "meaning": "пешком: on foot",
+          "example": "Я люблю ходить пешком.",
+          "exampleMeaning": "I like walking.",
+          "audio": "я люблю ходить пешком",
+          "cloze": "Я люблю [ходить] пешком.",
+          "clozeOptions": [
+            "идти",
+            "хожу",
+            "ходит"
+          ],
+          "clozeMeaning": "I like walking."
+        }
+      ]
+    },
+    {
+      "id": "mot_by_transport",
+      "title": "Going by Transport",
+      "description": "ехать (one way, now) versus ездить (round trips, habits). (A2)",
+      "xpPerCard": 46,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "mot_edu_v_moskvu",
+          "prompt": "I'm going to Moscow (now, by transport)",
+          "answer": "я еду в Москву",
+          "accept": [
+            "еду в Москву"
+          ],
+          "meaning": "ехать: one direction, now",
+          "confusables": [
+            "mot_ezzhu_v_moskvu"
+          ],
+          "example": "Я еду в Москву на поезде.",
+          "exampleMeaning": "I'm going to Moscow by train.",
+          "audio": "я еду в Москву",
+          "cloze": "Я [еду] в Москву на поезде.",
+          "clozeOptions": [
+            "едет",
+            "едут",
+            "ехать"
+          ],
+          "clozeMeaning": "I'm going to Moscow by train."
+        },
+        {
+          "id": "mot_ezzhu_v_moskvu",
+          "prompt": "I often go to Moscow",
+          "answer": "я часто езжу в Москву",
+          "accept": [
+            "часто езжу в Москву"
+          ],
+          "meaning": "ездить: я езжу",
+          "confusables": [
+            "mot_edu_v_moskvu"
+          ],
+          "example": "Я часто езжу в Москву.",
+          "exampleMeaning": "I often go to Moscow.",
+          "audio": "я часто езжу в Москву",
+          "cloze": "Я часто [езжу] в Москву.",
+          "clozeOptions": [
+            "еду",
+            "ездит",
+            "ездят"
+          ],
+          "clozeMeaning": "I often go to Moscow."
+        },
+        {
+          "id": "mot_kuda_vy_edete",
+          "prompt": "where are you going? (formal, by transport)",
+          "answer": "куда вы едете",
+          "meaning": "ехать: едете",
+          "example": "Куда вы едете?",
+          "exampleMeaning": "Where are you going?",
+          "audio": "куда вы едете",
+          "cloze": "Куда вы [едете]?",
+          "clozeOptions": [
+            "едет",
+            "едешь",
+            "едут"
+          ],
+          "clozeMeaning": "Where are you going?"
+        },
+        {
+          "id": "mot_edem_na_avtobuse",
+          "prompt": "we're going by bus",
+          "answer": "мы едем на автобусе",
+          "meaning": "transport: на + prepositional",
+          "example": "Мы едем на автобусе.",
+          "exampleMeaning": "We're going by bus.",
+          "audio": "мы едем на автобусе",
+          "cloze": "Мы едем на [автобусе].",
+          "clozeOptions": [
+            "автобус",
+            "автобуса",
+            "автобусом"
+          ],
+          "clozeMeaning": "We're going by bus."
+        },
+        {
+          "id": "mot_ezdit_na_metro",
+          "prompt": "she goes to work by metro",
+          "answer": "она ездит на работу на метро",
+          "meaning": "habit: ездить",
+          "example": "Она ездит на работу на метро.",
+          "exampleMeaning": "She goes to work by metro.",
+          "audio": "она ездит на работу на метро",
+          "cloze": "Она [ездит] на работу на метро.",
+          "clozeOptions": [
+            "ездят",
+            "езжу",
+            "ездить"
+          ],
+          "clozeMeaning": "She goes to work by metro."
+        },
+        {
+          "id": "mot_edut_na_poezde",
+          "prompt": "they are travelling by train",
+          "answer": "они едут на поезде",
+          "meaning": "ехать: едут",
+          "example": "Они едут на поезде в Сочи.",
+          "exampleMeaning": "They're travelling to Sochi by train.",
+          "audio": "они едут на поезде",
+          "cloze": "Они едут на [поезде] в Сочи.",
+          "clozeOptions": [
+            "поезд",
+            "поезда",
+            "поездом"
+          ],
+          "clozeMeaning": "They're travelling to Sochi by train."
+        },
+        {
+          "id": "mot_poekhali",
+          "prompt": "let's go! (by vehicle)",
+          "answer": "поехали",
+          "meaning": "the famous word of Gagarin",
+          "example": "Ну что, поехали!",
+          "exampleMeaning": "Well then, let's go!",
+          "audio": "поехали"
+        },
+        {
+          "id": "mot_vozhu_mashinu",
+          "prompt": "I drive a car",
+          "answer": "я вожу машину",
+          "accept": [
+            "вожу машину"
+          ],
+          "meaning": "водить машину: to drive",
+          "example": "Я вожу машину десять лет.",
+          "exampleMeaning": "I've been driving for ten years.",
+          "audio": "я вожу машину",
+          "cloze": "Я [вожу] машину десять лет.",
+          "clozeOptions": [
+            "веду",
+            "водит",
+            "водят"
+          ],
+          "clozeMeaning": "I've been driving for ten years."
+        },
+        {
+          "id": "mot_lyublyu_ezdit",
+          "prompt": "I love to travel",
+          "answer": "я люблю ездить",
+          "accept": [
+            "люблю ездить"
+          ],
+          "meaning": "ездить: in general",
+          "example": "Я люблю ездить по России.",
+          "exampleMeaning": "I love travelling around Russia.",
+          "audio": "я люблю ездить",
+          "cloze": "Я люблю [ездить] по России.",
+          "clozeOptions": [
+            "ехать",
+            "езжу",
+            "ездит"
+          ],
+          "clozeMeaning": "I love travelling around Russia."
+        }
+      ]
+    },
+    {
+      "id": "mot_past",
+      "title": "Motion in the Past",
+      "description": "ходил/ездил = went and came back; шёл/ехал = was on the way. (A2)",
+      "xpPerCard": 48,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "mot_khodil_v_kino",
+          "prompt": "I went to the cinema (and came back, man)",
+          "answer": "я ходил в кино",
+          "accept": [
+            "ходил в кино"
+          ],
+          "meaning": "ходил: a round trip",
+          "confusables": [
+            "mot_shyol_domoy"
+          ],
+          "example": "Вчера я ходил в кино.",
+          "exampleMeaning": "Yesterday I went to the cinema.",
+          "audio": "я ходил в кино",
+          "cloze": "Вчера я [ходил] в кино.",
+          "clozeOptions": [
+            "шёл",
+            "ходит",
+            "хожу"
+          ],
+          "clozeMeaning": "Yesterday I went to the cinema."
+        },
+        {
+          "id": "mot_ezdila_v_parizh",
+          "prompt": "she went to Paris (and came back)",
+          "answer": "она ездила в Париж",
+          "meaning": "ездила: a round trip",
+          "example": "Летом она ездила в Париж.",
+          "exampleMeaning": "In summer she went to Paris.",
+          "audio": "она ездила в Париж",
+          "cloze": "Летом она [ездила] в Париж.",
+          "clozeOptions": [
+            "ездил",
+            "ездит",
+            "ездили"
+          ],
+          "clozeMeaning": "In summer she went to Paris."
+        },
+        {
+          "id": "mot_shyol_domoy",
+          "prompt": "he was walking home",
+          "answer": "он шёл домой",
+          "accept": [
+            "он шел домой"
+          ],
+          "meaning": "шёл: on the way",
+          "confusables": [
+            "mot_khodil_v_kino"
+          ],
+          "example": "Когда он шёл домой, пошёл дождь.",
+          "exampleMeaning": "When he was walking home, it started to rain.",
+          "audio": "он шёл домой",
+          "cloze": "Когда он [шёл] домой, пошёл дождь.",
+          "clozeOptions": [
+            "ходил",
+            "шла",
+            "шли"
+          ],
+          "clozeMeaning": "When he was walking home, it started to rain."
+        },
+        {
+          "id": "mot_ekhal_na_rabotu",
+          "prompt": "he was driving to work",
+          "answer": "он ехал на работу",
+          "meaning": "ехал: on the way",
+          "example": "Он ехал на работу и слушал музыку.",
+          "exampleMeaning": "He was driving to work and listening to music.",
+          "audio": "он ехал на работу",
+          "cloze": "Он [ехал] на работу и слушал музыку.",
+          "clozeOptions": [
+            "ехала",
+            "ехали",
+            "едет"
+          ],
+          "clozeMeaning": "He was driving to work and listening to music."
+        },
+        {
+          "id": "mot_ezdili_na_more",
+          "prompt": "we went to the seaside (and came back)",
+          "answer": "мы ездили на море",
+          "meaning": "ездили: a round trip",
+          "example": "В прошлом году мы ездили на море.",
+          "exampleMeaning": "Last year we went to the seaside.",
+          "audio": "мы ездили на море",
+          "cloze": "В прошлом году мы [ездили] на море.",
+          "clozeOptions": [
+            "ехали",
+            "ездил",
+            "ездит"
+          ],
+          "clozeMeaning": "Last year we went to the seaside."
+        },
+        {
+          "id": "mot_vy_ezdili_v_rossiyu",
+          "prompt": "have you been to Russia? (formal)",
+          "answer": "вы ездили в Россию",
+          "meaning": "ездили: been and back",
+          "example": "Вы когда-нибудь ездили в Россию?",
+          "exampleMeaning": "Have you ever been to Russia?",
+          "audio": "вы ездили в Россию",
+          "cloze": "Вы когда-нибудь [ездили] в Россию?",
+          "clozeOptions": [
+            "ехали",
+            "ездил",
+            "ездите"
+          ],
+          "clozeMeaning": "Have you ever been to Russia?"
+        },
+        {
+          "id": "mot_shla_po_ulitse",
+          "prompt": "I was walking down the street (woman)",
+          "answer": "я шла по улице",
+          "accept": [
+            "шла по улице"
+          ],
+          "meaning": "шла: feminine of шёл",
+          "example": "Я шла по улице и встретила подругу.",
+          "exampleMeaning": "I was walking down the street and met a friend.",
+          "audio": "я шла по улице",
+          "cloze": "Я [шла] по улице и встретила подругу.",
+          "clozeOptions": [
+            "ходила",
+            "шёл",
+            "шли"
+          ],
+          "clozeMeaning": "I was walking down the street and met a friend."
+        },
+        {
+          "id": "mot_letali_v_london",
+          "prompt": "they flew to London (and back)",
+          "answer": "они летали в Лондон",
+          "meaning": "летать: round trip",
+          "example": "В мае они летали в Лондон.",
+          "exampleMeaning": "In May they flew to London.",
+          "audio": "они летали в Лондон",
+          "cloze": "В мае они [летали] в Лондон.",
+          "clozeOptions": [
+            "летает",
+            "летал",
+            "летала"
+          ],
+          "clozeMeaning": "In May they flew to London."
+        },
+        {
+          "id": "mot_letel_nad_morem",
+          "prompt": "the plane was flying over the sea",
+          "answer": "самолёт летел над морем",
+          "accept": [
+            "самолет летел над морем"
+          ],
+          "meaning": "лететь: one direction",
+          "example": "Самолёт летел над морем.",
+          "exampleMeaning": "The plane was flying over the sea.",
+          "audio": "самолёт летел над морем",
+          "cloze": "Самолёт [летел] над морем.",
+          "clozeOptions": [
+            "летела",
+            "летели",
+            "лететь"
+          ],
+          "clozeMeaning": "The plane was flying over the sea."
+        }
+      ]
+    },
+    {
+      "id": "mot_prefix_po_pri_u",
+      "title": "Set Off, Arrive, Leave",
+      "description": "по- (set off), при- (arrive), у- (leave). Prefixed motion verbs have aspect pairs. (A2)",
+      "xpPerCard": 50,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "mot_poydyom",
+          "prompt": "let's go! (on foot)",
+          "answer": "пойдём",
+          "accept": [
+            "пойдем",
+            "пошли"
+          ],
+          "meaning": "по-: set off",
+          "example": "Пойдём в парк!",
+          "exampleMeaning": "Let's go to the park!",
+          "audio": "пойдём"
+        },
+        {
+          "id": "mot_on_poshyol",
+          "prompt": "he has gone to the shop",
+          "answer": "он пошёл в магазин",
+          "accept": [
+            "он пошел в магазин"
+          ],
+          "meaning": "пошёл: set off (and is away)",
+          "example": "Папа пошёл в магазин.",
+          "exampleMeaning": "Dad has gone to the shop.",
+          "audio": "он пошёл в магазин",
+          "cloze": "Папа [пошёл] в магазин.",
+          "clozeOptions": [
+            "пошла",
+            "пошли",
+            "пойти"
+          ],
+          "clozeMeaning": "Dad has gone to the shop."
+        },
+        {
+          "id": "mot_ona_prishla",
+          "prompt": "she has arrived (on foot)",
+          "answer": "она пришла",
+          "meaning": "при-: arrive",
+          "example": "Она пришла домой в шесть.",
+          "exampleMeaning": "She came home at six.",
+          "audio": "она пришла",
+          "cloze": "Она [пришла] домой в шесть.",
+          "clozeOptions": [
+            "пришёл",
+            "пришли",
+            "прийти"
+          ],
+          "clozeMeaning": "She came home at six."
+        },
+        {
+          "id": "mot_kogda_priedete",
+          "prompt": "when will you arrive? (formal, by transport)",
+          "answer": "когда вы приедете",
+          "meaning": "приехать: arrive by transport",
+          "example": "Когда вы приедете в Москву?",
+          "exampleMeaning": "When will you arrive in Moscow?",
+          "audio": "когда вы приедете",
+          "cloze": "Когда вы [приедете] в Москву?",
+          "clozeOptions": [
+            "приедет",
+            "приеду",
+            "приехать"
+          ],
+          "clozeMeaning": "When will you arrive in Moscow?"
+        },
+        {
+          "id": "mot_on_ushyol",
+          "prompt": "he has left",
+          "answer": "он ушёл",
+          "accept": [
+            "он ушел"
+          ],
+          "meaning": "у-: go away",
+          "example": "Извините, он уже ушёл.",
+          "exampleMeaning": "Sorry, he has already left.",
+          "audio": "он ушёл",
+          "cloze": "Извините, он уже [ушёл].",
+          "clozeOptions": [
+            "ушла",
+            "ушли",
+            "уйти"
+          ],
+          "clozeMeaning": "Sorry, he has already left."
+        },
+        {
+          "id": "mot_uekhali_v_moskvu",
+          "prompt": "they have left for Moscow",
+          "answer": "они уехали в Москву",
+          "meaning": "уехать: leave by transport",
+          "example": "Они уехали в Москву на неделю.",
+          "exampleMeaning": "They've gone to Moscow for a week.",
+          "audio": "они уехали в Москву",
+          "cloze": "Они [уехали] в Москву на неделю.",
+          "clozeOptions": [
+            "уехал",
+            "уехала",
+            "уехать"
+          ],
+          "clozeMeaning": "They've gone to Moscow for a week."
+        },
+        {
+          "id": "mot_prikhodite_k_nam",
+          "prompt": "come and see us (formal)",
+          "answer": "приходите к нам",
+          "meaning": "impf. imperative: invitation",
+          "example": "Приходите к нам в гости!",
+          "exampleMeaning": "Come and visit us!",
+          "audio": "приходите к нам",
+          "cloze": "[Приходите] к нам в гости!",
+          "clozeOptions": [
+            "Приходит",
+            "Приходят",
+            "Приходить"
+          ],
+          "clozeMeaning": "Come and visit us!"
+        },
+        {
+          "id": "mot_ya_pridu_v_shest",
+          "prompt": "I'll come at six",
+          "answer": "я приду в шесть",
+          "accept": [
+            "приду в шесть"
+          ],
+          "meaning": "pf. future: приду",
+          "example": "Я приду в шесть часов.",
+          "exampleMeaning": "I'll come at six o'clock.",
+          "audio": "я приду в шесть",
+          "cloze": "Я [приду] в шесть часов.",
+          "clozeOptions": [
+            "придёт",
+            "придут",
+            "прийти"
+          ],
+          "clozeMeaning": "I'll come at six o'clock."
+        },
+        {
+          "id": "mot_poezd_prishyol",
+          "prompt": "the train has arrived",
+          "answer": "поезд пришёл",
+          "accept": [
+            "поезд пришел",
+            "поезд прибыл"
+          ],
+          "meaning": "trains and buses 'walk' in Russian",
+          "example": "Поезд пришёл вовремя.",
+          "exampleMeaning": "The train arrived on time.",
+          "audio": "поезд пришёл",
+          "cloze": "Поезд [пришёл] вовремя.",
+          "clozeOptions": [
+            "пришла",
+            "пришли",
+            "прийти"
+          ],
+          "clozeMeaning": "The train arrived on time."
+        },
+        {
+          "id": "mot_ukhodi",
+          "prompt": "go away! (informal)",
+          "answer": "уходи",
+          "meaning": "уходить: impf. imperative",
+          "example": "Уходи, я занят!",
+          "exampleMeaning": "Go away, I'm busy!",
+          "audio": "уходи",
+          "cloze": "[Уходи], я занят!",
+          "clozeOptions": [
+            "Уходит",
+            "Уходят",
+            "Уходить"
+          ],
+          "clozeMeaning": "Go away, I'm busy!"
+        }
+      ]
+    },
+    {
+      "id": "mot_prefix_space",
+      "title": "In, Out, Across, Past",
+      "description": "в-, вы-, пере-, про-, за-, под-, до-, от-: direction prefixes. (A2-B1)",
+      "xpPerCard": 52,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "mot_voshyol_v_komnatu",
+          "prompt": "he came into the room",
+          "answer": "он вошёл в комнату",
+          "accept": [
+            "он вошел в комнату"
+          ],
+          "meaning": "в-: into",
+          "example": "Он вошёл в комнату и сел.",
+          "exampleMeaning": "He came into the room and sat down.",
+          "audio": "он вошёл в комнату",
+          "cloze": "Он [вошёл] в комнату и сел.",
+          "clozeOptions": [
+            "вошла",
+            "вошли",
+            "войти"
+          ],
+          "clozeMeaning": "He came into the room and sat down."
+        },
+        {
+          "id": "mot_vyshla_iz_doma",
+          "prompt": "she went out of the house",
+          "answer": "она вышла из дома",
+          "meaning": "вы-: out of",
+          "example": "Она вышла из дома в восемь.",
+          "exampleMeaning": "She left the house at eight.",
+          "audio": "она вышла из дома",
+          "cloze": "Она [вышла] из дома в восемь.",
+          "clozeOptions": [
+            "вошла",
+            "вышел",
+            "выйти"
+          ],
+          "clozeMeaning": "She left the house at eight."
+        },
+        {
+          "id": "mot_pereydite_ulitsu",
+          "prompt": "cross the street (formal)",
+          "answer": "перейдите улицу",
+          "meaning": "пере-: across",
+          "example": "Перейдите улицу и поверните налево.",
+          "exampleMeaning": "Cross the street and turn left.",
+          "audio": "перейдите улицу",
+          "cloze": "[Перейдите] улицу и поверните налево.",
+          "clozeOptions": [
+            "Перейдёт",
+            "Перешли",
+            "Перейду"
+          ],
+          "clozeMeaning": "Cross the street and turn left."
+        },
+        {
+          "id": "mot_proekhali_mimo_muzeya",
+          "prompt": "we drove past the museum",
+          "answer": "мы проехали мимо музея",
+          "meaning": "про-: past",
+          "example": "Мы проехали мимо музея.",
+          "exampleMeaning": "We drove past the museum.",
+          "audio": "мы проехали мимо музея",
+          "cloze": "Мы [проехали] мимо музея.",
+          "clozeOptions": [
+            "проехал",
+            "проехала",
+            "проехать"
+          ],
+          "clozeMeaning": "We drove past the museum."
+        },
+        {
+          "id": "mot_zaydu_k_tebe",
+          "prompt": "I'll drop in on you (informal)",
+          "answer": "я зайду к тебе",
+          "accept": [
+            "зайду к тебе"
+          ],
+          "meaning": "за-: drop in",
+          "example": "Я зайду к тебе вечером.",
+          "exampleMeaning": "I'll drop in on you this evening.",
+          "audio": "я зайду к тебе",
+          "cloze": "Я [зайду] к тебе вечером.",
+          "clozeOptions": [
+            "зайдёт",
+            "зайдут",
+            "зайти"
+          ],
+          "clozeMeaning": "I'll drop in on you this evening."
+        },
+        {
+          "id": "mot_podoshyol_k_oknu",
+          "prompt": "he walked up to the window",
+          "answer": "он подошёл к окну",
+          "accept": [
+            "он подошел к окну"
+          ],
+          "meaning": "под-: approach",
+          "example": "Он подошёл к окну и открыл его.",
+          "exampleMeaning": "He went up to the window and opened it.",
+          "audio": "он подошёл к окну",
+          "cloze": "Он [подошёл] к окну и открыл его.",
+          "clozeOptions": [
+            "подошла",
+            "подошли",
+            "подойти"
+          ],
+          "clozeMeaning": "He went up to the window and opened it."
+        },
+        {
+          "id": "mot_kak_doyti_do_vokzala",
+          "prompt": "how do I get to the station? (on foot)",
+          "answer": "как дойти до вокзала",
+          "meaning": "до-: reach",
+          "example": "Скажите, как дойти до вокзала?",
+          "exampleMeaning": "Excuse me, how do I get to the station?",
+          "audio": "как дойти до вокзала",
+          "cloze": "Скажите, как [дойти] до вокзала?",
+          "clozeOptions": [
+            "дошёл",
+            "дошла",
+            "дошли"
+          ],
+          "clozeMeaning": "Excuse me, how do I get to the station?"
+        },
+        {
+          "id": "mot_otoshyol_ot_okna",
+          "prompt": "he stepped away from the window",
+          "answer": "он отошёл от окна",
+          "accept": [
+            "он отошел от окна"
+          ],
+          "meaning": "от-: away from",
+          "example": "Он отошёл от окна.",
+          "exampleMeaning": "He stepped away from the window.",
+          "audio": "он отошёл от окна",
+          "cloze": "Он [отошёл] от окна.",
+          "clozeOptions": [
+            "отошла",
+            "отошли",
+            "отойти"
+          ],
+          "clozeMeaning": "He stepped away from the window."
+        },
+        {
+          "id": "mot_pereekhali",
+          "prompt": "we moved to a new flat",
+          "answer": "мы переехали в новую квартиру",
+          "meaning": "переехать: move house",
+          "example": "Мы переехали в новую квартиру.",
+          "exampleMeaning": "We moved to a new flat.",
+          "audio": "мы переехали в новую квартиру",
+          "cloze": "Мы [переехали] в новую квартиру.",
+          "clozeOptions": [
+            "переехал",
+            "переехала",
+            "переехать"
+          ],
+          "clozeMeaning": "We moved to a new flat."
+        },
+        {
+          "id": "mot_vykhodite_na_sleduyushchey",
+          "prompt": "get off at the next stop (formal)",
+          "answer": "выходите на следующей остановке",
+          "meaning": "выходить: get off",
+          "example": "Вам надо выходить на следующей остановке.",
+          "exampleMeaning": "You need to get off at the next stop.",
+          "audio": "выходите на следующей остановке",
+          "cloze": "Вам надо [выходить] на следующей остановке.",
+          "clozeOptions": [
+            "выходите",
+            "выходит",
+            "выхожу"
+          ],
+          "clozeMeaning": "You need to get off at the next stop."
+        }
+      ]
+    },
+    {
+      "id": "mot_carry",
+      "title": "Carry, Lead, Drive",
+      "description": "нести/носить, вести/водить, везти/возить and their prefixed forms. (B1)",
+      "xpPerCard": 56,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "mot_nesu_sumku",
+          "prompt": "I'm carrying a bag",
+          "answer": "я несу сумку",
+          "accept": [
+            "несу сумку"
+          ],
+          "meaning": "нести: carry on foot",
+          "example": "Я несу тяжёлую сумку.",
+          "exampleMeaning": "I'm carrying a heavy bag.",
+          "audio": "я несу сумку",
+          "cloze": "Я [несу] тяжёлую сумку.",
+          "clozeOptions": [
+            "несёт",
+            "несут",
+            "нести"
+          ],
+          "clozeMeaning": "I'm carrying a heavy bag."
+        },
+        {
+          "id": "mot_vedyot_rebyonka",
+          "prompt": "she's taking the child to school",
+          "answer": "она ведёт ребёнка в школу",
+          "accept": [
+            "она ведет ребенка в школу"
+          ],
+          "meaning": "вести: lead on foot",
+          "example": "Мама ведёт ребёнка в школу.",
+          "exampleMeaning": "Mum is taking the child to school.",
+          "audio": "она ведёт ребёнка в школу",
+          "cloze": "Мама [ведёт] ребёнка в школу.",
+          "clozeOptions": [
+            "ведут",
+            "веду",
+            "вести"
+          ],
+          "clozeMeaning": "Mum is taking the child to school."
+        },
+        {
+          "id": "mot_vezyot_detey",
+          "prompt": "he's driving the children",
+          "answer": "он везёт детей",
+          "accept": [
+            "он везет детей"
+          ],
+          "meaning": "везти: carry by vehicle",
+          "example": "Папа везёт детей на дачу.",
+          "exampleMeaning": "Dad is driving the children to the dacha.",
+          "audio": "он везёт детей",
+          "cloze": "Папа [везёт] детей на дачу.",
+          "clozeOptions": [
+            "везут",
+            "везу",
+            "везти"
+          ],
+          "clozeMeaning": "Dad is driving the children to the dacha."
+        },
+        {
+          "id": "mot_vozhu_detey",
+          "prompt": "I take the children to school (regularly)",
+          "answer": "я вожу детей в школу",
+          "accept": [
+            "вожу детей в школу"
+          ],
+          "meaning": "водить: habit",
+          "example": "Я вожу детей в школу каждое утро.",
+          "exampleMeaning": "I take the children to school every morning.",
+          "audio": "я вожу детей в школу",
+          "cloze": "Я [вожу] детей в школу каждое утро.",
+          "clozeOptions": [
+            "веду",
+            "водит",
+            "водят"
+          ],
+          "clozeMeaning": "I take the children to school every morning."
+        },
+        {
+          "id": "mot_prinesite_knigu",
+          "prompt": "bring the book (formal)",
+          "answer": "принесите книгу",
+          "meaning": "принести: bring",
+          "example": "Принесите, пожалуйста, книгу.",
+          "exampleMeaning": "Please bring the book.",
+          "audio": "принесите книгу",
+          "cloze": "[Принесите], пожалуйста, книгу.",
+          "clozeOptions": [
+            "Принесёт",
+            "Принёс",
+            "Принести"
+          ],
+          "clozeMeaning": "Please bring the book."
+        },
+        {
+          "id": "mot_prinyos_tsvety",
+          "prompt": "he brought flowers",
+          "answer": "он принёс цветы",
+          "accept": [
+            "он принес цветы"
+          ],
+          "meaning": "принёс: brought (on foot)",
+          "example": "Он принёс маме цветы.",
+          "exampleMeaning": "He brought his mum flowers.",
+          "audio": "он принёс цветы",
+          "cloze": "Он [принёс] маме цветы.",
+          "clozeOptions": [
+            "принесла",
+            "принесли",
+            "принести"
+          ],
+          "clozeMeaning": "He brought his mum flowers."
+        },
+        {
+          "id": "mot_otvezite_v_aeroport",
+          "prompt": "take me to the airport (formal, by car)",
+          "answer": "отвезите меня в аэропорт",
+          "meaning": "отвезти: take somewhere by vehicle",
+          "example": "Отвезите меня, пожалуйста, в аэропорт.",
+          "exampleMeaning": "Please take me to the airport.",
+          "audio": "отвезите меня в аэропорт",
+          "cloze": "[Отвезите] меня, пожалуйста, в аэропорт.",
+          "clozeOptions": [
+            "Отвезёт",
+            "Отвёз",
+            "Отвезти"
+          ],
+          "clozeMeaning": "Please take me to the airport."
+        },
+        {
+          "id": "mot_vedyot_turistov",
+          "prompt": "the guide is leading the tourists",
+          "answer": "экскурсовод ведёт туристов",
+          "accept": [
+            "экскурсовод ведет туристов"
+          ],
+          "meaning": "вести: lead",
+          "example": "Экскурсовод ведёт туристов по музею.",
+          "exampleMeaning": "The guide is leading the tourists around the museum.",
+          "audio": "экскурсовод ведёт туристов",
+          "cloze": "Экскурсовод [ведёт] туристов по музею.",
+          "clozeOptions": [
+            "ведут",
+            "веду",
+            "вести"
+          ],
+          "clozeMeaning": "The guide is leading the tourists around the museum."
+        },
+        {
+          "id": "mot_privyoz_podarki",
+          "prompt": "I brought presents (by transport, man)",
+          "answer": "я привёз подарки",
+          "accept": [
+            "привёз подарки",
+            "я привез подарки",
+            "привез подарки"
+          ],
+          "meaning": "привезти: bring from a trip",
+          "example": "Я привёз подарки из Москвы.",
+          "exampleMeaning": "I brought presents from Moscow.",
+          "audio": "я привёз подарки",
+          "cloze": "Я [привёз] подарки из Москвы.",
+          "clozeOptions": [
+            "привезли",
+            "привезёт",
+            "привезти"
+          ],
+          "clozeMeaning": "I brought presents from Moscow."
+        },
+        {
+          "id": "mot_unesite",
+          "prompt": "take this away (formal)",
+          "answer": "унесите это",
+          "meaning": "унести: carry away",
+          "example": "Унесите это, пожалуйста.",
+          "exampleMeaning": "Please take this away.",
+          "audio": "унесите это",
+          "cloze": "[Унесите] это, пожалуйста.",
+          "clozeOptions": [
+            "Унесёт",
+            "Унёс",
+            "Унести"
+          ],
+          "clozeMeaning": "Please take this away."
+        }
+      ]
+    },
+    {
+      "id": "mot_fly_swim_run",
+      "title": "Fly, Swim, Run",
+      "description": "лететь/летать, плыть/плавать, бежать/бегать. (B1)",
+      "xpPerCard": 60,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "arcology"
+      ],
+      "cards": [
+        {
+          "id": "mot_lechu_v_moskvu",
+          "prompt": "I'm flying to Moscow",
+          "answer": "я лечу в Москву",
+          "accept": [
+            "лечу в Москву"
+          ],
+          "meaning": "лететь: one way",
+          "confusables": [
+            "mot_chasto_letayu"
+          ],
+          "example": "Завтра я лечу в Москву.",
+          "exampleMeaning": "Tomorrow I'm flying to Moscow.",
+          "audio": "я лечу в Москву",
+          "cloze": "Завтра я [лечу] в Москву.",
+          "clozeOptions": [
+            "летаю",
+            "летит",
+            "летят"
+          ],
+          "clozeMeaning": "Tomorrow I'm flying to Moscow."
+        },
+        {
+          "id": "mot_chasto_letayu",
+          "prompt": "I fly a lot",
+          "answer": "я часто летаю",
+          "accept": [
+            "часто летаю"
+          ],
+          "meaning": "летать: habit",
+          "confusables": [
+            "mot_lechu_v_moskvu"
+          ],
+          "example": "По работе я часто летаю.",
+          "exampleMeaning": "I fly a lot for work.",
+          "audio": "я часто летаю",
+          "cloze": "По работе я часто [летаю].",
+          "clozeOptions": [
+            "лечу",
+            "летает",
+            "летают"
+          ],
+          "clozeMeaning": "I fly a lot for work."
+        },
+        {
+          "id": "mot_ptitsy_letayut",
+          "prompt": "birds fly",
+          "answer": "птицы летают",
+          "meaning": "летать: ability, general",
+          "example": "Птицы летают высоко.",
+          "exampleMeaning": "Birds fly high.",
+          "audio": "птицы летают",
+          "cloze": "Птицы [летают] высоко.",
+          "clozeOptions": [
+            "летит",
+            "летает",
+            "летать"
+          ],
+          "clozeMeaning": "Birds fly high."
+        },
+        {
+          "id": "mot_lodka_plyvyot",
+          "prompt": "the boat is sailing",
+          "answer": "лодка плывёт",
+          "accept": [
+            "лодка плывет"
+          ],
+          "meaning": "плыть: one way",
+          "example": "Лодка плывёт по реке.",
+          "exampleMeaning": "The boat is sailing along the river.",
+          "audio": "лодка плывёт",
+          "cloze": "Лодка [плывёт] по реке.",
+          "clozeOptions": [
+            "плывут",
+            "плыву",
+            "плыть"
+          ],
+          "clozeMeaning": "The boat is sailing along the river."
+        },
+        {
+          "id": "mot_plavayu_kazhdy_den",
+          "prompt": "I swim every day",
+          "answer": "я плаваю каждый день",
+          "accept": [
+            "плаваю каждый день"
+          ],
+          "meaning": "плавать: habit",
+          "example": "Летом я плаваю каждый день.",
+          "exampleMeaning": "In summer I swim every day.",
+          "audio": "я плаваю каждый день",
+          "cloze": "Летом я [плаваю] каждый день.",
+          "clozeOptions": [
+            "плыву",
+            "плавает",
+            "плавают"
+          ],
+          "clozeMeaning": "In summer I swim every day."
+        },
+        {
+          "id": "mot_bezhit_k_avtobusu",
+          "prompt": "he's running to the bus",
+          "answer": "он бежит к автобусу",
+          "meaning": "бежать: one way",
+          "example": "Он бежит к автобусу.",
+          "exampleMeaning": "He's running to the bus.",
+          "audio": "он бежит к автобусу",
+          "cloze": "Он [бежит] к автобусу.",
+          "clozeOptions": [
+            "бегут",
+            "бегу",
+            "бежать"
+          ],
+          "clozeMeaning": "He's running to the bus."
+        },
+        {
+          "id": "mot_begayu_po_utram",
+          "prompt": "I run in the mornings",
+          "answer": "я бегаю по утрам",
+          "accept": [
+            "бегаю по утрам"
+          ],
+          "meaning": "бегать: habit",
+          "example": "Я бегаю по утрам в парке.",
+          "exampleMeaning": "I run in the park in the mornings.",
+          "audio": "я бегаю по утрам",
+          "cloze": "Я [бегаю] по утрам в парке.",
+          "clozeOptions": [
+            "бегу",
+            "бегает",
+            "бегают"
+          ],
+          "clozeMeaning": "I run in the park in the mornings."
+        },
+        {
+          "id": "mot_samolyot_priletel",
+          "prompt": "the plane has arrived",
+          "answer": "самолёт прилетел",
+          "accept": [
+            "самолет прилетел"
+          ],
+          "meaning": "прилететь: arrive by air",
+          "example": "Самолёт прилетел вовремя.",
+          "exampleMeaning": "The plane arrived on time.",
+          "audio": "самолёт прилетел",
+          "cloze": "Самолёт [прилетел] вовремя.",
+          "clozeOptions": [
+            "прилетела",
+            "прилетели",
+            "прилететь"
+          ],
+          "clozeMeaning": "The plane arrived on time."
+        },
+        {
+          "id": "mot_uletayu_zavtra",
+          "prompt": "I'm flying out tomorrow",
+          "answer": "я улетаю завтра",
+          "accept": [
+            "улетаю завтра"
+          ],
+          "meaning": "улетать: fly away",
+          "example": "Я улетаю завтра утром.",
+          "exampleMeaning": "I'm flying out tomorrow morning.",
+          "audio": "я улетаю завтра",
+          "cloze": "Я [улетаю] завтра утром.",
+          "clozeOptions": [
+            "улетает",
+            "улетают",
+            "улетать"
+          ],
+          "clozeMeaning": "I'm flying out tomorrow morning."
+        }
+      ]
+    },
+    {
+      "id": "rb2_motion_figurative",
+      "title": "Motion Verbs, Figuratively",
+      "description": "Идёт дождь, время летит. (B2)",
+      "xpPerCard": 19,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rb2_poshyol_grad",
+          "prompt": "it started to hail",
+          "answer": "пошёл град",
+          "audio": "пошёл град",
+          "meaning": "пошёл: precipitation begins",
+          "example": "Вдруг пошёл град.",
+          "exampleMeaning": "Suddenly it started to hail.",
+          "cloze": "Вдруг [пошёл] град.",
+          "clozeOptions": [
+            "ехал",
+            "ходил"
+          ],
+          "clozeMeaning": "Suddenly it started to hail."
+        },
+        {
+          "id": "rb2_idyot_film",
+          "prompt": "a film is showing",
+          "answer": "идёт фильм",
+          "audio": "идёт фильм",
+          "example": "В кинотеатре идёт новый фильм.",
+          "exampleMeaning": "A new film is on at the cinema.",
+          "cloze": "В кинотеатре [идёт] новый фильм.",
+          "clozeOptions": [
+            "едет",
+            "бежит"
+          ],
+          "clozeMeaning": "A new film is on at the cinema."
+        },
+        {
+          "id": "rb2_vremya_letit",
+          "prompt": "time flies",
+          "answer": "время летит",
+          "audio": "время летит",
+          "example": "Как быстро время летит!",
+          "exampleMeaning": "How time flies!",
+          "cloze": "Как быстро время [летит]!",
+          "clozeOptions": [
+            "идёт",
+            "плывёт"
+          ],
+          "clozeMeaning": "How time flies!"
+        },
+        {
+          "id": "rb2_tebe_idyot",
+          "prompt": "it suits you",
+          "answer": "тебе идёт",
+          "audio": "тебе идёт",
+          "meaning": "идти + dative: to suit",
+          "example": "Это платье тебе идёт.",
+          "exampleMeaning": "This dress suits you.",
+          "cloze": "Это платье тебе [идёт].",
+          "clozeOptions": [
+            "ходит",
+            "везёт"
+          ],
+          "clozeMeaning": "This dress suits you."
+        },
+        {
+          "id": "rb2_mne_vezyot",
+          "prompt": "I'm lucky",
+          "answer": "мне везёт",
+          "audio": "мне везёт",
+          "meaning": "везти + dative: luck",
+          "example": "Мне сегодня везёт!",
+          "exampleMeaning": "I'm lucky today!",
+          "cloze": "Мне сегодня [везёт]!",
+          "clozeOptions": [
+            "идёт",
+            "несёт"
+          ],
+          "clozeMeaning": "I'm lucky today!"
+        },
+        {
+          "id": "rb2_vesti_sebya",
+          "prompt": "behaves",
+          "answer": "ведёт себя",
+          "audio": "ведёт себя",
+          "meaning": "вести себя: to behave",
+          "example": "Он странно ведёт себя.",
+          "exampleMeaning": "He's behaving strangely.",
+          "cloze": "Он странно [ведёт] себя.",
+          "clozeOptions": [
+            "водит",
+            "везёт"
+          ],
+          "clozeMeaning": "He's behaving strangely."
+        }
+      ]
+    }
+  ]
+}

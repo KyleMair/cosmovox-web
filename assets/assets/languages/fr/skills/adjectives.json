@@ -1,0 +1,450 @@
+{
+  "id": "adjectives",
+  "name": "Adjectives",
+  "concept": "Describing words and agreement",
+  "description": "Adjectives match their noun: add -e for feminine, -s for plural. Most come after the noun, but a few short ones (beau, grand, petit, bon) come before.",
+  "icon": "speech",
+  "color": "#5BC0EB",
+  "requires": {
+    "negation": 4
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which French matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it in French",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Colorist",
+      "label": "Title: Colorist"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Word Painter",
+      "label": "Title: Word Painter"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Adjectives",
+      "label": "Title: Master of Adjectives"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "adj_words",
+      "title": "Describing Words",
+      "description": "Big, small, good, new. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "adj_grand",
+          "prompt": "grand",
+          "answer": "big; tall"
+        },
+        {
+          "id": "adj_petit",
+          "prompt": "petit",
+          "answer": "small; short"
+        },
+        {
+          "id": "adj_bon",
+          "prompt": "bon",
+          "answer": "good",
+          "meaning": "bonne for feminine"
+        },
+        {
+          "id": "adj_mauvais",
+          "prompt": "mauvais",
+          "answer": "bad"
+        },
+        {
+          "id": "adj_nouveau",
+          "prompt": "nouveau",
+          "answer": "new",
+          "meaning": "nouvelle for feminine"
+        },
+        {
+          "id": "adj_vieux",
+          "prompt": "vieux",
+          "answer": "old",
+          "meaning": "vieille for feminine"
+        },
+        {
+          "id": "adj_beau",
+          "prompt": "beau",
+          "answer": "beautiful; handsome",
+          "meaning": "belle for feminine"
+        },
+        {
+          "id": "adj_cher",
+          "prompt": "cher",
+          "answer": "expensive; dear"
+        },
+        {
+          "id": "adj_facile",
+          "prompt": "facile",
+          "answer": "easy"
+        },
+        {
+          "id": "adj_difficile",
+          "prompt": "difficile",
+          "answer": "difficult"
+        },
+        {
+          "id": "adj_content",
+          "prompt": "content",
+          "answer": "happy; pleased"
+        },
+        {
+          "id": "adj_fatigue",
+          "prompt": "fatigué",
+          "answer": "tired"
+        }
+      ]
+    },
+    {
+      "id": "adj_colours",
+      "title": "Colours",
+      "description": "rouge, bleu, vert, blanc, noir. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "adj_rouge",
+          "prompt": "rouge",
+          "answer": "red"
+        },
+        {
+          "id": "adj_bleu",
+          "prompt": "bleu",
+          "answer": "blue"
+        },
+        {
+          "id": "adj_vert",
+          "prompt": "vert",
+          "answer": "green"
+        },
+        {
+          "id": "adj_jaune",
+          "prompt": "jaune",
+          "answer": "yellow"
+        },
+        {
+          "id": "adj_blanc",
+          "prompt": "blanc",
+          "answer": "white",
+          "meaning": "blanche for feminine"
+        },
+        {
+          "id": "adj_noir",
+          "prompt": "noir",
+          "answer": "black"
+        },
+        {
+          "id": "adj_gris",
+          "prompt": "gris",
+          "answer": "grey"
+        },
+        {
+          "id": "adj_rose",
+          "prompt": "rose",
+          "answer": "pink; a rose"
+        }
+      ]
+    },
+    {
+      "id": "adj_agreement",
+      "title": "Agreement",
+      "description": "un chat noir, une voiture noire. (A1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "adj_voiture_noire",
+          "prompt": "a black car",
+          "answer": "une voiture noire",
+          "audio": "une voiture noire",
+          "meaning": "feminine noun: add -e",
+          "example": "C'est une voiture noire.",
+          "exampleMeaning": "It's a black car.",
+          "cloze": "une voiture [noire]",
+          "clozeOptions": [
+            "noir",
+            "noirs"
+          ],
+          "clozeMeaning": "It's a black car."
+        },
+        {
+          "id": "adj_chats_noirs",
+          "prompt": "black cats",
+          "answer": "des chats noirs",
+          "audio": "des chats noirs",
+          "meaning": "plural: add -s (silent)",
+          "example": "J'ai deux chats noirs.",
+          "exampleMeaning": "I have two black cats.",
+          "cloze": "des chats [noirs]",
+          "clozeOptions": [
+            "noir",
+            "noire"
+          ],
+          "clozeMeaning": "I have two black cats."
+        },
+        {
+          "id": "adj_petite_maison",
+          "prompt": "a small house",
+          "answer": "une petite maison",
+          "audio": "une petite maison",
+          "meaning": "petit goes before the noun",
+          "example": "Ils ont une petite maison.",
+          "exampleMeaning": "They have a small house.",
+          "cloze": "une [petite] maison",
+          "clozeOptions": [
+            "petit",
+            "petits"
+          ],
+          "clozeMeaning": "They have a small house."
+        },
+        {
+          "id": "adj_belle_ville",
+          "prompt": "a beautiful city",
+          "answer": "une belle ville",
+          "audio": "une belle ville",
+          "meaning": "beau → belle",
+          "example": "Lyon est une belle ville.",
+          "exampleMeaning": "Lyon is a beautiful city.",
+          "cloze": "une [belle] ville",
+          "clozeOptions": [
+            "beau",
+            "beaux"
+          ],
+          "clozeMeaning": "Lyon is a beautiful city."
+        },
+        {
+          "id": "adj_bonne_idee",
+          "prompt": "a good idea",
+          "answer": "une bonne idée",
+          "audio": "une bonne idée",
+          "meaning": "bon → bonne",
+          "example": "C'est une bonne idée !",
+          "exampleMeaning": "That's a good idea!",
+          "cloze": "une [bonne] idée",
+          "clozeOptions": [
+            "bon",
+            "bien"
+          ],
+          "clozeMeaning": "That's a good idea!"
+        },
+        {
+          "id": "adj_elle_est_contente",
+          "prompt": "she's happy",
+          "answer": "elle est contente",
+          "audio": "elle est contente",
+          "example": "Elle est contente de partir.",
+          "exampleMeaning": "She's happy to leave.",
+          "cloze": "Elle est [contente].",
+          "clozeOptions": [
+            "content",
+            "contents"
+          ],
+          "clozeMeaning": "She's happy to leave."
+        },
+        {
+          "id": "adj_vieil_homme",
+          "prompt": "an old man",
+          "answer": "un vieil homme",
+          "audio": "un vieil homme",
+          "meaning": "vieux → vieil before a vowel",
+          "example": "Un vieil homme attend le bus.",
+          "exampleMeaning": "An old man is waiting for the bus.",
+          "cloze": "un [vieil] homme",
+          "clozeOptions": [
+            "vieux",
+            "vieille"
+          ],
+          "clozeMeaning": "An old man is waiting for the bus."
+        },
+        {
+          "id": "adj_film_interessant",
+          "prompt": "an interesting film",
+          "answer": "un film intéressant",
+          "audio": "un film intéressant",
+          "meaning": "most adjectives come after the noun",
+          "example": "C'est un film intéressant.",
+          "exampleMeaning": "It's an interesting film.",
+          "cloze": "un film [intéressant]",
+          "clozeOptions": [
+            "intéressante",
+            "intéressants"
+          ],
+          "clozeMeaning": "It's an interesting film."
+        }
+      ]
+    },
+    {
+      "id": "adj_compare",
+      "title": "Comparing",
+      "description": "Plus grand que, meilleur, le plus. (A2)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "adj_plus_que",
+          "prompt": "taller than; bigger than",
+          "answer": "plus grand que",
+          "audio": "plus grand que",
+          "example": "Paul est plus grand que moi.",
+          "exampleMeaning": "Paul is taller than me.",
+          "cloze": "Paul est [plus] grand que moi.",
+          "clozeOptions": [
+            "moins",
+            "aussi"
+          ],
+          "clozeMeaning": "Paul is taller than me."
+        },
+        {
+          "id": "adj_moins_que",
+          "prompt": "less expensive than; cheaper than",
+          "answer": "moins cher que",
+          "audio": "moins cher que",
+          "example": "Le bus est moins cher que le taxi.",
+          "exampleMeaning": "The bus is cheaper than the taxi.",
+          "cloze": "Le bus est [moins] cher que le taxi.",
+          "clozeOptions": [
+            "plus",
+            "aussi"
+          ],
+          "clozeMeaning": "The bus is cheaper than the taxi."
+        },
+        {
+          "id": "adj_aussi_que",
+          "prompt": "as fast as",
+          "answer": "aussi rapide que",
+          "audio": "aussi rapide que",
+          "example": "Il est aussi rapide que son frère.",
+          "exampleMeaning": "He's as fast as his brother.",
+          "cloze": "Il est [aussi] rapide que son frère.",
+          "clozeOptions": [
+            "plus",
+            "si"
+          ],
+          "clozeMeaning": "He's as fast as his brother."
+        },
+        {
+          "id": "adj_meilleur",
+          "prompt": "better",
+          "answer": "meilleur",
+          "audio": "meilleur",
+          "meaning": "not plus bon",
+          "example": "Ce café est meilleur.",
+          "exampleMeaning": "This coffee is better.",
+          "cloze": "Ce café est [meilleur].",
+          "clozeOptions": [
+            "plus bon",
+            "mieux"
+          ],
+          "clozeMeaning": "This coffee is better."
+        },
+        {
+          "id": "adj_le_plus",
+          "prompt": "the most beautiful",
+          "answer": "le plus beau",
+          "audio": "le plus beau",
+          "example": "C'est le plus beau jour de ma vie.",
+          "exampleMeaning": "It's the best day of my life.",
+          "cloze": "C'est [le plus] beau jour de ma vie.",
+          "clozeOptions": [
+            "le moins",
+            "plus"
+          ],
+          "clozeMeaning": "It's the best day of my life."
+        },
+        {
+          "id": "adj_mieux",
+          "prompt": "better (adverb)",
+          "answer": "mieux",
+          "audio": "mieux",
+          "meaning": "bien → mieux; bon → meilleur",
+          "example": "Tu chantes mieux que moi.",
+          "exampleMeaning": "You sing better than me.",
+          "cloze": "Tu chantes [mieux] que moi.",
+          "clozeOptions": [
+            "meilleur",
+            "plus bien"
+          ],
+          "clozeMeaning": "You sing better than me."
+        }
+      ]
+    }
+  ]
+}

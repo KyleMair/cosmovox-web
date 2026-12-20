@@ -1,0 +1,596 @@
+{
+  "id": "connectors",
+  "name": "Connectors",
+  "concept": "weil, dass, wenn: the verb goes to the end",
+  "description": "und, aber, oder leave the word order alone; weil, dass, wenn, ob send the verb to the end of the clause.",
+  "icon": "link",
+  "color": "#6D597A",
+  "requires": {
+    "sentences": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Linker",
+      "label": "Title: Linker"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Clause Builder",
+      "label": "Title: Clause Builder"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Connection",
+      "label": "Title: Master of Connection"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "kon_weil",
+      "title": "weil and dass",
+      "description": "Because and that. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "kon_weil",
+          "prompt": "because I'm ill",
+          "answer": "weil ich krank bin",
+          "audio": "weil ich krank bin",
+          "meaning": "weil: verb to the end",
+          "example": "Ich komme nicht, weil ich krank bin.",
+          "exampleMeaning": "I'm not coming because I'm ill.",
+          "cloze": "Ich komme nicht, [weil] ich krank bin.",
+          "clozeOptions": [
+            "denn",
+            "dass"
+          ],
+          "clozeMeaning": "I'm not coming because I'm ill."
+        },
+        {
+          "id": "kon_denn",
+          "prompt": "because (normal order)",
+          "answer": "denn",
+          "audio": "denn",
+          "meaning": "denn: no change in word order",
+          "example": "Ich bleibe zu Hause, denn es regnet.",
+          "exampleMeaning": "I'm staying home because it's raining.",
+          "cloze": "Ich bleibe zu Hause, [denn] es regnet.",
+          "clozeOptions": [
+            "weil",
+            "dass"
+          ],
+          "clozeMeaning": "I'm staying home because it's raining."
+        },
+        {
+          "id": "kon_dass",
+          "prompt": "that he's coming",
+          "answer": "dass er kommt",
+          "audio": "dass er kommt",
+          "meaning": "dass: verb to the end",
+          "example": "Ich glaube, dass er kommt.",
+          "exampleMeaning": "I think he's coming.",
+          "cloze": "Ich glaube, [dass] er kommt.",
+          "clozeOptions": [
+            "das",
+            "weil"
+          ],
+          "clozeMeaning": "I think he's coming."
+        },
+        {
+          "id": "kon_wenn",
+          "prompt": "if I have time; when I have time",
+          "answer": "wenn ich Zeit habe",
+          "audio": "wenn ich Zeit habe",
+          "example": "Wenn ich Zeit habe, komme ich.",
+          "exampleMeaning": "If I have time, I'll come.",
+          "cloze": "[Wenn] ich Zeit habe, komme ich.",
+          "clozeOptions": [
+            "Wann",
+            "Als"
+          ],
+          "clozeMeaning": "If I have time, I'll come."
+        },
+        {
+          "id": "kon_ob",
+          "prompt": "whether she's there",
+          "answer": "ob sie da ist",
+          "audio": "ob sie da ist",
+          "meaning": "ob: if/whether",
+          "example": "Weißt du, ob sie da ist?",
+          "exampleMeaning": "Do you know whether she's there?",
+          "cloze": "Weißt du, [ob] sie da ist?",
+          "clozeOptions": [
+            "wenn",
+            "dass"
+          ],
+          "clozeMeaning": "Do you know whether she's there?"
+        },
+        {
+          "id": "kon_aber",
+          "prompt": "but",
+          "answer": "aber",
+          "audio": "aber",
+          "example": "Das Hotel ist klein, aber schön.",
+          "exampleMeaning": "The hotel is small but nice.",
+          "cloze": "Das Hotel ist klein, [aber] schön.",
+          "clozeOptions": [
+            "oder",
+            "denn"
+          ],
+          "clozeMeaning": "The hotel is small but nice."
+        }
+      ]
+    },
+    {
+      "id": "kon_time",
+      "title": "Time and Sequence",
+      "description": "zuerst, dann, danach, als. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "kon_zuerst",
+          "prompt": "first",
+          "answer": "zuerst",
+          "audio": "zuerst",
+          "example": "Zuerst trinke ich Kaffee.",
+          "exampleMeaning": "First I drink coffee.",
+          "cloze": "[Zuerst] trinke ich Kaffee.",
+          "clozeOptions": [
+            "Danach",
+            "Zuletzt"
+          ],
+          "clozeMeaning": "First I drink coffee."
+        },
+        {
+          "id": "kon_dann",
+          "prompt": "then",
+          "answer": "dann",
+          "audio": "dann",
+          "example": "Dann gehe ich zur Arbeit.",
+          "exampleMeaning": "Then I go to work.",
+          "cloze": "[Dann] gehe ich zur Arbeit.",
+          "clozeOptions": [
+            "Zuerst",
+            "Weil"
+          ],
+          "clozeMeaning": "Then I go to work."
+        },
+        {
+          "id": "kon_danach",
+          "prompt": "after that",
+          "answer": "danach",
+          "audio": "danach",
+          "example": "Danach essen wir zusammen.",
+          "exampleMeaning": "After that we eat together.",
+          "cloze": "[Danach] essen wir zusammen.",
+          "clozeOptions": [
+            "Zuerst",
+            "Bevor"
+          ],
+          "clozeMeaning": "After that we eat together."
+        },
+        {
+          "id": "kon_als",
+          "prompt": "when I was a child",
+          "answer": "als ich Kind war",
+          "audio": "als ich Kind war",
+          "meaning": "als: once, in the past",
+          "example": "Als ich Kind war, wohnte ich in Köln.",
+          "exampleMeaning": "When I was a child, I lived in Cologne.",
+          "cloze": "[Als] ich Kind war, wohnte ich in Köln.",
+          "clozeOptions": [
+            "Wenn",
+            "Wann"
+          ],
+          "clozeMeaning": "When I was a child, I lived in Cologne."
+        },
+        {
+          "id": "kon_trotzdem",
+          "prompt": "nevertheless; anyway",
+          "answer": "trotzdem",
+          "audio": "trotzdem",
+          "example": "Es regnet, trotzdem gehen wir spazieren.",
+          "exampleMeaning": "It's raining, but we're going for a walk anyway.",
+          "cloze": "Es regnet, [trotzdem] gehen wir spazieren.",
+          "clozeOptions": [
+            "deshalb",
+            "weil"
+          ],
+          "clozeMeaning": "It's raining, but we're going for a walk anyway."
+        },
+        {
+          "id": "kon_deshalb",
+          "prompt": "that is why; so",
+          "answer": "deshalb",
+          "audio": "deshalb",
+          "example": "Ich bin müde, deshalb gehe ich ins Bett.",
+          "exampleMeaning": "I'm tired, so I'm going to bed.",
+          "cloze": "Ich bin müde, [deshalb] gehe ich ins Bett.",
+          "clozeOptions": [
+            "trotzdem",
+            "weil"
+          ],
+          "clozeMeaning": "I'm tired, so I'm going to bed."
+        }
+      ]
+    },
+    {
+      "id": "kon_zu",
+      "title": "zu + Infinitive",
+      "description": "um … zu, ohne … zu. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "kon_vergessen_zu",
+          "prompt": "forgot to buy",
+          "answer": "vergessen, … zu kaufen",
+          "audio": "vergessen, … zu kaufen",
+          "meaning": "zu + infinitive at the end",
+          "example": "Ich habe vergessen, Milch zu kaufen.",
+          "exampleMeaning": "I forgot to buy milk.",
+          "cloze": "Ich habe vergessen, Milch [zu] kaufen.",
+          "clozeOptions": [
+            "um",
+            "für"
+          ],
+          "clozeMeaning": "I forgot to buy milk."
+        },
+        {
+          "id": "kon_um_zu",
+          "prompt": "in order to learn",
+          "answer": "um … zu lernen",
+          "audio": "um … zu lernen",
+          "meaning": "um … zu: purpose",
+          "example": "Ich bin hier, um Deutsch zu lernen.",
+          "exampleMeaning": "I'm here to learn German.",
+          "cloze": "Ich bin hier, [um] Deutsch zu lernen.",
+          "clozeOptions": [
+            "für",
+            "damit"
+          ],
+          "clozeMeaning": "I'm here to learn German."
+        },
+        {
+          "id": "kon_ohne_zu",
+          "prompt": "without saying",
+          "answer": "ohne … zu sagen",
+          "audio": "ohne … zu sagen",
+          "example": "Er ging, ohne ein Wort zu sagen.",
+          "exampleMeaning": "He left without saying a word.",
+          "cloze": "Er ging, [ohne] ein Wort zu sagen.",
+          "clozeOptions": [
+            "um",
+            "statt"
+          ],
+          "clozeMeaning": "He left without saying a word."
+        },
+        {
+          "id": "kon_damit",
+          "prompt": "so that",
+          "answer": "damit",
+          "audio": "damit",
+          "meaning": "damit: purpose with a new subject",
+          "example": "Ich spreche langsam, damit du mich verstehst.",
+          "exampleMeaning": "I speak slowly so that you understand me.",
+          "cloze": "Ich spreche langsam, [damit] du mich verstehst.",
+          "clozeOptions": [
+            "um",
+            "dass"
+          ],
+          "clozeMeaning": "I speak slowly so that you understand me."
+        },
+        {
+          "id": "kon_anzufangen",
+          "prompt": "to start (separable + zu)",
+          "answer": "anzufangen",
+          "audio": "anzufangen",
+          "meaning": "zu goes inside: an-zu-fangen",
+          "example": "Es ist Zeit, anzufangen.",
+          "exampleMeaning": "It's time to start.",
+          "cloze": "Es ist Zeit, [anzufangen].",
+          "clozeOptions": [
+            "zu anfangen",
+            "anfangen zu"
+          ],
+          "clozeMeaning": "It's time to start."
+        },
+        {
+          "id": "kon_obwohl",
+          "prompt": "although",
+          "answer": "obwohl",
+          "audio": "obwohl",
+          "meaning": "verb to the end",
+          "example": "Er kommt, obwohl er krank ist.",
+          "exampleMeaning": "He's coming although he's ill.",
+          "cloze": "Er kommt, [obwohl] er krank ist.",
+          "clozeOptions": [
+            "trotzdem",
+            "weil"
+          ],
+          "clozeMeaning": "He's coming although he's ill."
+        }
+      ]
+    },
+    {
+      "id": "kon_two_part",
+      "title": "Two-Part Connectors",
+      "description": "sowohl … als auch, je … desto. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "kon_sowohl",
+          "prompt": "both … and",
+          "answer": "sowohl … als auch",
+          "audio": "sowohl … als auch",
+          "example": "Sie spricht sowohl Englisch als auch Spanisch.",
+          "exampleMeaning": "She speaks both English and Spanish.",
+          "cloze": "Sie spricht [sowohl] Englisch als auch Spanisch.",
+          "clozeOptions": [
+            "weder",
+            "entweder"
+          ],
+          "clozeMeaning": "She speaks both English and Spanish."
+        },
+        {
+          "id": "kon_weder",
+          "prompt": "neither … nor",
+          "answer": "weder … noch",
+          "audio": "weder … noch",
+          "example": "Ich habe weder Zeit noch Geld.",
+          "exampleMeaning": "I have neither time nor money.",
+          "cloze": "Ich habe [weder] Zeit noch Geld.",
+          "clozeOptions": [
+            "entweder",
+            "sowohl"
+          ],
+          "clozeMeaning": "I have neither time nor money."
+        },
+        {
+          "id": "kon_entweder",
+          "prompt": "either … or",
+          "answer": "entweder … oder",
+          "audio": "entweder … oder",
+          "example": "Entweder du kommst mit oder du bleibst hier.",
+          "exampleMeaning": "Either you come along or you stay here.",
+          "cloze": "[Entweder] du kommst mit oder du bleibst hier.",
+          "clozeOptions": [
+            "Weder",
+            "Sowohl"
+          ],
+          "clozeMeaning": "Either you come along or you stay here."
+        },
+        {
+          "id": "kon_je_desto",
+          "prompt": "the … the",
+          "answer": "je … desto",
+          "audio": "je … desto",
+          "meaning": "je + verb at the end, desto + verb second",
+          "example": "Je mehr ich lerne, desto mehr verstehe ich.",
+          "exampleMeaning": "The more I learn, the more I understand.",
+          "cloze": "Je mehr ich lerne, [desto] mehr verstehe ich.",
+          "clozeOptions": [
+            "als",
+            "so"
+          ],
+          "clozeMeaning": "The more I learn, the more I understand."
+        },
+        {
+          "id": "kon_zwar_aber",
+          "prompt": "admittedly … but",
+          "answer": "zwar … aber",
+          "audio": "zwar … aber",
+          "example": "Das Auto ist zwar alt, aber zuverlässig.",
+          "exampleMeaning": "The car is old, admittedly, but reliable.",
+          "cloze": "Das Auto ist [zwar] alt, aber zuverlässig.",
+          "clozeOptions": [
+            "weder",
+            "sowohl"
+          ],
+          "clozeMeaning": "The car is old, admittedly, but reliable."
+        },
+        {
+          "id": "kon_nicht_nur",
+          "prompt": "not only … but also",
+          "answer": "nicht nur … sondern auch",
+          "audio": "nicht nur … sondern auch",
+          "example": "Er ist nicht nur klug, sondern auch nett.",
+          "exampleMeaning": "He's not only clever but also nice.",
+          "cloze": "Er ist nicht nur klug, [sondern] auch nett.",
+          "clozeOptions": [
+            "aber",
+            "oder"
+          ],
+          "clozeMeaning": "He's not only clever but also nice."
+        }
+      ]
+    },
+    {
+      "id": "kon_c1",
+      "title": "Precise Connectors",
+      "description": "indem, sofern, wohingegen. (C1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "kon_indem",
+          "prompt": "by (doing)",
+          "answer": "indem",
+          "audio": "indem",
+          "meaning": "indem: the means",
+          "example": "Man lernt eine Sprache, indem man sie spricht.",
+          "exampleMeaning": "You learn a language by speaking it.",
+          "cloze": "Man lernt eine Sprache, [indem] man sie spricht.",
+          "clozeOptions": [
+            "damit",
+            "sofern"
+          ],
+          "clozeMeaning": "You learn a language by speaking it."
+        },
+        {
+          "id": "kon_sofern",
+          "prompt": "provided that",
+          "answer": "sofern",
+          "audio": "sofern",
+          "example": "Sofern nichts dazwischenkommt, sind wir pünktlich.",
+          "exampleMeaning": "Provided nothing gets in the way, we'll be on time.",
+          "cloze": "[Sofern] nichts dazwischenkommt, sind wir pünktlich.",
+          "clozeOptions": [
+            "Indem",
+            "Obwohl"
+          ],
+          "clozeMeaning": "Provided nothing gets in the way, we'll be on time."
+        },
+        {
+          "id": "kon_wohingegen",
+          "prompt": "whereas",
+          "answer": "wohingegen",
+          "audio": "wohingegen",
+          "example": "Er ist ruhig, wohingegen sie sehr lebhaft ist.",
+          "exampleMeaning": "He's quiet, whereas she's very lively.",
+          "cloze": "Er ist ruhig, [wohingegen] sie sehr lebhaft ist.",
+          "clozeOptions": [
+            "indem",
+            "sofern"
+          ],
+          "clozeMeaning": "He's quiet, whereas she's very lively."
+        },
+        {
+          "id": "kon_zumal",
+          "prompt": "especially since",
+          "answer": "zumal",
+          "audio": "zumal",
+          "example": "Ich bleibe zu Hause, zumal es regnet.",
+          "exampleMeaning": "I'm staying home, especially since it's raining.",
+          "cloze": "Ich bleibe zu Hause, [zumal] es regnet.",
+          "clozeOptions": [
+            "obwohl",
+            "sofern"
+          ],
+          "clozeMeaning": "I'm staying home, especially since it's raining."
+        },
+        {
+          "id": "kon_geschweige",
+          "prompt": "let alone",
+          "answer": "geschweige denn",
+          "audio": "geschweige denn",
+          "example": "Er kann kaum laufen, geschweige denn rennen.",
+          "exampleMeaning": "He can hardly walk, let alone run.",
+          "cloze": "Er kann kaum laufen, [geschweige] denn rennen.",
+          "clozeOptions": [
+            "sondern",
+            "trotzdem"
+          ],
+          "clozeMeaning": "He can hardly walk, let alone run."
+        },
+        {
+          "id": "kon_insofern",
+          "prompt": "in that respect",
+          "answer": "insofern",
+          "audio": "insofern",
+          "example": "Insofern hast du recht.",
+          "exampleMeaning": "In that respect you're right.",
+          "cloze": "[Insofern] hast du recht.",
+          "clozeOptions": [
+            "Indem",
+            "Zumal"
+          ],
+          "clozeMeaning": "In that respect you're right."
+        }
+      ]
+    }
+  ]
+}

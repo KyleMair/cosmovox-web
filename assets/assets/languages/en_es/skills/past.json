@@ -1,0 +1,440 @@
+{
+  "id": "past",
+  "name": "Pasado",
+  "concept": "Pasado simple (A2)",
+  "description": "El pasado simple: -ed en los regulares, formas propias en los irregulares, y did para preguntar y negar.",
+  "icon": "verb",
+  "color": "#D96C4F",
+  "requires": {
+    "sentences": 8
+  },
+  "instructions": {
+    "choice": "¿Qué significa?",
+    "reverse_choice": "¿Qué frase en inglés corresponde?",
+    "typed": "Escríbelo en inglés",
+    "listen_choice": "¿Qué escuchaste?",
+    "speak": "Lee el ejemplo en voz alta",
+    "gap_fill": "Elige la forma correcta"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "Primer golpe: 25 fragmentos"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 fragmentos"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Viajero del tiempo",
+      "label": "Título: Viajero del tiempo"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 fragmentos"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 fragmentos"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Cronista",
+      "label": "Título: Cronista"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 fragmentos"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Maestro del pasado",
+      "label": "Título: Maestro del pasado"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pas_regular",
+      "title": "Verbos regulares: -ed",
+      "description": "Worked, played, lived: una forma para todos. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pas_worked",
+          "prompt": "trabajé",
+          "answer": "I worked",
+          "audio": "I worked",
+          "meaning": "la misma forma para todas las personas",
+          "example": "I worked all day.",
+          "exampleMeaning": "Trabajé todo el día.",
+          "cloze": "I [worked] all day.",
+          "clozeOptions": [
+            "work",
+            "working"
+          ],
+          "clozeMeaning": "Trabajé todo el día."
+        },
+        {
+          "id": "pas_she_played",
+          "prompt": "ella jugó",
+          "answer": "she played",
+          "audio": "she played",
+          "example": "She played soccer.",
+          "exampleMeaning": "Jugó fútbol.",
+          "cloze": "She [played] soccer.",
+          "clozeOptions": [
+            "plays",
+            "play"
+          ],
+          "clozeMeaning": "Jugó fútbol."
+        },
+        {
+          "id": "pas_we_lived",
+          "prompt": "vivimos (antes)",
+          "answer": "we lived",
+          "audio": "we lived",
+          "example": "We lived in Texas.",
+          "exampleMeaning": "Vivíamos en Texas.",
+          "cloze": "We [lived] in Texas.",
+          "clozeOptions": [
+            "live",
+            "living"
+          ],
+          "clozeMeaning": "Vivíamos en Texas."
+        },
+        {
+          "id": "pas_studied",
+          "prompt": "estudié",
+          "answer": "I studied",
+          "audio": "I studied",
+          "meaning": "y después de consonante: -ied",
+          "example": "I studied last night.",
+          "exampleMeaning": "Estudié anoche.",
+          "cloze": "I [studied] last night.",
+          "clozeOptions": [
+            "studyed",
+            "study"
+          ],
+          "clozeMeaning": "Estudié anoche."
+        },
+        {
+          "id": "pas_stopped",
+          "prompt": "paró",
+          "answer": "it stopped",
+          "audio": "it stopped",
+          "meaning": "se dobla la consonante: stop, stopped",
+          "example": "The rain stopped.",
+          "exampleMeaning": "Paró de llover.",
+          "cloze": "The rain [stopped].",
+          "clozeOptions": [
+            "stoped",
+            "stops"
+          ],
+          "clozeMeaning": "Paró de llover."
+        },
+        {
+          "id": "pas_called",
+          "prompt": "te llamé",
+          "answer": "I called you",
+          "audio": "I called you",
+          "example": "I called you yesterday.",
+          "exampleMeaning": "Te llamé ayer.",
+          "cloze": "I [called] you yesterday.",
+          "clozeOptions": [
+            "call",
+            "calling"
+          ],
+          "clozeMeaning": "Te llamé ayer."
+        }
+      ]
+    },
+    {
+      "id": "pas_irregular",
+      "title": "Irregulares",
+      "description": "Went, had, saw, made, said. (A2)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "pas_went",
+          "prompt": "fui",
+          "answer": "I went",
+          "audio": "I went",
+          "meaning": "go: went",
+          "example": "I went to the beach.",
+          "exampleMeaning": "Fui a la playa.",
+          "cloze": "I [went] to the beach.",
+          "clozeOptions": [
+            "goed",
+            "go"
+          ],
+          "clozeMeaning": "Fui a la playa."
+        },
+        {
+          "id": "pas_had",
+          "prompt": "tuve",
+          "answer": "I had",
+          "audio": "I had",
+          "meaning": "have: had",
+          "example": "I had a great time.",
+          "exampleMeaning": "Lo pasé muy bien.",
+          "cloze": "I [had] a great time.",
+          "clozeOptions": [
+            "haved",
+            "have"
+          ],
+          "clozeMeaning": "Lo pasé muy bien."
+        },
+        {
+          "id": "pas_saw",
+          "prompt": "vi",
+          "answer": "I saw",
+          "audio": "I saw",
+          "meaning": "see: saw",
+          "example": "I saw a movie.",
+          "exampleMeaning": "Vi una película.",
+          "cloze": "I [saw] a movie.",
+          "clozeOptions": [
+            "seed",
+            "see"
+          ],
+          "clozeMeaning": "Vi una película."
+        },
+        {
+          "id": "pas_made",
+          "prompt": "hice (preparé)",
+          "answer": "I made",
+          "audio": "I made",
+          "meaning": "make: made",
+          "example": "I made dinner.",
+          "exampleMeaning": "Hice la cena.",
+          "cloze": "I [made] dinner.",
+          "clozeOptions": [
+            "maked",
+            "make"
+          ],
+          "clozeMeaning": "Hice la cena."
+        },
+        {
+          "id": "pas_said",
+          "prompt": "dijo",
+          "answer": "she said",
+          "audio": "she said",
+          "meaning": "say: said (\"sed\")",
+          "example": "She said yes.",
+          "exampleMeaning": "Dijo que sí.",
+          "cloze": "She [said] yes.",
+          "clozeOptions": [
+            "sayed",
+            "says"
+          ],
+          "clozeMeaning": "Dijo que sí."
+        },
+        {
+          "id": "pas_was",
+          "prompt": "era / estaba",
+          "answer": "it was",
+          "audio": "it was",
+          "meaning": "to be: was (I, he, she, it)",
+          "example": "It was a long day.",
+          "exampleMeaning": "Fue un día largo.",
+          "cloze": "It [was] a long day.",
+          "clozeOptions": [
+            "were",
+            "is"
+          ],
+          "clozeMeaning": "Fue un día largo."
+        },
+        {
+          "id": "pas_were",
+          "prompt": "eran / estaban",
+          "answer": "they were",
+          "audio": "they were",
+          "meaning": "to be: were (you, we, they)",
+          "example": "They were at home.",
+          "exampleMeaning": "Estaban en casa.",
+          "cloze": "They [were] at home.",
+          "clozeOptions": [
+            "was",
+            "are"
+          ],
+          "clozeMeaning": "Estaban en casa."
+        },
+        {
+          "id": "pas_bought",
+          "prompt": "compré",
+          "answer": "I bought",
+          "audio": "I bought",
+          "meaning": "buy: bought (\"bot\")",
+          "example": "I bought a new phone.",
+          "exampleMeaning": "Compré un teléfono nuevo.",
+          "cloze": "I [bought] a new phone.",
+          "clozeOptions": [
+            "buyed",
+            "buy"
+          ],
+          "clozeMeaning": "Compré un teléfono nuevo."
+        }
+      ]
+    },
+    {
+      "id": "pas_did",
+      "title": "Did",
+      "description": "Did you...? I didn't... (A2)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pas_did_you",
+          "prompt": "¿(tú)...? en pasado",
+          "answer": "did you",
+          "audio": "did you",
+          "meaning": "did + verbo sin -ed",
+          "example": "Did you sleep well?",
+          "exampleMeaning": "¿Dormiste bien?",
+          "cloze": "[Did] you sleep well?",
+          "clozeOptions": [
+            "Do",
+            "Were"
+          ],
+          "clozeMeaning": "¿Dormiste bien?"
+        },
+        {
+          "id": "pas_didnt",
+          "prompt": "no (en pasado)",
+          "answer": "I didn't",
+          "audio": "I didn't",
+          "meaning": "didn't + verbo sin -ed",
+          "example": "I didn't see him.",
+          "exampleMeaning": "No lo vi.",
+          "cloze": "I [didn't] see him.",
+          "clozeOptions": [
+            "don't",
+            "no"
+          ],
+          "clozeMeaning": "No lo vi."
+        },
+        {
+          "id": "pas_didnt_go",
+          "prompt": "no fue",
+          "answer": "she didn't go",
+          "audio": "she didn't go",
+          "meaning": "nunca \"didn't went\"",
+          "example": "She didn't go to work.",
+          "exampleMeaning": "No fue a trabajar.",
+          "cloze": "She didn't [go] to work.",
+          "clozeOptions": [
+            "went",
+            "goes"
+          ],
+          "clozeMeaning": "No fue a trabajar."
+        },
+        {
+          "id": "pas_what_did",
+          "prompt": "¿qué hiciste?",
+          "answer": "what did you do",
+          "audio": "what did you do",
+          "accept": [
+            "what did you do?"
+          ],
+          "example": "What did you do last weekend?",
+          "exampleMeaning": "¿Qué hiciste el fin de semana?",
+          "cloze": "What [did] you do last weekend?",
+          "clozeOptions": [
+            "do",
+            "were"
+          ],
+          "clozeMeaning": "¿Qué hiciste el fin de semana?"
+        },
+        {
+          "id": "pas_where_did",
+          "prompt": "¿adónde fuiste?",
+          "answer": "where did you go",
+          "audio": "where did you go",
+          "accept": [
+            "where did you go?"
+          ],
+          "example": "Where did you go on vacation?",
+          "exampleMeaning": "¿Adónde fuiste de vacaciones?",
+          "cloze": "Where did you [go] on vacation?",
+          "clozeOptions": [
+            "went",
+            "going"
+          ],
+          "clozeMeaning": "¿Adónde fuiste de vacaciones?"
+        },
+        {
+          "id": "pas_ago",
+          "prompt": "hace dos días",
+          "answer": "two days ago",
+          "audio": "two days ago",
+          "meaning": "ago va después: two days ago",
+          "example": "I arrived two days ago.",
+          "exampleMeaning": "Llegué hace dos días.",
+          "cloze": "I arrived two days [ago].",
+          "clozeOptions": [
+            "before",
+            "past"
+          ],
+          "clozeMeaning": "Llegué hace dos días."
+        },
+        {
+          "id": "pas_last_night",
+          "prompt": "anoche",
+          "answer": "last night",
+          "audio": "last night",
+          "meaning": "last week, last year",
+          "example": "I called her last night.",
+          "exampleMeaning": "La llamé anoche.",
+          "cloze": "I called her [last] night.",
+          "clozeOptions": [
+            "past",
+            "before"
+          ],
+          "clozeMeaning": "La llamé anoche."
+        }
+      ]
+    }
+  ]
+}

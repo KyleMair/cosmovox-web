@@ -1,0 +1,435 @@
+{
+  "id": "articles",
+  "name": "Articles & Gender",
+  "concept": "le, la, les, un, une, des",
+  "description": "Every French noun is masculine or feminine, and the little word in front shows it. A wrong article is a real mistake, so learn each noun with its article.",
+  "icon": "cases",
+  "color": "#E07A9B",
+  "requires": {
+    "lexicon": 6
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which French matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it in French",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Which article fits?"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Gender Scout",
+      "label": "Title: Gender Scout"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Article Ace",
+      "label": "Title: Article Ace"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Articles",
+      "label": "Title: Master of Articles"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "art_definite",
+      "title": "The: le, la, les",
+      "description": "le livre, la table, l'école, les amis. (A1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "art_le_livre",
+          "prompt": "the book",
+          "answer": "le livre",
+          "audio": "le livre",
+          "meaning": "le: masculine",
+          "example": "Le livre est sur la table.",
+          "exampleMeaning": "The book is on the table.",
+          "cloze": "[Le] livre est sur la table.",
+          "clozeOptions": [
+            "La",
+            "Les"
+          ],
+          "clozeMeaning": "The book is on the table."
+        },
+        {
+          "id": "art_la_table",
+          "prompt": "the table",
+          "answer": "la table",
+          "audio": "la table",
+          "meaning": "la: feminine",
+          "example": "La table est grande.",
+          "exampleMeaning": "The table is big.",
+          "cloze": "[La] table est grande.",
+          "clozeOptions": [
+            "Le",
+            "Les"
+          ],
+          "clozeMeaning": "The table is big."
+        },
+        {
+          "id": "art_l_ecole",
+          "prompt": "the school",
+          "answer": "l'école",
+          "audio": "l'école",
+          "meaning": "le and la become l' before a vowel or silent h",
+          "example": "L'école est fermée.",
+          "exampleMeaning": "The school is closed.",
+          "cloze": "[L']école est fermée.",
+          "clozeOptions": [
+            "La",
+            "Le"
+          ],
+          "clozeMeaning": "The school is closed."
+        },
+        {
+          "id": "art_les_amis",
+          "prompt": "the friends",
+          "answer": "les amis",
+          "audio": "les amis",
+          "meaning": "les: plural, both genders; the s links: \"lay-zami\"",
+          "example": "Les amis arrivent.",
+          "exampleMeaning": "The friends are arriving.",
+          "cloze": "[Les] amis arrivent.",
+          "clozeOptions": [
+            "Le",
+            "La"
+          ],
+          "clozeMeaning": "The friends are arriving."
+        },
+        {
+          "id": "art_le_soleil",
+          "prompt": "the sun",
+          "answer": "le soleil",
+          "audio": "le soleil",
+          "example": "Le soleil brille.",
+          "exampleMeaning": "The sun is shining.",
+          "cloze": "[Le] soleil brille.",
+          "clozeOptions": [
+            "La",
+            "Les"
+          ],
+          "clozeMeaning": "The sun is shining."
+        },
+        {
+          "id": "art_la_lune",
+          "prompt": "the moon",
+          "answer": "la lune",
+          "audio": "la lune",
+          "example": "La lune est belle.",
+          "exampleMeaning": "The moon is beautiful.",
+          "cloze": "[La] lune est belle.",
+          "clozeOptions": [
+            "Le",
+            "Les"
+          ],
+          "clozeMeaning": "The moon is beautiful."
+        },
+        {
+          "id": "art_l_hotel",
+          "prompt": "the hotel",
+          "answer": "l'hôtel",
+          "audio": "l'hôtel",
+          "meaning": "silent h: l'",
+          "example": "L'hôtel est cher.",
+          "exampleMeaning": "The hotel is expensive.",
+          "cloze": "[L']hôtel est cher.",
+          "clozeOptions": [
+            "Le",
+            "La"
+          ],
+          "clozeMeaning": "The hotel is expensive."
+        },
+        {
+          "id": "art_les_enfants",
+          "prompt": "the children",
+          "answer": "les enfants",
+          "audio": "les enfants",
+          "example": "Les enfants jouent.",
+          "exampleMeaning": "The children are playing.",
+          "cloze": "[Les] enfants jouent.",
+          "clozeOptions": [
+            "Le",
+            "La"
+          ],
+          "clozeMeaning": "The children are playing."
+        }
+      ]
+    },
+    {
+      "id": "art_indefinite",
+      "title": "A, Some: un, une, des",
+      "description": "un chat, une maison, des pommes. (A1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "art_un_chat",
+          "prompt": "a cat",
+          "answer": "un chat",
+          "audio": "un chat",
+          "meaning": "un: masculine",
+          "example": "J'ai un chat.",
+          "exampleMeaning": "I have a cat.",
+          "cloze": "J'ai [un] chat.",
+          "clozeOptions": [
+            "une",
+            "des"
+          ],
+          "clozeMeaning": "I have a cat."
+        },
+        {
+          "id": "art_une_maison",
+          "prompt": "a house",
+          "answer": "une maison",
+          "audio": "une maison",
+          "meaning": "une: feminine",
+          "example": "C'est une maison.",
+          "exampleMeaning": "It's a house.",
+          "cloze": "C'est [une] maison.",
+          "clozeOptions": [
+            "un",
+            "des"
+          ],
+          "clozeMeaning": "It's a house."
+        },
+        {
+          "id": "art_des_pommes",
+          "prompt": "some apples; apples",
+          "answer": "des pommes",
+          "audio": "des pommes",
+          "meaning": "des: plural. English often says nothing here",
+          "example": "Je mange des pommes.",
+          "exampleMeaning": "I eat apples.",
+          "cloze": "Je mange [des] pommes.",
+          "clozeOptions": [
+            "une",
+            "un"
+          ],
+          "clozeMeaning": "I eat apples."
+        },
+        {
+          "id": "art_un_ami",
+          "prompt": "a friend (male)",
+          "answer": "un ami",
+          "audio": "un ami",
+          "example": "C'est un ami.",
+          "exampleMeaning": "He's a friend.",
+          "cloze": "C'est [un] ami.",
+          "clozeOptions": [
+            "une",
+            "des"
+          ],
+          "clozeMeaning": "He's a friend."
+        },
+        {
+          "id": "art_une_amie",
+          "prompt": "a friend (female)",
+          "answer": "une amie",
+          "audio": "une amie",
+          "meaning": "same sound as ami; the article tells you",
+          "example": "C'est une amie.",
+          "exampleMeaning": "She's a friend.",
+          "cloze": "C'est [une] amie.",
+          "clozeOptions": [
+            "un",
+            "des"
+          ],
+          "clozeMeaning": "She's a friend."
+        },
+        {
+          "id": "art_un_velo",
+          "prompt": "a bike",
+          "answer": "un vélo",
+          "audio": "un vélo",
+          "example": "J'ai un vélo rouge.",
+          "exampleMeaning": "I have a red bike.",
+          "cloze": "J'ai [un] vélo rouge.",
+          "clozeOptions": [
+            "une",
+            "des"
+          ],
+          "clozeMeaning": "I have a red bike."
+        },
+        {
+          "id": "art_une_idee",
+          "prompt": "an idea",
+          "answer": "une idée",
+          "audio": "une idée",
+          "meaning": "feminine, though it ends in é",
+          "example": "J'ai une idée.",
+          "exampleMeaning": "I have an idea.",
+          "cloze": "J'ai [une] idée.",
+          "clozeOptions": [
+            "un",
+            "des"
+          ],
+          "clozeMeaning": "I have an idea."
+        }
+      ]
+    },
+    {
+      "id": "art_partitive",
+      "title": "Some: du, de la",
+      "description": "du pain, de la soupe, pas de café. (A1)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "art_du_pain",
+          "prompt": "some bread; bread",
+          "answer": "du pain",
+          "audio": "du pain",
+          "meaning": "de + le = du, for amounts you don't count",
+          "example": "Je veux du pain.",
+          "exampleMeaning": "I want some bread.",
+          "cloze": "Je veux [du] pain.",
+          "clozeOptions": [
+            "de la",
+            "des"
+          ],
+          "clozeMeaning": "I want some bread."
+        },
+        {
+          "id": "art_de_la_soupe",
+          "prompt": "some soup",
+          "answer": "de la soupe",
+          "audio": "de la soupe",
+          "example": "Il mange de la soupe.",
+          "exampleMeaning": "He is eating soup.",
+          "cloze": "Il mange [de la] soupe.",
+          "clozeOptions": [
+            "du",
+            "des"
+          ],
+          "clozeMeaning": "He is eating soup."
+        },
+        {
+          "id": "art_de_l_eau",
+          "prompt": "some water",
+          "answer": "de l'eau",
+          "audio": "de l'eau",
+          "example": "Je bois de l'eau.",
+          "exampleMeaning": "I drink water.",
+          "cloze": "Je bois [de l']eau.",
+          "clozeOptions": [
+            "du",
+            "de la"
+          ],
+          "clozeMeaning": "I drink water."
+        },
+        {
+          "id": "art_pas_de_cafe",
+          "prompt": "no coffee",
+          "answer": "pas de café",
+          "audio": "pas de café",
+          "meaning": "after pas, du / de la / des become de",
+          "example": "Je ne bois pas de café.",
+          "exampleMeaning": "I don't drink coffee.",
+          "cloze": "Je ne bois pas [de] café.",
+          "clozeOptions": [
+            "du",
+            "le"
+          ],
+          "clozeMeaning": "I don't drink coffee."
+        },
+        {
+          "id": "art_au_cafe",
+          "prompt": "at the café; to the café",
+          "answer": "au café",
+          "audio": "au café",
+          "meaning": "à + le = au",
+          "example": "On va au café ?",
+          "exampleMeaning": "Shall we go to the café?",
+          "cloze": "On va [au] café ?",
+          "clozeOptions": [
+            "à la",
+            "aux"
+          ],
+          "clozeMeaning": "Shall we go to the café?"
+        },
+        {
+          "id": "art_a_la_plage",
+          "prompt": "at the beach; to the beach",
+          "answer": "à la plage",
+          "audio": "à la plage",
+          "example": "Nous sommes à la plage.",
+          "exampleMeaning": "We're at the beach.",
+          "cloze": "Nous sommes [à la] plage.",
+          "clozeOptions": [
+            "au",
+            "aux"
+          ],
+          "clozeMeaning": "We're at the beach."
+        }
+      ]
+    }
+  ]
+}

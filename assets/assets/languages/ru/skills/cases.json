@@ -1,0 +1,2543 @@
+{
+  "id": "cases",
+  "name": "Cases",
+  "concept": "Noun, pronoun and adjective declension (A1-A2)",
+  "description": "All six cases in their core uses, from nominative and gender to adjectives in every case.",
+  "icon": "cases",
+  "color": "#E0705F",
+  "requires": {
+    "script": 15,
+    "lexicon": 5
+  },
+  "instructions": {
+    "choice": "Pick the right Russian form",
+    "reverse_choice": "What does this mean?",
+    "typed": "Type it in Russian",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Case Cutter",
+      "label": "Title: Case Cutter"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Declension Smith",
+      "label": "Title: Declension Smith"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2,500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Cases",
+      "label": "Title: Master of Cases"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "cas_nominative",
+      "title": "Nominative & Gender",
+      "description": "Masculine, feminine, neuter: мой, моя, моё. (A1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "cas_moy_brat",
+          "prompt": "my brother",
+          "answer": "мой брат",
+          "meaning": "masculine: consonant ending",
+          "example": "Это мой брат.",
+          "exampleMeaning": "This is my brother.",
+          "audio": "мой брат",
+          "cloze": "Это [мой] брат.",
+          "clozeOptions": [
+            "моя",
+            "моё",
+            "мои"
+          ],
+          "clozeMeaning": "This is my brother."
+        },
+        {
+          "id": "cas_moya_sestra",
+          "prompt": "my sister",
+          "answer": "моя сестра",
+          "meaning": "feminine: -а",
+          "example": "Это моя сестра.",
+          "exampleMeaning": "This is my sister.",
+          "audio": "моя сестра",
+          "cloze": "Это [моя] сестра.",
+          "clozeOptions": [
+            "мой",
+            "моё",
+            "мои"
+          ],
+          "clozeMeaning": "This is my sister."
+        },
+        {
+          "id": "cas_moyo_okno",
+          "prompt": "my window",
+          "answer": "моё окно",
+          "accept": [
+            "мое окно"
+          ],
+          "meaning": "neuter: -о",
+          "example": "Вот моё окно.",
+          "exampleMeaning": "Here is my window.",
+          "audio": "моё окно",
+          "cloze": "Вот [моё] окно.",
+          "clozeOptions": [
+            "мой",
+            "моя",
+            "мои"
+          ],
+          "clozeMeaning": "Here is my window."
+        },
+        {
+          "id": "cas_moy_papa",
+          "prompt": "my dad",
+          "answer": "мой папа",
+          "meaning": "masculine by meaning, despite -а",
+          "example": "Мой папа — инженер.",
+          "exampleMeaning": "My dad is an engineer.",
+          "audio": "мой папа",
+          "cloze": "[Мой] папа — инженер.",
+          "clozeOptions": [
+            "Моя",
+            "Моё",
+            "Мои"
+          ],
+          "clozeMeaning": "My dad is an engineer."
+        },
+        {
+          "id": "cas_moyo_imya",
+          "prompt": "my name",
+          "answer": "моё имя",
+          "accept": [
+            "мое имя"
+          ],
+          "meaning": "-мя nouns are neuter",
+          "example": "Моё имя — Анна.",
+          "exampleMeaning": "My name is Anna.",
+          "audio": "моё имя",
+          "cloze": "[Моё] имя — Анна.",
+          "clozeOptions": [
+            "Мой",
+            "Моя",
+            "Мои"
+          ],
+          "clozeMeaning": "My name is Anna."
+        },
+        {
+          "id": "cas_novy_dom",
+          "prompt": "a new house",
+          "answer": "новый дом",
+          "meaning": "masculine adjective: -ый",
+          "example": "Это новый дом.",
+          "exampleMeaning": "This is a new house.",
+          "audio": "новый дом",
+          "cloze": "Это [новый] дом.",
+          "clozeOptions": [
+            "новая",
+            "новое",
+            "новые"
+          ],
+          "clozeMeaning": "This is a new house."
+        },
+        {
+          "id": "cas_novaya_kniga",
+          "prompt": "a new book",
+          "answer": "новая книга",
+          "meaning": "feminine adjective: -ая",
+          "example": "У меня новая книга.",
+          "exampleMeaning": "I have a new book.",
+          "audio": "новая книга",
+          "cloze": "У меня [новая] книга.",
+          "clozeOptions": [
+            "новый",
+            "новое",
+            "новые"
+          ],
+          "clozeMeaning": "I have a new book."
+        },
+        {
+          "id": "cas_novoe_pismo",
+          "prompt": "a new letter",
+          "answer": "новое письмо",
+          "meaning": "neuter adjective: -ое",
+          "example": "Вот новое письмо.",
+          "exampleMeaning": "Here is a new letter.",
+          "audio": "новое письмо",
+          "cloze": "Вот [новое] письмо.",
+          "clozeOptions": [
+            "новый",
+            "новая",
+            "новые"
+          ],
+          "clozeMeaning": "Here is a new letter."
+        },
+        {
+          "id": "cas_bolshaya_ploshchad",
+          "prompt": "a big square",
+          "answer": "большая площадь",
+          "meaning": "-ь nouns: check the gender (площадь is f.)",
+          "example": "Это большая площадь.",
+          "exampleMeaning": "This is a big square.",
+          "audio": "большая площадь",
+          "cloze": "Это [большая] площадь.",
+          "clozeOptions": [
+            "большой",
+            "большое",
+            "большие"
+          ],
+          "clozeMeaning": "This is a big square."
+        },
+        {
+          "id": "cas_eto_moya_mama",
+          "prompt": "this is my mum",
+          "answer": "это моя мама",
+          "meaning": "это never changes",
+          "example": "Это моя мама, а это мой папа.",
+          "exampleMeaning": "This is my mum, and this is my dad.",
+          "audio": "это моя мама",
+          "cloze": "Это моя мама, а это [мой] папа.",
+          "clozeOptions": [
+            "моя",
+            "моё",
+            "мои"
+          ],
+          "clozeMeaning": "This is my mum, and this is my dad."
+        }
+      ]
+    },
+    {
+      "id": "cas_prep_place",
+      "title": "Prepositional: Where?",
+      "description": "Где? в/на + -е. (A1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "cas_v_moskve",
+          "prompt": "in Moscow",
+          "answer": "в Москве",
+          "meaning": "-а → -е",
+          "confusables": [
+            "cas_v_moskvu"
+          ],
+          "example": "Я живу в Москве.",
+          "exampleMeaning": "I live in Moscow.",
+          "audio": "в Москве",
+          "cloze": "Я живу в [Москве].",
+          "clozeOptions": [
+            "Москва",
+            "Москву",
+            "Москвой"
+          ],
+          "clozeMeaning": "I live in Moscow."
+        },
+        {
+          "id": "cas_v_shkole",
+          "prompt": "at school",
+          "answer": "в школе",
+          "meaning": "-а → -е",
+          "confusables": [
+            "cas_v_shkolu"
+          ],
+          "example": "Дети в школе.",
+          "exampleMeaning": "The children are at school.",
+          "audio": "в школе",
+          "cloze": "Дети в [школе].",
+          "clozeOptions": [
+            "школа",
+            "школу",
+            "школой"
+          ],
+          "clozeMeaning": "The children are at school."
+        },
+        {
+          "id": "cas_v_parke",
+          "prompt": "in the park",
+          "answer": "в парке",
+          "meaning": "consonant + -е",
+          "confusables": [
+            "cas_v_park"
+          ],
+          "example": "Мы гуляем в парке.",
+          "exampleMeaning": "We're walking in the park.",
+          "audio": "в парке",
+          "cloze": "Мы гуляем в [парке].",
+          "clozeOptions": [
+            "парк",
+            "парка",
+            "парком"
+          ],
+          "clozeMeaning": "We're walking in the park."
+        },
+        {
+          "id": "cas_v_gorode",
+          "prompt": "in the city",
+          "answer": "в городе",
+          "meaning": "consonant + -е",
+          "example": "В городе много машин.",
+          "exampleMeaning": "There are many cars in the city.",
+          "audio": "в городе",
+          "cloze": "В [городе] много машин.",
+          "clozeOptions": [
+            "город",
+            "города",
+            "городом"
+          ],
+          "clozeMeaning": "There are many cars in the city."
+        },
+        {
+          "id": "cas_na_rabote",
+          "prompt": "at work",
+          "answer": "на работе",
+          "meaning": "на for events and open places",
+          "confusables": [
+            "cas_na_rabotu"
+          ],
+          "example": "Папа на работе.",
+          "exampleMeaning": "Dad is at work.",
+          "audio": "на работе",
+          "cloze": "Папа на [работе].",
+          "clozeOptions": [
+            "работа",
+            "работу",
+            "работой"
+          ],
+          "clozeMeaning": "Dad is at work."
+        },
+        {
+          "id": "cas_na_vokzale",
+          "prompt": "at the station",
+          "answer": "на вокзале",
+          "meaning": "на + -е",
+          "example": "Я жду тебя на вокзале.",
+          "exampleMeaning": "I'm waiting for you at the station.",
+          "audio": "на вокзале",
+          "cloze": "Я жду тебя на [вокзале].",
+          "clozeOptions": [
+            "вокзал",
+            "вокзала",
+            "вокзалом"
+          ],
+          "clozeMeaning": "I'm waiting for you at the station."
+        },
+        {
+          "id": "cas_na_ulitse",
+          "prompt": "in the street",
+          "answer": "на улице",
+          "meaning": "outdoors: на улице",
+          "example": "На улице холодно.",
+          "exampleMeaning": "It's cold outside.",
+          "audio": "на улице",
+          "cloze": "На [улице] холодно.",
+          "clozeOptions": [
+            "улица",
+            "улицу",
+            "улицей"
+          ],
+          "clozeMeaning": "It's cold outside."
+        },
+        {
+          "id": "cas_v_rossii",
+          "prompt": "in Russia",
+          "answer": "в России",
+          "meaning": "-ия → -ии",
+          "confusables": [
+            "cas_v_rossiyu"
+          ],
+          "example": "Он работает в России.",
+          "exampleMeaning": "He works in Russia.",
+          "audio": "в России",
+          "cloze": "Он работает в [России].",
+          "clozeOptions": [
+            "Россия",
+            "Россию",
+            "Россией"
+          ],
+          "clozeMeaning": "He works in Russia."
+        },
+        {
+          "id": "cas_v_muzee",
+          "prompt": "in the museum",
+          "answer": "в музее",
+          "meaning": "-й → -е",
+          "example": "Мы были в музее.",
+          "exampleMeaning": "We were at the museum.",
+          "audio": "в музее",
+          "cloze": "Мы были в [музее].",
+          "clozeOptions": [
+            "музей",
+            "музея",
+            "музеем"
+          ],
+          "clozeMeaning": "We were at the museum."
+        },
+        {
+          "id": "cas_v_komnate",
+          "prompt": "in the room",
+          "answer": "в комнате",
+          "meaning": "-а → -е",
+          "example": "Кто в комнате?",
+          "exampleMeaning": "Who is in the room?",
+          "audio": "в комнате",
+          "cloze": "Кто в [комнате]?",
+          "clozeOptions": [
+            "комната",
+            "комнату",
+            "комнатой"
+          ],
+          "clozeMeaning": "Who is in the room?"
+        },
+        {
+          "id": "cas_v_universitete",
+          "prompt": "at university",
+          "answer": "в университете",
+          "meaning": "consonant + -е",
+          "example": "Она учится в университете.",
+          "exampleMeaning": "She studies at university.",
+          "audio": "в университете",
+          "cloze": "Она учится в [университете].",
+          "clozeOptions": [
+            "университет",
+            "университета",
+            "университетом"
+          ],
+          "clozeMeaning": "She studies at university."
+        }
+      ]
+    },
+    {
+      "id": "cas_prep_about",
+      "title": "Prepositional: About, and -у",
+      "description": "о + prepositional, pronouns, and в лесу-type nouns. (A1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "cas_o_mame",
+          "prompt": "about mum",
+          "answer": "о маме",
+          "meaning": "о + -е",
+          "example": "Он часто говорит о маме.",
+          "exampleMeaning": "He often talks about his mum.",
+          "audio": "о маме",
+          "cloze": "Он часто говорит о [маме].",
+          "clozeOptions": [
+            "мама",
+            "маму",
+            "мамой"
+          ],
+          "clozeMeaning": "He often talks about his mum."
+        },
+        {
+          "id": "cas_o_rabote",
+          "prompt": "about work",
+          "answer": "о работе",
+          "meaning": "о + -е",
+          "example": "Не говори о работе!",
+          "exampleMeaning": "Don't talk about work!",
+          "audio": "о работе",
+          "cloze": "Не говори о [работе]!",
+          "clozeOptions": [
+            "работа",
+            "работу",
+            "работой"
+          ],
+          "clozeMeaning": "Don't talk about work!"
+        },
+        {
+          "id": "cas_o_gorode",
+          "prompt": "about the city",
+          "answer": "о городе",
+          "meaning": "о + -е",
+          "example": "Это книга о городе.",
+          "exampleMeaning": "This is a book about the city.",
+          "audio": "о городе",
+          "cloze": "Это книга о [городе].",
+          "clozeOptions": [
+            "город",
+            "города",
+            "городом"
+          ],
+          "clozeMeaning": "This is a book about the city."
+        },
+        {
+          "id": "cas_obo_mne",
+          "prompt": "about me",
+          "answer": "обо мне",
+          "meaning": "о → обо before мне",
+          "example": "Ты думаешь обо мне?",
+          "exampleMeaning": "Are you thinking about me?",
+          "audio": "обо мне",
+          "cloze": "Ты думаешь обо [мне]?",
+          "clozeOptions": [
+            "меня",
+            "мной",
+            "я"
+          ],
+          "clozeMeaning": "Are you thinking about me?"
+        },
+        {
+          "id": "cas_o_tebe",
+          "prompt": "about you (informal)",
+          "answer": "о тебе",
+          "meaning": "ты → тебе",
+          "example": "Я много слышал о тебе.",
+          "exampleMeaning": "I've heard a lot about you.",
+          "audio": "о тебе",
+          "cloze": "Я много слышал о [тебе].",
+          "clozeOptions": [
+            "тебя",
+            "тобой",
+            "ты"
+          ],
+          "clozeMeaning": "I've heard a lot about you."
+        },
+        {
+          "id": "cas_o_nyom",
+          "prompt": "about him",
+          "answer": "о нём",
+          "accept": [
+            "о нем"
+          ],
+          "meaning": "он → нём",
+          "example": "Мы говорили о нём.",
+          "exampleMeaning": "We were talking about him.",
+          "audio": "о нём",
+          "cloze": "Мы говорили о [нём].",
+          "clozeOptions": [
+            "его",
+            "ним",
+            "он"
+          ],
+          "clozeMeaning": "We were talking about him."
+        },
+        {
+          "id": "cas_o_ney",
+          "prompt": "about her",
+          "answer": "о ней",
+          "meaning": "она → ней",
+          "example": "Расскажи о ней.",
+          "exampleMeaning": "Tell me about her.",
+          "audio": "о ней",
+          "cloze": "Расскажи о [ней].",
+          "clozeOptions": [
+            "неё",
+            "она",
+            "её"
+          ],
+          "clozeMeaning": "Tell me about her."
+        },
+        {
+          "id": "cas_v_lesu",
+          "prompt": "in the forest",
+          "answer": "в лесу",
+          "meaning": "special locative -у",
+          "example": "Мы гуляли в лесу.",
+          "exampleMeaning": "We walked in the forest.",
+          "audio": "в лесу",
+          "cloze": "Мы гуляли в [лесу].",
+          "clozeOptions": [
+            "лес",
+            "леса",
+            "лесом"
+          ],
+          "clozeMeaning": "We walked in the forest."
+        },
+        {
+          "id": "cas_na_mostu",
+          "prompt": "on the bridge",
+          "answer": "на мосту",
+          "meaning": "special locative -у",
+          "example": "Они стоят на мосту.",
+          "exampleMeaning": "They are standing on the bridge.",
+          "audio": "на мосту",
+          "cloze": "Они стоят на [мосту].",
+          "clozeOptions": [
+            "мост",
+            "моста",
+            "мостом"
+          ],
+          "clozeMeaning": "They are standing on the bridge."
+        },
+        {
+          "id": "cas_v_sadu",
+          "prompt": "in the garden",
+          "answer": "в саду",
+          "meaning": "special locative -у",
+          "example": "Бабушка в саду.",
+          "exampleMeaning": "Grandma is in the garden.",
+          "audio": "в саду",
+          "cloze": "Бабушка в [саду].",
+          "clozeOptions": [
+            "сад",
+            "сада",
+            "садом"
+          ],
+          "clozeMeaning": "Grandma is in the garden."
+        },
+        {
+          "id": "cas_v_aeroportu",
+          "prompt": "at the airport",
+          "answer": "в аэропорту",
+          "meaning": "special locative -у",
+          "example": "Я в аэропорту.",
+          "exampleMeaning": "I'm at the airport.",
+          "audio": "в аэропорту",
+          "cloze": "Я в [аэропорту].",
+          "clozeOptions": [
+            "аэропорт",
+            "аэропорта",
+            "аэропортом"
+          ],
+          "clozeMeaning": "I'm at the airport."
+        }
+      ]
+    },
+    {
+      "id": "cas_acc_things",
+      "title": "Accusative: Things",
+      "description": "Direct objects: -а → -у, -я → -ю; masculine things don't change. (A1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "cas_chitayu_knigu",
+          "prompt": "I'm reading a book",
+          "answer": "я читаю книгу",
+          "accept": [
+            "читаю книгу"
+          ],
+          "meaning": "-а → -у",
+          "confusables": [
+            "cas_novaya_kniga"
+          ],
+          "example": "Я читаю интересную книгу.",
+          "exampleMeaning": "I'm reading an interesting book.",
+          "audio": "я читаю книгу",
+          "cloze": "Я читаю интересную [книгу].",
+          "clozeOptions": [
+            "книга",
+            "книге",
+            "книгой"
+          ],
+          "clozeMeaning": "I'm reading an interesting book."
+        },
+        {
+          "id": "cas_lyublyu_muzyku",
+          "prompt": "I love music",
+          "answer": "я люблю музыку",
+          "accept": [
+            "люблю музыку"
+          ],
+          "meaning": "-а → -у",
+          "example": "Я люблю русскую музыку.",
+          "exampleMeaning": "I love Russian music.",
+          "audio": "я люблю музыку",
+          "cloze": "Я люблю русскую [музыку].",
+          "clozeOptions": [
+            "музыка",
+            "музыке",
+            "музыкой"
+          ],
+          "clozeMeaning": "I love Russian music."
+        },
+        {
+          "id": "cas_pyu_vodu",
+          "prompt": "I'm drinking water",
+          "answer": "я пью воду",
+          "accept": [
+            "пью воду"
+          ],
+          "meaning": "-а → -у",
+          "example": "Я пью воду утром.",
+          "exampleMeaning": "I drink water in the morning.",
+          "audio": "я пью воду",
+          "cloze": "Я пью [воду] утром.",
+          "clozeOptions": [
+            "вода",
+            "воде",
+            "водой"
+          ],
+          "clozeMeaning": "I drink water in the morning."
+        },
+        {
+          "id": "cas_vizhu_dom",
+          "prompt": "I see the house",
+          "answer": "я вижу дом",
+          "accept": [
+            "вижу дом"
+          ],
+          "meaning": "masculine thing: no change",
+          "example": "Я вижу большой дом.",
+          "exampleMeaning": "I see a big house.",
+          "audio": "я вижу дом",
+          "cloze": "Я вижу большой [дом].",
+          "clozeOptions": [
+            "дома",
+            "доме",
+            "домом"
+          ],
+          "clozeMeaning": "I see a big house."
+        },
+        {
+          "id": "cas_pishu_pismo",
+          "prompt": "I'm writing a letter",
+          "answer": "я пишу письмо",
+          "accept": [
+            "пишу письмо"
+          ],
+          "meaning": "neuter: no change",
+          "example": "Я пишу письмо бабушке.",
+          "exampleMeaning": "I'm writing a letter to grandma.",
+          "audio": "я пишу письмо",
+          "cloze": "Я пишу [письмо] бабушке.",
+          "clozeOptions": [
+            "письме",
+            "письмом",
+            "письму"
+          ],
+          "clozeMeaning": "I'm writing a letter to grandma."
+        },
+        {
+          "id": "cas_znayu_otvet",
+          "prompt": "I know the answer",
+          "answer": "я знаю ответ",
+          "accept": [
+            "знаю ответ"
+          ],
+          "meaning": "masculine thing: no change",
+          "example": "Я знаю ответ на вопрос.",
+          "exampleMeaning": "I know the answer to the question.",
+          "audio": "я знаю ответ",
+          "cloze": "Я знаю [ответ] на вопрос.",
+          "clozeOptions": [
+            "ответа",
+            "ответе",
+            "ответом"
+          ],
+          "clozeMeaning": "I know the answer to the question."
+        },
+        {
+          "id": "cas_em_sup",
+          "prompt": "I'm eating soup",
+          "answer": "я ем суп",
+          "accept": [
+            "ем суп"
+          ],
+          "meaning": "masculine thing: no change",
+          "example": "Я ем суп на обед.",
+          "exampleMeaning": "I eat soup for lunch.",
+          "audio": "я ем суп",
+          "cloze": "Я ем [суп] на обед.",
+          "clozeOptions": [
+            "супе",
+            "супом",
+            "супу"
+          ],
+          "clozeMeaning": "I eat soup for lunch."
+        },
+        {
+          "id": "cas_pokupayu_khleb",
+          "prompt": "I'm buying bread",
+          "answer": "я покупаю хлеб",
+          "accept": [
+            "покупаю хлеб"
+          ],
+          "meaning": "masculine thing: no change",
+          "example": "Я покупаю хлеб в магазине.",
+          "exampleMeaning": "I buy bread at the shop.",
+          "audio": "я покупаю хлеб",
+          "cloze": "Я покупаю [хлеб] в магазине.",
+          "clozeOptions": [
+            "хлебе",
+            "хлебом",
+            "хлебу"
+          ],
+          "clozeMeaning": "I buy bread at the shop."
+        },
+        {
+          "id": "cas_lyublyu_moskvu",
+          "prompt": "I love Moscow",
+          "answer": "я люблю Москву",
+          "accept": [
+            "люблю Москву"
+          ],
+          "meaning": "-а → -у",
+          "confusables": [
+            "cas_v_moskve"
+          ],
+          "example": "Я очень люблю Москву.",
+          "exampleMeaning": "I really love Moscow.",
+          "audio": "я люблю Москву",
+          "cloze": "Я очень люблю [Москву].",
+          "clozeOptions": [
+            "Москва",
+            "Москве",
+            "Москвой"
+          ],
+          "clozeMeaning": "I really love Moscow."
+        },
+        {
+          "id": "cas_smotryu_film",
+          "prompt": "I'm watching a film",
+          "answer": "я смотрю фильм",
+          "accept": [
+            "смотрю фильм"
+          ],
+          "meaning": "masculine thing: no change",
+          "example": "Вечером я смотрю фильм.",
+          "exampleMeaning": "In the evening I watch a film.",
+          "audio": "я смотрю фильм",
+          "cloze": "Вечером я смотрю [фильм].",
+          "clozeOptions": [
+            "фильма",
+            "фильме",
+            "фильмом"
+          ],
+          "clozeMeaning": "In the evening I watch a film."
+        },
+        {
+          "id": "cas_chitayu_statyu",
+          "prompt": "I'm reading an article",
+          "answer": "я читаю статью",
+          "accept": [
+            "читаю статью"
+          ],
+          "meaning": "-я → -ю",
+          "example": "Я читаю статью в газете.",
+          "exampleMeaning": "I'm reading an article in the newspaper.",
+          "audio": "я читаю статью",
+          "cloze": "Я читаю [статью] в газете.",
+          "clozeOptions": [
+            "статья",
+            "статье",
+            "статьёй"
+          ],
+          "clozeMeaning": "I'm reading an article in the newspaper."
+        }
+      ]
+    },
+    {
+      "id": "cas_acc_people",
+      "title": "Accusative: People",
+      "description": "Animate masculine nouns take -а/-я; pronouns меня, тебя, его. (A1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "cas_vizhu_mamu",
+          "prompt": "I see mum",
+          "answer": "я вижу маму",
+          "accept": [
+            "вижу маму"
+          ],
+          "meaning": "-а → -у",
+          "confusables": [
+            "cas_eto_moya_mama"
+          ],
+          "example": "Я вижу маму в окне.",
+          "exampleMeaning": "I see mum in the window.",
+          "audio": "я вижу маму",
+          "cloze": "Я вижу [маму] в окне.",
+          "clozeOptions": [
+            "мама",
+            "маме",
+            "мамой"
+          ],
+          "clozeMeaning": "I see mum in the window."
+        },
+        {
+          "id": "cas_znayu_brata",
+          "prompt": "I know (her) brother",
+          "answer": "я знаю брата",
+          "accept": [
+            "знаю брата"
+          ],
+          "meaning": "animate masculine: + -а",
+          "confusables": [
+            "cas_moy_brat"
+          ],
+          "example": "Я знаю брата Анны.",
+          "exampleMeaning": "I know Anna's brother.",
+          "audio": "я знаю брата",
+          "cloze": "Я знаю [брата] Анны.",
+          "clozeOptions": [
+            "брат",
+            "брату",
+            "братом"
+          ],
+          "clozeMeaning": "I know Anna's brother."
+        },
+        {
+          "id": "cas_lyublyu_papu",
+          "prompt": "I love dad",
+          "answer": "я люблю папу",
+          "accept": [
+            "люблю папу"
+          ],
+          "meaning": "папа declines like a feminine noun",
+          "example": "Я очень люблю папу.",
+          "exampleMeaning": "I love my dad very much.",
+          "audio": "я люблю папу",
+          "cloze": "Я очень люблю [папу].",
+          "clozeOptions": [
+            "папа",
+            "папе",
+            "папой"
+          ],
+          "clozeMeaning": "I love my dad very much."
+        },
+        {
+          "id": "cas_zhdu_druga",
+          "prompt": "I'm waiting for a friend",
+          "answer": "я жду друга",
+          "accept": [
+            "жду друга"
+          ],
+          "meaning": "animate masculine: + -а",
+          "example": "Я жду друга у метро.",
+          "exampleMeaning": "I'm waiting for a friend at the metro.",
+          "audio": "я жду друга",
+          "cloze": "Я жду [друга] у метро.",
+          "clozeOptions": [
+            "друг",
+            "другу",
+            "другом"
+          ],
+          "clozeMeaning": "I'm waiting for a friend at the metro."
+        },
+        {
+          "id": "cas_zhdu_podrugu",
+          "prompt": "I'm waiting for a (girl)friend",
+          "answer": "я жду подругу",
+          "accept": [
+            "жду подругу"
+          ],
+          "meaning": "-а → -у",
+          "example": "Я жду подругу в кафе.",
+          "exampleMeaning": "I'm waiting for my friend at the café.",
+          "audio": "я жду подругу",
+          "cloze": "Я жду [подругу] в кафе.",
+          "clozeOptions": [
+            "подруга",
+            "подруге",
+            "подругой"
+          ],
+          "clozeMeaning": "I'm waiting for my friend at the café."
+        },
+        {
+          "id": "cas_sprashivayu_uchitelya",
+          "prompt": "I'm asking the teacher",
+          "answer": "я спрашиваю учителя",
+          "accept": [
+            "спрашиваю учителя"
+          ],
+          "meaning": "-ь → -я (animate)",
+          "example": "Я спрашиваю учителя о слове.",
+          "exampleMeaning": "I'm asking the teacher about a word.",
+          "audio": "я спрашиваю учителя",
+          "cloze": "Я спрашиваю [учителя] о слове.",
+          "clozeOptions": [
+            "учитель",
+            "учителю",
+            "учителем"
+          ],
+          "clozeMeaning": "I'm asking the teacher about a word."
+        },
+        {
+          "id": "cas_znayu_ego",
+          "prompt": "I know him",
+          "answer": "я знаю его",
+          "accept": [
+            "знаю его",
+            "я его знаю",
+            "его знаю"
+          ],
+          "meaning": "он → его (said yi-VO)",
+          "example": "Да, я знаю его.",
+          "exampleMeaning": "Yes, I know him.",
+          "audio": "я знаю его",
+          "cloze": "Да, я знаю [его].",
+          "clozeOptions": [
+            "он",
+            "ему",
+            "им"
+          ],
+          "clozeMeaning": "Yes, I know him."
+        },
+        {
+          "id": "cas_lyublyu_eyo",
+          "prompt": "I love her",
+          "answer": "я люблю её",
+          "accept": [
+            "люблю её",
+            "я люблю ее",
+            "люблю ее",
+            "я её люблю",
+            "её люблю",
+            "я ее люблю",
+            "ее люблю"
+          ],
+          "meaning": "она → её",
+          "example": "Я люблю её.",
+          "exampleMeaning": "I love her.",
+          "audio": "я люблю её",
+          "cloze": "Я люблю [её].",
+          "clozeOptions": [
+            "она",
+            "ей",
+            "ней"
+          ],
+          "clozeMeaning": "I love her."
+        },
+        {
+          "id": "cas_vizhu_ikh",
+          "prompt": "I see them",
+          "answer": "я вижу их",
+          "accept": [
+            "вижу их",
+            "я их вижу",
+            "их вижу"
+          ],
+          "meaning": "они → их",
+          "example": "Я вижу их каждый день.",
+          "exampleMeaning": "I see them every day.",
+          "audio": "я вижу их",
+          "cloze": "Я вижу [их] каждый день.",
+          "clozeOptions": [
+            "они",
+            "им",
+            "ними"
+          ],
+          "clozeMeaning": "I see them every day."
+        },
+        {
+          "id": "cas_kak_tebya_zovut",
+          "prompt": "what's your name? (informal)",
+          "answer": "как тебя зовут",
+          "meaning": "ты → тебя",
+          "example": "Привет! Как тебя зовут?",
+          "exampleMeaning": "Hi! What's your name?",
+          "audio": "как тебя зовут",
+          "cloze": "Привет! Как [тебя] зовут?",
+          "clozeOptions": [
+            "ты",
+            "тебе",
+            "тобой"
+          ],
+          "clozeMeaning": "Hi! What's your name?"
+        },
+        {
+          "id": "cas_menya_zovut_ivan",
+          "prompt": "my name is Ivan",
+          "answer": "меня зовут Иван",
+          "meaning": "я → меня",
+          "example": "Здравствуйте, меня зовут Иван.",
+          "exampleMeaning": "Hello, my name is Ivan.",
+          "audio": "меня зовут Иван",
+          "cloze": "Здравствуйте, [меня] зовут Иван.",
+          "clozeOptions": [
+            "я",
+            "мне",
+            "мной"
+          ],
+          "clozeMeaning": "Hello, my name is Ivan."
+        }
+      ]
+    },
+    {
+      "id": "cas_acc_direction",
+      "title": "Accusative: Where To?",
+      "description": "Куда? в/на + accusative, and days of the week. (A1)",
+      "xpPerCard": 24,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "cas_v_moskvu",
+          "prompt": "to Moscow",
+          "answer": "в Москву",
+          "meaning": "куда? -а → -у",
+          "confusables": [
+            "cas_v_moskve"
+          ],
+          "example": "Завтра мы едем в Москву.",
+          "exampleMeaning": "Tomorrow we're going to Moscow.",
+          "audio": "в Москву",
+          "cloze": "Завтра мы едем в [Москву].",
+          "clozeOptions": [
+            "Москве",
+            "Москва",
+            "Москвой"
+          ],
+          "clozeMeaning": "Tomorrow we're going to Moscow."
+        },
+        {
+          "id": "cas_v_shkolu",
+          "prompt": "to school",
+          "answer": "в школу",
+          "meaning": "куда? -а → -у",
+          "confusables": [
+            "cas_v_shkole"
+          ],
+          "example": "Дети идут в школу.",
+          "exampleMeaning": "The children are going to school.",
+          "audio": "в школу",
+          "cloze": "Дети идут в [школу].",
+          "clozeOptions": [
+            "школе",
+            "школа",
+            "школой"
+          ],
+          "clozeMeaning": "The children are going to school."
+        },
+        {
+          "id": "cas_na_rabotu",
+          "prompt": "to work",
+          "answer": "на работу",
+          "meaning": "куда? -а → -у",
+          "confusables": [
+            "cas_na_rabote"
+          ],
+          "example": "Папа едет на работу.",
+          "exampleMeaning": "Dad is going to work.",
+          "audio": "на работу",
+          "cloze": "Папа едет на [работу].",
+          "clozeOptions": [
+            "работе",
+            "работа",
+            "работой"
+          ],
+          "clozeMeaning": "Dad is going to work."
+        },
+        {
+          "id": "cas_v_park",
+          "prompt": "to the park",
+          "answer": "в парк",
+          "meaning": "куда? masculine: no change",
+          "confusables": [
+            "cas_v_parke"
+          ],
+          "example": "Пойдём в парк!",
+          "exampleMeaning": "Let's go to the park!",
+          "audio": "в парк",
+          "cloze": "Пойдём в [парк]!",
+          "clozeOptions": [
+            "парке",
+            "парка",
+            "парком"
+          ],
+          "clozeMeaning": "Let's go to the park!"
+        },
+        {
+          "id": "cas_v_magazin",
+          "prompt": "to the shop",
+          "answer": "в магазин",
+          "meaning": "куда? masculine: no change",
+          "example": "Я иду в магазин.",
+          "exampleMeaning": "I'm going to the shop.",
+          "audio": "в магазин",
+          "cloze": "Я иду в [магазин].",
+          "clozeOptions": [
+            "магазине",
+            "магазина",
+            "магазином"
+          ],
+          "clozeMeaning": "I'm going to the shop."
+        },
+        {
+          "id": "cas_na_kontsert",
+          "prompt": "to the concert",
+          "answer": "на концерт",
+          "meaning": "на for events",
+          "example": "Мы идём на концерт.",
+          "exampleMeaning": "We're going to a concert.",
+          "audio": "на концерт",
+          "cloze": "Мы идём на [концерт].",
+          "clozeOptions": [
+            "концерте",
+            "концерта",
+            "концертом"
+          ],
+          "clozeMeaning": "We're going to a concert."
+        },
+        {
+          "id": "cas_v_rossiyu",
+          "prompt": "to Russia",
+          "answer": "в Россию",
+          "meaning": "-ия → -ию",
+          "confusables": [
+            "cas_v_rossii"
+          ],
+          "example": "Я хочу поехать в Россию.",
+          "exampleMeaning": "I want to go to Russia.",
+          "audio": "в Россию",
+          "cloze": "Я хочу поехать в [Россию].",
+          "clozeOptions": [
+            "России",
+            "Россия",
+            "Россией"
+          ],
+          "clozeMeaning": "I want to go to Russia."
+        },
+        {
+          "id": "cas_na_pochtu",
+          "prompt": "to the post office",
+          "answer": "на почту",
+          "meaning": "на почту / на почте",
+          "example": "Мама идёт на почту.",
+          "exampleMeaning": "Mum is going to the post office.",
+          "audio": "на почту",
+          "cloze": "Мама идёт на [почту].",
+          "clozeOptions": [
+            "почте",
+            "почта",
+            "почтой"
+          ],
+          "clozeMeaning": "Mum is going to the post office."
+        },
+        {
+          "id": "cas_v_kino",
+          "prompt": "to the cinema",
+          "answer": "в кино",
+          "meaning": "кино never changes",
+          "example": "Пойдём в кино?",
+          "exampleMeaning": "Shall we go to the cinema?",
+          "audio": "в кино",
+          "cloze": "Пойдём [в] кино?",
+          "clozeOptions": [
+            "на",
+            "к"
+          ],
+          "clozeMeaning": "Shall we go to the cinema?"
+        },
+        {
+          "id": "cas_v_ponedelnik",
+          "prompt": "on Monday",
+          "answer": "в понедельник",
+          "meaning": "days: в + accusative",
+          "example": "В понедельник я работаю.",
+          "exampleMeaning": "On Monday I work.",
+          "audio": "в понедельник",
+          "cloze": "В [понедельник] я работаю.",
+          "clozeOptions": [
+            "понедельника",
+            "понедельнике",
+            "понедельником"
+          ],
+          "clozeMeaning": "On Monday I work."
+        },
+        {
+          "id": "cas_v_pyatnitsu",
+          "prompt": "on Friday",
+          "answer": "в пятницу",
+          "meaning": "days: в + accusative, -а → -у",
+          "example": "В пятницу мы идём в театр.",
+          "exampleMeaning": "On Friday we're going to the theatre.",
+          "audio": "в пятницу",
+          "cloze": "В [пятницу] мы идём в театр.",
+          "clozeOptions": [
+            "пятнице",
+            "пятница",
+            "пятницей"
+          ],
+          "clozeMeaning": "On Friday we're going to the theatre."
+        }
+      ]
+    },
+    {
+      "id": "cas_gen_possession",
+      "title": "Genitive: Of, From, Have",
+      "description": "Whose? у меня есть, из/с + genitive. (A1)",
+      "xpPerCard": 26,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "cas_brat_anny",
+          "prompt": "Anna's brother",
+          "answer": "брат Анны",
+          "meaning": "-а → -ы",
+          "confusables": [
+            "cas_znayu_brata"
+          ],
+          "example": "Это брат Анны.",
+          "exampleMeaning": "This is Anna's brother.",
+          "audio": "брат Анны",
+          "cloze": "Это брат [Анны].",
+          "clozeOptions": [
+            "Анна",
+            "Анне",
+            "Анну"
+          ],
+          "clozeMeaning": "This is Anna's brother."
+        },
+        {
+          "id": "cas_mashina_ivana",
+          "prompt": "Ivan's car",
+          "answer": "машина Ивана",
+          "meaning": "consonant + -а",
+          "example": "Машина Ивана — красная.",
+          "exampleMeaning": "Ivan's car is red.",
+          "audio": "машина Ивана",
+          "cloze": "Машина [Ивана] — красная.",
+          "clozeOptions": [
+            "Иван",
+            "Ивану",
+            "Иваном"
+          ],
+          "clozeMeaning": "Ivan's car is red."
+        },
+        {
+          "id": "cas_kniga_mamy",
+          "prompt": "mum's book",
+          "answer": "книга мамы",
+          "meaning": "-а → -ы",
+          "example": "Это книга мамы.",
+          "exampleMeaning": "This is mum's book.",
+          "audio": "книга мамы",
+          "cloze": "Это книга [мамы].",
+          "clozeOptions": [
+            "мама",
+            "маме",
+            "маму"
+          ],
+          "clozeMeaning": "This is mum's book."
+        },
+        {
+          "id": "cas_tsentr_goroda",
+          "prompt": "the city centre",
+          "answer": "центр города",
+          "meaning": "of the city: + -а",
+          "example": "Мы живём в центре города.",
+          "exampleMeaning": "We live in the city centre.",
+          "audio": "центр города",
+          "cloze": "Мы живём в центре [города].",
+          "clozeOptions": [
+            "город",
+            "городе",
+            "городу"
+          ],
+          "clozeMeaning": "We live in the city centre."
+        },
+        {
+          "id": "cas_chashka_chaya",
+          "prompt": "a cup of tea",
+          "answer": "чашка чая",
+          "accept": [
+            "чашка чаю"
+          ],
+          "meaning": "-й → -я",
+          "example": "Хотите чашку чая?",
+          "exampleMeaning": "Would you like a cup of tea?",
+          "audio": "чашка чая",
+          "cloze": "Хотите чашку [чая]?",
+          "clozeOptions": [
+            "чай",
+            "чаем",
+            "чае"
+          ],
+          "clozeMeaning": "Would you like a cup of tea?"
+        },
+        {
+          "id": "cas_u_menya_est_brat",
+          "prompt": "I have a brother",
+          "answer": "у меня есть брат",
+          "meaning": "у + genitive pronoun: меня",
+          "example": "У меня есть брат и сестра.",
+          "exampleMeaning": "I have a brother and a sister.",
+          "audio": "у меня есть брат",
+          "cloze": "У [меня] есть брат и сестра.",
+          "clozeOptions": [
+            "мне",
+            "я",
+            "мной"
+          ],
+          "clozeMeaning": "I have a brother and a sister."
+        },
+        {
+          "id": "cas_u_tebya_est_sestra",
+          "prompt": "you have a sister (informal)",
+          "answer": "у тебя есть сестра",
+          "meaning": "у + тебя",
+          "example": "У тебя есть сестра?",
+          "exampleMeaning": "Do you have a sister?",
+          "audio": "у тебя есть сестра",
+          "cloze": "У [тебя] есть сестра?",
+          "clozeOptions": [
+            "тебе",
+            "ты",
+            "тобой"
+          ],
+          "clozeMeaning": "Do you have a sister?"
+        },
+        {
+          "id": "cas_u_nego_est_mashina",
+          "prompt": "he has a car",
+          "answer": "у него есть машина",
+          "meaning": "у + него (н- after prepositions)",
+          "example": "У него есть новая машина.",
+          "exampleMeaning": "He has a new car.",
+          "audio": "у него есть машина",
+          "cloze": "У [него] есть новая машина.",
+          "clozeOptions": [
+            "ему",
+            "он",
+            "его"
+          ],
+          "clozeMeaning": "He has a new car."
+        },
+        {
+          "id": "cas_u_neyo_est_sobaka",
+          "prompt": "she has a dog",
+          "answer": "у неё есть собака",
+          "accept": [
+            "у нее есть собака"
+          ],
+          "meaning": "у + неё",
+          "example": "У неё есть большая собака.",
+          "exampleMeaning": "She has a big dog.",
+          "audio": "у неё есть собака",
+          "cloze": "У [неё] есть большая собака.",
+          "clozeOptions": [
+            "ей",
+            "она",
+            "её"
+          ],
+          "clozeMeaning": "She has a big dog."
+        },
+        {
+          "id": "cas_u_vas_est_vremya",
+          "prompt": "do you have time? (formal)",
+          "answer": "у вас есть время",
+          "meaning": "у + вас",
+          "example": "У вас есть время?",
+          "exampleMeaning": "Do you have time?",
+          "audio": "у вас есть время",
+          "cloze": "У [вас] есть время?",
+          "clozeOptions": [
+            "вам",
+            "вы",
+            "вами"
+          ],
+          "clozeMeaning": "Do you have time?"
+        },
+        {
+          "id": "cas_iz_moskvy",
+          "prompt": "from Moscow",
+          "answer": "из Москвы",
+          "meaning": "из (opposite of в) + genitive",
+          "example": "Я из Москвы.",
+          "exampleMeaning": "I'm from Moscow.",
+          "audio": "из Москвы",
+          "cloze": "Я из [Москвы].",
+          "clozeOptions": [
+            "Москва",
+            "Москве",
+            "Москву"
+          ],
+          "clozeMeaning": "I'm from Moscow."
+        },
+        {
+          "id": "cas_s_raboty",
+          "prompt": "from work",
+          "answer": "с работы",
+          "meaning": "с (opposite of на) + genitive",
+          "example": "Папа идёт с работы.",
+          "exampleMeaning": "Dad is coming from work.",
+          "audio": "с работы",
+          "cloze": "Папа идёт с [работы].",
+          "clozeOptions": [
+            "работа",
+            "работе",
+            "работу"
+          ],
+          "clozeMeaning": "Dad is coming from work."
+        }
+      ]
+    },
+    {
+      "id": "cas_gen_absence",
+      "title": "Genitive: Absence & Amount",
+      "description": "нет, много, мало, без, после, около + genitive. (A1)",
+      "xpPerCard": 28,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "cas_net_vremeni",
+          "prompt": "no time",
+          "answer": "нет времени",
+          "meaning": "время → времени",
+          "example": "Извините, у меня нет времени.",
+          "exampleMeaning": "Sorry, I don't have time.",
+          "audio": "нет времени",
+          "cloze": "Извините, у меня нет [времени].",
+          "clozeOptions": [
+            "время",
+            "временем",
+            "времена"
+          ],
+          "clozeMeaning": "Sorry, I don't have time."
+        },
+        {
+          "id": "cas_net_deneg",
+          "prompt": "no money",
+          "answer": "нет денег",
+          "meaning": "деньги → денег",
+          "example": "У студента нет денег.",
+          "exampleMeaning": "The student has no money.",
+          "audio": "нет денег",
+          "cloze": "У студента нет [денег].",
+          "clozeOptions": [
+            "деньги",
+            "деньгам",
+            "деньгами"
+          ],
+          "clozeMeaning": "The student has no money."
+        },
+        {
+          "id": "cas_u_menya_net_brata",
+          "prompt": "I don't have a brother",
+          "answer": "у меня нет брата",
+          "meaning": "нет + genitive",
+          "confusables": [
+            "cas_u_menya_est_brat"
+          ],
+          "example": "У меня нет брата, но есть сестра.",
+          "exampleMeaning": "I don't have a brother, but I have a sister.",
+          "audio": "у меня нет брата",
+          "cloze": "У меня нет [брата], но есть сестра.",
+          "clozeOptions": [
+            "брат",
+            "брату",
+            "братом"
+          ],
+          "clozeMeaning": "I don't have a brother, but I have a sister."
+        },
+        {
+          "id": "cas_net_moloka",
+          "prompt": "there is no milk",
+          "answer": "нет молока",
+          "meaning": "-о → -а",
+          "example": "Дома нет молока.",
+          "exampleMeaning": "There's no milk at home.",
+          "audio": "нет молока",
+          "cloze": "Дома нет [молока].",
+          "clozeOptions": [
+            "молоко",
+            "молоку",
+            "молоком"
+          ],
+          "clozeMeaning": "There's no milk at home."
+        },
+        {
+          "id": "cas_u_neyo_net_mashiny",
+          "prompt": "she doesn't have a car",
+          "answer": "у неё нет машины",
+          "accept": [
+            "у нее нет машины"
+          ],
+          "meaning": "-а → -ы",
+          "example": "У неё нет машины.",
+          "exampleMeaning": "She doesn't have a car.",
+          "audio": "у неё нет машины",
+          "cloze": "У неё нет [машины].",
+          "clozeOptions": [
+            "машина",
+            "машину",
+            "машиной"
+          ],
+          "clozeMeaning": "She doesn't have a car."
+        },
+        {
+          "id": "cas_ego_net_doma",
+          "prompt": "he isn't at home",
+          "answer": "его нет дома",
+          "meaning": "absence of a person: его нет",
+          "example": "Его сейчас нет дома.",
+          "exampleMeaning": "He isn't at home right now.",
+          "audio": "его нет дома",
+          "cloze": "[Его] сейчас нет дома.",
+          "clozeOptions": [
+            "Он",
+            "Ему",
+            "Им"
+          ],
+          "clozeMeaning": "He isn't at home right now."
+        },
+        {
+          "id": "cas_mnogo_raboty",
+          "prompt": "a lot of work",
+          "answer": "много работы",
+          "meaning": "много + genitive",
+          "example": "Сегодня много работы.",
+          "exampleMeaning": "There's a lot of work today.",
+          "audio": "много работы",
+          "cloze": "Сегодня много [работы].",
+          "clozeOptions": [
+            "работа",
+            "работу",
+            "работе"
+          ],
+          "clozeMeaning": "There's a lot of work today."
+        },
+        {
+          "id": "cas_malo_vremeni",
+          "prompt": "little time",
+          "answer": "мало времени",
+          "meaning": "мало + genitive",
+          "example": "У нас мало времени.",
+          "exampleMeaning": "We have little time.",
+          "audio": "мало времени",
+          "cloze": "У нас мало [времени].",
+          "clozeOptions": [
+            "время",
+            "временем",
+            "времена"
+          ],
+          "clozeMeaning": "We have little time."
+        },
+        {
+          "id": "cas_butylka_vody",
+          "prompt": "a bottle of water",
+          "answer": "бутылка воды",
+          "meaning": "-а → -ы",
+          "example": "Дайте бутылку воды, пожалуйста.",
+          "exampleMeaning": "A bottle of water, please.",
+          "audio": "бутылка воды",
+          "cloze": "Дайте бутылку [воды], пожалуйста.",
+          "clozeOptions": [
+            "вода",
+            "воду",
+            "водой"
+          ],
+          "clozeMeaning": "A bottle of water, please."
+        },
+        {
+          "id": "cas_bez_sakhara",
+          "prompt": "without sugar",
+          "answer": "без сахара",
+          "meaning": "без + genitive",
+          "example": "Чай без сахара, пожалуйста.",
+          "exampleMeaning": "Tea without sugar, please.",
+          "audio": "без сахара",
+          "cloze": "Чай без [сахара], пожалуйста.",
+          "clozeOptions": [
+            "сахар",
+            "сахаром",
+            "сахаре"
+          ],
+          "clozeMeaning": "Tea without sugar, please."
+        },
+        {
+          "id": "cas_posle_raboty",
+          "prompt": "after work",
+          "answer": "после работы",
+          "meaning": "после + genitive",
+          "example": "После работы я иду домой.",
+          "exampleMeaning": "After work I go home.",
+          "audio": "после работы",
+          "cloze": "После [работы] я иду домой.",
+          "clozeOptions": [
+            "работа",
+            "работу",
+            "работой"
+          ],
+          "clozeMeaning": "After work I go home."
+        },
+        {
+          "id": "cas_okolo_doma",
+          "prompt": "near the house",
+          "answer": "около дома",
+          "meaning": "около + genitive",
+          "example": "Около дома есть парк.",
+          "exampleMeaning": "There's a park near the house.",
+          "audio": "около дома",
+          "cloze": "Около [дома] есть парк.",
+          "clozeOptions": [
+            "дом",
+            "доме",
+            "домом"
+          ],
+          "clozeMeaning": "There's a park near the house."
+        }
+      ]
+    },
+    {
+      "id": "cas_dative",
+      "title": "Dative: To, For, Like",
+      "description": "Recipients, мне нравится, ages, к and по. (A1)",
+      "xpPerCard": 30,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "cas_mne_nravitsya_muzyka",
+          "prompt": "I like music",
+          "answer": "мне нравится музыка",
+          "meaning": "the thing liked is the subject",
+          "example": "Мне нравится русская музыка.",
+          "exampleMeaning": "I like Russian music.",
+          "audio": "мне нравится музыка",
+          "cloze": "[Мне] нравится русская музыка.",
+          "clozeOptions": [
+            "Я",
+            "Меня",
+            "Мной"
+          ],
+          "clozeMeaning": "I like Russian music."
+        },
+        {
+          "id": "cas_vam_nravitsya_moskva",
+          "prompt": "do you like Moscow? (formal)",
+          "answer": "вам нравится Москва",
+          "meaning": "вы → вам",
+          "example": "Вам нравится Москва?",
+          "exampleMeaning": "Do you like Moscow?",
+          "audio": "вам нравится Москва",
+          "cloze": "[Вам] нравится Москва?",
+          "clozeOptions": [
+            "Вы",
+            "Вас",
+            "Вами"
+          ],
+          "clozeMeaning": "Do you like Moscow?"
+        },
+        {
+          "id": "cas_mne_dvadtsat_let",
+          "prompt": "I'm twenty",
+          "answer": "мне двадцать лет",
+          "meaning": "age: dative + лет",
+          "example": "Мне двадцать лет.",
+          "exampleMeaning": "I'm twenty years old.",
+          "audio": "мне двадцать лет",
+          "cloze": "[Мне] двадцать лет.",
+          "clozeOptions": [
+            "Я",
+            "Меня",
+            "Мной"
+          ],
+          "clozeMeaning": "I'm twenty years old."
+        },
+        {
+          "id": "cas_mne_kholodno",
+          "prompt": "I'm cold",
+          "answer": "мне холодно",
+          "meaning": "feelings: dative + -о",
+          "example": "Закрой окно, мне холодно.",
+          "exampleMeaning": "Close the window, I'm cold.",
+          "audio": "мне холодно",
+          "cloze": "Закрой окно, [мне] холодно.",
+          "clozeOptions": [
+            "я",
+            "меня",
+            "мной"
+          ],
+          "clozeMeaning": "Close the window, I'm cold."
+        },
+        {
+          "id": "cas_mne_nado_rabotat",
+          "prompt": "I have to work",
+          "answer": "мне надо работать",
+          "accept": [
+            "мне нужно работать"
+          ],
+          "meaning": "мне надо + infinitive",
+          "example": "Сегодня мне надо работать.",
+          "exampleMeaning": "Today I have to work.",
+          "audio": "мне надо работать",
+          "cloze": "Сегодня [мне] надо работать.",
+          "clozeOptions": [
+            "я",
+            "меня",
+            "мной"
+          ],
+          "clozeMeaning": "Today I have to work."
+        },
+        {
+          "id": "cas_emu_skuchno",
+          "prompt": "he is bored",
+          "answer": "ему скучно",
+          "meaning": "он → ему",
+          "example": "Ему скучно на уроке.",
+          "exampleMeaning": "He's bored in class.",
+          "audio": "ему скучно",
+          "cloze": "[Ему] скучно на уроке.",
+          "clozeOptions": [
+            "Он",
+            "Его",
+            "Им"
+          ],
+          "clozeMeaning": "He's bored in class."
+        },
+        {
+          "id": "cas_podarok_mame",
+          "prompt": "a present for mum",
+          "answer": "подарок маме",
+          "meaning": "to/for whom: -а → -е",
+          "example": "Я купил подарок маме.",
+          "exampleMeaning": "I bought a present for mum.",
+          "audio": "подарок маме",
+          "cloze": "Я купил подарок [маме].",
+          "clozeOptions": [
+            "мама",
+            "маму",
+            "мамой"
+          ],
+          "clozeMeaning": "I bought a present for mum."
+        },
+        {
+          "id": "cas_zvonyu_bratu",
+          "prompt": "I'm calling my brother",
+          "answer": "я звоню брату",
+          "accept": [
+            "звоню брату"
+          ],
+          "meaning": "звонить + dative",
+          "example": "Я звоню брату каждый день.",
+          "exampleMeaning": "I call my brother every day.",
+          "audio": "я звоню брату",
+          "cloze": "Я звоню [брату] каждый день.",
+          "clozeOptions": [
+            "брат",
+            "брата",
+            "братом"
+          ],
+          "clozeMeaning": "I call my brother every day."
+        },
+        {
+          "id": "cas_pomogayu_drugu",
+          "prompt": "I'm helping a friend",
+          "answer": "я помогаю другу",
+          "accept": [
+            "помогаю другу"
+          ],
+          "meaning": "помогать + dative",
+          "example": "Я помогаю другу с русским.",
+          "exampleMeaning": "I'm helping a friend with Russian.",
+          "audio": "я помогаю другу",
+          "cloze": "Я помогаю [другу] с русским.",
+          "clozeOptions": [
+            "друг",
+            "друга",
+            "другом"
+          ],
+          "clozeMeaning": "I'm helping a friend with Russian."
+        },
+        {
+          "id": "cas_k_vrachu",
+          "prompt": "to the doctor's",
+          "answer": "к врачу",
+          "meaning": "к + dative: to a person",
+          "example": "Мне надо к врачу.",
+          "exampleMeaning": "I need to go to the doctor.",
+          "audio": "к врачу",
+          "cloze": "Мне надо к [врачу].",
+          "clozeOptions": [
+            "врач",
+            "врача",
+            "врачом"
+          ],
+          "clozeMeaning": "I need to go to the doctor."
+        },
+        {
+          "id": "cas_po_ulitse",
+          "prompt": "along the street",
+          "answer": "по улице",
+          "meaning": "по + dative",
+          "example": "Мы идём по улице.",
+          "exampleMeaning": "We're walking along the street.",
+          "audio": "по улице",
+          "cloze": "Мы идём по [улице].",
+          "clozeOptions": [
+            "улица",
+            "улицу",
+            "улицей"
+          ],
+          "clozeMeaning": "We're walking along the street."
+        },
+        {
+          "id": "cas_po_telefonu",
+          "prompt": "on the phone",
+          "answer": "по телефону",
+          "meaning": "по + dative",
+          "example": "Он говорит по телефону.",
+          "exampleMeaning": "He's talking on the phone.",
+          "audio": "по телефону",
+          "cloze": "Он говорит по [телефону].",
+          "clozeOptions": [
+            "телефон",
+            "телефона",
+            "телефоном"
+          ],
+          "clozeMeaning": "He's talking on the phone."
+        }
+      ]
+    },
+    {
+      "id": "cas_instrumental",
+      "title": "Instrumental: With, As",
+      "description": "с + instrumental, работать кем, заниматься чем. (A1)",
+      "xpPerCard": 32,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "cas_s_drugom",
+          "prompt": "with a friend",
+          "answer": "с другом",
+          "meaning": "masculine: + -ом",
+          "example": "Я иду в кино с другом.",
+          "exampleMeaning": "I'm going to the cinema with a friend.",
+          "audio": "с другом",
+          "cloze": "Я иду в кино с [другом].",
+          "clozeOptions": [
+            "друг",
+            "другу",
+            "друга"
+          ],
+          "clozeMeaning": "I'm going to the cinema with a friend."
+        },
+        {
+          "id": "cas_s_mamoy",
+          "prompt": "with mum",
+          "answer": "с мамой",
+          "meaning": "feminine: -а → -ой",
+          "example": "Я живу с мамой.",
+          "exampleMeaning": "I live with my mum.",
+          "audio": "с мамой",
+          "cloze": "Я живу с [мамой].",
+          "clozeOptions": [
+            "мама",
+            "маме",
+            "маму"
+          ],
+          "clozeMeaning": "I live with my mum."
+        },
+        {
+          "id": "cas_kofe_s_molokom",
+          "prompt": "coffee with milk",
+          "answer": "кофе с молоком",
+          "meaning": "neuter: + -ом",
+          "example": "Кофе с молоком, пожалуйста.",
+          "exampleMeaning": "A coffee with milk, please.",
+          "audio": "кофе с молоком",
+          "cloze": "Кофе с [молоком], пожалуйста.",
+          "clozeOptions": [
+            "молоко",
+            "молоку",
+            "молока"
+          ],
+          "clozeMeaning": "A coffee with milk, please."
+        },
+        {
+          "id": "cas_s_udovolstviem",
+          "prompt": "with pleasure",
+          "answer": "с удовольствием",
+          "meaning": "-ие → -ием",
+          "example": "Да, с удовольствием!",
+          "exampleMeaning": "Yes, with pleasure!",
+          "audio": "с удовольствием",
+          "cloze": "Да, с [удовольствием]!",
+          "clozeOptions": [
+            "удовольствие",
+            "удовольствия",
+            "удовольствию"
+          ],
+          "clozeMeaning": "Yes, with pleasure!"
+        },
+        {
+          "id": "cas_rabotayu_vrachom",
+          "prompt": "I work as a doctor",
+          "answer": "я работаю врачом",
+          "accept": [
+            "работаю врачом"
+          ],
+          "meaning": "job: работать + instrumental",
+          "example": "Я работаю врачом в больнице.",
+          "exampleMeaning": "I work as a doctor in a hospital.",
+          "audio": "я работаю врачом",
+          "cloze": "Я работаю [врачом] в больнице.",
+          "clozeOptions": [
+            "врач",
+            "врача",
+            "врачу"
+          ],
+          "clozeMeaning": "I work as a doctor in a hospital."
+        },
+        {
+          "id": "cas_byt_uchitelem",
+          "prompt": "I want to be a teacher",
+          "answer": "я хочу быть учителем",
+          "accept": [
+            "хочу быть учителем"
+          ],
+          "meaning": "быть + instrumental, -ь → -ем",
+          "example": "Я хочу быть учителем.",
+          "exampleMeaning": "I want to be a teacher.",
+          "audio": "я хочу быть учителем",
+          "cloze": "Я хочу быть [учителем].",
+          "clozeOptions": [
+            "учитель",
+            "учителя",
+            "учителю"
+          ],
+          "clozeMeaning": "I want to be a teacher."
+        },
+        {
+          "id": "cas_interesuyus_muzykoy",
+          "prompt": "I'm interested in music",
+          "answer": "я интересуюсь музыкой",
+          "accept": [
+            "интересуюсь музыкой"
+          ],
+          "meaning": "интересоваться + instrumental",
+          "example": "Я интересуюсь классической музыкой.",
+          "exampleMeaning": "I'm interested in classical music.",
+          "audio": "я интересуюсь музыкой",
+          "cloze": "Я интересуюсь классической [музыкой].",
+          "clozeOptions": [
+            "музыка",
+            "музыку",
+            "музыке"
+          ],
+          "clozeMeaning": "I'm interested in classical music."
+        },
+        {
+          "id": "cas_zanimayus_sportom",
+          "prompt": "I do sport",
+          "answer": "я занимаюсь спортом",
+          "accept": [
+            "занимаюсь спортом"
+          ],
+          "meaning": "заниматься + instrumental",
+          "example": "Я занимаюсь спортом каждый день.",
+          "exampleMeaning": "I do sport every day.",
+          "audio": "я занимаюсь спортом",
+          "cloze": "Я занимаюсь [спортом] каждый день.",
+          "clozeOptions": [
+            "спорт",
+            "спорта",
+            "спорту"
+          ],
+          "clozeMeaning": "I do sport every day."
+        },
+        {
+          "id": "cas_so_mnoy",
+          "prompt": "with me",
+          "answer": "со мной",
+          "meaning": "с → со before мной",
+          "example": "Пойдём со мной!",
+          "exampleMeaning": "Come with me!",
+          "audio": "со мной",
+          "cloze": "Пойдём со [мной]!",
+          "clozeOptions": [
+            "меня",
+            "мне",
+            "я"
+          ],
+          "clozeMeaning": "Come with me!"
+        },
+        {
+          "id": "cas_s_vami",
+          "prompt": "with you (formal)",
+          "answer": "с вами",
+          "meaning": "вы → вами",
+          "example": "Можно с вами поговорить?",
+          "exampleMeaning": "May I talk with you?",
+          "audio": "с вами",
+          "cloze": "Можно с [вами] поговорить?",
+          "clozeOptions": [
+            "вас",
+            "вам",
+            "вы"
+          ],
+          "clozeMeaning": "May I talk with you?"
+        },
+        {
+          "id": "cas_pered_domom",
+          "prompt": "in front of the house",
+          "answer": "перед домом",
+          "meaning": "перед + instrumental",
+          "example": "Машина стоит перед домом.",
+          "exampleMeaning": "The car is in front of the house.",
+          "audio": "перед домом",
+          "cloze": "Машина стоит перед [домом].",
+          "clozeOptions": [
+            "дом",
+            "дома",
+            "доме"
+          ],
+          "clozeMeaning": "The car is in front of the house."
+        },
+        {
+          "id": "cas_ryadom_s_parkom",
+          "prompt": "next to the park",
+          "answer": "рядом с парком",
+          "meaning": "рядом с + instrumental",
+          "example": "Школа рядом с парком.",
+          "exampleMeaning": "The school is next to the park.",
+          "audio": "рядом с парком",
+          "cloze": "Школа рядом с [парком].",
+          "clozeOptions": [
+            "парк",
+            "парка",
+            "парке"
+          ],
+          "clozeMeaning": "The school is next to the park."
+        }
+      ]
+    },
+    {
+      "id": "cas_adjectives",
+      "title": "Adjectives in Every Case",
+      "description": "Adjective and possessive endings agree with the noun. (A2)",
+      "xpPerCard": 36,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "arcology"
+      ],
+      "cards": [
+        {
+          "id": "cas_v_novom_dome",
+          "prompt": "in a new house",
+          "answer": "в новом доме",
+          "meaning": "prep. m./n.: -ом",
+          "confusables": [
+            "cas_novy_dom"
+          ],
+          "example": "Мы живём в новом доме.",
+          "exampleMeaning": "We live in a new house.",
+          "audio": "в новом доме",
+          "cloze": "Мы живём в [новом] доме.",
+          "clozeOptions": [
+            "новый",
+            "нового",
+            "новым"
+          ],
+          "clozeMeaning": "We live in a new house."
+        },
+        {
+          "id": "cas_o_khoroshem_druge",
+          "prompt": "about a good friend",
+          "answer": "о хорошем друге",
+          "meaning": "prep. after ш: -ем",
+          "example": "Это фильм о хорошем друге.",
+          "exampleMeaning": "It's a film about a good friend.",
+          "audio": "о хорошем друге",
+          "cloze": "Это фильм о [хорошем] друге.",
+          "clozeOptions": [
+            "хороший",
+            "хорошего",
+            "хорошим"
+          ],
+          "clozeMeaning": "It's a film about a good friend."
+        },
+        {
+          "id": "cas_na_krasnoy_ploshchadi",
+          "prompt": "in Red Square",
+          "answer": "на Красной площади",
+          "meaning": "prep. f.: -ой, -и",
+          "confusables": [
+            "cas_bolshaya_ploshchad"
+          ],
+          "example": "Мы были на Красной площади.",
+          "exampleMeaning": "We were in Red Square.",
+          "audio": "на Красной площади",
+          "cloze": "Мы были на [Красной] площади.",
+          "clozeOptions": [
+            "Красная",
+            "Красную",
+            "Красный"
+          ],
+          "clozeMeaning": "We were in Red Square."
+        },
+        {
+          "id": "cas_chitayu_interesnuyu_knigu",
+          "prompt": "I'm reading an interesting book",
+          "answer": "я читаю интересную книгу",
+          "accept": [
+            "читаю интересную книгу"
+          ],
+          "meaning": "acc. f.: -ую",
+          "confusables": [
+            "cas_chitayu_knigu"
+          ],
+          "example": "Я читаю интересную книгу.",
+          "exampleMeaning": "I'm reading an interesting book.",
+          "audio": "я читаю интересную книгу",
+          "cloze": "Я читаю [интересную] книгу.",
+          "clozeOptions": [
+            "интересная",
+            "интересной",
+            "интересный"
+          ],
+          "clozeMeaning": "I'm reading an interesting book."
+        },
+        {
+          "id": "cas_vizhu_novy_film",
+          "prompt": "I'm watching a new film",
+          "answer": "я смотрю новый фильм",
+          "accept": [
+            "смотрю новый фильм"
+          ],
+          "meaning": "acc. m. thing: no change",
+          "example": "Сегодня я смотрю новый фильм.",
+          "exampleMeaning": "Today I'm watching a new film.",
+          "audio": "я смотрю новый фильм",
+          "cloze": "Сегодня я смотрю [новый] фильм.",
+          "clozeOptions": [
+            "нового",
+            "новом",
+            "новым"
+          ],
+          "clozeMeaning": "Today I'm watching a new film."
+        },
+        {
+          "id": "cas_net_svobodnogo_vremeni",
+          "prompt": "I have no free time",
+          "answer": "у меня нет свободного времени",
+          "meaning": "gen. m./n.: -ого (said -ova)",
+          "example": "Сейчас у меня нет свободного времени.",
+          "exampleMeaning": "I have no free time now.",
+          "audio": "у меня нет свободного времени",
+          "cloze": "Сейчас у меня нет [свободного] времени.",
+          "clozeOptions": [
+            "свободное",
+            "свободным",
+            "свободном"
+          ],
+          "clozeMeaning": "I have no free time now."
+        },
+        {
+          "id": "cas_iz_starogo_goroda",
+          "prompt": "from the old town",
+          "answer": "из старого города",
+          "meaning": "gen. m.: -ого",
+          "example": "Он приехал из старого города.",
+          "exampleMeaning": "He came from the old town.",
+          "audio": "из старого города",
+          "cloze": "Он приехал из [старого] города.",
+          "clozeOptions": [
+            "старый",
+            "старом",
+            "старому"
+          ],
+          "clozeMeaning": "He came from the old town."
+        },
+        {
+          "id": "cas_ot_moey_mamy",
+          "prompt": "from my mum",
+          "answer": "от моей мамы",
+          "meaning": "gen. f.: моей, -ы",
+          "example": "Это подарок от моей мамы.",
+          "exampleMeaning": "This is a present from my mum.",
+          "audio": "от моей мамы",
+          "cloze": "Это подарок от [моей] мамы.",
+          "clozeOptions": [
+            "моя",
+            "мою",
+            "мой"
+          ],
+          "clozeMeaning": "This is a present from my mum."
+        },
+        {
+          "id": "cas_moemu_mladshemu_bratu",
+          "prompt": "to my younger brother",
+          "answer": "моему младшему брату",
+          "meaning": "dat. m.: -ому/-ему",
+          "example": "Я купил подарок моему младшему брату.",
+          "exampleMeaning": "I bought a present for my younger brother.",
+          "audio": "моему младшему брату",
+          "cloze": "Я купил подарок [моему] младшему брату.",
+          "clozeOptions": [
+            "мой",
+            "моего",
+            "моим"
+          ],
+          "clozeMeaning": "I bought a present for my younger brother."
+        },
+        {
+          "id": "cas_s_moim_luchshim_drugom",
+          "prompt": "with my best friend",
+          "answer": "с моим лучшим другом",
+          "meaning": "instr. m.: -им",
+          "example": "Я был там с моим лучшим другом.",
+          "exampleMeaning": "I was there with my best friend.",
+          "audio": "с моим лучшим другом",
+          "cloze": "Я был там с [моим] лучшим другом.",
+          "clozeOptions": [
+            "мой",
+            "моего",
+            "моему"
+          ],
+          "clozeMeaning": "I was there with my best friend."
+        },
+        {
+          "id": "cas_na_glavnoy_ulitse",
+          "prompt": "on the main street",
+          "answer": "на главной улице",
+          "meaning": "prep. f.: -ой",
+          "example": "Магазин на главной улице.",
+          "exampleMeaning": "The shop is on the main street.",
+          "audio": "на главной улице",
+          "cloze": "Магазин на [главной] улице.",
+          "clozeOptions": [
+            "главная",
+            "главную",
+            "главный"
+          ],
+          "clozeMeaning": "The shop is on the main street."
+        },
+        {
+          "id": "cas_s_mladshey_sestroy",
+          "prompt": "with my younger sister",
+          "answer": "с младшей сестрой",
+          "meaning": "instr. f.: -ей, -ой",
+          "example": "Я гуляю с младшей сестрой.",
+          "exampleMeaning": "I'm walking with my younger sister.",
+          "audio": "с младшей сестрой",
+          "cloze": "Я гуляю с [младшей] сестрой.",
+          "clozeOptions": [
+            "младшая",
+            "младшую",
+            "младший"
+          ],
+          "clozeMeaning": "I'm walking with my younger sister."
+        }
+      ]
+    },
+    {
+      "id": "rb2_government",
+      "title": "Verbs and Their Cases",
+      "description": "Интересоваться чем, избегать чего. (B2)",
+      "xpPerCard": 19,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rb2_interesuetsya",
+          "prompt": "is interested in history",
+          "answer": "интересуется историей",
+          "audio": "интересуется историей",
+          "meaning": "интересоваться + instrumental",
+          "example": "Она интересуется историей.",
+          "exampleMeaning": "She is interested in history.",
+          "cloze": "Она интересуется [историей].",
+          "clozeOptions": [
+            "историю",
+            "истории"
+          ],
+          "clozeMeaning": "She is interested in history."
+        },
+        {
+          "id": "rb2_izbegaet",
+          "prompt": "avoids conflicts",
+          "answer": "избегает конфликтов",
+          "audio": "избегает конфликтов",
+          "meaning": "избегать + genitive",
+          "example": "Он избегает конфликтов.",
+          "exampleMeaning": "He avoids conflicts.",
+          "cloze": "Он избегает [конфликтов].",
+          "clozeOptions": [
+            "конфликты",
+            "конфликтам"
+          ],
+          "clozeMeaning": "He avoids conflicts."
+        },
+        {
+          "id": "rb2_meshaet",
+          "prompt": "disturbs me; gets in my way",
+          "answer": "мешает мне",
+          "audio": "мешает мне",
+          "meaning": "мешать + dative",
+          "example": "Шум мешает мне работать.",
+          "exampleMeaning": "The noise stops me working.",
+          "cloze": "Шум мешает [мне] работать.",
+          "clozeOptions": [
+            "меня",
+            "мной"
+          ],
+          "clozeMeaning": "The noise stops me working."
+        },
+        {
+          "id": "rb2_dostig",
+          "prompt": "achieved success",
+          "answer": "достиг успеха",
+          "audio": "достиг успеха",
+          "meaning": "достигать/достичь + genitive",
+          "example": "Он достиг успеха.",
+          "exampleMeaning": "He achieved success.",
+          "cloze": "Он достиг [успеха].",
+          "clozeOptions": [
+            "успех",
+            "успехом"
+          ],
+          "clozeMeaning": "He achieved success."
+        },
+        {
+          "id": "rb2_gorditsya",
+          "prompt": "is proud of her son",
+          "answer": "гордится сыном",
+          "audio": "гордится сыном",
+          "meaning": "гордиться + instrumental",
+          "example": "Мать гордится сыном.",
+          "exampleMeaning": "The mother is proud of her son.",
+          "cloze": "Мать гордится [сыном].",
+          "clozeOptions": [
+            "сына",
+            "сыну"
+          ],
+          "clozeMeaning": "The mother is proud of her son."
+        },
+        {
+          "id": "rb2_skuchayu",
+          "prompt": "I miss you",
+          "answer": "скучаю по тебе",
+          "audio": "скучаю по тебе",
+          "meaning": "скучать по + dative",
+          "example": "Я очень скучаю по тебе.",
+          "exampleMeaning": "I miss you very much.",
+          "cloze": "Я очень скучаю по [тебе].",
+          "clozeOptions": [
+            "тебя",
+            "тобой"
+          ],
+          "clozeMeaning": "I miss you very much."
+        }
+      ]
+    }
+  ]
+}

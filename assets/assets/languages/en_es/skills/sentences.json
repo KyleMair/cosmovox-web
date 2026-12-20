@@ -1,0 +1,317 @@
+{
+  "id": "sentences",
+  "name": "Oraciones",
+  "concept": "El orden de las palabras",
+  "description": "Arma oraciones en inglés: el sujeto siempre va, el adjetivo va antes del sustantivo y las preguntas cambian el orden.",
+  "icon": "speech",
+  "color": "#9B7FE0",
+  "requires": {
+    "present": 6
+  },
+  "instructions": {
+    "choice": "¿Qué significa esta oración?",
+    "reverse_choice": "¿Qué oración en inglés dice esto?",
+    "listen_choice": "¿Qué oración escuchaste?",
+    "speak": "Lee la oración en voz alta",
+    "word_order": "Ordena las palabras"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "Primer golpe: 25 fragmentos"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 fragmentos"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Constructor de frases",
+      "label": "Título: Constructor de frases"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 fragmentos"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 fragmentos"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Capitán de oraciones",
+      "label": "Título: Capitán de oraciones"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 fragmentos"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Maestro de las oraciones",
+      "label": "Título: Maestro de las oraciones"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "sen_subject",
+      "title": "Siempre con sujeto",
+      "description": "It is raining: en inglés el sujeto no se omite. (A1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sen_it_is_late",
+          "prompt": "It is late.",
+          "answer": "Es tarde.",
+          "exampleMeaning": "Es tarde.",
+          "order": "It is late.",
+          "meaning": "nunca \"Is late\""
+        },
+        {
+          "id": "sen_it_is_cold",
+          "prompt": "It is very cold today.",
+          "answer": "Hoy hace mucho frío.",
+          "exampleMeaning": "Hoy hace mucho frío.",
+          "order": "It is very cold today."
+        },
+        {
+          "id": "sen_i_am_tired",
+          "prompt": "I am very tired.",
+          "answer": "Estoy muy cansado.",
+          "exampleMeaning": "Estoy muy cansado.",
+          "order": "I am very tired."
+        },
+        {
+          "id": "sen_she_is_a_doctor",
+          "prompt": "She is a doctor.",
+          "answer": "Es doctora.",
+          "exampleMeaning": "Es doctora.",
+          "order": "She is a doctor.",
+          "meaning": "la profesión lleva a o an"
+        },
+        {
+          "id": "sen_it_is_important",
+          "prompt": "It is important to sleep.",
+          "answer": "Es importante dormir.",
+          "exampleMeaning": "Es importante dormir.",
+          "order": "It is important to sleep."
+        },
+        {
+          "id": "sen_we_are_ready",
+          "prompt": "We are ready to go.",
+          "answer": "Estamos listos para salir.",
+          "exampleMeaning": "Estamos listos para salir.",
+          "order": "We are ready to go."
+        }
+      ]
+    },
+    {
+      "id": "sen_adjectives",
+      "title": "El adjetivo va antes",
+      "description": "A red car, not a car red. (A1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "sen_red_car",
+          "prompt": "I have a red car.",
+          "answer": "Tengo un carro rojo.",
+          "exampleMeaning": "Tengo un carro rojo.",
+          "order": "I have a red car."
+        },
+        {
+          "id": "sen_big_house",
+          "prompt": "They live in a big house.",
+          "answer": "Viven en una casa grande.",
+          "exampleMeaning": "Viven en una casa grande.",
+          "order": "They live in a big house."
+        },
+        {
+          "id": "sen_good_idea",
+          "prompt": "That is a good idea.",
+          "answer": "Es una buena idea.",
+          "exampleMeaning": "Es una buena idea.",
+          "order": "That is a good idea."
+        },
+        {
+          "id": "sen_new_friends",
+          "prompt": "She has new friends.",
+          "answer": "Tiene amigos nuevos.",
+          "exampleMeaning": "Tiene amigos nuevos.",
+          "order": "She has new friends.",
+          "meaning": "el adjetivo no cambia en plural"
+        },
+        {
+          "id": "sen_old_city",
+          "prompt": "Lima is an old city.",
+          "answer": "Lima es una ciudad antigua.",
+          "exampleMeaning": "Lima es una ciudad antigua.",
+          "order": "Lima is an old city."
+        },
+        {
+          "id": "sen_beautiful_day",
+          "prompt": "What a beautiful day!",
+          "answer": "¡Qué día tan bonito!",
+          "exampleMeaning": "¡Qué día tan bonito!",
+          "order": "What a beautiful day!"
+        }
+      ]
+    },
+    {
+      "id": "sen_questions",
+      "title": "Preguntas",
+      "description": "What, where, when, why, how. (A1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sen_whats_your_name",
+          "prompt": "What is your name?",
+          "answer": "¿Cómo te llamas?",
+          "exampleMeaning": "¿Cómo te llamas?",
+          "order": "What is your name?"
+        },
+        {
+          "id": "sen_where_from",
+          "prompt": "Where are you from?",
+          "answer": "¿De dónde eres?",
+          "exampleMeaning": "¿De dónde eres?",
+          "order": "Where are you from?",
+          "meaning": "la preposición va al final"
+        },
+        {
+          "id": "sen_how_old",
+          "prompt": "How old are you?",
+          "answer": "¿Cuántos años tienes?",
+          "exampleMeaning": "¿Cuántos años tienes?",
+          "order": "How old are you?"
+        },
+        {
+          "id": "sen_when_start",
+          "prompt": "When does the class start?",
+          "answer": "¿Cuándo empieza la clase?",
+          "exampleMeaning": "¿Cuándo empieza la clase?",
+          "order": "When does the class start?"
+        },
+        {
+          "id": "sen_why_learning",
+          "prompt": "Why are you learning English?",
+          "answer": "¿Por qué estudias inglés?",
+          "exampleMeaning": "¿Por qué estudias inglés?",
+          "order": "Why are you learning English?"
+        },
+        {
+          "id": "sen_how_much_cost",
+          "prompt": "How much does it cost?",
+          "answer": "¿Cuánto cuesta?",
+          "exampleMeaning": "¿Cuánto cuesta?",
+          "order": "How much does it cost?"
+        },
+        {
+          "id": "sen_do_you_have",
+          "prompt": "Do you have a pen?",
+          "answer": "¿Tienes un bolígrafo?",
+          "exampleMeaning": "¿Tienes un bolígrafo?",
+          "order": "Do you have a pen?"
+        }
+      ]
+    },
+    {
+      "id": "sen_possessive",
+      "title": "El 's y el orden de los nombres",
+      "description": "Maria's car, a coffee cup. (A2)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sen_marias_car",
+          "prompt": "This is Maria's car.",
+          "answer": "Este es el carro de María.",
+          "exampleMeaning": "Este es el carro de María.",
+          "order": "This is Maria's car.",
+          "meaning": "el dueño + 's + la cosa"
+        },
+        {
+          "id": "sen_my_brothers_house",
+          "prompt": "We are at my brother's house.",
+          "answer": "Estamos en la casa de mi hermano.",
+          "exampleMeaning": "Estamos en la casa de mi hermano.",
+          "order": "We are at my brother's house."
+        },
+        {
+          "id": "sen_coffee_cup",
+          "prompt": "I need a coffee cup.",
+          "answer": "Necesito una taza de café.",
+          "exampleMeaning": "Necesito una taza de café.",
+          "order": "I need a coffee cup.",
+          "meaning": "la palabra principal va al final"
+        },
+        {
+          "id": "sen_bus_stop",
+          "prompt": "The bus stop is over there.",
+          "answer": "La parada del autobús está allá.",
+          "exampleMeaning": "La parada del autobús está allá.",
+          "order": "The bus stop is over there."
+        },
+        {
+          "id": "sen_phone_number",
+          "prompt": "What is your phone number?",
+          "answer": "¿Cuál es tu número de teléfono?",
+          "exampleMeaning": "¿Cuál es tu número de teléfono?",
+          "order": "What is your phone number?"
+        },
+        {
+          "id": "sen_birthday_party",
+          "prompt": "Are you coming to the birthday party?",
+          "answer": "¿Vienes a la fiesta de cumpleaños?",
+          "exampleMeaning": "¿Vienes a la fiesta de cumpleaños?",
+          "order": "Are you coming to the birthday party?"
+        }
+      ]
+    }
+  ]
+}

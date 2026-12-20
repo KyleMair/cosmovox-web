@@ -1,0 +1,339 @@
+{
+  "id": "sounds",
+  "name": "Sonidos",
+  "concept": "Los sonidos que el español no tiene",
+  "description": "El inglés no se escribe como suena. Aprende las vocales cortas y largas, la th, la s sin e delante y las letras mudas.",
+  "icon": "alphabet",
+  "color": "#E0A84F",
+  "requires": {},
+  "instructions": {
+    "choice": "¿Qué significa?",
+    "reverse_choice": "¿Qué palabra corresponde?",
+    "listen_choice": "¿Qué palabra escuchaste? Fíjate en la vocal",
+    "speak": "Lee esta palabra en voz alta"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "Primer golpe: 25 fragmentos"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 fragmentos"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Oído fino",
+      "label": "Título: Oído fino"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 fragmentos"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 fragmentos"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Escultor de sonidos",
+      "label": "Título: Escultor de sonidos"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 fragmentos"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Maestro de los sonidos",
+      "label": "Título: Maestro de los sonidos"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "snd_vowels",
+      "title": "Vocales cortas y largas",
+      "description": "Ship o sheep: la diferencia cambia la palabra. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "snd_ship",
+          "prompt": "ship",
+          "answer": "barco",
+          "meaning": "i corta y relajada, casi una e"
+        },
+        {
+          "id": "snd_sheep",
+          "prompt": "sheep",
+          "answer": "oveja",
+          "meaning": "i larga y tensa: \"shiip\""
+        },
+        {
+          "id": "snd_live",
+          "prompt": "live",
+          "answer": "vivir",
+          "meaning": "i corta"
+        },
+        {
+          "id": "snd_leave",
+          "prompt": "leave",
+          "answer": "irse",
+          "meaning": "i larga: \"liiv\""
+        },
+        {
+          "id": "snd_full",
+          "prompt": "full",
+          "answer": "lleno",
+          "meaning": "u corta, con los labios relajados"
+        },
+        {
+          "id": "snd_fool",
+          "prompt": "fool",
+          "answer": "tonto",
+          "meaning": "u larga: \"fuul\""
+        },
+        {
+          "id": "snd_hat",
+          "prompt": "hat",
+          "answer": "sombrero",
+          "meaning": "a abierta, entre a y e"
+        },
+        {
+          "id": "snd_hot",
+          "prompt": "hot",
+          "answer": "caliente",
+          "meaning": "a abierta y redonda en inglés americano"
+        },
+        {
+          "id": "snd_cup",
+          "prompt": "cup",
+          "answer": "taza",
+          "meaning": "una a corta y neutra, como un suspiro"
+        },
+        {
+          "id": "snd_cap",
+          "prompt": "cap",
+          "answer": "gorra",
+          "meaning": "a abierta, entre a y e"
+        }
+      ]
+    },
+    {
+      "id": "snd_th",
+      "title": "TH, H y V",
+      "description": "Think, this, house, very: sonidos con la lengua y los labios. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "snd_think",
+          "prompt": "think",
+          "answer": "pensar",
+          "meaning": "th sin voz: la lengua entre los dientes, como la z de España"
+        },
+        {
+          "id": "snd_three",
+          "prompt": "three",
+          "answer": "tres",
+          "meaning": "th sin voz; no es \"tree\""
+        },
+        {
+          "id": "snd_tree",
+          "prompt": "tree",
+          "answer": "árbol",
+          "meaning": "t normal, sin la lengua entre los dientes"
+        },
+        {
+          "id": "snd_this",
+          "prompt": "this",
+          "answer": "esto",
+          "meaning": "th con voz: como la d suave de \"nada\""
+        },
+        {
+          "id": "snd_mother",
+          "prompt": "mother",
+          "answer": "madre",
+          "meaning": "th con voz"
+        },
+        {
+          "id": "snd_house",
+          "prompt": "house",
+          "answer": "casa",
+          "meaning": "h suave, solo aire; no es la j española"
+        },
+        {
+          "id": "snd_hello",
+          "prompt": "hello",
+          "answer": "hola",
+          "meaning": "en inglés la h sí suena"
+        },
+        {
+          "id": "snd_very",
+          "prompt": "very",
+          "answer": "muy",
+          "meaning": "v: los dientes de arriba tocan el labio de abajo"
+        },
+        {
+          "id": "snd_berry",
+          "prompt": "berry",
+          "answer": "baya",
+          "meaning": "b con los dos labios"
+        }
+      ]
+    },
+    {
+      "id": "snd_s",
+      "title": "S sin e delante",
+      "description": "School, no \"eschool\": la s empieza sola. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "snd_school",
+          "prompt": "school",
+          "answer": "escuela",
+          "meaning": "se dice \"scul\", sin e al principio"
+        },
+        {
+          "id": "snd_spain",
+          "prompt": "Spain",
+          "answer": "España",
+          "meaning": "\"spein\", sin e"
+        },
+        {
+          "id": "snd_student",
+          "prompt": "student",
+          "answer": "estudiante",
+          "meaning": "\"stiúdent\", sin e"
+        },
+        {
+          "id": "snd_speak",
+          "prompt": "speak",
+          "answer": "hablar",
+          "meaning": "\"spiik\", sin e"
+        },
+        {
+          "id": "snd_street",
+          "prompt": "street",
+          "answer": "calle",
+          "meaning": "\"striit\", sin e"
+        },
+        {
+          "id": "snd_star",
+          "prompt": "star",
+          "answer": "estrella",
+          "meaning": "\"star\", sin e"
+        },
+        {
+          "id": "snd_small",
+          "prompt": "small",
+          "answer": "pequeño",
+          "meaning": "\"smol\", sin e"
+        },
+        {
+          "id": "snd_stop",
+          "prompt": "stop",
+          "answer": "parar",
+          "meaning": "sin e, igual que la señal"
+        }
+      ]
+    },
+    {
+      "id": "snd_silent",
+      "title": "Letras mudas y -ed",
+      "description": "Knife, write, hour, walked: lo que no suena. (A1)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "snd_knife",
+          "prompt": "knife",
+          "answer": "cuchillo",
+          "meaning": "la k no suena: \"naif\""
+        },
+        {
+          "id": "snd_write",
+          "prompt": "write",
+          "answer": "escribir",
+          "meaning": "la w no suena: \"rait\""
+        },
+        {
+          "id": "snd_island",
+          "prompt": "island",
+          "answer": "isla",
+          "meaning": "la s no suena: \"ailand\""
+        },
+        {
+          "id": "snd_hour",
+          "prompt": "hour",
+          "answer": "hora",
+          "meaning": "la h no suena: \"auer\""
+        },
+        {
+          "id": "snd_walked",
+          "prompt": "walked",
+          "answer": "caminó",
+          "meaning": "-ed suena como t: \"wokt\"; la l no suena"
+        },
+        {
+          "id": "snd_played",
+          "prompt": "played",
+          "answer": "jugó",
+          "meaning": "-ed suena como d: \"pleid\""
+        },
+        {
+          "id": "snd_wanted",
+          "prompt": "wanted",
+          "answer": "quiso",
+          "meaning": "-ed suena \"id\" después de t o d"
+        },
+        {
+          "id": "snd_wednesday",
+          "prompt": "Wednesday",
+          "answer": "miércoles",
+          "meaning": "se dice \"wenzdei\""
+        }
+      ]
+    }
+  ]
+}

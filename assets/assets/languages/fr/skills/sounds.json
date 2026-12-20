@@ -1,0 +1,284 @@
+{
+  "id": "sounds",
+  "name": "Sounds",
+  "concept": "Nasal vowels, silent endings and liaison",
+  "description": "French drops most final letters, hums its nasal vowels, and links words together. Train your ear for what English speakers miss.",
+  "icon": "ear",
+  "color": "#E0A84F",
+  "requires": {
+    "basics": 4
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word is it?",
+    "listen_choice": "Which word did you hear? Listen to the vowel",
+    "speak": "Say it the French way"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Sound Scout",
+      "label": "Title: Sound Scout"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Echo Tuner",
+      "label": "Title: Echo Tuner"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Sounds",
+      "label": "Title: Master of Sounds"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "snd_silent",
+      "title": "Silent Endings",
+      "description": "Most final consonants are not said. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "snd_petit",
+          "prompt": "petit",
+          "answer": "small",
+          "meaning": "said \"puh-tee\": the t is silent",
+          "audio": "petit"
+        },
+        {
+          "id": "snd_petite",
+          "prompt": "petite",
+          "answer": "small (feminine)",
+          "meaning": "the e makes the t heard: \"puh-teet\"",
+          "audio": "petite"
+        },
+        {
+          "id": "snd_grand",
+          "prompt": "grand",
+          "answer": "big",
+          "meaning": "the d is silent",
+          "audio": "grand"
+        },
+        {
+          "id": "snd_grande",
+          "prompt": "grande",
+          "answer": "big (feminine)",
+          "meaning": "now the d is heard",
+          "audio": "grande"
+        },
+        {
+          "id": "snd_paris",
+          "prompt": "Paris",
+          "answer": "Paris",
+          "meaning": "no s: \"pa-ree\"",
+          "audio": "Paris"
+        },
+        {
+          "id": "snd_beaucoup",
+          "prompt": "beaucoup",
+          "answer": "a lot",
+          "meaning": "\"bo-koo\": no p",
+          "audio": "beaucoup"
+        },
+        {
+          "id": "snd_ils_parlent",
+          "prompt": "ils parlent",
+          "answer": "they speak",
+          "meaning": "the -ent is silent",
+          "audio": "ils parlent"
+        },
+        {
+          "id": "snd_avec",
+          "prompt": "avec",
+          "answer": "with",
+          "meaning": "CaReFuL: c, r, f and l are often said at the end",
+          "audio": "avec"
+        }
+      ]
+    },
+    {
+      "id": "snd_nasal",
+      "title": "Nasal Vowels",
+      "description": "an, on, in: hum through your nose. (A1)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "snd_vent",
+          "prompt": "le vent",
+          "answer": "the wind",
+          "meaning": "an / en: an open, nasal \"ah\"",
+          "audio": "le vent"
+        },
+        {
+          "id": "snd_vin",
+          "prompt": "le vin",
+          "answer": "the wine",
+          "meaning": "in: a nasal \"a\" as in \"cat\"",
+          "audio": "le vin"
+        },
+        {
+          "id": "snd_vont",
+          "prompt": "ils vont",
+          "answer": "they go",
+          "meaning": "on: a nasal \"o\"",
+          "audio": "ils vont"
+        },
+        {
+          "id": "snd_bon",
+          "prompt": "bon",
+          "answer": "good",
+          "meaning": "nasal: no n sound",
+          "audio": "bon"
+        },
+        {
+          "id": "snd_bonne",
+          "prompt": "bonne",
+          "answer": "good (feminine)",
+          "meaning": "double n + e: the n is said, the o is not nasal",
+          "audio": "bonne"
+        },
+        {
+          "id": "snd_un",
+          "prompt": "un",
+          "answer": "one; a",
+          "meaning": "often said the same as in",
+          "audio": "un"
+        },
+        {
+          "id": "snd_cent",
+          "prompt": "cent",
+          "answer": "a hundred",
+          "meaning": "same sound as sans: without",
+          "audio": "cent"
+        },
+        {
+          "id": "snd_cinq",
+          "prompt": "cinq",
+          "answer": "five",
+          "meaning": "nasal in, then k",
+          "audio": "cinq"
+        }
+      ]
+    },
+    {
+      "id": "snd_u_ou",
+      "title": "U or OU",
+      "description": "tu or tout: a sound English doesn't have. (A1)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "snd_tu",
+          "prompt": "tu",
+          "answer": "you",
+          "meaning": "u: say \"ee\" with your lips rounded",
+          "audio": "tu"
+        },
+        {
+          "id": "snd_tout",
+          "prompt": "tout",
+          "answer": "all; everything",
+          "meaning": "ou: like \"oo\"",
+          "audio": "tout"
+        },
+        {
+          "id": "snd_dessus",
+          "prompt": "dessus",
+          "answer": "on top",
+          "meaning": "u",
+          "audio": "dessus"
+        },
+        {
+          "id": "snd_dessous",
+          "prompt": "dessous",
+          "answer": "underneath",
+          "meaning": "ou",
+          "audio": "dessous"
+        },
+        {
+          "id": "snd_rue",
+          "prompt": "la rue",
+          "answer": "the street",
+          "meaning": "u, and the French r from the throat",
+          "audio": "la rue"
+        },
+        {
+          "id": "snd_roue",
+          "prompt": "la roue",
+          "answer": "the wheel",
+          "meaning": "ou",
+          "audio": "la roue"
+        },
+        {
+          "id": "snd_les_amis",
+          "prompt": "les amis",
+          "answer": "the friends",
+          "meaning": "liaison: the silent s wakes up as z: \"lay-za-mee\"",
+          "audio": "les amis"
+        },
+        {
+          "id": "snd_vous_avez",
+          "prompt": "vous avez",
+          "answer": "you have",
+          "meaning": "liaison: \"voo-za-vay\"",
+          "audio": "vous avez"
+        }
+      ]
+    }
+  ]
+}

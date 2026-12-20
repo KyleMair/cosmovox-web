@@ -1,0 +1,308 @@
+{
+  "id": "register",
+  "name": "Formal Register",
+  "concept": "Writing and speaking formally",
+  "description": "The connectors and set phrases of reports, essays and formal speech: no obstante, cabe destacar, con el fin de.",
+  "icon": "reading",
+  "color": "#B5838D",
+  "requires": {
+    "reported": 6,
+    "passive": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Diplomat",
+      "label": "Title: Diplomat"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Orator",
+      "label": "Title: Orator"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Register",
+      "label": "Title: Master of Register"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "reg_connectors",
+      "title": "Formal Connectors",
+      "description": "No obstante, por consiguiente, asimismo. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "reg_no_obstante",
+          "prompt": "nevertheless",
+          "answer": "no obstante",
+          "audio": "no obstante",
+          "meaning": "formal sin embargo",
+          "example": "El plan es ambicioso; no obstante, es viable.",
+          "exampleMeaning": "The plan is ambitious; nevertheless, it is viable.",
+          "cloze": "El plan es ambicioso; [no obstante], es viable.",
+          "clozeOptions": [
+            "por consiguiente",
+            "asimismo"
+          ],
+          "clozeMeaning": "The plan is ambitious; nevertheless, it is viable."
+        },
+        {
+          "id": "reg_por_consiguiente",
+          "prompt": "consequently",
+          "answer": "por consiguiente",
+          "audio": "por consiguiente",
+          "example": "Los costes subieron y, por consiguiente, los precios.",
+          "exampleMeaning": "Costs rose and, consequently, so did prices.",
+          "cloze": "Los costes subieron y, [por consiguiente], los precios.",
+          "clozeOptions": [
+            "no obstante",
+            "en cambio"
+          ],
+          "clozeMeaning": "Costs rose and, consequently, so did prices."
+        },
+        {
+          "id": "reg_asimismo",
+          "prompt": "likewise; also",
+          "answer": "asimismo",
+          "audio": "asimismo",
+          "example": "Asimismo, se ampliará el horario.",
+          "exampleMeaning": "Likewise, opening hours will be extended.",
+          "cloze": "[Asimismo], se ampliará el horario.",
+          "clozeOptions": [
+            "No obstante",
+            "Sin embargo"
+          ],
+          "clozeMeaning": "Likewise, opening hours will be extended."
+        },
+        {
+          "id": "reg_cabe_destacar",
+          "prompt": "it's worth noting",
+          "answer": "cabe destacar",
+          "audio": "cabe destacar",
+          "example": "Cabe destacar el papel de los voluntarios.",
+          "exampleMeaning": "It's worth noting the role of the volunteers.",
+          "cloze": "[Cabe destacar] el papel de los voluntarios.",
+          "clozeOptions": [
+            "Cabe que",
+            "Destaca"
+          ],
+          "clozeMeaning": "It's worth noting the role of the volunteers."
+        },
+        {
+          "id": "reg_con_el_fin_de",
+          "prompt": "in order to",
+          "answer": "con el fin de",
+          "audio": "con el fin de",
+          "example": "Se reunieron con el fin de llegar a un acuerdo.",
+          "exampleMeaning": "They met in order to reach an agreement.",
+          "cloze": "Se reunieron [con el fin de] llegar a un acuerdo.",
+          "clozeOptions": [
+            "a pesar de",
+            "en lugar de"
+          ],
+          "clozeMeaning": "They met in order to reach an agreement."
+        },
+        {
+          "id": "reg_dado_que",
+          "prompt": "given that",
+          "answer": "dado que",
+          "audio": "dado que",
+          "example": "Dado que no hay quórum, se aplaza la votación.",
+          "exampleMeaning": "Given that there is no quorum, the vote is postponed.",
+          "cloze": "[Dado que] no hay quórum, se aplaza la votación.",
+          "clozeOptions": [
+            "Aunque",
+            "A fin de que"
+          ],
+          "clozeMeaning": "Given that there is no quorum, the vote is postponed."
+        },
+        {
+          "id": "reg_en_lo_que_respecta",
+          "prompt": "as regards",
+          "answer": "en lo que respecta a",
+          "audio": "en lo que respecta a",
+          "example": "En lo que respecta a la financiación, no hay cambios.",
+          "exampleMeaning": "As regards funding, there are no changes.",
+          "cloze": "[En lo que respecta a] la financiación, no hay cambios.",
+          "clozeOptions": [
+            "A pesar de",
+            "Con el fin de"
+          ],
+          "clozeMeaning": "As regards funding, there are no changes."
+        }
+      ]
+    },
+    {
+      "id": "reg_phrases",
+      "title": "Set Phrases",
+      "description": "Llevar a cabo, tener lugar, hacer hincapié. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "reg_llevar_a_cabo",
+          "prompt": "to carry out",
+          "answer": "llevar a cabo",
+          "audio": "llevar a cabo",
+          "example": "El estudio se llevó a cabo en 2023.",
+          "exampleMeaning": "The study was carried out in 2023.",
+          "cloze": "El estudio se [llevó a cabo] en 2023.",
+          "clozeOptions": [
+            "tuvo lugar",
+            "puso en marcha"
+          ],
+          "clozeMeaning": "The study was carried out in 2023."
+        },
+        {
+          "id": "reg_tener_lugar",
+          "prompt": "to take place",
+          "answer": "tener lugar",
+          "audio": "tener lugar",
+          "example": "La ceremonia tendrá lugar el viernes.",
+          "exampleMeaning": "The ceremony will take place on Friday.",
+          "cloze": "La ceremonia [tendrá lugar] el viernes.",
+          "clozeOptions": [
+            "llevará a cabo",
+            "dará a conocer"
+          ],
+          "clozeMeaning": "The ceremony will take place on Friday."
+        },
+        {
+          "id": "reg_hacer_hincapie",
+          "prompt": "to emphasise",
+          "answer": "hacer hincapié en",
+          "audio": "hacer hincapié en",
+          "example": "El ministro hizo hincapié en la educación.",
+          "exampleMeaning": "The minister emphasised education.",
+          "cloze": "El ministro [hizo hincapié] en la educación.",
+          "clozeOptions": [
+            "tuvo en cuenta",
+            "puso de manifiesto"
+          ],
+          "clozeMeaning": "The minister emphasised education."
+        },
+        {
+          "id": "reg_poner_de_manifiesto",
+          "prompt": "to reveal; to make clear",
+          "answer": "poner de manifiesto",
+          "audio": "poner de manifiesto",
+          "example": "El informe pone de manifiesto la desigualdad.",
+          "exampleMeaning": "The report reveals the inequality.",
+          "cloze": "El informe [pone de manifiesto] la desigualdad.",
+          "clozeOptions": [
+            "tiene lugar",
+            "hace hincapié"
+          ],
+          "clozeMeaning": "The report reveals the inequality."
+        },
+        {
+          "id": "reg_tener_en_cuenta",
+          "prompt": "to take into account",
+          "answer": "tener en cuenta",
+          "audio": "tener en cuenta",
+          "example": "Hay que tener en cuenta el contexto.",
+          "exampleMeaning": "The context has to be taken into account.",
+          "cloze": "Hay que [tener en cuenta] el contexto.",
+          "clozeOptions": [
+            "llevar a cabo",
+            "dar por sentado"
+          ],
+          "clozeMeaning": "The context has to be taken into account."
+        },
+        {
+          "id": "reg_dar_por_sentado",
+          "prompt": "to take for granted",
+          "answer": "dar por sentado",
+          "audio": "dar por sentado",
+          "example": "No lo des por sentado.",
+          "exampleMeaning": "Don't take it for granted.",
+          "cloze": "No lo [des por sentado].",
+          "clozeOptions": [
+            "tengas en cuenta",
+            "lleves a cabo"
+          ],
+          "clozeMeaning": "Don't take it for granted."
+        },
+        {
+          "id": "reg_poner_en_marcha",
+          "prompt": "to launch; to set in motion",
+          "answer": "poner en marcha",
+          "audio": "poner en marcha",
+          "example": "El ayuntamiento puso en marcha un nuevo programa.",
+          "exampleMeaning": "The city council launched a new programme.",
+          "cloze": "El ayuntamiento [puso en marcha] un nuevo programa.",
+          "clozeOptions": [
+            "tuvo lugar",
+            "dio por sentado"
+          ],
+          "clozeMeaning": "The city council launched a new programme."
+        }
+      ]
+    }
+  ]
+}

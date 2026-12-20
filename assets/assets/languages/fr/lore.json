@@ -1,0 +1,468 @@
+{
+  "stories": [
+    {
+      "id": "lore_aube",
+      "planet": "aube",
+      "title": "Bonjour, Aube",
+      "titleMeaning": "Hello, Aube",
+      "sentences": [
+        [
+          "Bonjour ! Je suis Radar.",
+          "Hello! I'm Radar."
+        ],
+        [
+          "Je suis pilote.",
+          "I'm a pilot."
+        ],
+        [
+          "Mon vaisseau est petit, mais il est rapide.",
+          "My ship is small, but it is fast."
+        ],
+        [
+          "Aube est une planète calme.",
+          "Aube is a calm planet."
+        ],
+        [
+          "Le matin, le ciel est rose.",
+          "In the morning, the sky is pink."
+        ],
+        [
+          "Au revoir, et à bientôt !",
+          "Goodbye, and see you soon!"
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What is Radar's ship like?",
+          "options": [
+            "Small but fast",
+            "Big and slow",
+            "Old",
+            "Expensive"
+          ],
+          "answer": "Small but fast"
+        },
+        {
+          "q": "What colour is the sky in the morning?",
+          "options": [
+            "Pink",
+            "Blue",
+            "Grey",
+            "Green"
+          ],
+          "answer": "Pink"
+        }
+      ],
+      "requires": {
+        "skill": "lexicon",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_mots",
+      "planet": "mots",
+      "title": "Le marché",
+      "titleMeaning": "The Market",
+      "sentences": [
+        [
+          "Sur Mots, il y a un grand marché.",
+          "On Mots there is a big market."
+        ],
+        [
+          "Une vieille femme vend du pain et du fromage.",
+          "An old woman sells bread and cheese."
+        ],
+        [
+          "« Bonjour, madame. C'est combien, le fromage ? »",
+          "\"Hello, madam. How much is the cheese?\""
+        ],
+        [
+          "« Cinq euros. »",
+          "\"Five euros.\""
+        ],
+        [
+          "Je prends du pain et un fromage.",
+          "I take some bread and a cheese."
+        ],
+        [
+          "« Merci beaucoup ! Bonne journée ! »",
+          "\"Thank you very much! Have a nice day!\""
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What does the old woman sell?",
+          "options": [
+            "Bread and cheese",
+            "Fish",
+            "Wine",
+            "Books"
+          ],
+          "answer": "Bread and cheese"
+        },
+        {
+          "q": "How much is the cheese?",
+          "options": [
+            "Five euros",
+            "Ten euros",
+            "One euro",
+            "It's free"
+          ],
+          "answer": "Five euros"
+        }
+      ],
+      "requires": {
+        "skill": "articles",
+        "stages": 3
+      }
+    },
+    {
+      "id": "lore_forge",
+      "planet": "forge",
+      "title": "Une journée",
+      "titleMeaning": "A Day",
+      "sentences": [
+        [
+          "Le matin, je bois un café avec Sol.",
+          "In the morning, I drink a coffee with Sol."
+        ],
+        [
+          "Ensuite, nous travaillons sur le vaisseau.",
+          "Then we work on the ship."
+        ],
+        [
+          "À midi, on mange une soupe.",
+          "At noon, we eat soup."
+        ],
+        [
+          "L'après-midi, je vais en ville.",
+          "In the afternoon, I go into town."
+        ],
+        [
+          "Le soir, nous regardons les étoiles.",
+          "In the evening, we look at the stars."
+        ],
+        [
+          "« Demain, on va encore travailler ? »",
+          "\"Tomorrow, are we going to work again?\""
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What do they eat at noon?",
+          "options": [
+            "Soup",
+            "Pizza",
+            "Bread",
+            "Nothing"
+          ],
+          "answer": "Soup"
+        },
+        {
+          "q": "What do they do in the evening?",
+          "options": [
+            "Look at the stars",
+            "Sleep",
+            "Go to town",
+            "Fix the ship"
+          ],
+          "answer": "Look at the stars"
+        }
+      ],
+      "requires": {
+        "skill": "irregular",
+        "stages": 3
+      }
+    },
+    {
+      "id": "lore_memoire",
+      "planet": "memoire",
+      "title": "Le voyage",
+      "titleMeaning": "The Trip",
+      "sentences": [
+        [
+          "Hier, je suis allé sur Mémoire.",
+          "Yesterday I went to Mémoire."
+        ],
+        [
+          "J'ai pris le petit vaisseau.",
+          "I took the small ship."
+        ],
+        [
+          "Le voyage a été long.",
+          "The trip was long."
+        ],
+        [
+          "Sur Mémoire, tout est en cristal.",
+          "On Mémoire, everything is made of crystal."
+        ],
+        [
+          "J'ai vu une ville très belle et très calme.",
+          "I saw a very beautiful, very calm city."
+        ],
+        [
+          "Je ne suis pas resté longtemps, mais je vais revenir.",
+          "I didn't stay long, but I'm going to come back."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "How did Radar travel?",
+          "options": [
+            "In the small ship",
+            "By train",
+            "On foot",
+            "By bus"
+          ],
+          "answer": "In the small ship"
+        },
+        {
+          "q": "What is everything made of on Mémoire?",
+          "options": [
+            "Crystal",
+            "Ice",
+            "Stone",
+            "Gold"
+          ],
+          "answer": "Crystal"
+        }
+      ],
+      "requires": {
+        "skill": "past",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_souvenir",
+      "planet": "souvenir",
+      "title": "Quand j'étais petite",
+      "titleMeaning": "When I Was Little",
+      "sentences": [
+        [
+          "Quand j'étais petite, j'habitais près de la mer.",
+          "When I was little, I lived near the sea."
+        ],
+        [
+          "Tous les matins, je me levais tôt pour regarder les bateaux.",
+          "Every morning, I got up early to watch the boats."
+        ],
+        [
+          "Un jour, un vieux pilote m'a parlé de l'espace.",
+          "One day, an old pilot told me about space."
+        ],
+        [
+          "Il m'a dit : « Un jour, tu y iras. »",
+          "He told me: \"One day, you'll go there.\""
+        ],
+        [
+          "Je ne l'ai jamais oublié.",
+          "I never forgot it."
+        ],
+        [
+          "Aujourd'hui, je suis pilote, et je me souviens de lui.",
+          "Today I am a pilot, and I remember him."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "Where did the narrator live as a child?",
+          "options": [
+            "Near the sea",
+            "In the mountains",
+            "In a big city",
+            "On a farm"
+          ],
+          "answer": "Near the sea"
+        },
+        {
+          "q": "What did the old pilot say?",
+          "options": [
+            "One day she'd go to space",
+            "She should become a sailor",
+            "Space is dangerous",
+            "Boats are better"
+          ],
+          "answer": "One day she'd go to space"
+        }
+      ],
+      "requires": {
+        "skill": "imparfait",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_agora",
+      "planet": "agora",
+      "title": "Le débat",
+      "titleMeaning": "The Debate",
+      "sentences": [
+        [
+          "Sur Agora, les habitants débattent de tout sur la place.",
+          "On Agora, the inhabitants debate everything in the square."
+        ],
+        [
+          "Aujourd'hui, le sujet était l'énergie.",
+          "Today's subject was energy."
+        ],
+        [
+          "Une femme a dit qu'il fallait construire plus de panneaux solaires.",
+          "A woman said more solar panels had to be built."
+        ],
+        [
+          "Un vieil homme n'était pas d'accord : « Je ne pense pas que ce soit nécessaire. »",
+          "An old man disagreed: \"I don't think it's necessary.\""
+        ],
+        [
+          "Pourtant, à la fin, tout le monde a voté pour.",
+          "And yet, in the end, everyone voted in favour."
+        ],
+        [
+          "Pourvu que tous les débats finissent aussi bien !",
+          "If only every debate ended this well!"
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What was the subject of the debate?",
+          "options": [
+            "Energy",
+            "Water",
+            "Housing",
+            "Taxes"
+          ],
+          "answer": "Energy"
+        },
+        {
+          "q": "How did the debate end?",
+          "options": [
+            "Everyone voted in favour",
+            "Nobody agreed",
+            "The old man left",
+            "It was postponed"
+          ],
+          "answer": "Everyone voted in favour"
+        }
+      ],
+      "requires": {
+        "skill": "relatives",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_chimere",
+      "planet": "chimere",
+      "title": "Si j'avais su",
+      "titleMeaning": "If I Had Known",
+      "sentences": [
+        [
+          "Les habitants de Chimère vivent entre deux mondes : le réel et le possible.",
+          "Chimère's inhabitants live between two worlds: the real and the possible."
+        ],
+        [
+          "Une vieille dame m'a raconté qu'elle avait voulu être pilote.",
+          "An old lady told me she had wanted to be a pilot."
+        ],
+        [
+          "« Si j'avais eu le courage, j'aurais traversé toute la galaxie », a-t-elle dit.",
+          "\"If I'd had the courage, I would have crossed the whole galaxy,\" she said."
+        ],
+        [
+          "Je lui ai demandé si elle le regrettait.",
+          "I asked her if she regretted it."
+        ],
+        [
+          "Elle a répondu que non, car dans son monde possible, elle l'avait déjà fait.",
+          "She said no, because in her possible world, she had already done it."
+        ],
+        [
+          "Pourvu que je puisse voir ce monde un jour.",
+          "If only I could see that world one day."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What had the old lady wanted to be?",
+          "options": [
+            "A pilot",
+            "A doctor",
+            "A writer",
+            "A singer"
+          ],
+          "answer": "A pilot"
+        },
+        {
+          "q": "Why doesn't she regret it?",
+          "options": [
+            "She did it in her possible world",
+            "She never liked flying",
+            "She is still young",
+            "She became famous"
+          ],
+          "answer": "She did it in her possible world"
+        }
+      ],
+      "requires": {
+        "skill": "discours",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_sommet",
+      "planet": "sommet",
+      "title": "Le sommet",
+      "titleMeaning": "The Summit",
+      "sentences": [
+        [
+          "Au sommet de la planète se tient, chaque siècle, un congrès de toutes les langues.",
+          "At the planet's summit, every century, a congress of all languages is held."
+        ],
+        [
+          "Cette année, la séance d'ouverture a eu lieu à l'aube.",
+          "This year, the opening session took place at dawn."
+        ],
+        [
+          "La présidente a souligné qu'aucune langue n'était supérieure à une autre.",
+          "The president stressed that no language was superior to another."
+        ],
+        [
+          "Néanmoins, certains délégués se sont montrés sceptiques.",
+          "Nevertheless, some delegates were sceptical."
+        ],
+        [
+          "Après des heures de débat, ils sont parvenus à un accord, à contrecœur.",
+          "After hours of debate, they reluctantly reached an agreement."
+        ],
+        [
+          "« Quoi qu'il arrive, a dit Radar, je continuerai d'apprendre. »",
+          "\"Whatever happens,\" said Radar, \"I will keep learning.\""
+        ]
+      ],
+      "questions": [
+        {
+          "q": "How often is the congress held?",
+          "options": [
+            "Every century",
+            "Every year",
+            "Every decade",
+            "Every month"
+          ],
+          "answer": "Every century"
+        },
+        {
+          "q": "How did the delegates reach an agreement?",
+          "options": [
+            "Reluctantly",
+            "Immediately",
+            "Happily",
+            "They never did"
+          ],
+          "answer": "Reluctantly"
+        }
+      ],
+      "requires": {
+        "skill": "registre",
+        "stages": 2
+      }
+    }
+  ]
+}

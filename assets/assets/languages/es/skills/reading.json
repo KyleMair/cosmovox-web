@@ -1,0 +1,577 @@
+{
+  "id": "reading",
+  "name": "Reading",
+  "concept": "Signs, menus, messages and notices",
+  "description": "Read real-world Spanish: signs, menus, text messages and short notices.",
+  "icon": "reading",
+  "color": "#8FB84F",
+  "requires": {
+    "sentences": 6
+  },
+  "instructions": {
+    "choice": "What does this say?",
+    "reverse_choice": "Which text says this?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read it aloud",
+    "word_order": "Put the words in order"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Sign Reader",
+      "label": "Title: Sign Reader"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Page Turner",
+      "label": "Title: Page Turner"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2,500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Reading",
+      "label": "Title: Master of Reading"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "rea_signs",
+      "title": "Signs",
+      "description": "Entrada, salida, prohibido fumar. (A1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rea_entrada",
+          "prompt": "Entrada",
+          "answer": "Entrance"
+        },
+        {
+          "id": "rea_salida",
+          "prompt": "Salida",
+          "answer": "Exit"
+        },
+        {
+          "id": "rea_empuje",
+          "prompt": "Empuje",
+          "answer": "Push"
+        },
+        {
+          "id": "rea_jale",
+          "prompt": "Jale",
+          "answer": "Pull",
+          "meaning": "in Spain: tire"
+        },
+        {
+          "id": "rea_prohibido_fumar",
+          "prompt": "Prohibido fumar",
+          "answer": "No smoking"
+        },
+        {
+          "id": "rea_abierto",
+          "prompt": "Abierto",
+          "answer": "Open"
+        },
+        {
+          "id": "rea_cerrado",
+          "prompt": "Cerrado",
+          "answer": "Closed"
+        },
+        {
+          "id": "rea_banos",
+          "prompt": "Baños",
+          "answer": "Toilets"
+        },
+        {
+          "id": "rea_fuera_servicio",
+          "prompt": "Fuera de servicio",
+          "answer": "Out of order"
+        },
+        {
+          "id": "rea_no_estacionar",
+          "prompt": "No estacionar",
+          "answer": "No parking"
+        }
+      ]
+    },
+    {
+      "id": "rea_menu",
+      "title": "The Menu",
+      "description": "Entradas, plato fuerte, postre. (A1)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "rea_menu_del_dia",
+          "prompt": "Menú del día",
+          "answer": "Set menu of the day"
+        },
+        {
+          "id": "rea_entradas",
+          "prompt": "Entradas",
+          "answer": "Starters"
+        },
+        {
+          "id": "rea_plato_fuerte",
+          "prompt": "Plato fuerte",
+          "answer": "Main course",
+          "meaning": "also plato principal"
+        },
+        {
+          "id": "rea_postre",
+          "prompt": "Postre",
+          "answer": "Dessert"
+        },
+        {
+          "id": "rea_bebidas",
+          "prompt": "Bebidas",
+          "answer": "Drinks"
+        },
+        {
+          "id": "rea_sopa_dia",
+          "prompt": "Sopa del día",
+          "answer": "Soup of the day"
+        },
+        {
+          "id": "rea_propina",
+          "prompt": "Propina no incluida",
+          "answer": "Tip not included"
+        },
+        {
+          "id": "rea_sin_gluten",
+          "prompt": "Sin gluten",
+          "answer": "Gluten-free"
+        }
+      ]
+    },
+    {
+      "id": "rea_messages",
+      "title": "Text Messages",
+      "description": "Short messages from friends. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rea_llego_tarde",
+          "prompt": "Llego diez minutos tarde, lo siento.",
+          "answer": "I'll be ten minutes late, sorry.",
+          "exampleMeaning": "I'll be ten minutes late, sorry.",
+          "order": "Llego diez minutos tarde, lo siento."
+        },
+        {
+          "id": "rea_donde_estas",
+          "prompt": "¿Dónde estás? Ya estoy en el café.",
+          "answer": "Where are you? I'm already at the café.",
+          "exampleMeaning": "Where are you? I'm already at the café.",
+          "order": "¿Dónde estás? Ya estoy en el café."
+        },
+        {
+          "id": "rea_quedamos",
+          "prompt": "¿Nos vemos mañana a las ocho?",
+          "answer": "Shall we meet tomorrow at eight?",
+          "exampleMeaning": "Shall we meet tomorrow at eight?",
+          "order": "¿Nos vemos mañana a las ocho?"
+        },
+        {
+          "id": "rea_feliz_cumple",
+          "prompt": "¡Feliz cumpleaños! Te mando un abrazo.",
+          "answer": "Happy birthday! Sending you a hug.",
+          "exampleMeaning": "Happy birthday! Sending you a hug.",
+          "order": "¡Feliz cumpleaños! Te mando un abrazo."
+        },
+        {
+          "id": "rea_no_puedo_hoy",
+          "prompt": "Hoy no puedo, ¿mejor el sábado?",
+          "answer": "I can't today, how about Saturday?",
+          "exampleMeaning": "I can't today, how about Saturday?",
+          "order": "Hoy no puedo, ¿mejor el sábado?"
+        },
+        {
+          "id": "rea_avisame",
+          "prompt": "Avísame cuando llegues.",
+          "answer": "Let me know when you arrive.",
+          "meaning": "llegues: the subjunctive, after cuando",
+          "exampleMeaning": "Let me know when you arrive.",
+          "order": "Avísame cuando llegues."
+        }
+      ]
+    },
+    {
+      "id": "rea_notices",
+      "title": "Notices",
+      "description": "Short notices in shops, stations and buildings. (A2-B1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rea_horario",
+          "prompt": "Abierto de lunes a viernes, de nueve a seis.",
+          "answer": "Open Monday to Friday, nine to six.",
+          "exampleMeaning": "Open Monday to Friday, nine to six."
+        },
+        {
+          "id": "rea_tren_retraso",
+          "prompt": "El tren de las diez llega con retraso.",
+          "answer": "The ten o'clock train is delayed.",
+          "exampleMeaning": "The ten o'clock train is delayed."
+        },
+        {
+          "id": "rea_pague_caja",
+          "prompt": "Por favor, pague en la caja.",
+          "answer": "Please pay at the till.",
+          "exampleMeaning": "Please pay at the till.",
+          "order": "Por favor, pague en la caja."
+        },
+        {
+          "id": "rea_elevador",
+          "prompt": "El elevador no funciona hoy.",
+          "answer": "The lift is not working today.",
+          "meaning": "in Spain: ascensor",
+          "exampleMeaning": "The lift is not working today.",
+          "order": "El elevador no funciona hoy."
+        },
+        {
+          "id": "rea_silencio",
+          "prompt": "Silencio, por favor: es una biblioteca.",
+          "answer": "Silence, please: it's a library.",
+          "exampleMeaning": "Silence, please: it's a library.",
+          "order": "Silencio, por favor: es una biblioteca."
+        },
+        {
+          "id": "rea_ofertas",
+          "prompt": "Todo a mitad de precio esta semana.",
+          "answer": "Everything half price this week.",
+          "exampleMeaning": "Everything half price this week.",
+          "order": "Todo a mitad de precio esta semana."
+        }
+      ]
+    },
+    {
+      "id": "rea_b1_email",
+      "title": "A Formal Email",
+      "description": "Estimado señor… (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rea_b1_estimado",
+          "prompt": "Estimado señor García:",
+          "answer": "Dear Mr. García,",
+          "exampleMeaning": "Dear Mr. García,",
+          "order": "Estimado señor García:"
+        },
+        {
+          "id": "rea_b1_le_escribo",
+          "prompt": "Le escribo para solicitar información sobre el curso.",
+          "answer": "I am writing to request information about the course.",
+          "exampleMeaning": "I am writing to request information about the course."
+        },
+        {
+          "id": "rea_b1_quisiera",
+          "prompt": "Quisiera saber cuánto cuesta la matrícula.",
+          "answer": "I would like to know how much the registration costs.",
+          "exampleMeaning": "I would like to know how much the registration costs.",
+          "order": "Quisiera saber cuánto cuesta la matrícula."
+        },
+        {
+          "id": "rea_b1_adjunto",
+          "prompt": "Le adjunto mi currículum.",
+          "answer": "I am attaching my CV.",
+          "exampleMeaning": "I am attaching my CV.",
+          "order": "Le adjunto mi currículum."
+        },
+        {
+          "id": "rea_b1_quedo",
+          "prompt": "Quedo a la espera de su respuesta.",
+          "answer": "I look forward to your reply.",
+          "exampleMeaning": "I look forward to your reply.",
+          "order": "Quedo a la espera de su respuesta."
+        },
+        {
+          "id": "rea_b1_atentamente",
+          "prompt": "Atentamente, Ana Ruiz",
+          "answer": "Sincerely, Ana Ruiz",
+          "exampleMeaning": "Sincerely, Ana Ruiz",
+          "order": "Atentamente, Ana Ruiz"
+        }
+      ]
+    },
+    {
+      "id": "rea_b2_news",
+      "title": "A News Report",
+      "description": "Reading the news. (B2)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rea_b2_segun",
+          "prompt": "Según fuentes oficiales, el desempleo ha bajado un dos por ciento.",
+          "answer": "According to official sources, unemployment has fallen by two percent.",
+          "exampleMeaning": "According to official sources, unemployment has fallen by two percent."
+        },
+        {
+          "id": "rea_b2_medida",
+          "prompt": "La medida fue aprobada por el parlamento la semana pasada.",
+          "answer": "The measure was approved by parliament last week.",
+          "exampleMeaning": "The measure was approved by parliament last week."
+        },
+        {
+          "id": "rea_b2_expertos",
+          "prompt": "Los expertos advierten que la recuperación será lenta.",
+          "answer": "Experts warn that the recovery will be slow.",
+          "exampleMeaning": "Experts warn that the recovery will be slow."
+        },
+        {
+          "id": "rea_b2_sin_embargo",
+          "prompt": "Sin embargo, los sindicatos exigen salarios más altos.",
+          "answer": "However, the unions are demanding higher wages.",
+          "exampleMeaning": "However, the unions are demanding higher wages."
+        },
+        {
+          "id": "rea_b2_se_espera",
+          "prompt": "Se espera que el gobierno anuncie nuevas ayudas.",
+          "answer": "The government is expected to announce new aid.",
+          "exampleMeaning": "The government is expected to announce new aid."
+        },
+        {
+          "id": "rea_b2_portavoz",
+          "prompt": "El portavoz se negó a hacer comentarios.",
+          "answer": "The spokesperson declined to comment.",
+          "exampleMeaning": "The spokesperson declined to comment.",
+          "order": "El portavoz se negó a hacer comentarios."
+        }
+      ]
+    },
+    {
+      "id": "rea_b2_column",
+      "title": "An Opinion Column",
+      "description": "Reading an argument. (B2)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "rea_b2_cada_vez",
+          "prompt": "Cada vez más jóvenes deciden quedarse en casa de sus padres.",
+          "answer": "More and more young people decide to stay at their parents' home.",
+          "exampleMeaning": "More and more young people decide to stay at their parents' home."
+        },
+        {
+          "id": "rea_b2_no_es_que",
+          "prompt": "No es que no quieran independizarse, sino que no pueden.",
+          "answer": "It's not that they don't want to become independent, but that they can't.",
+          "exampleMeaning": "It's not that they don't want to become independent, but that they can't."
+        },
+        {
+          "id": "rea_b2_alquileres",
+          "prompt": "Los alquileres han subido mucho más que los sueldos.",
+          "answer": "Rents have risen much more than salaries.",
+          "exampleMeaning": "Rents have risen much more than salaries."
+        },
+        {
+          "id": "rea_b2_habria_que",
+          "prompt": "Habría que construir más vivienda pública.",
+          "answer": "More public housing ought to be built.",
+          "exampleMeaning": "More public housing ought to be built.",
+          "order": "Habría que construir más vivienda pública."
+        },
+        {
+          "id": "rea_b2_mientras_tanto",
+          "prompt": "Mientras tanto, muchos se ven obligados a compartir piso.",
+          "answer": "Meanwhile, many are forced to share a flat.",
+          "exampleMeaning": "Meanwhile, many are forced to share a flat."
+        },
+        {
+          "id": "rea_b2_en_definitiva",
+          "prompt": "En definitiva, se trata de un problema de todos.",
+          "answer": "In short, it's everyone's problem.",
+          "exampleMeaning": "In short, it's everyone's problem."
+        }
+      ]
+    },
+    {
+      "id": "rea_c1_essay",
+      "title": "An Essay",
+      "description": "Academic argument. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rea_c1_cabe",
+          "prompt": "Cabe preguntarse si el progreso tecnológico conlleva necesariamente un progreso social.",
+          "answer": "One may ask whether technological progress necessarily entails social progress.",
+          "exampleMeaning": "One may ask whether technological progress necessarily entails social progress."
+        },
+        {
+          "id": "rea_c1_si_bien",
+          "prompt": "Si bien es cierto que la tecnología ha mejorado nuestra calidad de vida, también ha agravado ciertas desigualdades.",
+          "answer": "While it is true that technology has improved our quality of life, it has also worsened certain inequalities.",
+          "exampleMeaning": "While it is true that technology has improved our quality of life, it has also worsened certain inequalities."
+        },
+        {
+          "id": "rea_c1_no_obstante",
+          "prompt": "No obstante, sería injusto atribuirle todos los males de nuestra época.",
+          "answer": "Nevertheless, it would be unfair to blame it for all the ills of our time.",
+          "exampleMeaning": "Nevertheless, it would be unfair to blame it for all the ills of our time."
+        },
+        {
+          "id": "rea_c1_conviene",
+          "prompt": "Conviene analizar cada caso con detenimiento.",
+          "answer": "It is advisable to analyse each case carefully.",
+          "exampleMeaning": "It is advisable to analyse each case carefully.",
+          "order": "Conviene analizar cada caso con detenimiento."
+        },
+        {
+          "id": "rea_c1_en_ultima",
+          "prompt": "En última instancia, depende de cómo se utilice.",
+          "answer": "Ultimately, it depends on how it is used.",
+          "exampleMeaning": "Ultimately, it depends on how it is used."
+        },
+        {
+          "id": "rea_c1_a_modo",
+          "prompt": "En conclusión, el debate sigue abierto.",
+          "answer": "In conclusion, the debate remains open.",
+          "exampleMeaning": "In conclusion, the debate remains open.",
+          "order": "En conclusión, el debate sigue abierto."
+        }
+      ]
+    },
+    {
+      "id": "rea_c1_literary",
+      "title": "A Literary Passage",
+      "description": "Narrative style. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rea_c1_aquella",
+          "prompt": "Aquella tarde, el pueblo parecía suspendido en el tiempo.",
+          "answer": "That afternoon, the village seemed suspended in time.",
+          "exampleMeaning": "That afternoon, the village seemed suspended in time."
+        },
+        {
+          "id": "rea_c1_nadie",
+          "prompt": "Nadie hablaba, como si temieran romper el silencio.",
+          "answer": "Nobody spoke, as if they feared breaking the silence.",
+          "exampleMeaning": "Nobody spoke, as if they feared breaking the silence."
+        },
+        {
+          "id": "rea_c1_abuela",
+          "prompt": "Mi abuela, que había vivido dos guerras, no se inmutó.",
+          "answer": "My grandmother, who had lived through two wars, did not flinch.",
+          "exampleMeaning": "My grandmother, who had lived through two wars, did not flinch."
+        },
+        {
+          "id": "rea_c1_tejia",
+          "prompt": "Seguía tejiendo junto a la ventana, ajena a todo.",
+          "answer": "She kept knitting by the window, oblivious to everything.",
+          "exampleMeaning": "She kept knitting by the window, oblivious to everything."
+        },
+        {
+          "id": "rea_c1_de_pronto",
+          "prompt": "De pronto, levantó la vista y sonrió sin motivo aparente.",
+          "answer": "Suddenly, she looked up and smiled for no apparent reason.",
+          "exampleMeaning": "Suddenly, she looked up and smiled for no apparent reason."
+        },
+        {
+          "id": "rea_c1_nunca",
+          "prompt": "Nunca supe qué había visto aquella tarde.",
+          "answer": "I never found out what she had seen that afternoon.",
+          "exampleMeaning": "I never found out what she had seen that afternoon.",
+          "order": "Nunca supe qué había visto aquella tarde."
+        }
+      ]
+    }
+  ]
+}

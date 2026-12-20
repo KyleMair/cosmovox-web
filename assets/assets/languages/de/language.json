@@ -1,0 +1,417 @@
+{
+  "id": "de",
+  "name": "German",
+  "nativeName": "Deutsch",
+  "from": "en",
+  "skills": [
+    "skills/basics.json",
+    "skills/sounds.json",
+    "skills/lexicon.json",
+    "skills/articles.json",
+    "skills/sein_haben.json",
+    "skills/present.json",
+    "skills/irregular.json",
+    "skills/negation.json",
+    "skills/numbers.json",
+    "skills/false_friends.json",
+    "skills/listening.json",
+    "skills/sentences.json",
+    "skills/perfekt.json",
+    "skills/dative.json",
+    "skills/connectors.json",
+    "skills/compare.json",
+    "skills/vocab_a2.json",
+    "skills/praeteritum.json",
+    "skills/adj_endings.json",
+    "skills/relative.json",
+    "skills/konjunktiv.json",
+    "skills/vocab_b1.json",
+    "skills/reading.json",
+    "skills/passive.json",
+    "skills/genitive.json",
+    "skills/indirect.json",
+    "skills/prep_verbs.json",
+    "skills/vocab_b2.json",
+    "skills/formal.json",
+    "skills/particles.json",
+    "skills/vocab_c1.json"
+  ],
+  "speech": {
+    "locale": "de-DE",
+    "locales": [
+      "de-DE",
+      "de-AT",
+      "de-CH"
+    ]
+  },
+  "planets": [
+    {
+      "id": "morgen",
+      "name": "Morgen",
+      "skills": [
+        "basics",
+        "sounds"
+      ],
+      "palette": {
+        "base": "#5B8DEF",
+        "shade": "#2A4580",
+        "highlight": "#A9C4F7",
+        "accent": "#E0A84F"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {},
+      "subtitle": "Dawn world of first words"
+    },
+    {
+      "id": "woerter",
+      "name": "Wörter",
+      "skills": [
+        "lexicon",
+        "false_friends"
+      ],
+      "palette": {
+        "base": "#4FB286",
+        "shade": "#22573F",
+        "highlight": "#A6E3C6",
+        "accent": "#8D99AE"
+      },
+      "features": {
+        "rings": false,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "basics": 8
+        }
+      },
+      "subtitle": "Green world of nouns"
+    },
+    {
+      "id": "geschlecht",
+      "name": "Geschlecht",
+      "skills": [
+        "articles"
+      ],
+      "palette": {
+        "base": "#E07A5F",
+        "shade": "#7A3626",
+        "highlight": "#F4B9A8",
+        "accent": "#E07A5F"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "lexicon": 15
+        }
+      },
+      "subtitle": "Triple world of der, die, das"
+    },
+    {
+      "id": "sein",
+      "name": "Sein",
+      "skills": [
+        "sein_haben",
+        "numbers"
+      ],
+      "palette": {
+        "base": "#9B7EDE",
+        "shade": "#4A3577",
+        "highlight": "#CFC0F2",
+        "accent": "#F4A261"
+      },
+      "features": {
+        "rings": false,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "articles": 12
+        }
+      },
+      "subtitle": "Quiet world of being"
+    },
+    {
+      "id": "werkstatt",
+      "name": "Werkstatt",
+      "skills": [
+        "present",
+        "irregular"
+      ],
+      "palette": {
+        "base": "#3FA7D6",
+        "shade": "#1B4F66",
+        "highlight": "#9DD5EE",
+        "accent": "#D4A373"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "sein_haben": 12
+        }
+      },
+      "subtitle": "Workshop world of verbs"
+    },
+    {
+      "id": "frage",
+      "name": "Frage",
+      "skills": [
+        "negation",
+        "listening"
+      ],
+      "palette": {
+        "base": "#C9184A",
+        "shade": "#5E0B22",
+        "highlight": "#F28DA9",
+        "accent": "#2A9D8F"
+      },
+      "features": {
+        "rings": false,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "irregular": 12
+        }
+      },
+      "subtitle": "Curious world of questions"
+    },
+    {
+      "id": "satzbau",
+      "name": "Satzbau",
+      "skills": [
+        "sentences"
+      ],
+      "palette": {
+        "base": "#6A4C93",
+        "shade": "#33234A",
+        "highlight": "#BBA7D9",
+        "accent": "#6A4C93"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "negation": 10,
+          "present": 12
+        }
+      },
+      "subtitle": "Ordered world of sentences"
+    },
+    {
+      "id": "vergangen",
+      "name": "Vergangen",
+      "skills": [
+        "perfekt",
+        "compare"
+      ],
+      "palette": {
+        "base": "#E76F51",
+        "shade": "#7A3020",
+        "highlight": "#F6B9A5",
+        "accent": "#F4A261"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "irregular": 12,
+          "sentences": 8
+        }
+      },
+      "subtitle": "Amber world of memories"
+    },
+    {
+      "id": "fall",
+      "name": "Fall",
+      "skills": [
+        "dative",
+        "connectors",
+        "vocab_a2"
+      ],
+      "palette": {
+        "base": "#2A9D8F",
+        "shade": "#134A43",
+        "highlight": "#8FD8CE",
+        "accent": "#6D597A"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "articles": 15,
+          "sentences": 10
+        }
+      },
+      "subtitle": "Teal world of cases"
+    },
+    {
+      "id": "erzaehlung",
+      "name": "Erzählung",
+      "skills": [
+        "praeteritum",
+        "reading"
+      ],
+      "palette": {
+        "base": "#BC6C25",
+        "shade": "#5E3612",
+        "highlight": "#E9B98A",
+        "accent": "#264653"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "perfekt": 15,
+          "sentences": 12
+        }
+      },
+      "subtitle": "Storybook world"
+    },
+    {
+      "id": "moeglich",
+      "name": "Möglich",
+      "skills": [
+        "konjunktiv",
+        "relative"
+      ],
+      "palette": {
+        "base": "#9D4EDD",
+        "shade": "#4A2269",
+        "highlight": "#D4B0F2",
+        "accent": "#457B9D"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "connectors": 10,
+          "perfekt": 12
+        }
+      },
+      "subtitle": "Violet world of maybes"
+    },
+    {
+      "id": "gesellschaft",
+      "name": "Gesellschaft",
+      "skills": [
+        "adj_endings",
+        "vocab_b1"
+      ],
+      "palette": {
+        "base": "#588157",
+        "shade": "#2C412B",
+        "highlight": "#B0D1A2",
+        "accent": "#E9C46A"
+      },
+      "features": {
+        "rings": false,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "dative": 12,
+          "vocab_a2": 15
+        }
+      },
+      "subtitle": "Busy world of society"
+    },
+    {
+      "id": "fabrik",
+      "name": "Fabrik",
+      "skills": [
+        "passive",
+        "prep_verbs"
+      ],
+      "palette": {
+        "base": "#6C757D",
+        "shade": "#343A40",
+        "highlight": "#CED4DA",
+        "accent": "#3A86FF"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "praeteritum": 15,
+          "dative": 15
+        }
+      },
+      "subtitle": "Iron world of the passive"
+    },
+    {
+      "id": "presse",
+      "name": "Presse",
+      "skills": [
+        "genitive",
+        "indirect",
+        "vocab_b2"
+      ],
+      "palette": {
+        "base": "#FB8500",
+        "shade": "#7A4100",
+        "highlight": "#FFD199",
+        "accent": "#8338EC"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "konjunktiv": 12,
+          "adj_endings": 12,
+          "vocab_b1": 12
+        }
+      },
+      "subtitle": "Bright world of headlines"
+    },
+    {
+      "id": "gipfel",
+      "name": "Gipfel",
+      "skills": [
+        "formal",
+        "particles",
+        "vocab_c1"
+      ],
+      "palette": {
+        "base": "#1A6B5C",
+        "shade": "#0D3B32",
+        "highlight": "#7FC8B5",
+        "accent": "#6D597A"
+      },
+      "features": {
+        "rings": true,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "passive": 15,
+          "indirect": 12,
+          "vocab_b2": 15
+        }
+      },
+      "subtitle": "Summit world of eloquence"
+    }
+  ]
+}

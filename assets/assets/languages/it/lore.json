@@ -1,0 +1,468 @@
+{
+  "stories": [
+    {
+      "id": "lore_alba",
+      "planet": "alba",
+      "title": "Buongiorno, Alba",
+      "titleMeaning": "Good Morning, Alba",
+      "sentences": [
+        [
+          "Ciao! Mi chiamo Radar.",
+          "Hi! My name is Radar."
+        ],
+        [
+          "Sono un robot e sono pilota.",
+          "I'm a robot and I'm a pilot."
+        ],
+        [
+          "La mia nave è piccola, ma veloce.",
+          "My ship is small but fast."
+        ],
+        [
+          "Alba è un pianeta tranquillo.",
+          "Alba is a quiet planet."
+        ],
+        [
+          "La mattina il cielo è rosa.",
+          "In the morning the sky is pink."
+        ],
+        [
+          "Ciao, e a presto!",
+          "Bye, and see you soon!"
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What is Radar?",
+          "options": [
+            "A robot pilot",
+            "A teacher",
+            "A planet",
+            "A child"
+          ],
+          "answer": "A robot pilot"
+        },
+        {
+          "q": "What colour is the morning sky?",
+          "options": [
+            "Pink",
+            "Blue",
+            "Green",
+            "Grey"
+          ],
+          "answer": "Pink"
+        }
+      ],
+      "requires": {
+        "skill": "lexicon",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_parole",
+      "planet": "parole",
+      "title": "Al mercato",
+      "titleMeaning": "At the Market",
+      "sentences": [
+        [
+          "Su Parole c'è un mercato.",
+          "On Parole there is a market."
+        ],
+        [
+          "Radar vuole comprare pane e formaggio.",
+          "Radar wants to buy bread and cheese."
+        ],
+        [
+          "«Buongiorno! Quanto costa il pane?»",
+          "\"Good morning! How much is the bread?\""
+        ],
+        [
+          "«Tre euro. Altro?»",
+          "\"Three euros. Anything else?\""
+        ],
+        [
+          "«No, grazie. Ecco a Lei.»",
+          "\"No, thank you. Here you are.\""
+        ],
+        [
+          "Radar è felice.",
+          "Radar is happy."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What does the bread cost?",
+          "options": [
+            "Three euros",
+            "Ten euros",
+            "Two euros",
+            "Five euros"
+          ],
+          "answer": "Three euros"
+        },
+        {
+          "q": "How does Radar feel?",
+          "options": [
+            "Happy",
+            "Tired",
+            "Ill",
+            "Angry"
+          ],
+          "answer": "Happy"
+        }
+      ],
+      "requires": {
+        "skill": "false_friends",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_bottega",
+      "planet": "bottega",
+      "title": "La bottega",
+      "titleMeaning": "The Workshop",
+      "sentences": [
+        [
+          "Su Bottega tutti lavorano.",
+          "On Bottega, everyone works."
+        ],
+        [
+          "Il capo si chiama Piccolo, ma è molto alto.",
+          "The boss is called Piccolo, but he is very tall."
+        ],
+        [
+          "Ripara le navi e gli piace cucinare.",
+          "He repairs ships and he likes cooking."
+        ],
+        [
+          "«Puoi aiutarmi?», chiede.",
+          "\"Can you help me?\" he asks."
+        ],
+        [
+          "«Sì, certo!», dice Radar.",
+          "\"Yes, of course!\" says Radar."
+        ],
+        [
+          "Insieme riparano la nave.",
+          "Together they repair the ship."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "Who is Piccolo?",
+          "options": [
+            "The boss",
+            "A cook",
+            "A child",
+            "A pilot"
+          ],
+          "answer": "The boss"
+        },
+        {
+          "q": "What do they repair?",
+          "options": [
+            "The ship",
+            "The house",
+            "The car",
+            "The clock"
+          ],
+          "answer": "The ship"
+        }
+      ],
+      "requires": {
+        "skill": "irregular",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_frase",
+      "planet": "frase",
+      "title": "Ordine",
+      "titleMeaning": "Order",
+      "sentences": [
+        [
+          "Su Frase ogni parola ha il suo posto.",
+          "On Frase, every word has its place."
+        ],
+        [
+          "L'aggettivo viene dopo il nome.",
+          "The adjective comes after the noun."
+        ],
+        [
+          "Oggi Radar impara questa regola.",
+          "Today Radar learns this rule."
+        ],
+        [
+          "Domani sa già fare frasi lunghe.",
+          "Tomorrow he can already make long sentences."
+        ],
+        [
+          "La gente dice: «Bravo, Radar!»",
+          "The people say: \"Well done, Radar!\""
+        ],
+        [
+          "Piano piano si va lontano.",
+          "Slowly, slowly you go far."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "Where does the adjective go?",
+          "options": [
+            "After the noun",
+            "Before the noun",
+            "At the end",
+            "Anywhere"
+          ],
+          "answer": "After the noun"
+        },
+        {
+          "q": "What do the people say?",
+          "options": [
+            "Well done, Radar!",
+            "Goodbye!",
+            "Help!",
+            "No idea"
+          ],
+          "answer": "Well done, Radar!"
+        }
+      ],
+      "requires": {
+        "skill": "sentences",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_ricordo",
+      "planet": "ricordo",
+      "title": "Ieri",
+      "titleMeaning": "Yesterday",
+      "sentences": [
+        [
+          "Ieri Radar è volato su Ricordo.",
+          "Yesterday Radar flew to Ricordo."
+        ],
+        [
+          "Lì ha conosciuto un vecchio signore.",
+          "There he met an old gentleman."
+        ],
+        [
+          "Il signore gli ha raccontato tante storie.",
+          "The gentleman told him many stories."
+        ],
+        [
+          "Quando era giovane, il pianeta era verde.",
+          "When he was young, the planet was green."
+        ],
+        [
+          "Adesso tutto è arancione, ma è sempre bello.",
+          "Now everything is orange, but it is still beautiful."
+        ],
+        [
+          "Radar ha ascoltato e ha imparato molto.",
+          "Radar listened and learned a lot."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "Whom did Radar meet?",
+          "options": [
+            "An old gentleman",
+            "A child",
+            "A robot",
+            "A teacher"
+          ],
+          "answer": "An old gentleman"
+        },
+        {
+          "q": "What colour was the planet long ago?",
+          "options": [
+            "Green",
+            "Orange",
+            "Blue",
+            "Grey"
+          ],
+          "answer": "Green"
+        }
+      ],
+      "requires": {
+        "skill": "passato",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_domani",
+      "planet": "domani",
+      "title": "Cosa succederebbe se…",
+      "titleMeaning": "What Would Happen If…",
+      "sentences": [
+        [
+          "Su Domani tutti si chiedono: «Cosa succederebbe se…?»",
+          "On Domani, everyone wonders: \"What would happen if…?\""
+        ],
+        [
+          "«Se avessi le ali, volerei», dice un bambino.",
+          "\"If I had wings, I would fly,\" says a child."
+        ],
+        [
+          "«Se fossi giovane, ballerei», dice una signora anziana.",
+          "\"If I were young, I would dance,\" says an old lady."
+        ],
+        [
+          "Radar ci pensa a lungo.",
+          "Radar thinks about it for a long time."
+        ],
+        [
+          "«Se sapessi tutte le lingue, non sarei mai solo.»",
+          "\"If I knew every language, I would never be alone.\""
+        ],
+        [
+          "Tutti sorridono. Sarebbe bello.",
+          "Everyone smiles. That would be nice."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What would the child do with wings?",
+          "options": [
+            "Fly",
+            "Dance",
+            "Sing",
+            "Sleep"
+          ],
+          "answer": "Fly"
+        },
+        {
+          "q": "What does Radar wish for?",
+          "options": [
+            "To know every language",
+            "Wings",
+            "To be young",
+            "A new ship"
+          ],
+          "answer": "To know every language"
+        }
+      ],
+      "requires": {
+        "skill": "futuro",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_cronaca",
+      "planet": "cronaca",
+      "title": "Il giornale di Cronaca",
+      "titleMeaning": "The Newspaper of Cronaca",
+      "sentences": [
+        [
+          "Su Cronaca ogni mattina esce un giornale.",
+          "On Cronaca a newspaper comes out every morning."
+        ],
+        [
+          "Oggi scrive che è atterrato un robot.",
+          "Today it writes that a robot has landed."
+        ],
+        [
+          "Si dice che abbia una nave piccola e veloce.",
+          "It is said that he has a small, fast ship."
+        ],
+        [
+          "Pare che parli molte lingue.",
+          "It seems he speaks many languages."
+        ],
+        [
+          "Radar legge l'articolo e ride.",
+          "Radar reads the article and laughs."
+        ],
+        [
+          "«È tutto vero», dice, «ma sto ancora imparando.»",
+          "\"It's all true,\" he says, \"but I'm still learning.\""
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What does the newspaper report?",
+          "options": [
+            "A robot has landed",
+            "A storm is coming",
+            "A new law",
+            "A festival"
+          ],
+          "answer": "A robot has landed"
+        },
+        {
+          "q": "How does Radar react?",
+          "options": [
+            "He laughs",
+            "He gets angry",
+            "He leaves",
+            "He cries"
+          ],
+          "answer": "He laughs"
+        }
+      ],
+      "requires": {
+        "skill": "remoto",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_vetta",
+      "planet": "vetta",
+      "title": "Il consiglio della vetta",
+      "titleMeaning": "The Summit Council",
+      "sentences": [
+        [
+          "Su Vetta, ogni cento anni, si riunisce il consiglio di tutte le lingue.",
+          "On Vetta, every hundred years, the council of all languages meets."
+        ],
+        [
+          "Quest'anno la seduta cominciò all'alba.",
+          "This year the session began at dawn."
+        ],
+        [
+          "La presidente sottolineò che tutte le lingue erano uguali.",
+          "The chair stressed that all languages were equal."
+        ],
+        [
+          "Alcuni delegati, tuttavia, espressero delle riserve.",
+          "Some delegates, however, expressed reservations."
+        ],
+        [
+          "Dopo un lungo dibattito, si giunse a un accordo.",
+          "After a long debate, an agreement was reached."
+        ],
+        [
+          "«Qualunque cosa accada, continuerò a imparare», disse Radar.",
+          "\"Whatever happens, I'll keep learning,\" said Radar."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "How often does the council meet?",
+          "options": [
+            "Every hundred years",
+            "Every year",
+            "Every ten years",
+            "Every month"
+          ],
+          "answer": "Every hundred years"
+        },
+        {
+          "q": "What did some delegates express?",
+          "options": [
+            "Reservations",
+            "Joy",
+            "Anger",
+            "Nothing"
+          ],
+          "answer": "Reservations"
+        }
+      ],
+      "requires": {
+        "skill": "formal",
+        "stages": 2
+      }
+    }
+  ]
+}

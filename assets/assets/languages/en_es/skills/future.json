@@ -1,0 +1,430 @@
+{
+  "id": "future",
+  "name": "Futuro",
+  "concept": "Will, going to y planes",
+  "description": "Tres maneras de hablar del futuro: will para decisiones y predicciones, going to para planes, y -ing para citas ya fijadas.",
+  "icon": "verb",
+  "color": "#5BC0EB",
+  "requires": {
+    "prepositions": 6
+  },
+  "instructions": {
+    "choice": "¿Qué significa?",
+    "reverse_choice": "¿Qué frase en inglés corresponde?",
+    "typed": "Escríbelo en inglés",
+    "listen_choice": "¿Qué escuchaste?",
+    "speak": "Lee el ejemplo en voz alta",
+    "gap_fill": "Elige la forma correcta"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "Primer golpe: 25 fragmentos"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 fragmentos"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Visionario",
+      "label": "Título: Visionario"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 fragmentos"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 fragmentos"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Navegante del mañana",
+      "label": "Título: Navegante del mañana"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 fragmentos"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Maestro del futuro",
+      "label": "Título: Maestro del futuro"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fut_will",
+      "title": "Will",
+      "description": "I'll help you, it will rain. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fut_ill_help",
+          "prompt": "te ayudo (ahora decido)",
+          "answer": "I'll help you",
+          "audio": "I'll help you",
+          "accept": [
+            "i will help you",
+            "ill help you"
+          ],
+          "meaning": "will: decisiones en el momento",
+          "example": "Wait, I'll help you.",
+          "exampleMeaning": "Espera, te ayudo.",
+          "cloze": "Wait, [I'll] help you.",
+          "clozeOptions": [
+            "I",
+            "I going"
+          ],
+          "clozeMeaning": "Espera, te ayudo."
+        },
+        {
+          "id": "fut_it_will_rain",
+          "prompt": "va a llover (creo)",
+          "answer": "it will rain",
+          "audio": "it will rain",
+          "meaning": "predicciones",
+          "example": "I think it will rain.",
+          "exampleMeaning": "Creo que va a llover.",
+          "cloze": "I think it [will] rain.",
+          "clozeOptions": [
+            "is",
+            "going"
+          ],
+          "clozeMeaning": "Creo que va a llover."
+        },
+        {
+          "id": "fut_wont",
+          "prompt": "no (en futuro)",
+          "answer": "won't",
+          "audio": "won't",
+          "accept": [
+            "will not",
+            "wont"
+          ],
+          "meaning": "will not",
+          "example": "I won't tell anyone.",
+          "exampleMeaning": "No se lo diré a nadie.",
+          "cloze": "I [won't] tell anyone.",
+          "clozeOptions": [
+            "don't",
+            "willn't"
+          ],
+          "clozeMeaning": "No se lo diré a nadie."
+        },
+        {
+          "id": "fut_will_you",
+          "prompt": "¿podrías...? (pedido)",
+          "answer": "will you",
+          "audio": "will you",
+          "meaning": "will you...? pide un favor",
+          "example": "Will you open the door?",
+          "exampleMeaning": "¿Puedes abrir la puerta?",
+          "cloze": "[Will] you open the door?",
+          "clozeOptions": [
+            "Do",
+            "Are"
+          ],
+          "clozeMeaning": "¿Puedes abrir la puerta?"
+        },
+        {
+          "id": "fut_ill_have",
+          "prompt": "para mí, la sopa",
+          "answer": "I'll have the soup",
+          "audio": "I'll have the soup",
+          "accept": [
+            "i will have the soup",
+            "ill have the soup"
+          ],
+          "meaning": "al pedir en un restaurante",
+          "example": "I'll have the soup, please.",
+          "exampleMeaning": "Para mí, la sopa, por favor.",
+          "cloze": "[I'll] have the soup, please.",
+          "clozeOptions": [
+            "I",
+            "I going"
+          ],
+          "clozeMeaning": "Para mí, la sopa, por favor."
+        },
+        {
+          "id": "fut_promise",
+          "prompt": "te llamo (te lo prometo)",
+          "answer": "I'll call you",
+          "audio": "I'll call you",
+          "accept": [
+            "i will call you",
+            "ill call you"
+          ],
+          "meaning": "promesas",
+          "example": "I'll call you tonight.",
+          "exampleMeaning": "Te llamo esta noche.",
+          "cloze": "[I'll] call you tonight.",
+          "clozeOptions": [
+            "I",
+            "I am"
+          ],
+          "clozeMeaning": "Te llamo esta noche."
+        }
+      ]
+    },
+    {
+      "id": "fut_going_to",
+      "title": "Going to",
+      "description": "I'm going to travel: planes ya decididos. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "fut_going_to_travel",
+          "prompt": "voy a viajar",
+          "answer": "I'm going to travel",
+          "audio": "I'm going to travel",
+          "accept": [
+            "i am going to travel",
+            "im going to travel"
+          ],
+          "meaning": "be + going to + verbo",
+          "example": "I'm going to travel this summer.",
+          "exampleMeaning": "Voy a viajar este verano.",
+          "cloze": "I'm going [to] travel this summer.",
+          "clozeOptions": [
+            "for",
+            "at"
+          ],
+          "clozeMeaning": "Voy a viajar este verano."
+        },
+        {
+          "id": "fut_shes_going_to",
+          "prompt": "va a estudiar",
+          "answer": "she's going to study",
+          "audio": "she's going to study",
+          "accept": [
+            "she is going to study",
+            "shes going to study"
+          ],
+          "example": "She's going to study medicine.",
+          "exampleMeaning": "Va a estudiar medicina.",
+          "cloze": "She's [going] to study medicine.",
+          "clozeOptions": [
+            "go",
+            "will"
+          ],
+          "clozeMeaning": "Va a estudiar medicina."
+        },
+        {
+          "id": "fut_are_you_going_to",
+          "prompt": "¿vas a...?",
+          "answer": "are you going to",
+          "audio": "are you going to",
+          "example": "Are you going to come?",
+          "exampleMeaning": "¿Vas a venir?",
+          "cloze": "[Are] you going to come?",
+          "clozeOptions": [
+            "Do",
+            "Will"
+          ],
+          "clozeMeaning": "¿Vas a venir?"
+        },
+        {
+          "id": "fut_not_going_to",
+          "prompt": "no vamos a",
+          "answer": "we're not going to",
+          "audio": "we're not going to",
+          "accept": [
+            "we are not going to",
+            "were not going to",
+            "we aren't going to"
+          ],
+          "example": "We're not going to wait.",
+          "exampleMeaning": "No vamos a esperar.",
+          "cloze": "We're [not] going to wait.",
+          "clozeOptions": [
+            "don't",
+            "no"
+          ],
+          "clozeMeaning": "No vamos a esperar."
+        },
+        {
+          "id": "fut_gonna",
+          "prompt": "voy a (informal)",
+          "answer": "gonna",
+          "audio": "gonna",
+          "accept": [
+            "going to"
+          ],
+          "meaning": "así suena going to al hablar rápido; no se escribe en textos formales",
+          "example": "I'm gonna be late.",
+          "exampleMeaning": "Voy a llegar tarde.",
+          "cloze": "I'm [gonna] be late.",
+          "clozeOptions": [
+            "going",
+            "will"
+          ],
+          "clozeMeaning": "Voy a llegar tarde."
+        },
+        {
+          "id": "fut_look_rain",
+          "prompt": "va a llover (se ve)",
+          "answer": "it's going to rain",
+          "audio": "it's going to rain",
+          "accept": [
+            "it is going to rain",
+            "its going to rain"
+          ],
+          "meaning": "predicción con pruebas: mira esas nubes",
+          "example": "Look at the clouds. It's going to rain.",
+          "exampleMeaning": "Mira las nubes. Va a llover.",
+          "cloze": "It's [going] to rain.",
+          "clozeOptions": [
+            "go",
+            "will"
+          ],
+          "clozeMeaning": "Mira las nubes. Va a llover."
+        }
+      ]
+    },
+    {
+      "id": "fut_plans",
+      "title": "Planes y citas",
+      "description": "I'm meeting Ana tomorrow. (A2)",
+      "xpPerCard": 19,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fut_meeting_tomorrow",
+          "prompt": "mañana quedo con Ana",
+          "answer": "I'm meeting Ana tomorrow",
+          "audio": "I'm meeting Ana tomorrow",
+          "accept": [
+            "i am meeting ana tomorrow",
+            "im meeting ana tomorrow"
+          ],
+          "meaning": "-ing para citas fijadas",
+          "example": "I'm meeting Ana tomorrow.",
+          "exampleMeaning": "Mañana quedo con Ana.",
+          "cloze": "I'm [meeting] Ana tomorrow.",
+          "clozeOptions": [
+            "meet",
+            "will meet"
+          ],
+          "clozeMeaning": "Mañana quedo con Ana."
+        },
+        {
+          "id": "fut_tomorrow",
+          "prompt": "mañana (el día)",
+          "answer": "tomorrow",
+          "audio": "tomorrow",
+          "meaning": "por la mañana es in the morning",
+          "example": "See you tomorrow!",
+          "exampleMeaning": "¡Hasta mañana!",
+          "cloze": "See you [tomorrow]!",
+          "clozeOptions": [
+            "morning",
+            "yesterday"
+          ],
+          "clozeMeaning": "¡Hasta mañana!"
+        },
+        {
+          "id": "fut_next_week",
+          "prompt": "la semana que viene",
+          "answer": "next week",
+          "audio": "next week",
+          "meaning": "next week, next year: sin the",
+          "example": "We're moving next week.",
+          "exampleMeaning": "Nos mudamos la semana que viene.",
+          "cloze": "We're moving [next] week.",
+          "clozeOptions": [
+            "the next",
+            "last"
+          ],
+          "clozeMeaning": "Nos mudamos la semana que viene."
+        },
+        {
+          "id": "fut_soon",
+          "prompt": "pronto",
+          "answer": "soon",
+          "audio": "soon",
+          "example": "I'll be there soon.",
+          "exampleMeaning": "Llego pronto.",
+          "cloze": "I'll be there [soon].",
+          "clozeOptions": [
+            "early",
+            "fast"
+          ],
+          "clozeMeaning": "Llego pronto."
+        },
+        {
+          "id": "fut_later",
+          "prompt": "más tarde, luego",
+          "answer": "later",
+          "audio": "later",
+          "meaning": "see you later: hasta luego",
+          "example": "See you later!",
+          "exampleMeaning": "¡Hasta luego!",
+          "cloze": "See you [later]!",
+          "clozeOptions": [
+            "late",
+            "after"
+          ],
+          "clozeMeaning": "¡Hasta luego!"
+        },
+        {
+          "id": "fut_in_two_hours",
+          "prompt": "dentro de dos horas",
+          "answer": "in two hours",
+          "audio": "in two hours",
+          "meaning": "in + tiempo: dentro de",
+          "example": "The train leaves in two hours.",
+          "exampleMeaning": "El tren sale dentro de dos horas.",
+          "cloze": "The train leaves [in] two hours.",
+          "clozeOptions": [
+            "on",
+            "at"
+          ],
+          "clozeMeaning": "El tren sale dentro de dos horas."
+        }
+      ]
+    }
+  ]
+}

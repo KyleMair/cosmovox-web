@@ -1,0 +1,441 @@
+{
+  "id": "listening",
+  "name": "Listening",
+  "concept": "Everyday phrases by ear",
+  "description": "Phrases you will hear in shops, on trains and in the street.",
+  "icon": "ear",
+  "color": "#2A9D8F",
+  "requires": {
+    "basics": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Listener",
+      "label": "Title: Listener"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Eavesdropper",
+      "label": "Title: Eavesdropper"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Ear",
+      "label": "Title: Master of the Ear"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lis_daily",
+      "title": "Everyday Phrases",
+      "description": "Things you will hear. (A1)",
+      "xpPerCard": 10,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_noch_etwas",
+          "prompt": "Noch etwas?",
+          "answer": "Anything else?"
+        },
+        {
+          "id": "lis_zusammen",
+          "prompt": "Zusammen oder getrennt?",
+          "answer": "Together or separately? (paying)"
+        },
+        {
+          "id": "lis_stimmt_so",
+          "prompt": "Stimmt so.",
+          "answer": "Keep the change."
+        },
+        {
+          "id": "lis_alles_klar",
+          "prompt": "Alles klar.",
+          "answer": "All right. Got it."
+        },
+        {
+          "id": "lis_genau",
+          "prompt": "Genau.",
+          "answer": "Exactly."
+        },
+        {
+          "id": "lis_kein_ding",
+          "prompt": "Kein Problem.",
+          "answer": "No problem."
+        },
+        {
+          "id": "lis_moment",
+          "prompt": "Einen Moment, bitte.",
+          "answer": "One moment, please."
+        },
+        {
+          "id": "lis_wie_bitte",
+          "prompt": "Wie bitte?",
+          "answer": "Pardon?"
+        }
+      ]
+    },
+    {
+      "id": "lis_travel",
+      "title": "On the Move",
+      "description": "Trains and directions. (A1)",
+      "xpPerCard": 10,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_gleis",
+          "prompt": "Der Zug fährt von Gleis drei.",
+          "answer": "The train leaves from platform three."
+        },
+        {
+          "id": "lis_verspaetung",
+          "prompt": "Der Zug hat Verspätung.",
+          "answer": "The train is delayed."
+        },
+        {
+          "id": "lis_einsteigen",
+          "prompt": "Bitte einsteigen!",
+          "answer": "All aboard, please!"
+        },
+        {
+          "id": "lis_geradeaus",
+          "prompt": "Immer geradeaus.",
+          "answer": "Straight on."
+        },
+        {
+          "id": "lis_links",
+          "prompt": "Dann links.",
+          "answer": "Then left."
+        },
+        {
+          "id": "lis_rechts",
+          "prompt": "Die erste Straße rechts.",
+          "answer": "The first street on the right."
+        },
+        {
+          "id": "lis_weit",
+          "prompt": "Ist es weit?",
+          "answer": "Is it far?"
+        },
+        {
+          "id": "lis_naechste",
+          "prompt": "Nächster Halt: Hauptbahnhof.",
+          "answer": "Next stop: main station."
+        }
+      ]
+    },
+    {
+      "id": "lis_a2",
+      "title": "Small Talk",
+      "description": "Chatting. (A2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_was_machst",
+          "prompt": "Was machst du beruflich?",
+          "answer": "What do you do for a living?"
+        },
+        {
+          "id": "lis_wie_lange",
+          "prompt": "Wie lange wohnst du schon hier?",
+          "answer": "How long have you lived here?"
+        },
+        {
+          "id": "lis_schoenes_we",
+          "prompt": "Schönes Wochenende!",
+          "answer": "Have a nice weekend!"
+        },
+        {
+          "id": "lis_gleichfalls",
+          "prompt": "Danke, gleichfalls!",
+          "answer": "Thanks, you too!"
+        },
+        {
+          "id": "lis_klingt_gut",
+          "prompt": "Das klingt gut.",
+          "answer": "That sounds good."
+        },
+        {
+          "id": "lis_schade",
+          "prompt": "Schade!",
+          "answer": "What a pity!"
+        },
+        {
+          "id": "lis_keine_lust",
+          "prompt": "Ich habe keine Lust.",
+          "answer": "I don't feel like it."
+        },
+        {
+          "id": "lis_macht_nichts",
+          "prompt": "Das macht nichts.",
+          "answer": "It doesn't matter."
+        },
+        {
+          "id": "lis_viel_spass",
+          "prompt": "Viel Spaß!",
+          "answer": "Have fun!"
+        },
+        {
+          "id": "lis_gute_besserung",
+          "prompt": "Gute Besserung!",
+          "answer": "Get well soon!"
+        }
+      ]
+    },
+    {
+      "id": "lis_b1",
+      "title": "Announcements and Phone Calls",
+      "description": "Durchsagen. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_achtung",
+          "prompt": "Achtung an Gleis fünf!",
+          "answer": "Attention on platform five!"
+        },
+        {
+          "id": "lis_faellt_aus",
+          "prompt": "Der Zug fällt heute aus.",
+          "answer": "The train is cancelled today."
+        },
+        {
+          "id": "lis_ersatzverkehr",
+          "prompt": "Es gibt Ersatzverkehr mit Bussen.",
+          "answer": "There is a replacement bus service."
+        },
+        {
+          "id": "lis_aufpassen",
+          "prompt": "Bitte passen Sie auf Ihr Gepäck auf.",
+          "answer": "Please keep an eye on your luggage."
+        },
+        {
+          "id": "lis_nicht_erreichbar",
+          "prompt": "Er ist gerade nicht erreichbar.",
+          "answer": "He can't be reached at the moment."
+        },
+        {
+          "id": "lis_nachricht",
+          "prompt": "Kann ich eine Nachricht hinterlassen?",
+          "answer": "Can I leave a message?"
+        },
+        {
+          "id": "lis_verbinden",
+          "prompt": "Ich verbinde Sie.",
+          "answer": "I'll put you through."
+        },
+        {
+          "id": "lis_zurueckrufen",
+          "prompt": "Ich rufe Sie zurück.",
+          "answer": "I'll call you back."
+        },
+        {
+          "id": "lis_falsch_verbunden",
+          "prompt": "Sie sind falsch verbunden.",
+          "answer": "You've got the wrong number."
+        },
+        {
+          "id": "lis_wiederholen",
+          "prompt": "Können Sie das wiederholen?",
+          "answer": "Can you repeat that?"
+        }
+      ]
+    },
+    {
+      "id": "lis_b2",
+      "title": "Colloquial German",
+      "description": "Umgangssprache. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "lis_na_und",
+          "prompt": "Na und?",
+          "answer": "So what?"
+        },
+        {
+          "id": "lis_quatsch",
+          "prompt": "Quatsch!",
+          "answer": "Nonsense!"
+        },
+        {
+          "id": "lis_krass",
+          "prompt": "Krass!",
+          "answer": "Wow! Crazy!"
+        },
+        {
+          "id": "lis_ach_so",
+          "prompt": "Ach so!",
+          "answer": "Oh, I see!"
+        },
+        {
+          "id": "lis_mal_sehen",
+          "prompt": "Mal sehen.",
+          "answer": "We'll see."
+        },
+        {
+          "id": "lis_echt",
+          "prompt": "Echt?",
+          "answer": "Really?"
+        },
+        {
+          "id": "lis_keine_ahnung_b2",
+          "prompt": "Null Ahnung.",
+          "answer": "No idea at all."
+        },
+        {
+          "id": "lis_passt",
+          "prompt": "Passt schon.",
+          "answer": "It's fine."
+        },
+        {
+          "id": "lis_geht_klar",
+          "prompt": "Geht klar.",
+          "answer": "Will do."
+        },
+        {
+          "id": "lis_ich_bin_platt",
+          "prompt": "Ich bin total platt.",
+          "answer": "I'm completely knackered."
+        }
+      ]
+    },
+    {
+      "id": "lis_c1",
+      "title": "Fast Speech",
+      "description": "Spoken contractions. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_hasse",
+          "prompt": "Hasse mal ’n Euro?",
+          "answer": "Have you got a euro? (hast du mal einen)"
+        },
+        {
+          "id": "lis_weisste",
+          "prompt": "Weißte was?",
+          "answer": "You know what? (weißt du)"
+        },
+        {
+          "id": "lis_haste",
+          "prompt": "Haste Zeit?",
+          "answer": "Got time? (hast du)"
+        },
+        {
+          "id": "lis_gehts_noch",
+          "prompt": "Geht’s noch?",
+          "answer": "Are you out of your mind?"
+        },
+        {
+          "id": "lis_nix",
+          "prompt": "Nix da!",
+          "answer": "No way! (nichts)"
+        },
+        {
+          "id": "lis_isso",
+          "prompt": "Is’ so.",
+          "answer": "That's how it is. (ist es so)"
+        },
+        {
+          "id": "lis_kannste",
+          "prompt": "Kannste vergessen.",
+          "answer": "Forget it. (kannst du)"
+        },
+        {
+          "id": "lis_ne",
+          "prompt": "Gut, ne?",
+          "answer": "Good, right? (nicht)"
+        },
+        {
+          "id": "lis_was_n_los",
+          "prompt": "Was’n los?",
+          "answer": "What's up? (was ist denn)"
+        },
+        {
+          "id": "lis_mach_ma",
+          "prompt": "Mach ma’ langsam.",
+          "answer": "Slow down a bit. (mal)"
+        }
+      ]
+    }
+  ]
+}

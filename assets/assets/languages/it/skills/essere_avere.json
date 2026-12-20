@@ -1,0 +1,337 @@
+{
+  "id": "essere_avere",
+  "name": "Essere and Avere",
+  "concept": "To be and to have",
+  "description": "The two verbs everything else is built on: sono, sei, è; ho, hai, ha. And c'è: there is.",
+  "icon": "verb",
+  "color": "#9B7EDE",
+  "requires": {
+    "articles": 6
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Existent",
+      "label": "Title: Existent"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Owner",
+      "label": "Title: Owner"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Being",
+      "label": "Title: Master of Being"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "ea_essere",
+      "title": "essere",
+      "description": "I am, you are. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "ea_sono",
+          "prompt": "I am",
+          "answer": "io sono",
+          "audio": "io sono",
+          "example": "Io sono stanco.",
+          "exampleMeaning": "I'm tired.",
+          "cloze": "Io [sono] stanco.",
+          "clozeOptions": [
+            "sei",
+            "è"
+          ],
+          "clozeMeaning": "I'm tired."
+        },
+        {
+          "id": "ea_sei",
+          "prompt": "you are (tu)",
+          "answer": "tu sei",
+          "audio": "tu sei",
+          "example": "Tu sei gentile.",
+          "exampleMeaning": "You're kind.",
+          "cloze": "Tu [sei] gentile.",
+          "clozeOptions": [
+            "sono",
+            "siete"
+          ],
+          "clozeMeaning": "You're kind."
+        },
+        {
+          "id": "ea_e",
+          "prompt": "he is",
+          "answer": "lui è",
+          "audio": "lui è",
+          "meaning": "è with an accent: is; e: and",
+          "example": "Lui è medico.",
+          "exampleMeaning": "He's a doctor.",
+          "cloze": "Lui [è] medico.",
+          "clozeOptions": [
+            "e",
+            "ha"
+          ],
+          "clozeMeaning": "He's a doctor."
+        },
+        {
+          "id": "ea_siamo",
+          "prompt": "we are",
+          "answer": "noi siamo",
+          "audio": "noi siamo",
+          "example": "Siamo in ritardo.",
+          "exampleMeaning": "We're late.",
+          "cloze": "[Siamo] in ritardo.",
+          "clozeOptions": [
+            "Sono",
+            "Siete"
+          ],
+          "clozeMeaning": "We're late."
+        },
+        {
+          "id": "ea_siete",
+          "prompt": "you are (you all)",
+          "answer": "voi siete",
+          "audio": "voi siete",
+          "example": "Siete italiani?",
+          "exampleMeaning": "Are you Italian?",
+          "cloze": "[Siete] italiani?",
+          "clozeOptions": [
+            "Siamo",
+            "Sono"
+          ],
+          "clozeMeaning": "Are you Italian?"
+        },
+        {
+          "id": "ea_c_e",
+          "prompt": "there is",
+          "answer": "c'è",
+          "audio": "c'è",
+          "meaning": "ci + è; plural: ci sono",
+          "example": "C'è un problema.",
+          "exampleMeaning": "There's a problem.",
+          "cloze": "[C'è] un problema.",
+          "clozeOptions": [
+            "Ci sono",
+            "È"
+          ],
+          "clozeMeaning": "There's a problem."
+        }
+      ]
+    },
+    {
+      "id": "ea_avere",
+      "title": "avere",
+      "description": "I have, you have. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "ea_ho",
+          "prompt": "I have",
+          "answer": "io ho",
+          "audio": "io ho",
+          "meaning": "the h is silent",
+          "example": "Ho due fratelli.",
+          "exampleMeaning": "I have two brothers.",
+          "cloze": "[Ho] due fratelli.",
+          "clozeOptions": [
+            "Hai",
+            "Ha"
+          ],
+          "clozeMeaning": "I have two brothers."
+        },
+        {
+          "id": "ea_hai",
+          "prompt": "you have (tu)",
+          "answer": "tu hai",
+          "audio": "tu hai",
+          "example": "Hai tempo?",
+          "exampleMeaning": "Do you have time?",
+          "cloze": "[Hai] tempo?",
+          "clozeOptions": [
+            "Ho",
+            "Avete"
+          ],
+          "clozeMeaning": "Do you have time?"
+        },
+        {
+          "id": "ea_ha",
+          "prompt": "she has",
+          "answer": "lei ha",
+          "audio": "lei ha",
+          "example": "Lei ha una macchina rossa.",
+          "exampleMeaning": "She has a red car.",
+          "cloze": "Lei [ha] una macchina rossa.",
+          "clozeOptions": [
+            "a",
+            "hai"
+          ],
+          "clozeMeaning": "She has a red car."
+        },
+        {
+          "id": "ea_abbiamo",
+          "prompt": "we have",
+          "answer": "noi abbiamo",
+          "audio": "noi abbiamo",
+          "example": "Abbiamo fame.",
+          "exampleMeaning": "We're hungry.",
+          "cloze": "[Abbiamo] fame.",
+          "clozeOptions": [
+            "Avete",
+            "Hanno"
+          ],
+          "clozeMeaning": "We're hungry."
+        },
+        {
+          "id": "ea_hanno",
+          "prompt": "they have",
+          "answer": "loro hanno",
+          "audio": "loro hanno",
+          "example": "Hanno tre figli.",
+          "exampleMeaning": "They have three children.",
+          "cloze": "[Hanno] tre figli.",
+          "clozeOptions": [
+            "Hai",
+            "Abbiamo"
+          ],
+          "clozeMeaning": "They have three children."
+        },
+        {
+          "id": "ea_anni",
+          "prompt": "I'm … years old",
+          "answer": "ho … anni",
+          "audio": "ho … anni",
+          "meaning": "Italian \"has\" years",
+          "example": "Ho trent'anni.",
+          "exampleMeaning": "I'm thirty.",
+          "cloze": "[Ho] trent'anni.",
+          "clozeOptions": [
+            "Sono",
+            "Faccio"
+          ],
+          "clozeMeaning": "I'm thirty."
+        }
+      ]
+    },
+    {
+      "id": "ea_describe",
+      "title": "Describing People",
+      "description": "Adjectives. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "ea_grande",
+          "prompt": "grande",
+          "answer": "big; great"
+        },
+        {
+          "id": "ea_piccolo",
+          "prompt": "piccolo",
+          "answer": "small"
+        },
+        {
+          "id": "ea_vecchio",
+          "prompt": "vecchio",
+          "answer": "old"
+        },
+        {
+          "id": "ea_giovane",
+          "prompt": "giovane",
+          "answer": "young"
+        },
+        {
+          "id": "ea_simpatico",
+          "prompt": "simpatico",
+          "answer": "nice; likeable"
+        },
+        {
+          "id": "ea_stanco",
+          "prompt": "stanco",
+          "answer": "tired"
+        },
+        {
+          "id": "ea_felice",
+          "prompt": "felice",
+          "answer": "happy"
+        },
+        {
+          "id": "ea_malato",
+          "prompt": "malato",
+          "answer": "ill"
+        }
+      ]
+    }
+  ]
+}

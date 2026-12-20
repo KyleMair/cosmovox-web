@@ -1,0 +1,394 @@
+{
+  "id": "particles",
+  "name": "Particles and Tone",
+  "concept": "doch, ja, mal, halt, eben; er soll reich sein",
+  "description": "Tiny words that carry the tone of spoken German, and modal verbs that report rumours and claims.",
+  "icon": "speech",
+  "color": "#6D597A",
+  "requires": {
+    "indirect": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Mood Reader",
+      "label": "Title: Mood Reader"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Native Ear",
+      "label": "Title: Native Ear"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Tone",
+      "label": "Title: Master of Tone"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "prt_modal",
+      "title": "Modal Particles",
+      "description": "doch, ja, mal, halt. (C1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "prt_doch",
+          "prompt": "go on; do (encouraging)",
+          "answer": "doch",
+          "audio": "doch",
+          "meaning": "doch softens and urges",
+          "example": "Komm doch mit!",
+          "exampleMeaning": "Do come along!",
+          "cloze": "Komm [doch] mit!",
+          "clozeOptions": [
+            "ja",
+            "halt"
+          ],
+          "clozeMeaning": "Do come along!"
+        },
+        {
+          "id": "prt_ja",
+          "prompt": "as you know; surely",
+          "answer": "ja",
+          "audio": "ja",
+          "meaning": "ja: something both know",
+          "example": "Das weißt du ja.",
+          "exampleMeaning": "You know that, of course.",
+          "cloze": "Das weißt du [ja].",
+          "clozeOptions": [
+            "mal",
+            "denn"
+          ],
+          "clozeMeaning": "You know that, of course."
+        },
+        {
+          "id": "prt_mal",
+          "prompt": "just (softening)",
+          "answer": "mal",
+          "audio": "mal",
+          "meaning": "mal makes a request casual",
+          "example": "Kannst du mal kurz kommen?",
+          "exampleMeaning": "Could you come here a sec?",
+          "cloze": "Kannst du [mal] kurz kommen?",
+          "clozeOptions": [
+            "doch",
+            "eben"
+          ],
+          "clozeMeaning": "Could you come here a sec?"
+        },
+        {
+          "id": "prt_halt",
+          "prompt": "that's just how it is",
+          "answer": "halt",
+          "audio": "halt",
+          "meaning": "halt (south) / eben (north): resigned",
+          "example": "Das ist halt so.",
+          "exampleMeaning": "That's just the way it is.",
+          "cloze": "Das ist [halt] so.",
+          "clozeOptions": [
+            "ja",
+            "mal"
+          ],
+          "clozeMeaning": "That's just the way it is."
+        },
+        {
+          "id": "prt_denn",
+          "prompt": "then; anyway (in questions)",
+          "answer": "denn",
+          "audio": "denn",
+          "meaning": "denn makes a question friendly or curious",
+          "example": "Was ist denn los?",
+          "exampleMeaning": "What's the matter, then?",
+          "cloze": "Was ist [denn] los?",
+          "clozeOptions": [
+            "doch",
+            "halt"
+          ],
+          "clozeMeaning": "What's the matter, then?"
+        },
+        {
+          "id": "prt_ja_wirklich",
+          "prompt": "really (exclamation)",
+          "answer": "ja wirklich",
+          "audio": "ja wirklich",
+          "example": "Das ist ja wirklich toll!",
+          "exampleMeaning": "That's really great!",
+          "cloze": "Das ist [ja] wirklich toll!",
+          "clozeOptions": [
+            "denn",
+            "mal"
+          ],
+          "clozeMeaning": "That's really great!"
+        }
+      ]
+    },
+    {
+      "id": "prt_subjective",
+      "title": "Rumours and Claims",
+      "description": "soll, will, muss, dürfte. (C1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "prt_soll",
+          "prompt": "he is said to be rich",
+          "answer": "er soll reich sein",
+          "audio": "er soll reich sein",
+          "meaning": "sollen: others say so",
+          "example": "Er soll sehr reich sein.",
+          "exampleMeaning": "He's said to be very rich.",
+          "cloze": "Er [soll] sehr reich sein.",
+          "clozeOptions": [
+            "will",
+            "muss"
+          ],
+          "clozeMeaning": "He's said to be very rich."
+        },
+        {
+          "id": "prt_will",
+          "prompt": "she claims to have seen",
+          "answer": "sie will … gesehen haben",
+          "audio": "sie will … gesehen haben",
+          "meaning": "wollen: the person claims it",
+          "example": "Sie will ein UFO gesehen haben.",
+          "exampleMeaning": "She claims to have seen a UFO.",
+          "cloze": "Sie [will] ein UFO gesehen haben.",
+          "clozeOptions": [
+            "soll",
+            "darf"
+          ],
+          "clozeMeaning": "She claims to have seen a UFO."
+        },
+        {
+          "id": "prt_muss",
+          "prompt": "must have been",
+          "answer": "muss … gewesen sein",
+          "audio": "muss … gewesen sein",
+          "meaning": "müssen: I am sure",
+          "example": "Das muss schwer gewesen sein.",
+          "exampleMeaning": "That must have been hard.",
+          "cloze": "Das [muss] schwer gewesen sein.",
+          "clozeOptions": [
+            "soll",
+            "will"
+          ],
+          "clozeMeaning": "That must have been hard."
+        },
+        {
+          "id": "prt_duerfte",
+          "prompt": "is likely to",
+          "answer": "dürfte",
+          "audio": "dürfte",
+          "meaning": "dürfte: probably",
+          "example": "Das dürfte kein Problem sein.",
+          "exampleMeaning": "That's unlikely to be a problem.",
+          "cloze": "Das [dürfte] kein Problem sein.",
+          "clozeOptions": [
+            "darf",
+            "durfte"
+          ],
+          "clozeMeaning": "That's unlikely to be a problem."
+        },
+        {
+          "id": "prt_kann_nicht",
+          "prompt": "can't be",
+          "answer": "kann nicht … sein",
+          "audio": "kann nicht … sein",
+          "example": "Das kann nicht wahr sein!",
+          "exampleMeaning": "That can't be true!",
+          "cloze": "Das [kann] nicht wahr sein!",
+          "clozeOptions": [
+            "muss",
+            "will"
+          ],
+          "clozeMeaning": "That can't be true!"
+        },
+        {
+          "id": "prt_mag",
+          "prompt": "may well be",
+          "answer": "mag … sein",
+          "audio": "mag … sein",
+          "meaning": "mögen: concession",
+          "example": "Das mag sein, aber ich glaube es nicht.",
+          "exampleMeaning": "That may be, but I don't believe it.",
+          "cloze": "Das [mag] sein, aber ich glaube es nicht.",
+          "clozeOptions": [
+            "soll",
+            "will"
+          ],
+          "clozeMeaning": "That may be, but I don't believe it."
+        }
+      ]
+    },
+    {
+      "id": "prt_fillers",
+      "title": "Spoken Signals",
+      "description": "Na ja, eben, schon. (C1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "prt_na_ja",
+          "prompt": "well …",
+          "answer": "na ja",
+          "audio": "na ja",
+          "example": "Na ja, das Essen war nicht schlecht.",
+          "exampleMeaning": "Well, the food wasn't bad.",
+          "cloze": "[Na] ja, das Essen war nicht schlecht.",
+          "clozeOptions": [
+            "Ach",
+            "So"
+          ],
+          "clozeMeaning": "Well, the food wasn't bad."
+        },
+        {
+          "id": "prt_eben",
+          "prompt": "exactly; precisely",
+          "answer": "eben",
+          "audio": "eben",
+          "meaning": "as an answer: eben!",
+          "example": "Eben! Das sage ich doch.",
+          "exampleMeaning": "Exactly! That's what I'm saying.",
+          "cloze": "[Eben]! Das sage ich doch.",
+          "clozeOptions": [
+            "Halt",
+            "Mal"
+          ],
+          "clozeMeaning": "Exactly! That's what I'm saying."
+        },
+        {
+          "id": "prt_schon",
+          "prompt": "sure enough; it will (reassuring)",
+          "answer": "schon",
+          "audio": "schon",
+          "meaning": "schon: reassurance",
+          "example": "Das wird schon klappen.",
+          "exampleMeaning": "It'll work out, you'll see.",
+          "cloze": "Das wird [schon] klappen.",
+          "clozeOptions": [
+            "noch",
+            "doch"
+          ],
+          "clozeMeaning": "It'll work out, you'll see."
+        },
+        {
+          "id": "prt_ruhig",
+          "prompt": "go ahead (permission)",
+          "answer": "ruhig",
+          "audio": "ruhig",
+          "meaning": "ruhig: feel free",
+          "example": "Du kannst ruhig fragen.",
+          "exampleMeaning": "Feel free to ask.",
+          "cloze": "Du kannst [ruhig] fragen.",
+          "clozeOptions": [
+            "still",
+            "halt"
+          ],
+          "clozeMeaning": "Feel free to ask."
+        },
+        {
+          "id": "prt_bloss",
+          "prompt": "just; whatever you do",
+          "answer": "bloß",
+          "audio": "bloß",
+          "meaning": "bloß/nur: warning",
+          "example": "Mach das bloß nicht!",
+          "exampleMeaning": "Whatever you do, don't do that!",
+          "cloze": "Mach das [bloß] nicht!",
+          "clozeOptions": [
+            "doch",
+            "mal"
+          ],
+          "clozeMeaning": "Whatever you do, don't do that!"
+        },
+        {
+          "id": "prt_etwa",
+          "prompt": "by any chance (surprised question)",
+          "answer": "etwa",
+          "audio": "etwa",
+          "example": "Bist du etwa schon fertig?",
+          "exampleMeaning": "Don't tell me you're already finished?",
+          "cloze": "Bist du [etwa] schon fertig?",
+          "clozeOptions": [
+            "denn",
+            "halt"
+          ],
+          "clozeMeaning": "Don't tell me you're already finished?"
+        }
+      ]
+    }
+  ]
+}

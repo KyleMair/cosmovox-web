@@ -1,0 +1,405 @@
+{
+  "id": "sounds",
+  "name": "Sounds",
+  "concept": "Letters, sounds and stress",
+  "description": "Spanish is spelled the way it sounds. Learn the five pure vowels, the letters that differ from English, and where the stress falls.",
+  "icon": "alphabet",
+  "color": "#E0A84F",
+  "requires": {},
+  "instructions": {
+    "choice": "What sound does this make?",
+    "reverse_choice": "Which letter makes this sound?",
+    "listen_choice": "Which word did you hear?",
+    "speak": "Read this word aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Vowel Voyager",
+      "label": "Title: Vowel Voyager"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Sound Sculptor",
+      "label": "Title: Sound Sculptor"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2,500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Sounds",
+      "label": "Title: Master of Sounds"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "snd_vowels",
+      "title": "Five Pure Vowels",
+      "description": "A, e, i, o, u: short, clear and always the same. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "snd_a",
+          "prompt": "a",
+          "answer": "ah",
+          "hint": "a as in \"father\"",
+          "example": "casa",
+          "exampleMeaning": "house",
+          "audio": "casa"
+        },
+        {
+          "id": "snd_e",
+          "prompt": "e",
+          "answer": "eh",
+          "hint": "e as in \"bet\"",
+          "example": "mesa",
+          "exampleMeaning": "table",
+          "audio": "mesa"
+        },
+        {
+          "id": "snd_i",
+          "prompt": "i",
+          "answer": "ee",
+          "hint": "i as in \"machine\"",
+          "example": "libro",
+          "exampleMeaning": "book",
+          "audio": "libro"
+        },
+        {
+          "id": "snd_o",
+          "prompt": "o",
+          "answer": "oh",
+          "hint": "o as in \"more\", never \"oh-oo\"",
+          "example": "todo",
+          "exampleMeaning": "everything",
+          "audio": "todo"
+        },
+        {
+          "id": "snd_u",
+          "prompt": "u",
+          "answer": "oo",
+          "hint": "u as in \"rule\"",
+          "example": "luna",
+          "exampleMeaning": "moon",
+          "audio": "luna"
+        },
+        {
+          "id": "snd_y_end",
+          "prompt": "y (at the end)",
+          "answer": "ee (like i)",
+          "hint": "y alone or at a word's end sounds like i",
+          "example": "muy",
+          "exampleMeaning": "very",
+          "audio": "muy"
+        },
+        {
+          "id": "snd_ue",
+          "prompt": "ue",
+          "answer": "weh",
+          "hint": "two vowels glide together",
+          "example": "bueno",
+          "exampleMeaning": "good",
+          "audio": "bueno"
+        },
+        {
+          "id": "snd_ie",
+          "prompt": "ie",
+          "answer": "yeh",
+          "hint": "two vowels glide together",
+          "example": "tiene",
+          "exampleMeaning": "has",
+          "audio": "tiene"
+        }
+      ]
+    },
+    {
+      "id": "snd_consonants",
+      "title": "Letters That Differ",
+      "description": "ñ, ll, j, h, rr: the letters that trip up English speakers. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "snd_enye",
+          "prompt": "ñ",
+          "answer": "ny",
+          "hint": "ny as in \"canyon\"",
+          "example": "año",
+          "exampleMeaning": "year",
+          "audio": "año"
+        },
+        {
+          "id": "snd_ll",
+          "prompt": "ll",
+          "answer": "y",
+          "hint": "y as in \"yes\" in most of Latin America",
+          "example": "llama",
+          "exampleMeaning": "flame; llama",
+          "audio": "llama"
+        },
+        {
+          "id": "snd_j",
+          "prompt": "j",
+          "answer": "h (rough)",
+          "hint": "a breathy h from the throat",
+          "example": "jugo",
+          "exampleMeaning": "juice",
+          "audio": "jugo"
+        },
+        {
+          "id": "snd_h",
+          "prompt": "h",
+          "answer": "silent",
+          "hint": "h is never pronounced",
+          "example": "hola",
+          "exampleMeaning": "hello",
+          "audio": "hola"
+        },
+        {
+          "id": "snd_rr",
+          "prompt": "rr",
+          "answer": "rolled r",
+          "hint": "a trilled r, several taps of the tongue",
+          "example": "perro",
+          "exampleMeaning": "dog",
+          "audio": "perro"
+        },
+        {
+          "id": "snd_r",
+          "prompt": "r (between vowels)",
+          "answer": "tapped r",
+          "hint": "one quick tap, like tt in \"butter\"",
+          "example": "pero",
+          "exampleMeaning": "but",
+          "audio": "pero"
+        },
+        {
+          "id": "snd_v",
+          "prompt": "v",
+          "answer": "b",
+          "hint": "v and b sound the same",
+          "example": "vaca",
+          "exampleMeaning": "cow",
+          "audio": "vaca"
+        },
+        {
+          "id": "snd_z",
+          "prompt": "z",
+          "answer": "s",
+          "hint": "like s in Latin America",
+          "example": "zapato",
+          "exampleMeaning": "shoe",
+          "audio": "zapato"
+        }
+      ]
+    },
+    {
+      "id": "snd_spelling",
+      "title": "C, G and Qu",
+      "description": "The letters that change before e and i. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "snd_ca",
+          "prompt": "ca, co, cu",
+          "answer": "k",
+          "hint": "hard c before a, o, u",
+          "example": "cama",
+          "exampleMeaning": "bed",
+          "audio": "cama"
+        },
+        {
+          "id": "snd_ce",
+          "prompt": "ce, ci",
+          "answer": "s (soft c)",
+          "hint": "soft c before e, i",
+          "example": "cena",
+          "exampleMeaning": "dinner",
+          "audio": "cena"
+        },
+        {
+          "id": "snd_que",
+          "prompt": "que, qui",
+          "answer": "keh, kee",
+          "hint": "qu sounds like k; the u is silent",
+          "example": "queso",
+          "exampleMeaning": "cheese",
+          "audio": "queso"
+        },
+        {
+          "id": "snd_ga",
+          "prompt": "ga, go, gu",
+          "answer": "g as in \"go\"",
+          "hint": "hard g before a, o, u",
+          "example": "gato",
+          "exampleMeaning": "cat",
+          "audio": "gato"
+        },
+        {
+          "id": "snd_ge",
+          "prompt": "ge, gi",
+          "answer": "heh, hee",
+          "hint": "g before e, i sounds like j",
+          "example": "gente",
+          "exampleMeaning": "people",
+          "audio": "gente"
+        },
+        {
+          "id": "snd_gue",
+          "prompt": "gue, gui",
+          "answer": "geh, gee",
+          "hint": "the u is silent and keeps the g hard",
+          "example": "guitarra",
+          "exampleMeaning": "guitar",
+          "audio": "guitarra"
+        },
+        {
+          "id": "snd_ch",
+          "prompt": "ch",
+          "answer": "ch as in \"church\"",
+          "hint": "same as English",
+          "example": "chico",
+          "exampleMeaning": "boy",
+          "audio": "chico"
+        }
+      ]
+    },
+    {
+      "id": "snd_stress",
+      "title": "Where the Stress Falls",
+      "description": "One rule and one mark: the accent. (A1)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "snd_st_vowel",
+          "prompt": "casa",
+          "answer": "CA-sa",
+          "hint": "ends in a vowel, n or s: stress the second-to-last syllable",
+          "example": "casa",
+          "exampleMeaning": "house",
+          "audio": "casa"
+        },
+        {
+          "id": "snd_st_cons",
+          "prompt": "hablar",
+          "answer": "ha-BLAR",
+          "hint": "ends in another consonant: stress the last syllable",
+          "example": "hablar",
+          "exampleMeaning": "to speak",
+          "audio": "hablar"
+        },
+        {
+          "id": "snd_st_mark",
+          "prompt": "café",
+          "answer": "ca-FÉ",
+          "hint": "an accent mark overrides the rule",
+          "example": "café",
+          "exampleMeaning": "coffee",
+          "audio": "café"
+        },
+        {
+          "id": "snd_st_n",
+          "prompt": "joven",
+          "answer": "JO-ven",
+          "hint": "ends in n: second-to-last syllable",
+          "example": "joven",
+          "exampleMeaning": "young",
+          "audio": "joven"
+        },
+        {
+          "id": "snd_st_cion",
+          "prompt": "canción",
+          "answer": "can-CIÓN",
+          "hint": "the mark puts the stress on the end",
+          "example": "canción",
+          "exampleMeaning": "song",
+          "audio": "canción"
+        },
+        {
+          "id": "snd_st_arbol",
+          "prompt": "árbol",
+          "answer": "ÁR-bol",
+          "hint": "ends in l, so normally ar-BOL: the mark moves it",
+          "example": "árbol",
+          "exampleMeaning": "tree",
+          "audio": "árbol"
+        },
+        {
+          "id": "snd_st_si",
+          "prompt": "sí / si",
+          "answer": "yes / if",
+          "hint": "the mark can tell two words apart",
+          "example": "sí",
+          "exampleMeaning": "yes",
+          "audio": "sí"
+        },
+        {
+          "id": "snd_st_el",
+          "prompt": "él / el",
+          "answer": "he / the",
+          "hint": "the mark can tell two words apart",
+          "example": "él",
+          "exampleMeaning": "he",
+          "audio": "él"
+        }
+      ]
+    }
+  ]
+}

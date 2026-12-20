@@ -1,0 +1,311 @@
+{
+  "id": "reflexive",
+  "name": "Reflexive Verbs",
+  "concept": "Se lever, s'appeler, se souvenir",
+  "description": "Verbs that act on yourself: je me lève, I get up. The pronoun changes with the person: me, te, se, nous, vous, se.",
+  "icon": "verb",
+  "color": "#F2A7B8",
+  "requires": {
+    "present": 6
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Early Riser",
+      "label": "Title: Early Riser"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Self-Starter",
+      "label": "Title: Self-Starter"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Reflexives",
+      "label": "Title: Master of Reflexives"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "ref_routine",
+      "title": "Daily Routine",
+      "description": "Je me lève, je me douche. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "ref_je_me_leve",
+          "prompt": "I get up",
+          "answer": "je me lève",
+          "audio": "je me lève",
+          "example": "Je me lève à sept heures.",
+          "exampleMeaning": "I get up at seven.",
+          "cloze": "Je [me] lève à sept heures.",
+          "clozeOptions": [
+            "te",
+            "se"
+          ],
+          "clozeMeaning": "I get up at seven."
+        },
+        {
+          "id": "ref_tu_te_reveilles",
+          "prompt": "you wake up",
+          "answer": "tu te réveilles",
+          "audio": "tu te réveilles",
+          "example": "Tu te réveilles tôt ?",
+          "exampleMeaning": "Do you wake up early?",
+          "cloze": "Tu [te] réveilles tôt ?",
+          "clozeOptions": [
+            "me",
+            "se"
+          ],
+          "clozeMeaning": "Do you wake up early?"
+        },
+        {
+          "id": "ref_il_se_douche",
+          "prompt": "he showers",
+          "answer": "il se douche",
+          "audio": "il se douche",
+          "example": "Il se douche le matin.",
+          "exampleMeaning": "He showers in the morning.",
+          "cloze": "Il [se] douche le matin.",
+          "clozeOptions": [
+            "me",
+            "te"
+          ],
+          "clozeMeaning": "He showers in the morning."
+        },
+        {
+          "id": "ref_nous_nous_habillons",
+          "prompt": "we get dressed",
+          "answer": "nous nous habillons",
+          "audio": "nous nous habillons",
+          "example": "Nous nous habillons vite.",
+          "exampleMeaning": "We get dressed quickly.",
+          "cloze": "Nous [nous] habillons vite.",
+          "clozeOptions": [
+            "vous",
+            "se"
+          ],
+          "clozeMeaning": "We get dressed quickly."
+        },
+        {
+          "id": "ref_vous_vous_couchez",
+          "prompt": "you go to bed",
+          "answer": "vous vous couchez",
+          "audio": "vous vous couchez",
+          "example": "Vous vous couchez tard ?",
+          "exampleMeaning": "Do you go to bed late?",
+          "cloze": "Vous [vous] couchez tard ?",
+          "clozeOptions": [
+            "nous",
+            "se"
+          ],
+          "clozeMeaning": "Do you go to bed late?"
+        },
+        {
+          "id": "ref_ils_se_reposent",
+          "prompt": "they rest",
+          "answer": "ils se reposent",
+          "audio": "ils se reposent",
+          "meaning": "se reposer: to rest",
+          "example": "Le dimanche, ils se reposent.",
+          "exampleMeaning": "On Sundays they rest.",
+          "cloze": "Le dimanche, ils [se] reposent.",
+          "clozeOptions": [
+            "me",
+            "nous"
+          ],
+          "clozeMeaning": "On Sundays they rest."
+        },
+        {
+          "id": "ref_je_m_appelle",
+          "prompt": "my name is",
+          "answer": "je m'appelle",
+          "audio": "je m'appelle",
+          "meaning": "me becomes m' before a vowel",
+          "example": "Je m'appelle Paul.",
+          "exampleMeaning": "My name's Paul.",
+          "cloze": "Je [m']appelle Paul.",
+          "clozeOptions": [
+            "t'",
+            "s'"
+          ],
+          "clozeMeaning": "My name's Paul."
+        }
+      ]
+    },
+    {
+      "id": "ref_more",
+      "title": "Feelings and Memory",
+      "description": "Se souvenir, s'amuser, se dépêcher. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "ref_je_me_souviens",
+          "prompt": "I remember",
+          "answer": "je me souviens",
+          "audio": "je me souviens",
+          "example": "Je me souviens de toi.",
+          "exampleMeaning": "I remember you.",
+          "cloze": "Je me [souviens] de toi.",
+          "clozeOptions": [
+            "rappelle de",
+            "souvient"
+          ],
+          "clozeMeaning": "I remember you."
+        },
+        {
+          "id": "ref_on_s_amuse",
+          "prompt": "we're having fun",
+          "answer": "on s'amuse bien",
+          "audio": "on s'amuse bien",
+          "example": "On s'amuse bien ici !",
+          "exampleMeaning": "We're having a great time here!",
+          "cloze": "On [s']amuse bien ici !",
+          "clozeOptions": [
+            "m'",
+            "t'"
+          ],
+          "clozeMeaning": "We're having a great time here!"
+        },
+        {
+          "id": "ref_depeche_toi",
+          "prompt": "hurry up",
+          "answer": "dépêche-toi",
+          "audio": "dépêche-toi",
+          "meaning": "command: the pronoun goes after",
+          "example": "Dépêche-toi, on est en retard !",
+          "exampleMeaning": "Hurry up, we're late!",
+          "cloze": "[Dépêche-toi], on est en retard !",
+          "clozeOptions": [
+            "Te dépêche",
+            "Dépêche-te"
+          ],
+          "clozeMeaning": "Hurry up, we're late!"
+        },
+        {
+          "id": "ref_ne_t_inquiete_pas",
+          "prompt": "don't worry",
+          "answer": "ne t'inquiète pas",
+          "audio": "ne t'inquiète pas",
+          "example": "Ne t'inquiète pas, ça va aller.",
+          "exampleMeaning": "Don't worry, it'll be fine.",
+          "cloze": "Ne [t']inquiète pas, ça va aller.",
+          "clozeOptions": [
+            "m'",
+            "s'"
+          ],
+          "clozeMeaning": "Don't worry, it'll be fine."
+        },
+        {
+          "id": "ref_je_me_suis_trompe",
+          "prompt": "I made a mistake",
+          "answer": "je me suis trompé",
+          "audio": "je me suis trompé",
+          "meaning": "reflexive verbs use être in the past",
+          "example": "Pardon, je me suis trompé.",
+          "exampleMeaning": "Sorry, I made a mistake.",
+          "cloze": "Pardon, je me [suis] trompé.",
+          "clozeOptions": [
+            "ai",
+            "est"
+          ],
+          "clozeMeaning": "Sorry, I made a mistake."
+        },
+        {
+          "id": "ref_elle_s_est_levee",
+          "prompt": "she got up",
+          "answer": "elle s'est levée",
+          "audio": "elle s'est levée",
+          "meaning": "the participle agrees: levée",
+          "example": "Elle s'est levée tard.",
+          "exampleMeaning": "She got up late.",
+          "cloze": "Elle s'est [levée] tard.",
+          "clozeOptions": [
+            "levé",
+            "lever"
+          ],
+          "clozeMeaning": "She got up late."
+        },
+        {
+          "id": "ref_ils_se_sont_rencontres",
+          "prompt": "they met",
+          "answer": "ils se sont rencontrés",
+          "audio": "ils se sont rencontrés",
+          "example": "Ils se sont rencontrés à Lyon.",
+          "exampleMeaning": "They met in Lyon.",
+          "cloze": "Ils se sont [rencontrés] à Lyon.",
+          "clozeOptions": [
+            "rencontré",
+            "rencontrer"
+          ],
+          "clozeMeaning": "They met in Lyon."
+        }
+      ]
+    }
+  ]
+}

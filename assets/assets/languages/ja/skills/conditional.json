@@ -1,0 +1,432 @@
+{
+  "id": "conditional",
+  "name": "If and When",
+  "concept": "たら, と, ば, なら",
+  "description": "Four ways to say if: たら (if/when, the all-rounder), と (whenever, always), ば (if — and \"the more… the more\"), なら (if that's the case).",
+  "icon": "motion",
+  "color": "#C9A13B",
+  "requires": {
+    "plain": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Planner",
+      "label": "Title: Planner"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Strategist",
+      "label": "Title: Strategist"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Ifs",
+      "label": "Title: Master of Ifs"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "cond_tara",
+      "title": "たら and と",
+      "description": "If, when, whenever. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jb1_tara",
+          "prompt": "if it rains",
+          "answer": "あめがふったら",
+          "audio": "あめがふったら",
+          "meaning": "た-form + ら: if or when, the most general",
+          "example": "あめがふったら、いきません。",
+          "exampleMeaning": "If it rains, I won't go.",
+          "cloze": "あめが[ふったら]、いきません。",
+          "clozeOptions": [
+            "ふって",
+            "ふった"
+          ],
+          "clozeMeaning": "If it rains, I won't go.",
+          "written": [
+            "雨が降ったら"
+          ]
+        },
+        {
+          "id": "jb1_tsuitara",
+          "prompt": "when I arrive",
+          "answer": "ついたら",
+          "audio": "ついたら",
+          "meaning": "たら: once it happens",
+          "example": "えきについたら、でんわします。",
+          "exampleMeaning": "I'll call when I get to the station.",
+          "cloze": "えきに[ついたら]、でんわします。",
+          "clozeOptions": [
+            "ついて",
+            "つく"
+          ],
+          "clozeMeaning": "I'll call when I get to the station.",
+          "written": [
+            "着いたら"
+          ]
+        },
+        {
+          "id": "jb1_to",
+          "prompt": "when you press",
+          "answer": "おすと",
+          "audio": "おすと",
+          "meaning": "dictionary form + と: whenever, always",
+          "example": "このボタンをおすと、ドアがあきます。",
+          "exampleMeaning": "When you press this button, the door opens.",
+          "cloze": "このボタンを[おすと]、ドアがあきます。",
+          "clozeOptions": [
+            "おして",
+            "おした"
+          ],
+          "clozeMeaning": "When you press this button, the door opens.",
+          "written": [
+            "押すと"
+          ]
+        },
+        {
+          "id": "jb1_massugu",
+          "prompt": "if you go straight on",
+          "answer": "まっすぐいくと",
+          "audio": "まっすぐいくと",
+          "meaning": "と gives directions",
+          "example": "まっすぐいくと、えきがあります。",
+          "exampleMeaning": "If you go straight on, there's the station.",
+          "cloze": "まっすぐ[いくと]、えきがあります。",
+          "clozeOptions": [
+            "いって",
+            "いった"
+          ],
+          "clozeMeaning": "If you go straight on, there's the station.",
+          "written": [
+            "真っ直ぐ行くと"
+          ]
+        },
+        {
+          "id": "jb1_tara_dou",
+          "prompt": "why don't you try it",
+          "answer": "やってみたらどうですか",
+          "audio": "やってみたらどうですか",
+          "meaning": "たらどうですか: a suggestion",
+          "example": "いちどやってみたらどうですか。",
+          "exampleMeaning": "Why don't you give it a try?",
+          "cloze": "いちど[やってみたら]どうですか。",
+          "clozeOptions": [
+            "やってみて",
+            "やってみる"
+          ],
+          "clozeMeaning": "Why don't you give it a try?"
+        },
+        {
+          "id": "jb1_kaettara",
+          "prompt": "when I got home (I found)",
+          "answer": "かえったら",
+          "audio": "かえったら",
+          "meaning": "たら + past: a discovery",
+          "example": "うちにかえったら、ねこがいなかった。",
+          "exampleMeaning": "When I got home, the cat wasn't there.",
+          "cloze": "うちに[かえったら]、ねこがいなかった。",
+          "clozeOptions": [
+            "かえって",
+            "かえる"
+          ],
+          "clozeMeaning": "When I got home, the cat wasn't there.",
+          "written": [
+            "帰ったら"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cond_ba",
+      "title": "ば and なら",
+      "description": "If, the more…, if that's so. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jb1_ikeba",
+          "prompt": "if you go",
+          "answer": "いけば",
+          "audio": "いけば",
+          "meaning": "う-verbs: u → e + ば",
+          "example": "はやくいけば、まにあいます。",
+          "exampleMeaning": "If you go early, you'll make it.",
+          "cloze": "はやく[いけば]、まにあいます。",
+          "clozeOptions": [
+            "いって",
+            "いった"
+          ],
+          "clozeMeaning": "If you go early, you'll make it.",
+          "written": [
+            "行けば"
+          ]
+        },
+        {
+          "id": "jb1_yasukereba",
+          "prompt": "if it's cheap",
+          "answer": "やすければ",
+          "audio": "やすければ",
+          "meaning": "い-adjectives: い → ければ",
+          "example": "やすければかいます。",
+          "exampleMeaning": "I'll buy it if it's cheap.",
+          "cloze": "[やすければ]かいます。",
+          "clozeOptions": [
+            "やすくて",
+            "やすい"
+          ],
+          "clozeMeaning": "I'll buy it if it's cheap.",
+          "written": [
+            "安ければ"
+          ]
+        },
+        {
+          "id": "jb1_sureba",
+          "prompt": "what should I do",
+          "answer": "どうすればいいですか",
+          "audio": "どうすればいいですか",
+          "meaning": "ばいい: what to do",
+          "example": "どうすればいいですか。",
+          "exampleMeaning": "What should I do?",
+          "cloze": "どう[すれば]いいですか。",
+          "clozeOptions": [
+            "して",
+            "した"
+          ],
+          "clozeMeaning": "What should I do?"
+        },
+        {
+          "id": "jb1_nara",
+          "prompt": "if it's (that)",
+          "answer": "なら",
+          "audio": "なら",
+          "meaning": "なら: if that's the case; as for",
+          "example": "きょうとにいくなら、きよみずでらがいいですよ。",
+          "exampleMeaning": "If you're going to Kyoto, Kiyomizu-dera is good.",
+          "cloze": "きょうとにいく[なら]、きよみずでらがいいですよ。",
+          "clozeOptions": [
+            "から",
+            "まで"
+          ],
+          "clozeMeaning": "If you're going to Kyoto, Kiyomizu-dera is good."
+        },
+        {
+          "id": "jb1_ikanakereba",
+          "prompt": "if we don't go",
+          "answer": "いかなければ",
+          "audio": "いかなければ",
+          "meaning": "ない → なければ",
+          "example": "いまいかなければ、おくれます。",
+          "exampleMeaning": "If we don't go now, we'll be late.",
+          "cloze": "いま[いかなければ]、おくれます。",
+          "clozeOptions": [
+            "いかないで",
+            "いかなくて"
+          ],
+          "clozeMeaning": "If we don't go now, we'll be late.",
+          "written": [
+            "行かなければ"
+          ]
+        },
+        {
+          "id": "jb1_ba_hodo",
+          "prompt": "the more you read",
+          "answer": "よめばよむほど",
+          "audio": "よめばよむほど",
+          "meaning": "ば…ほど: the more … the more",
+          "example": "よめばよむほどおもしろくなります。",
+          "exampleMeaning": "The more you read, the more interesting it gets.",
+          "cloze": "[よめば]よむほどおもしろくなります。",
+          "clozeOptions": [
+            "よんで",
+            "よんだら"
+          ],
+          "clozeMeaning": "The more you read, the more interesting it gets.",
+          "written": [
+            "読めば読むほど"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cond_b2",
+      "title": "Even If, Supposing, If Only",
+      "description": "ても, としたら, ばよかった. (B2)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jb2_temo",
+          "prompt": "even if it rains",
+          "answer": "あめがふっても",
+          "audio": "あめがふっても",
+          "meaning": "て-form + も: even if",
+          "example": "あめがふっても、しあいはあります。",
+          "exampleMeaning": "Even if it rains, the match is on.",
+          "cloze": "あめが[ふっても]、しあいはあります。",
+          "clozeOptions": [
+            "ふったら",
+            "ふれば"
+          ],
+          "clozeMeaning": "Even if it rains, the match is on.",
+          "written": [
+            "雨が降っても"
+          ]
+        },
+        {
+          "id": "jb2_ikura_temo",
+          "prompt": "no matter how hard I try",
+          "answer": "いくらがんばっても",
+          "audio": "いくらがんばっても",
+          "meaning": "いくら…ても: no matter how",
+          "example": "いくらがんばっても、うまくいきません。",
+          "exampleMeaning": "No matter how hard I try, it doesn't go well.",
+          "cloze": "いくら[がんばっても]、うまくいきません。",
+          "clozeOptions": [
+            "がんばれば",
+            "がんばったら"
+          ],
+          "clozeMeaning": "No matter how hard I try, it doesn't go well.",
+          "written": [
+            "いくら頑張っても"
+          ]
+        },
+        {
+          "id": "jb2_toshitara",
+          "prompt": "supposing",
+          "answer": "としたら",
+          "audio": "としたら",
+          "meaning": "としたら: supposing that",
+          "example": "もしいくとしたら、いつがいいですか。",
+          "exampleMeaning": "Supposing I go, when would be good?",
+          "cloze": "もしいく[としたら]、いつがいいですか。",
+          "clozeOptions": [
+            "ために",
+            "のに"
+          ],
+          "clozeMeaning": "Supposing I go, when would be good?"
+        },
+        {
+          "id": "jb2_ba_yokatta",
+          "prompt": "I should have gone",
+          "answer": "いけばよかった",
+          "audio": "いけばよかった",
+          "meaning": "ばよかった: regret",
+          "example": "わたしもいけばよかった。",
+          "exampleMeaning": "I wish I had gone too.",
+          "cloze": "わたしも[いけば]よかった。",
+          "clozeOptions": [
+            "いく",
+            "いかない"
+          ],
+          "clozeMeaning": "I wish I had gone too.",
+          "written": [
+            "行けばよかった"
+          ]
+        },
+        {
+          "id": "jb2_nakutemo",
+          "prompt": "you don't have to do",
+          "answer": "しなくてもいいです",
+          "audio": "しなくてもいいです",
+          "meaning": "なくてもいい: not necessary",
+          "example": "きょうはしゅくだいをしなくてもいいです。",
+          "exampleMeaning": "You don't have to do homework today.",
+          "cloze": "きょうはしゅくだいを[しなくても]いいです。",
+          "clozeOptions": [
+            "しないで",
+            "しなければ"
+          ],
+          "clozeMeaning": "You don't have to do homework today."
+        },
+        {
+          "id": "jb2_sae",
+          "prompt": "as long as there is",
+          "answer": "さえあれば",
+          "audio": "さえあれば",
+          "meaning": "さえ…ば: if only",
+          "example": "じかんさえあれば、なんでもできます。",
+          "exampleMeaning": "As long as there is time, anything is possible.",
+          "cloze": "じかん[さえ]あれば、なんでもできます。",
+          "clozeOptions": [
+            "しか",
+            "ばかり"
+          ],
+          "clozeMeaning": "As long as there is time, anything is possible."
+        }
+      ]
+    }
+  ]
+}

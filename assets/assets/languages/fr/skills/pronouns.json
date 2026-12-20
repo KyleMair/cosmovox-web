@@ -1,0 +1,313 @@
+{
+  "id": "pronouns",
+  "name": "Object Pronouns",
+  "concept": "Le, la, lui, leur, y, en",
+  "description": "Replace nouns to avoid repeating them. Object pronouns go before the verb: je le vois, I see him. Y replaces places, en replaces amounts.",
+  "icon": "cases",
+  "color": "#E07A9B",
+  "requires": {
+    "negation": 4
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Shortcut Finder",
+      "label": "Title: Shortcut Finder"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Pronoun Pilot",
+      "label": "Title: Pronoun Pilot"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Pronouns",
+      "label": "Title: Master of Pronouns"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pro_direct",
+      "title": "Le, La, Les, Lui, Leur",
+      "description": "Je le vois, je lui parle. (A2)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pro_je_le_vois",
+          "prompt": "I see him; I see it",
+          "answer": "je le vois",
+          "audio": "je le vois",
+          "meaning": "le before the verb",
+          "example": "Ton frère ? Je le vois demain.",
+          "exampleMeaning": "Your brother? I'm seeing him tomorrow.",
+          "cloze": "Ton frère ? Je [le] vois demain.",
+          "clozeOptions": [
+            "lui",
+            "la"
+          ],
+          "clozeMeaning": "Your brother? I'm seeing him tomorrow."
+        },
+        {
+          "id": "pro_je_la_connais",
+          "prompt": "I know her",
+          "answer": "je la connais",
+          "audio": "je la connais",
+          "example": "Marie ? Oui, je la connais.",
+          "exampleMeaning": "Marie? Yes, I know her.",
+          "cloze": "Marie ? Oui, je [la] connais.",
+          "clozeOptions": [
+            "le",
+            "lui"
+          ],
+          "clozeMeaning": "Marie? Yes, I know her."
+        },
+        {
+          "id": "pro_je_les_aime",
+          "prompt": "I love them",
+          "answer": "je les aime",
+          "audio": "je les aime",
+          "example": "Ces chansons ? Je les aime beaucoup.",
+          "exampleMeaning": "These songs? I love them.",
+          "cloze": "Ces chansons ? Je [les] aime beaucoup.",
+          "clozeOptions": [
+            "leur",
+            "la"
+          ],
+          "clozeMeaning": "These songs? I love them."
+        },
+        {
+          "id": "pro_je_lui_parle",
+          "prompt": "I talk to him; I talk to her",
+          "answer": "je lui parle",
+          "audio": "je lui parle",
+          "meaning": "lui: to him or to her",
+          "example": "Je lui parle tous les jours.",
+          "exampleMeaning": "I talk to her every day.",
+          "cloze": "Je [lui] parle tous les jours.",
+          "clozeOptions": [
+            "le",
+            "la"
+          ],
+          "clozeMeaning": "I talk to her every day."
+        },
+        {
+          "id": "pro_je_leur_ecris",
+          "prompt": "I write to them",
+          "answer": "je leur écris",
+          "audio": "je leur écris",
+          "example": "Je leur écris une lettre.",
+          "exampleMeaning": "I'm writing them a letter.",
+          "cloze": "Je [leur] écris une lettre.",
+          "clozeOptions": [
+            "les",
+            "lui"
+          ],
+          "clozeMeaning": "I'm writing them a letter."
+        },
+        {
+          "id": "pro_ne_le_dis_pas",
+          "prompt": "don't say it",
+          "answer": "ne le dis pas",
+          "audio": "ne le dis pas",
+          "example": "C'est un secret, ne le dis pas.",
+          "exampleMeaning": "It's a secret, don't tell.",
+          "cloze": "C'est un secret, ne [le] dis pas.",
+          "clozeOptions": [
+            "lui",
+            "en"
+          ],
+          "clozeMeaning": "It's a secret, don't tell."
+        },
+        {
+          "id": "pro_donne_le_moi",
+          "prompt": "give it to me",
+          "answer": "donne-le-moi",
+          "audio": "donne-le-moi",
+          "meaning": "positive command: pronouns after, moi instead of me",
+          "example": "Donne-le-moi, s'il te plaît.",
+          "exampleMeaning": "Give it to me, please.",
+          "cloze": "[Donne-le-moi], s'il te plaît.",
+          "clozeOptions": [
+            "Me le donne",
+            "Donne-moi-le"
+          ],
+          "clozeMeaning": "Give it to me, please."
+        }
+      ]
+    },
+    {
+      "id": "pro_y_en",
+      "title": "Y and En",
+      "description": "J'y vais, j'en veux. (A2)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "pro_j_y_vais",
+          "prompt": "I'm going (there)",
+          "answer": "j'y vais",
+          "audio": "j'y vais",
+          "meaning": "y: there, to it",
+          "example": "Le marché ? J'y vais ce matin.",
+          "exampleMeaning": "The market? I'm going there this morning.",
+          "cloze": "Le marché ? J'[y] vais ce matin.",
+          "clozeOptions": [
+            "en",
+            "le"
+          ],
+          "clozeMeaning": "The market? I'm going there this morning."
+        },
+        {
+          "id": "pro_on_y_va",
+          "prompt": "let's go",
+          "answer": "on y va",
+          "audio": "on y va",
+          "example": "Tu es prêt ? On y va !",
+          "exampleMeaning": "Ready? Let's go!",
+          "cloze": "Tu es prêt ? On [y] va !",
+          "clozeOptions": [
+            "en",
+            "le"
+          ],
+          "clozeMeaning": "Ready? Let's go!"
+        },
+        {
+          "id": "pro_j_en_veux",
+          "prompt": "I want some",
+          "answer": "j'en veux",
+          "audio": "j'en veux",
+          "meaning": "en: some of it, of them",
+          "example": "Du gâteau ? Oui, j'en veux bien.",
+          "exampleMeaning": "Cake? Yes, I would like some.",
+          "cloze": "Du gâteau ? Oui, j'[en] veux bien.",
+          "clozeOptions": [
+            "y",
+            "le"
+          ],
+          "clozeMeaning": "Cake? Yes, I would like some."
+        },
+        {
+          "id": "pro_j_en_ai_deux",
+          "prompt": "I have two (of them)",
+          "answer": "j'en ai deux",
+          "audio": "j'en ai deux",
+          "example": "Des frères ? J'en ai deux.",
+          "exampleMeaning": "Brothers? I have two.",
+          "cloze": "Des frères ? J'[en] ai deux.",
+          "clozeOptions": [
+            "y",
+            "les"
+          ],
+          "clozeMeaning": "Brothers? I have two."
+        },
+        {
+          "id": "pro_il_n_y_en_a_plus",
+          "prompt": "there isn't any left",
+          "answer": "il n'y en a plus",
+          "audio": "il n'y en a plus",
+          "example": "Du pain ? Il n'y en a plus.",
+          "exampleMeaning": "Bread? There isn't any left.",
+          "cloze": "Du pain ? Il n'y [en] a plus.",
+          "clozeOptions": [
+            "le",
+            "y"
+          ],
+          "clozeMeaning": "Bread? There isn't any left."
+        },
+        {
+          "id": "pro_j_y_pense",
+          "prompt": "I'm thinking about it",
+          "answer": "j'y pense",
+          "audio": "j'y pense",
+          "meaning": "penser à quelque chose → y penser",
+          "example": "Ton idée ? J'y pense.",
+          "exampleMeaning": "Your idea? I'm thinking about it.",
+          "cloze": "Ton idée ? J'[y] pense.",
+          "clozeOptions": [
+            "en",
+            "le"
+          ],
+          "clozeMeaning": "Your idea? I'm thinking about it."
+        },
+        {
+          "id": "pro_n_en_parle_pas",
+          "prompt": "don't talk about it",
+          "answer": "n'en parle pas",
+          "audio": "n'en parle pas",
+          "meaning": "parler de → en parler",
+          "example": "N'en parle pas à ta mère.",
+          "exampleMeaning": "Don't mention it to your mother.",
+          "cloze": "N'[en] parle pas à ta mère.",
+          "clozeOptions": [
+            "y",
+            "le"
+          ],
+          "clozeMeaning": "Don't mention it to your mother."
+        }
+      ]
+    }
+  ]
+}

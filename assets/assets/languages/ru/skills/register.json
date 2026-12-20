@@ -1,0 +1,489 @@
+{
+  "id": "register",
+  "name": "Formal Register",
+  "concept": "Official and academic Russian",
+  "description": "The connectors and set phrases of reports, essays and official Russian: тем не менее, в связи с, являться, осуществлять.",
+  "icon": "reading",
+  "color": "#B5838D",
+  "requires": {
+    "vocab_b2": 10,
+    "participles": 15
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Diplomat",
+      "label": "Title: Diplomat"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Orator",
+      "label": "Title: Orator"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Register",
+      "label": "Title: Master of Register"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "rc1_connectors",
+      "title": "Formal Connectors",
+      "description": "Следовательно, кроме того, в то же время. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rc1_sledovatelno",
+          "prompt": "consequently",
+          "answer": "следовательно",
+          "audio": "следовательно",
+          "example": "Расходы выросли; следовательно, выросли и цены.",
+          "exampleMeaning": "Costs rose; consequently, so did prices.",
+          "cloze": "Расходы выросли; [следовательно], выросли и цены.",
+          "clozeOptions": [
+            "кроме того",
+            "напротив"
+          ],
+          "clozeMeaning": "Costs rose; consequently, so did prices."
+        },
+        {
+          "id": "rc1_krome_togo",
+          "prompt": "furthermore",
+          "answer": "кроме того",
+          "audio": "кроме того",
+          "example": "Кроме того, будет продлён рабочий день.",
+          "exampleMeaning": "Furthermore, the working day will be extended.",
+          "cloze": "[Кроме того], будет продлён рабочий день.",
+          "clozeOptions": [
+            "Следовательно",
+            "Напротив"
+          ],
+          "clozeMeaning": "Furthermore, the working day will be extended."
+        },
+        {
+          "id": "rc1_naprotiv",
+          "prompt": "on the contrary",
+          "answer": "напротив",
+          "audio": "напротив",
+          "example": "Он не устал, напротив, он полон сил.",
+          "exampleMeaning": "He isn't tired; on the contrary, he's full of energy.",
+          "cloze": "Он не устал, [напротив], он полон сил.",
+          "clozeOptions": [
+            "следовательно",
+            "кроме того"
+          ],
+          "clozeMeaning": "He isn't tired; on the contrary, he's full of energy."
+        },
+        {
+          "id": "rc1_v_to_zhe_vremya",
+          "prompt": "at the same time",
+          "answer": "в то же время",
+          "audio": "в то же время",
+          "example": "Проект амбициозный, в то же время вполне реальный.",
+          "exampleMeaning": "The project is ambitious, and at the same time quite feasible.",
+          "cloze": "Проект амбициозный, [в то же время] вполне реальный.",
+          "clozeOptions": [
+            "следовательно",
+            "итак"
+          ],
+          "clozeMeaning": "The project is ambitious, and at the same time quite feasible."
+        },
+        {
+          "id": "rc1_v_svyazi_s",
+          "prompt": "in connection with; due to",
+          "answer": "в связи с",
+          "audio": "в связи с",
+          "meaning": "+ instrumental",
+          "example": "В связи с ремонтом магазин закрыт.",
+          "exampleMeaning": "The shop is closed due to renovation.",
+          "cloze": "[В связи с] ремонтом магазин закрыт.",
+          "clozeOptions": [
+            "Несмотря на",
+            "Согласно"
+          ],
+          "clozeMeaning": "The shop is closed due to renovation."
+        },
+        {
+          "id": "rc1_soglasno",
+          "prompt": "according to (a rule)",
+          "answer": "согласно",
+          "audio": "согласно",
+          "meaning": "+ dative",
+          "example": "Согласно закону, курить здесь запрещено.",
+          "exampleMeaning": "According to the law, smoking is forbidden here.",
+          "cloze": "[Согласно] закону, курить здесь запрещено.",
+          "clozeOptions": [
+            "В связи с",
+            "Вследствие"
+          ],
+          "clozeMeaning": "According to the law, smoking is forbidden here."
+        },
+        {
+          "id": "rc1_chto_kasaetsya",
+          "prompt": "as regards",
+          "answer": "что касается",
+          "audio": "что касается",
+          "meaning": "+ genitive",
+          "example": "Что касается бюджета, изменений нет.",
+          "exampleMeaning": "As regards the budget, there are no changes.",
+          "cloze": "[Что касается] бюджета, изменений нет.",
+          "clozeOptions": [
+            "Согласно",
+            "В связи с"
+          ],
+          "clozeMeaning": "As regards the budget, there are no changes."
+        }
+      ]
+    },
+    {
+      "id": "rc1_officialese",
+      "title": "Official Style",
+      "description": "Являться, осуществлять, в рамках. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "rc1_yavlyaetsya",
+          "prompt": "is (formal)",
+          "answer": "является",
+          "audio": "является",
+          "meaning": "являться + instrumental replaces \"is\" in writing",
+          "example": "Москва является столицей России.",
+          "exampleMeaning": "Moscow is the capital of Russia.",
+          "cloze": "Москва [является] столицей России.",
+          "clozeOptions": [
+            "есть",
+            "будет"
+          ],
+          "clozeMeaning": "Moscow is the capital of Russia."
+        },
+        {
+          "id": "rc1_osushchestvlyat",
+          "prompt": "to carry out",
+          "answer": "осуществлять",
+          "audio": "осуществлять",
+          "example": "Компания осуществляет перевозки по всей стране.",
+          "exampleMeaning": "The company carries out transport across the country.",
+          "cloze": "Компания [осуществляет] перевозки по всей стране.",
+          "clozeOptions": [
+            "является",
+            "составляет"
+          ],
+          "clozeMeaning": "The company carries out transport across the country."
+        },
+        {
+          "id": "rc1_v_ramkakh",
+          "prompt": "within the framework of",
+          "answer": "в рамках",
+          "audio": "в рамках",
+          "meaning": "+ genitive",
+          "example": "В рамках проекта откроют три школы.",
+          "exampleMeaning": "Three schools will open as part of the project.",
+          "cloze": "[В рамках] проекта откроют три школы.",
+          "clozeOptions": [
+            "В связи с",
+            "Согласно"
+          ],
+          "clozeMeaning": "Three schools will open as part of the project."
+        },
+        {
+          "id": "rc1_v_tselyakh",
+          "prompt": "for the purpose of",
+          "answer": "в целях",
+          "audio": "в целях",
+          "meaning": "+ genitive",
+          "example": "В целях безопасности вход закрыт.",
+          "exampleMeaning": "For security reasons, the entrance is closed.",
+          "cloze": "[В целях] безопасности вход закрыт.",
+          "clozeOptions": [
+            "В рамках",
+            "Согласно"
+          ],
+          "clozeMeaning": "For security reasons, the entrance is closed."
+        },
+        {
+          "id": "rc1_sostavlyaet",
+          "prompt": "amounts to",
+          "answer": "составляет",
+          "audio": "составляет",
+          "example": "Рост составляет три процента.",
+          "exampleMeaning": "Growth amounts to three percent.",
+          "cloze": "Рост [составляет] три процента.",
+          "clozeOptions": [
+            "является",
+            "осуществляет"
+          ],
+          "clozeMeaning": "Growth amounts to three percent."
+        },
+        {
+          "id": "rc1_imet_mesto",
+          "prompt": "takes place; occurs",
+          "answer": "имеет место",
+          "audio": "имеет место",
+          "example": "Подобное явление имеет место во многих странах.",
+          "exampleMeaning": "A similar phenomenon occurs in many countries.",
+          "cloze": "Подобное явление [имеет место] во многих странах.",
+          "clozeOptions": [
+            "является",
+            "составляет"
+          ],
+          "clozeMeaning": "A similar phenomenon occurs in many countries."
+        },
+        {
+          "id": "rc1_prosim",
+          "prompt": "please (official)",
+          "answer": "просим",
+          "audio": "просим",
+          "example": "Просим соблюдать тишину.",
+          "exampleMeaning": "Please keep quiet.",
+          "cloze": "[Просим] соблюдать тишину.",
+          "clozeOptions": [
+            "Просите",
+            "Попросим"
+          ],
+          "clozeMeaning": "Please keep quiet."
+        }
+      ]
+    },
+    {
+      "id": "rc1_participle_style",
+      "title": "Participles in Writing",
+      "description": "Participial phrases in formal texts. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rc1_prozhivayushchie",
+          "prompt": "those residing",
+          "answer": "проживающие",
+          "audio": "проживающие",
+          "meaning": "present active participle",
+          "example": "Граждане, проживающие в этом районе, могут голосовать.",
+          "exampleMeaning": "Citizens residing in this district may vote.",
+          "cloze": "Граждане, [проживающие] в этом районе, могут голосовать.",
+          "clozeOptions": [
+            "проживавшие",
+            "проживаемые"
+          ],
+          "clozeMeaning": "Citizens residing in this district may vote."
+        },
+        {
+          "id": "rc1_opublikovannaya",
+          "prompt": "published",
+          "answer": "опубликованная",
+          "audio": "опубликованная",
+          "meaning": "past passive participle",
+          "example": "Статья, опубликованная вчера, вызвала споры.",
+          "exampleMeaning": "The article published yesterday caused controversy.",
+          "cloze": "Статья, [опубликованная] вчера, вызвала споры.",
+          "clozeOptions": [
+            "публикующая",
+            "опубликовавшая"
+          ],
+          "clozeMeaning": "The article published yesterday caused controversy."
+        },
+        {
+          "id": "rc1_uchastvovavshie",
+          "prompt": "who took part",
+          "answer": "участвовавшие",
+          "audio": "участвовавшие",
+          "meaning": "past active participle",
+          "example": "Студенты, участвовавшие в конкурсе, получили призы.",
+          "exampleMeaning": "The students who took part in the contest received prizes.",
+          "cloze": "Студенты, [участвовавшие] в конкурсе, получили призы.",
+          "clozeOptions": [
+            "участвующие",
+            "участвуемые"
+          ],
+          "clozeMeaning": "The students who took part in the contest received prizes."
+        },
+        {
+          "id": "rc1_uchityvaya",
+          "prompt": "taking into account",
+          "answer": "учитывая",
+          "audio": "учитывая",
+          "meaning": "verbal adverb",
+          "example": "Учитывая обстоятельства, решение было верным.",
+          "exampleMeaning": "Taking the circumstances into account, the decision was right.",
+          "cloze": "[Учитывая] обстоятельства, решение было верным.",
+          "clozeOptions": [
+            "Учтя",
+            "Учтённый"
+          ],
+          "clozeMeaning": "Taking the circumstances into account, the decision was right."
+        },
+        {
+          "id": "rc1_issleduemy",
+          "prompt": "under study",
+          "answer": "исследуемый",
+          "audio": "исследуемый",
+          "meaning": "present passive participle",
+          "example": "Исследуемый период охватывает десять лет.",
+          "exampleMeaning": "The period under study covers ten years.",
+          "cloze": "[Исследуемый] период охватывает десять лет.",
+          "clozeOptions": [
+            "Исследовавший",
+            "Исследующий"
+          ],
+          "clozeMeaning": "The period under study covers ten years."
+        },
+        {
+          "id": "rc1_ne_imeya",
+          "prompt": "not having",
+          "answer": "не имея",
+          "audio": "не имея",
+          "example": "Не имея опыта, он всё же справился.",
+          "exampleMeaning": "Not having experience, he still managed.",
+          "cloze": "Не [имея] опыта, он всё же справился.",
+          "clozeOptions": [
+            "имев",
+            "имеющий"
+          ],
+          "clozeMeaning": "Not having experience, he still managed."
+        }
+      ]
+    },
+    {
+      "id": "rc1_sentences",
+      "title": "Advanced Sentences",
+      "description": "Всё вместе. (C1)",
+      "xpPerCard": 24,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rc1_s_chto_by",
+          "prompt": "Что бы ни случилось, я не сдамся.",
+          "answer": "Whatever happens, I will not give up.",
+          "exampleMeaning": "Whatever happens, I will not give up.",
+          "order": "Что бы ни случилось, я не сдамся."
+        },
+        {
+          "id": "rc1_s_skolko",
+          "prompt": "Сколько ему ни объясняй, он всё равно не понимает.",
+          "answer": "However much you explain it to him, he still doesn't understand.",
+          "exampleMeaning": "However much you explain it to him, he still doesn't understand."
+        },
+        {
+          "id": "rc1_s_delo_ne",
+          "prompt": "Дело не в том, что мне не нравится, а в том, что я удивлён.",
+          "answer": "It's not that I don't like it, but that I'm surprised.",
+          "exampleMeaning": "It's not that I don't like it, but that I'm surprised."
+        },
+        {
+          "id": "rc1_s_poteryav",
+          "prompt": "Потеряв ключи, она была вынуждена вызвать мастера.",
+          "answer": "Having lost her keys, she had to call a locksmith.",
+          "exampleMeaning": "Having lost her keys, she had to call a locksmith.",
+          "order": "Потеряв ключи, она была вынуждена вызвать мастера."
+        },
+        {
+          "id": "rc1_s_okazalos",
+          "prompt": "Оказалось, что никто не знал о собрании.",
+          "answer": "It turned out that nobody knew about the meeting.",
+          "exampleMeaning": "It turned out that nobody knew about the meeting.",
+          "order": "Оказалось, что никто не знал о собрании."
+        },
+        {
+          "id": "rc1_s_ne_uspela",
+          "prompt": "Не успела она выйти, как пошёл дождь.",
+          "answer": "No sooner had she gone out than it started to rain.",
+          "exampleMeaning": "No sooner had she gone out than it started to rain.",
+          "order": "Не успела она выйти, как пошёл дождь."
+        },
+        {
+          "id": "rc1_s_sleduet",
+          "prompt": "Следует учитывать все точки зрения.",
+          "answer": "All points of view should be taken into account.",
+          "exampleMeaning": "All points of view should be taken into account.",
+          "order": "Следует учитывать все точки зрения."
+        },
+        {
+          "id": "rc1_s_ya_zhe",
+          "prompt": "Я же тебе говорил, что так и будет!",
+          "answer": "I told you this would happen!",
+          "exampleMeaning": "I told you this would happen!"
+        }
+      ]
+    }
+  ]
+}

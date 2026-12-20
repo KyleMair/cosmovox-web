@@ -1,0 +1,390 @@
+{
+  "id": "pronouns",
+  "name": "Pronouns",
+  "concept": "lo, la, gli, le, ne, ci",
+  "description": "Object pronouns go before the verb: lo vedo, gli parlo. ne means \"of it\", ci means \"there\".",
+  "icon": "link",
+  "color": "#2A9D8F",
+  "requires": {
+    "present": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Replacer",
+      "label": "Title: Replacer"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Shortcut Taker",
+      "label": "Title: Shortcut Taker"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Pronouns",
+      "label": "Title: Master of Pronouns"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pro_direct",
+      "title": "lo, la, li, le",
+      "description": "Direct objects. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pro_lo",
+          "prompt": "I know him",
+          "answer": "lo conosco",
+          "audio": "lo conosco",
+          "example": "Marco? Lo conosco bene.",
+          "exampleMeaning": "Marco? I know him well.",
+          "cloze": "Marco? [Lo] conosco bene.",
+          "clozeOptions": [
+            "La",
+            "Gli"
+          ],
+          "clozeMeaning": "Marco? I know him well."
+        },
+        {
+          "id": "pro_la",
+          "prompt": "I'll take it (feminine)",
+          "answer": "la prendo",
+          "audio": "la prendo",
+          "example": "Questa borsa? La prendo.",
+          "exampleMeaning": "This bag? I'll take it.",
+          "cloze": "Questa borsa? [La] prendo.",
+          "clozeOptions": [
+            "Lo",
+            "Le"
+          ],
+          "clozeMeaning": "This bag? I'll take it."
+        },
+        {
+          "id": "pro_li",
+          "prompt": "I see them (masculine)",
+          "answer": "li vedo",
+          "audio": "li vedo",
+          "example": "I ragazzi? Li vedo domani.",
+          "exampleMeaning": "The boys? I'm seeing them tomorrow.",
+          "cloze": "I ragazzi? [Li] vedo domani.",
+          "clozeOptions": [
+            "Le",
+            "Gli"
+          ],
+          "clozeMeaning": "The boys? I'm seeing them tomorrow."
+        },
+        {
+          "id": "pro_mi",
+          "prompt": "can you hear me",
+          "answer": "mi senti",
+          "audio": "mi senti",
+          "example": "Mi senti?",
+          "exampleMeaning": "Can you hear me?",
+          "cloze": "[Mi] senti?",
+          "clozeOptions": [
+            "Ti",
+            "Ci"
+          ],
+          "clozeMeaning": "Can you hear me?"
+        },
+        {
+          "id": "pro_ti_amo",
+          "prompt": "I love you",
+          "answer": "ti amo",
+          "audio": "ti amo",
+          "example": "Ti amo tanto.",
+          "exampleMeaning": "I love you so much.",
+          "cloze": "[Ti] amo tanto.",
+          "clozeOptions": [
+            "Mi",
+            "Lo"
+          ],
+          "clozeMeaning": "I love you so much."
+        },
+        {
+          "id": "pro_l_ho",
+          "prompt": "I saw him; I saw it",
+          "answer": "l'ho visto",
+          "audio": "l'ho visto",
+          "meaning": "lo + ho → l'ho",
+          "example": "L'ho visto ieri.",
+          "exampleMeaning": "I saw him yesterday.",
+          "cloze": "[L'ho] visto ieri.",
+          "clozeOptions": [
+            "Gli ho",
+            "Ne ho"
+          ],
+          "clozeMeaning": "I saw him yesterday."
+        }
+      ]
+    },
+    {
+      "id": "pro_indirect",
+      "title": "gli, le, ne, ci",
+      "description": "Indirect objects and more. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pro_gli",
+          "prompt": "I write to him",
+          "answer": "gli scrivo",
+          "audio": "gli scrivo",
+          "meaning": "gli: to him",
+          "example": "Gli scrivo una mail.",
+          "exampleMeaning": "I'm writing him an email.",
+          "cloze": "[Gli] scrivo una mail.",
+          "clozeOptions": [
+            "Lo",
+            "Le"
+          ],
+          "clozeMeaning": "I'm writing him an email."
+        },
+        {
+          "id": "pro_le",
+          "prompt": "I'll phone her",
+          "answer": "le telefono",
+          "audio": "le telefono",
+          "meaning": "le: to her",
+          "example": "Le telefono stasera.",
+          "exampleMeaning": "I'll phone her this evening.",
+          "cloze": "[Le] telefono stasera.",
+          "clozeOptions": [
+            "La",
+            "Gli"
+          ],
+          "clozeMeaning": "I'll phone her this evening."
+        },
+        {
+          "id": "pro_ne",
+          "prompt": "I want two (of them)",
+          "answer": "ne voglio due",
+          "audio": "ne voglio due",
+          "meaning": "ne: of it, of them",
+          "example": "Mele? Ne voglio due.",
+          "exampleMeaning": "Apples? I want two.",
+          "cloze": "Mele? [Ne] voglio due.",
+          "clozeOptions": [
+            "Le",
+            "Ci"
+          ],
+          "clozeMeaning": "Apples? I want two."
+        },
+        {
+          "id": "pro_ci",
+          "prompt": "I'm going there",
+          "answer": "ci vado",
+          "audio": "ci vado",
+          "meaning": "ci: there",
+          "example": "Roma? Ci vado domani.",
+          "exampleMeaning": "Rome? I'm going there tomorrow.",
+          "cloze": "Roma? [Ci] vado domani.",
+          "clozeOptions": [
+            "Ne",
+            "La"
+          ],
+          "clozeMeaning": "Rome? I'm going there tomorrow."
+        },
+        {
+          "id": "pro_ci_vuole",
+          "prompt": "it takes (time)",
+          "answer": "ci vuole",
+          "audio": "ci vuole",
+          "example": "Ci vuole un'ora.",
+          "exampleMeaning": "It takes an hour.",
+          "cloze": "Ci [vuole] un'ora.",
+          "clozeOptions": [
+            "vogliono",
+            "serve"
+          ],
+          "clozeMeaning": "It takes an hour."
+        },
+        {
+          "id": "pro_a_me",
+          "prompt": "I like it (stressed)",
+          "answer": "a me piace",
+          "audio": "a me piace",
+          "meaning": "a me, a te: emphasis",
+          "example": "A me piace, a te no?",
+          "exampleMeaning": "I like it, don't you?",
+          "cloze": "A [me] piace, a te no?",
+          "clozeOptions": [
+            "mi",
+            "io"
+          ],
+          "clozeMeaning": "I like it, don't you?"
+        }
+      ]
+    },
+    {
+      "id": "pro_combined",
+      "title": "Combined Pronouns",
+      "description": "me lo, glielo, ce ne. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pro_me_lo",
+          "prompt": "it to me",
+          "answer": "me lo",
+          "audio": "me lo",
+          "meaning": "mi + lo → me lo",
+          "example": "Me lo dai?",
+          "exampleMeaning": "Will you give it to me?",
+          "cloze": "[Me lo] dai?",
+          "clozeOptions": [
+            "Mi lo",
+            "Lo mi"
+          ],
+          "clozeMeaning": "Will you give it to me?"
+        },
+        {
+          "id": "pro_te_la",
+          "prompt": "it to you (feminine)",
+          "answer": "te la",
+          "audio": "te la",
+          "meaning": "ti + la → te la",
+          "example": "Te la presto.",
+          "exampleMeaning": "I'll lend it to you.",
+          "cloze": "[Te la] presto.",
+          "clozeOptions": [
+            "Ti la",
+            "La ti"
+          ],
+          "clozeMeaning": "I'll lend it to you."
+        },
+        {
+          "id": "pro_glielo",
+          "prompt": "it to him; it to her",
+          "answer": "glielo",
+          "audio": "glielo",
+          "meaning": "gli/le + lo → glielo",
+          "example": "Glielo dico subito.",
+          "exampleMeaning": "I'll tell him right away.",
+          "cloze": "[Glielo] dico subito.",
+          "clozeOptions": [
+            "Gli lo",
+            "Le lo"
+          ],
+          "clozeMeaning": "I'll tell him right away."
+        },
+        {
+          "id": "pro_ce_ne",
+          "prompt": "there are some (of them)",
+          "answer": "ce ne sono",
+          "audio": "ce ne sono",
+          "meaning": "ci + ne → ce ne",
+          "example": "Ce ne sono tre.",
+          "exampleMeaning": "There are three of them.",
+          "cloze": "[Ce ne] sono tre.",
+          "clozeOptions": [
+            "Ci ne",
+            "Ne ci"
+          ],
+          "clozeMeaning": "There are three of them."
+        },
+        {
+          "id": "pro_me_ne_vado",
+          "prompt": "I'm off; I'm leaving",
+          "answer": "me ne vado",
+          "audio": "me ne vado",
+          "meaning": "andarsene: to go away",
+          "example": "È tardi, me ne vado.",
+          "exampleMeaning": "It's late, I'm off.",
+          "cloze": "È tardi, [me ne] vado.",
+          "clozeOptions": [
+            "mi ne",
+            "ne mi"
+          ],
+          "clozeMeaning": "It's late, I'm off."
+        },
+        {
+          "id": "pro_dammelo",
+          "prompt": "give it to me",
+          "answer": "dammelo",
+          "audio": "dammelo",
+          "meaning": "imperative: pronouns attach",
+          "example": "Dammelo, per favore.",
+          "exampleMeaning": "Give it to me, please.",
+          "cloze": "[Dammelo], per favore.",
+          "clozeOptions": [
+            "Mi dalo",
+            "Dalomi"
+          ],
+          "clozeMeaning": "Give it to me, please."
+        }
+      ]
+    }
+  ]
+}

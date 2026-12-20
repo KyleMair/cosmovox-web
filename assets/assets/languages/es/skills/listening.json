@@ -1,0 +1,356 @@
+{
+  "id": "listening",
+  "name": "Listening",
+  "concept": "Audio to meaning",
+  "description": "Understand everyday phrases by ear: at the café, on the street and in class.",
+  "icon": "ear",
+  "color": "#4FB3E0",
+  "requires": {
+    "sounds": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which phrase means this?",
+    "listen_choice": "What did you hear?",
+    "speak": "Say it aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Sharp Ear",
+      "label": "Title: Sharp Ear"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Echo Hunter",
+      "label": "Title: Echo Hunter"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2,500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Listening",
+      "label": "Title: Master of Listening"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lis_cafe",
+      "title": "At the Café",
+      "description": "Ordering, paying and saying thanks. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_quiero_cafe",
+          "prompt": "Quiero un café, por favor.",
+          "answer": "I'd like a coffee, please."
+        },
+        {
+          "id": "lis_la_cuenta",
+          "prompt": "La cuenta, por favor.",
+          "answer": "The bill, please."
+        },
+        {
+          "id": "lis_cuanto_cuesta",
+          "prompt": "¿Cuánto cuesta?",
+          "answer": "How much is it?"
+        },
+        {
+          "id": "lis_para_llevar",
+          "prompt": "Para llevar.",
+          "answer": "To take away."
+        },
+        {
+          "id": "lis_algo_mas",
+          "prompt": "¿Algo más?",
+          "answer": "Anything else?"
+        },
+        {
+          "id": "lis_nada_mas",
+          "prompt": "Nada más, gracias.",
+          "answer": "That's all, thanks."
+        },
+        {
+          "id": "lis_con_leche",
+          "prompt": "¿Con leche o sin leche?",
+          "answer": "With or without milk?"
+        },
+        {
+          "id": "lis_tarjeta",
+          "prompt": "¿Puedo pagar con tarjeta?",
+          "answer": "Can I pay by card?"
+        }
+      ]
+    },
+    {
+      "id": "lis_street",
+      "title": "On the Street",
+      "description": "Asking the way and understanding the answer. (A1)",
+      "xpPerCard": 13,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "lis_donde_metro",
+          "prompt": "¿Dónde está el metro?",
+          "answer": "Where is the metro?"
+        },
+        {
+          "id": "lis_todo_recto",
+          "prompt": "Siga todo recto.",
+          "answer": "Go straight on."
+        },
+        {
+          "id": "lis_a_la_derecha",
+          "prompt": "Gire a la derecha.",
+          "answer": "Turn right."
+        },
+        {
+          "id": "lis_a_la_izquierda",
+          "prompt": "Gire a la izquierda.",
+          "answer": "Turn left."
+        },
+        {
+          "id": "lis_esta_cerca",
+          "prompt": "Está cerca.",
+          "answer": "It's nearby."
+        },
+        {
+          "id": "lis_esta_lejos",
+          "prompt": "Está lejos.",
+          "answer": "It's far."
+        },
+        {
+          "id": "lis_no_soy_de_aqui",
+          "prompt": "No soy de aquí.",
+          "answer": "I'm not from here."
+        },
+        {
+          "id": "lis_mas_despacio",
+          "prompt": "Más despacio, por favor.",
+          "answer": "More slowly, please."
+        }
+      ]
+    },
+    {
+      "id": "lis_class",
+      "title": "In Class",
+      "description": "What a teacher says, and what to say back. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_escuchen",
+          "prompt": "Escuchen.",
+          "answer": "Listen. (to the class)"
+        },
+        {
+          "id": "lis_repitan",
+          "prompt": "Repitan, por favor.",
+          "answer": "Repeat, please."
+        },
+        {
+          "id": "lis_abran_libro",
+          "prompt": "Abran el libro.",
+          "answer": "Open your books."
+        },
+        {
+          "id": "lis_no_entiendo",
+          "prompt": "No entiendo.",
+          "answer": "I don't understand."
+        },
+        {
+          "id": "lis_como_se_dice",
+          "prompt": "¿Cómo se dice \"dog\" en español?",
+          "answer": "How do you say \"dog\" in Spanish?"
+        },
+        {
+          "id": "lis_que_significa",
+          "prompt": "¿Qué significa esto?",
+          "answer": "What does this mean?"
+        },
+        {
+          "id": "lis_otra_vez",
+          "prompt": "Otra vez, por favor.",
+          "answer": "Again, please."
+        },
+        {
+          "id": "lis_tengo_pregunta",
+          "prompt": "Tengo una pregunta.",
+          "answer": "I have a question."
+        }
+      ]
+    },
+    {
+      "id": "lis_b2_colloquial",
+      "title": "Colloquial Replies",
+      "description": "Ni idea, qué va, menos mal. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_b2_ni_idea",
+          "prompt": "Ni idea.",
+          "answer": "No idea."
+        },
+        {
+          "id": "lis_b2_que_va",
+          "prompt": "¡Qué va!",
+          "answer": "No way! Not at all!"
+        },
+        {
+          "id": "lis_b2_menos_mal",
+          "prompt": "Menos mal.",
+          "answer": "Thank goodness."
+        },
+        {
+          "id": "lis_b2_da_igual",
+          "prompt": "Da igual.",
+          "answer": "It doesn't matter."
+        },
+        {
+          "id": "lis_b2_no_pasa_nada",
+          "prompt": "No pasa nada.",
+          "answer": "It's fine. No problem."
+        },
+        {
+          "id": "lis_b2_ya_veremos",
+          "prompt": "Ya veremos.",
+          "answer": "We'll see."
+        },
+        {
+          "id": "lis_b2_venga",
+          "prompt": "¡Venga!",
+          "answer": "Come on!"
+        },
+        {
+          "id": "lis_b2_en_serio",
+          "prompt": "¿En serio?",
+          "answer": "Seriously?"
+        }
+      ]
+    },
+    {
+      "id": "lis_c1_regional",
+      "title": "Across the Spanish-Speaking World",
+      "description": "Regional words. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_c1_guay",
+          "prompt": "¡Qué guay!",
+          "answer": "How cool! (Spain)"
+        },
+        {
+          "id": "lis_c1_chevere",
+          "prompt": "¡Qué chévere!",
+          "answer": "How cool! (Caribbean, Colombia)"
+        },
+        {
+          "id": "lis_c1_padre",
+          "prompt": "¡Qué padre!",
+          "answer": "How cool! (Mexico)"
+        },
+        {
+          "id": "lis_c1_che",
+          "prompt": "¡Che, vení!",
+          "answer": "Hey, come here! (Argentina)"
+        },
+        {
+          "id": "lis_c1_que_onda",
+          "prompt": "¿Qué onda?",
+          "answer": "What's up? (Mexico)"
+        },
+        {
+          "id": "lis_c1_curro",
+          "prompt": "Tengo mucho curro.",
+          "answer": "I have a lot of work. (Spain)"
+        },
+        {
+          "id": "lis_c1_chamba",
+          "prompt": "Busco chamba.",
+          "answer": "I'm looking for work. (Mexico, Peru)"
+        },
+        {
+          "id": "lis_c1_plata",
+          "prompt": "No tengo plata.",
+          "answer": "I don't have any money. (Latin America)"
+        },
+        {
+          "id": "lis_c1_vale",
+          "prompt": "Vale, nos vemos.",
+          "answer": "OK, see you. (Spain)"
+        },
+        {
+          "id": "lis_c1_dale",
+          "prompt": "Dale, nos vemos.",
+          "answer": "OK, see you. (Southern Cone, Caribbean)"
+        }
+      ]
+    }
+  ]
+}

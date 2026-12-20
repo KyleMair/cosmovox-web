@@ -1,0 +1,411 @@
+{
+  "id": "modals",
+  "name": "Can, should, must",
+  "concept": "Poder, deber y tener que",
+  "description": "Verbos que cambian el tono: capacidad (can), consejo (should), obligación (must, have to) y cortesía (could, would).",
+  "icon": "speech",
+  "color": "#E0A84F",
+  "requires": {
+    "future": 6
+  },
+  "instructions": {
+    "choice": "¿Qué significa?",
+    "reverse_choice": "¿Qué frase en inglés corresponde?",
+    "typed": "Escríbelo en inglés",
+    "listen_choice": "¿Qué escuchaste?",
+    "speak": "Lee el ejemplo en voz alta",
+    "gap_fill": "Elige la forma correcta"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "Primer golpe: 25 fragmentos"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 fragmentos"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Diplomático",
+      "label": "Título: Diplomático"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 fragmentos"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 fragmentos"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Consejero",
+      "label": "Título: Consejero"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 fragmentos"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Maestro de los modales",
+      "label": "Título: Maestro de los modales"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "mod_can",
+      "title": "Can y could",
+      "description": "Saber, poder y pedir con cortesía. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "mod_i_can_swim",
+          "prompt": "sé nadar",
+          "answer": "I can swim",
+          "audio": "I can swim",
+          "meaning": "can: saber hacer o poder; sin to después",
+          "example": "I can swim very well.",
+          "exampleMeaning": "Sé nadar muy bien.",
+          "cloze": "I [can] swim very well.",
+          "clozeOptions": [
+            "know",
+            "can to"
+          ],
+          "clozeMeaning": "Sé nadar muy bien."
+        },
+        {
+          "id": "mod_cant",
+          "prompt": "no puedo",
+          "answer": "I can't",
+          "audio": "I can't",
+          "accept": [
+            "i cannot",
+            "i can not",
+            "i cant"
+          ],
+          "meaning": "cannot",
+          "example": "I can't come tonight.",
+          "exampleMeaning": "No puedo venir esta noche.",
+          "cloze": "I [can't] come tonight.",
+          "clozeOptions": [
+            "don't",
+            "no can"
+          ],
+          "clozeMeaning": "No puedo venir esta noche."
+        },
+        {
+          "id": "mod_can_you",
+          "prompt": "¿puedes...?",
+          "answer": "can you",
+          "audio": "can you",
+          "example": "Can you help me?",
+          "exampleMeaning": "¿Me ayudas?",
+          "cloze": "[Can] you help me?",
+          "clozeOptions": [
+            "Do",
+            "Are"
+          ],
+          "clozeMeaning": "¿Me ayudas?"
+        },
+        {
+          "id": "mod_could_you",
+          "prompt": "¿podría...? (más amable)",
+          "answer": "could you",
+          "audio": "could you",
+          "meaning": "could: más cortés que can",
+          "example": "Could you repeat that, please?",
+          "exampleMeaning": "¿Podría repetirlo, por favor?",
+          "cloze": "[Could] you repeat that, please?",
+          "clozeOptions": [
+            "Can to",
+            "Do"
+          ],
+          "clozeMeaning": "¿Podría repetirlo, por favor?"
+        },
+        {
+          "id": "mod_could_past",
+          "prompt": "podía (antes)",
+          "answer": "I could",
+          "audio": "I could",
+          "meaning": "could también es el pasado de can",
+          "example": "I could run fast when I was young.",
+          "exampleMeaning": "Podía correr rápido de joven.",
+          "cloze": "I [could] run fast when I was young.",
+          "clozeOptions": [
+            "can",
+            "canned"
+          ],
+          "clozeMeaning": "Podía correr rápido de joven."
+        },
+        {
+          "id": "mod_may_i",
+          "prompt": "¿puedo...? (formal)",
+          "answer": "may I",
+          "audio": "may I",
+          "meaning": "para pedir permiso",
+          "example": "May I come in?",
+          "exampleMeaning": "¿Puedo pasar?",
+          "cloze": "[May] I come in?",
+          "clozeOptions": [
+            "Do",
+            "Will"
+          ],
+          "clozeMeaning": "¿Puedo pasar?"
+        }
+      ]
+    },
+    {
+      "id": "mod_should",
+      "title": "Should",
+      "description": "Consejos: you should rest. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "mod_you_should",
+          "prompt": "deberías",
+          "answer": "you should",
+          "audio": "you should",
+          "meaning": "consejos; sin to después",
+          "example": "You should rest.",
+          "exampleMeaning": "Deberías descansar.",
+          "cloze": "You [should] rest.",
+          "clozeOptions": [
+            "must to",
+            "should to"
+          ],
+          "clozeMeaning": "Deberías descansar."
+        },
+        {
+          "id": "mod_shouldnt",
+          "prompt": "no deberías",
+          "answer": "you shouldn't",
+          "audio": "you shouldn't",
+          "accept": [
+            "you should not",
+            "you shouldnt"
+          ],
+          "example": "You shouldn't drive tonight.",
+          "exampleMeaning": "No deberías manejar esta noche.",
+          "cloze": "You [shouldn't] drive tonight.",
+          "clozeOptions": [
+            "don't",
+            "mustn't to"
+          ],
+          "clozeMeaning": "No deberías manejar esta noche."
+        },
+        {
+          "id": "mod_should_i",
+          "prompt": "¿debería...?",
+          "answer": "should I",
+          "audio": "should I",
+          "example": "Should I call her?",
+          "exampleMeaning": "¿Debería llamarla?",
+          "cloze": "[Should] I call her?",
+          "clozeOptions": [
+            "Do",
+            "Must to"
+          ],
+          "clozeMeaning": "¿Debería llamarla?"
+        },
+        {
+          "id": "mod_what_should",
+          "prompt": "¿qué hago?",
+          "answer": "what should I do",
+          "audio": "what should I do",
+          "accept": [
+            "what should i do?"
+          ],
+          "example": "What should I do?",
+          "exampleMeaning": "¿Qué debería hacer?",
+          "cloze": "What [should] I do?",
+          "clozeOptions": [
+            "do",
+            "am"
+          ],
+          "clozeMeaning": "¿Qué debería hacer?"
+        },
+        {
+          "id": "mod_better",
+          "prompt": "más vale que",
+          "answer": "you'd better",
+          "audio": "you'd better",
+          "accept": [
+            "you had better"
+          ],
+          "meaning": "un consejo fuerte",
+          "example": "You'd better hurry.",
+          "exampleMeaning": "Más vale que te des prisa.",
+          "cloze": "You'd [better] hurry.",
+          "clozeOptions": [
+            "good",
+            "best"
+          ],
+          "clozeMeaning": "Más vale que te des prisa."
+        },
+        {
+          "id": "mod_ought",
+          "prompt": "debería (formal)",
+          "answer": "ought to",
+          "audio": "ought to",
+          "meaning": "igual que should, más formal",
+          "example": "We ought to leave now.",
+          "exampleMeaning": "Deberíamos irnos ya.",
+          "cloze": "We [ought to] leave now.",
+          "clozeOptions": [
+            "ought",
+            "must to"
+          ],
+          "clozeMeaning": "Deberíamos irnos ya."
+        }
+      ]
+    },
+    {
+      "id": "mod_must",
+      "title": "Must y have to",
+      "description": "Obligación y prohibición. (A2)",
+      "xpPerCard": 19,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "mod_must",
+          "prompt": "debes (es obligatorio)",
+          "answer": "you must",
+          "audio": "you must",
+          "meaning": "reglas fuertes",
+          "example": "You must wear a seat belt.",
+          "exampleMeaning": "Debes usar el cinturón.",
+          "cloze": "You [must] wear a seat belt.",
+          "clozeOptions": [
+            "must to",
+            "have"
+          ],
+          "clozeMeaning": "Debes usar el cinturón."
+        },
+        {
+          "id": "mod_have_to",
+          "prompt": "tengo que",
+          "answer": "I have to",
+          "audio": "I have to",
+          "meaning": "have to: obligación del día a día",
+          "example": "I have to work tomorrow.",
+          "exampleMeaning": "Tengo que trabajar mañana.",
+          "cloze": "I [have to] work tomorrow.",
+          "clozeOptions": [
+            "must to",
+            "have"
+          ],
+          "clozeMeaning": "Tengo que trabajar mañana."
+        },
+        {
+          "id": "mod_has_to",
+          "prompt": "ella tiene que",
+          "answer": "she has to",
+          "audio": "she has to",
+          "example": "She has to leave early.",
+          "exampleMeaning": "Tiene que salir temprano.",
+          "cloze": "She [has to] leave early.",
+          "clozeOptions": [
+            "have to",
+            "must to"
+          ],
+          "clozeMeaning": "Tiene que salir temprano."
+        },
+        {
+          "id": "mod_dont_have_to",
+          "prompt": "no hace falta que",
+          "answer": "you don't have to",
+          "audio": "you don't have to",
+          "accept": [
+            "you do not have to"
+          ],
+          "meaning": "no es obligatorio (pero puedes)",
+          "example": "You don't have to pay.",
+          "exampleMeaning": "No hace falta que pagues.",
+          "cloze": "You [don't have to] pay.",
+          "clozeOptions": [
+            "mustn't",
+            "can't"
+          ],
+          "clozeMeaning": "No hace falta que pagues."
+        },
+        {
+          "id": "mod_mustnt",
+          "prompt": "no debes (está prohibido)",
+          "answer": "you mustn't",
+          "audio": "you mustn't",
+          "accept": [
+            "you must not",
+            "you mustnt"
+          ],
+          "meaning": "prohibido: muy distinto de don't have to",
+          "example": "You mustn't smoke here.",
+          "exampleMeaning": "Aquí no se puede fumar.",
+          "cloze": "You [mustn't] smoke here.",
+          "clozeOptions": [
+            "don't have to",
+            "shouldn't to"
+          ],
+          "clozeMeaning": "Aquí no se puede fumar."
+        },
+        {
+          "id": "mod_had_to",
+          "prompt": "tuve que",
+          "answer": "I had to",
+          "audio": "I had to",
+          "meaning": "el pasado de must y have to",
+          "example": "I had to wait an hour.",
+          "exampleMeaning": "Tuve que esperar una hora.",
+          "cloze": "I [had to] wait an hour.",
+          "clozeOptions": [
+            "must",
+            "have to"
+          ],
+          "clozeMeaning": "Tuve que esperar una hora."
+        }
+      ]
+    }
+  ]
+}

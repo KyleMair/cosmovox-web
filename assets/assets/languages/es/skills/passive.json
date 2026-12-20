@@ -1,0 +1,388 @@
+{
+  "id": "passive",
+  "name": "Passive & Impersonal",
+  "concept": "Se vende, fue construido, se dice que",
+  "description": "Say what is done without saying who does it: se habla español, la casa fue construida en 1900, se dice que…",
+  "icon": "cases",
+  "color": "#5BC0EB",
+  "requires": {
+    "relatives": 6
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Observer",
+      "label": "Title: Observer"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Reporter",
+      "label": "Title: Reporter"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Passive",
+      "label": "Title: Master of the Passive"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pas_se",
+      "title": "The Passive Se",
+      "description": "Se vende, se habla, se busca. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pas_se_vende",
+          "prompt": "for sale",
+          "answer": "se vende",
+          "audio": "se vende",
+          "meaning": "se + verb: is sold; it agrees with the thing",
+          "example": "Se vende piso con terraza.",
+          "exampleMeaning": "Apartment with terrace for sale.",
+          "cloze": "[Se vende] piso con terraza.",
+          "clozeOptions": [
+            "Se venden",
+            "Vende"
+          ],
+          "clozeMeaning": "Apartment with terrace for sale."
+        },
+        {
+          "id": "pas_se_venden",
+          "prompt": "are sold",
+          "answer": "se venden",
+          "audio": "se venden",
+          "meaning": "plural thing, plural verb",
+          "example": "Aquí se venden libros usados.",
+          "exampleMeaning": "Used books are sold here.",
+          "cloze": "Aquí [se venden] libros usados.",
+          "clozeOptions": [
+            "se vende",
+            "venden"
+          ],
+          "clozeMeaning": "Used books are sold here."
+        },
+        {
+          "id": "pas_se_habla",
+          "prompt": "Spanish spoken",
+          "answer": "se habla español",
+          "audio": "se habla español",
+          "example": "En esta tienda se habla español.",
+          "exampleMeaning": "Spanish is spoken in this shop.",
+          "cloze": "En esta tienda [se habla] español.",
+          "clozeOptions": [
+            "se hablan",
+            "habla"
+          ],
+          "clozeMeaning": "Spanish is spoken in this shop."
+        },
+        {
+          "id": "pas_se_busca",
+          "prompt": "wanted; looking for",
+          "answer": "se busca",
+          "audio": "se busca",
+          "example": "Se busca camarero con experiencia.",
+          "exampleMeaning": "Experienced waiter wanted.",
+          "cloze": "[Se busca] camarero con experiencia.",
+          "clozeOptions": [
+            "Se buscan",
+            "Busca"
+          ],
+          "clozeMeaning": "Experienced waiter wanted."
+        },
+        {
+          "id": "pas_se_dice",
+          "prompt": "they say that; it is said that",
+          "answer": "se dice que",
+          "audio": "se dice que",
+          "meaning": "impersonal se: people in general",
+          "example": "Se dice que va a subir el precio.",
+          "exampleMeaning": "They say the price is going to go up.",
+          "cloze": "[Se dice] que va a subir el precio.",
+          "clozeOptions": [
+            "Se dicen",
+            "Dice"
+          ],
+          "clozeMeaning": "They say the price is going to go up."
+        },
+        {
+          "id": "pas_se_puede",
+          "prompt": "may I? is it allowed?",
+          "answer": "¿se puede?",
+          "audio": "¿se puede?",
+          "example": "¿Se puede fumar aquí?",
+          "exampleMeaning": "Is smoking allowed here?",
+          "cloze": "¿[Se puede] fumar aquí?",
+          "clozeOptions": [
+            "Se pueden",
+            "Puede"
+          ],
+          "clozeMeaning": "Is smoking allowed here?"
+        }
+      ]
+    },
+    {
+      "id": "pas_ser",
+      "title": "Ser + Participle",
+      "description": "Fue construido, será inaugurado. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "pas_fue_construido",
+          "prompt": "was built",
+          "answer": "fue construido",
+          "audio": "fue construido",
+          "meaning": "common in news and history; the participle agrees",
+          "example": "El puente fue construido en 1890.",
+          "exampleMeaning": "The bridge was built in 1890.",
+          "cloze": "El puente [fue] construido en 1890.",
+          "clozeOptions": [
+            "era",
+            "estaba"
+          ],
+          "clozeMeaning": "The bridge was built in 1890."
+        },
+        {
+          "id": "pas_fue_escrita",
+          "prompt": "was written by",
+          "answer": "fue escrita por",
+          "audio": "fue escrita por",
+          "example": "La novela fue escrita por una mujer.",
+          "exampleMeaning": "The novel was written by a woman.",
+          "cloze": "La novela fue [escrita] por una mujer.",
+          "clozeOptions": [
+            "escrito",
+            "escribida"
+          ],
+          "clozeMeaning": "The novel was written by a woman."
+        },
+        {
+          "id": "pas_seran_publicados",
+          "prompt": "will be published",
+          "answer": "serán publicados",
+          "audio": "serán publicados",
+          "example": "Los resultados serán publicados mañana.",
+          "exampleMeaning": "The results will be published tomorrow.",
+          "cloze": "Los resultados [serán] publicados mañana.",
+          "clozeOptions": [
+            "estarán",
+            "son"
+          ],
+          "clozeMeaning": "The results will be published tomorrow."
+        },
+        {
+          "id": "pas_esta_cerrado",
+          "prompt": "is closed (state)",
+          "answer": "está cerrado",
+          "audio": "está cerrado",
+          "meaning": "estar + participle: the resulting state",
+          "example": "El banco está cerrado los domingos.",
+          "exampleMeaning": "The bank is closed on Sundays.",
+          "cloze": "El banco [está] cerrado los domingos.",
+          "clozeOptions": [
+            "es",
+            "fue"
+          ],
+          "clozeMeaning": "The bank is closed on Sundays."
+        },
+        {
+          "id": "pas_fueron_detenidos",
+          "prompt": "were arrested",
+          "answer": "fueron detenidos",
+          "audio": "fueron detenidos",
+          "example": "Dos hombres fueron detenidos ayer.",
+          "exampleMeaning": "Two men were arrested yesterday.",
+          "cloze": "Dos hombres fueron [detenidos] ayer.",
+          "clozeOptions": [
+            "detenido",
+            "detuvieron"
+          ],
+          "clozeMeaning": "Two men were arrested yesterday."
+        },
+        {
+          "id": "pas_ha_sido",
+          "prompt": "has been elected",
+          "answer": "ha sido elegido",
+          "audio": "ha sido elegido",
+          "example": "Ha sido elegido presidente del club.",
+          "exampleMeaning": "He has been elected club president.",
+          "cloze": "Ha [sido] elegido presidente del club.",
+          "clozeOptions": [
+            "estado",
+            "era"
+          ],
+          "clozeMeaning": "He has been elected club president."
+        }
+      ]
+    },
+    {
+      "id": "pas_impersonal",
+      "title": "Impersonal Ways to Speak",
+      "description": "Hay que, uno, se nota que. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pas_hay_que",
+          "prompt": "one has to; you have to",
+          "answer": "hay que",
+          "audio": "hay que",
+          "meaning": "general obligation, no subject",
+          "example": "Hay que reservar con antelación.",
+          "exampleMeaning": "You have to book in advance.",
+          "cloze": "[Hay que] reservar con antelación.",
+          "clozeOptions": [
+            "Tiene que",
+            "Se tiene"
+          ],
+          "clozeMeaning": "You have to book in advance."
+        },
+        {
+          "id": "pas_uno_nunca",
+          "prompt": "you never know",
+          "answer": "uno nunca sabe",
+          "audio": "uno nunca sabe",
+          "meaning": "uno: a generic \"one\"",
+          "example": "Uno nunca sabe lo que puede pasar.",
+          "exampleMeaning": "You never know what can happen.",
+          "cloze": "[Uno] nunca sabe lo que puede pasar.",
+          "clozeOptions": [
+            "Se",
+            "Alguien"
+          ],
+          "clozeMeaning": "You never know what can happen."
+        },
+        {
+          "id": "pas_se_nota",
+          "prompt": "you can tell that",
+          "answer": "se nota que",
+          "audio": "se nota que",
+          "example": "Se nota que has practicado.",
+          "exampleMeaning": "You can tell you've practised.",
+          "cloze": "[Se nota] que has practicado.",
+          "clozeOptions": [
+            "Nota",
+            "Se notan"
+          ],
+          "clozeMeaning": "You can tell you've practised."
+        },
+        {
+          "id": "pas_dicen_que",
+          "prompt": "they say that",
+          "answer": "dicen que",
+          "audio": "dicen que",
+          "meaning": "third person plural with no subject: people",
+          "example": "Dicen que el restaurante es excelente.",
+          "exampleMeaning": "They say the restaurant is excellent.",
+          "cloze": "[Dicen] que el restaurante es excelente.",
+          "clozeOptions": [
+            "Dice",
+            "Se dicen"
+          ],
+          "clozeMeaning": "They say the restaurant is excellent."
+        },
+        {
+          "id": "pas_se_suele",
+          "prompt": "people usually",
+          "answer": "se suele",
+          "audio": "se suele",
+          "example": "En España se suele cenar tarde.",
+          "exampleMeaning": "In Spain people usually have dinner late.",
+          "cloze": "En España [se suele] cenar tarde.",
+          "clozeOptions": [
+            "suele",
+            "se suelen"
+          ],
+          "clozeMeaning": "In Spain people usually have dinner late."
+        },
+        {
+          "id": "pas_se_trata_de",
+          "prompt": "it's about; it's a matter of",
+          "answer": "se trata de",
+          "audio": "se trata de",
+          "example": "No se trata de dinero, sino de respeto.",
+          "exampleMeaning": "It's not about money, but respect.",
+          "cloze": "No [se trata de] dinero, sino de respeto.",
+          "clozeOptions": [
+            "trata",
+            "se tratan"
+          ],
+          "clozeMeaning": "It's not about money, but respect."
+        }
+      ]
+    }
+  ]
+}

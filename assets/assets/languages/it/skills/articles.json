@@ -1,0 +1,395 @@
+{
+  "id": "articles",
+  "name": "Articles",
+  "concept": "il, lo, la, l', i, gli, le",
+  "description": "The article depends on gender, number and the first sound: il libro, lo studente, l'amico, gli amici.",
+  "icon": "cube",
+  "color": "#E07A5F",
+  "requires": {
+    "lexicon": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Sorter",
+      "label": "Title: Sorter"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Gender Guesser",
+      "label": "Title: Gender Guesser"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Articles",
+      "label": "Title: Master of Articles"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "art_def",
+      "title": "il, lo, la",
+      "description": "The definite article. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "art_il_gatto",
+          "prompt": "the cat",
+          "answer": "il gatto",
+          "audio": "il gatto",
+          "meaning": "masculine: il",
+          "example": "Il gatto dorme.",
+          "exampleMeaning": "The cat is sleeping.",
+          "cloze": "[Il] gatto dorme.",
+          "clozeOptions": [
+            "Lo",
+            "La"
+          ],
+          "clozeMeaning": "The cat is sleeping."
+        },
+        {
+          "id": "art_la_ragazza",
+          "prompt": "the girl",
+          "answer": "la ragazza",
+          "audio": "la ragazza",
+          "meaning": "feminine: la",
+          "example": "La ragazza canta.",
+          "exampleMeaning": "The girl is singing.",
+          "cloze": "[La] ragazza canta.",
+          "clozeOptions": [
+            "Il",
+            "Lo"
+          ],
+          "clozeMeaning": "The girl is singing."
+        },
+        {
+          "id": "art_lo_studente",
+          "prompt": "the (male) student",
+          "answer": "lo studente",
+          "audio": "lo studente",
+          "meaning": "s + consonant, z: lo",
+          "example": "Lo studente legge.",
+          "exampleMeaning": "The student is reading.",
+          "cloze": "[Lo] studente legge.",
+          "clozeOptions": [
+            "Il",
+            "La"
+          ],
+          "clozeMeaning": "The student is reading."
+        },
+        {
+          "id": "art_lo_zaino",
+          "prompt": "the backpack",
+          "answer": "lo zaino",
+          "audio": "lo zaino",
+          "example": "Lo zaino è pesante.",
+          "exampleMeaning": "The backpack is heavy.",
+          "cloze": "[Lo] zaino è pesante.",
+          "clozeOptions": [
+            "Il",
+            "La"
+          ],
+          "clozeMeaning": "The backpack is heavy."
+        },
+        {
+          "id": "art_l_albero",
+          "prompt": "the tree",
+          "answer": "l'albero",
+          "audio": "l'albero",
+          "meaning": "before a vowel: l'",
+          "example": "L'albero è alto.",
+          "exampleMeaning": "The tree is tall.",
+          "cloze": "[L'albero] è alto.",
+          "clozeOptions": [
+            "Il albero",
+            "Lo albero"
+          ],
+          "clozeMeaning": "The tree is tall."
+        },
+        {
+          "id": "art_l_isola",
+          "prompt": "the island",
+          "answer": "l'isola",
+          "audio": "l'isola",
+          "example": "L'isola è bella.",
+          "exampleMeaning": "The island is beautiful.",
+          "cloze": "[L'isola] è bella.",
+          "clozeOptions": [
+            "La isola",
+            "Il isola"
+          ],
+          "clozeMeaning": "The island is beautiful."
+        }
+      ]
+    },
+    {
+      "id": "art_plural",
+      "title": "i, gli, le",
+      "description": "Plurals. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "art_i_libri",
+          "prompt": "the books",
+          "answer": "i libri",
+          "audio": "i libri",
+          "meaning": "il → i; -o → -i",
+          "example": "I libri sono nuovi.",
+          "exampleMeaning": "The books are new.",
+          "cloze": "[I] libri sono nuovi.",
+          "clozeOptions": [
+            "Gli",
+            "Le"
+          ],
+          "clozeMeaning": "The books are new."
+        },
+        {
+          "id": "art_le_case",
+          "prompt": "the houses",
+          "answer": "le case",
+          "audio": "le case",
+          "meaning": "la → le; -a → -e",
+          "example": "Le case sono grandi.",
+          "exampleMeaning": "The houses are big.",
+          "cloze": "[Le] case sono grandi.",
+          "clozeOptions": [
+            "I",
+            "Gli"
+          ],
+          "clozeMeaning": "The houses are big."
+        },
+        {
+          "id": "art_gli_amici",
+          "prompt": "the friends",
+          "answer": "gli amici",
+          "audio": "gli amici",
+          "meaning": "l' (masc.) → gli",
+          "example": "Gli amici arrivano.",
+          "exampleMeaning": "The friends are arriving.",
+          "cloze": "[Gli] amici arrivano.",
+          "clozeOptions": [
+            "I",
+            "Le"
+          ],
+          "clozeMeaning": "The friends are arriving."
+        },
+        {
+          "id": "art_gli_studenti",
+          "prompt": "the students",
+          "answer": "gli studenti",
+          "audio": "gli studenti",
+          "meaning": "lo → gli",
+          "example": "Gli studenti studiano.",
+          "exampleMeaning": "The students are studying.",
+          "cloze": "[Gli] studenti studiano.",
+          "clozeOptions": [
+            "I",
+            "Le"
+          ],
+          "clozeMeaning": "The students are studying."
+        },
+        {
+          "id": "art_le_chiavi",
+          "prompt": "the keys",
+          "answer": "le chiavi",
+          "audio": "le chiavi",
+          "meaning": "-e nouns → -i",
+          "example": "Dove sono le chiavi?",
+          "exampleMeaning": "Where are the keys?",
+          "cloze": "Dove sono le [chiavi]?",
+          "clozeOptions": [
+            "chiave",
+            "chiavie"
+          ],
+          "clozeMeaning": "Where are the keys?"
+        },
+        {
+          "id": "art_i_bambini",
+          "prompt": "the children",
+          "answer": "i bambini",
+          "audio": "i bambini",
+          "example": "I bambini giocano.",
+          "exampleMeaning": "The children are playing.",
+          "cloze": "I [bambini] giocano.",
+          "clozeOptions": [
+            "bambino",
+            "bambine"
+          ],
+          "clozeMeaning": "The children are playing."
+        }
+      ]
+    },
+    {
+      "id": "art_indef",
+      "title": "un, uno, una",
+      "description": "A and an. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "art_un_cane",
+          "prompt": "a dog",
+          "answer": "un cane",
+          "audio": "un cane",
+          "meaning": "masculine: un",
+          "example": "Ho un cane.",
+          "exampleMeaning": "I have a dog.",
+          "cloze": "Ho [un] cane.",
+          "clozeOptions": [
+            "una",
+            "uno"
+          ],
+          "clozeMeaning": "I have a dog."
+        },
+        {
+          "id": "art_una_casa",
+          "prompt": "a house",
+          "answer": "una casa",
+          "audio": "una casa",
+          "meaning": "feminine: una",
+          "example": "Cerco una casa.",
+          "exampleMeaning": "I'm looking for a house.",
+          "cloze": "Cerco [una] casa.",
+          "clozeOptions": [
+            "un",
+            "uno"
+          ],
+          "clozeMeaning": "I'm looking for a house."
+        },
+        {
+          "id": "art_uno_specchio",
+          "prompt": "a mirror",
+          "answer": "uno specchio",
+          "audio": "uno specchio",
+          "meaning": "s + consonant, z: uno",
+          "example": "C'è uno specchio.",
+          "exampleMeaning": "There's a mirror.",
+          "cloze": "C'è [uno] specchio.",
+          "clozeOptions": [
+            "un",
+            "una"
+          ],
+          "clozeMeaning": "There's a mirror."
+        },
+        {
+          "id": "art_un_amica",
+          "prompt": "a (female) friend",
+          "answer": "un'amica",
+          "audio": "un'amica",
+          "meaning": "feminine before a vowel: un'",
+          "example": "Ho un'amica a Roma.",
+          "exampleMeaning": "I have a friend in Rome.",
+          "cloze": "Ho [un'amica] a Roma.",
+          "clozeOptions": [
+            "un amica",
+            "una amica"
+          ],
+          "clozeMeaning": "I have a friend in Rome."
+        },
+        {
+          "id": "art_un_aereo",
+          "prompt": "a plane",
+          "answer": "un aereo",
+          "audio": "un aereo",
+          "meaning": "masculine before a vowel: un, no apostrophe",
+          "example": "Prendo un aereo.",
+          "exampleMeaning": "I'm taking a plane.",
+          "cloze": "Prendo [un] aereo.",
+          "clozeOptions": [
+            "un'",
+            "uno"
+          ],
+          "clozeMeaning": "I'm taking a plane."
+        },
+        {
+          "id": "art_del_pane",
+          "prompt": "some bread",
+          "answer": "del pane",
+          "audio": "del pane",
+          "meaning": "di + il → del: some",
+          "example": "Vorrei del pane.",
+          "exampleMeaning": "I'd like some bread.",
+          "cloze": "Vorrei [del] pane.",
+          "clozeOptions": [
+            "della",
+            "dei"
+          ],
+          "clozeMeaning": "I'd like some bread."
+        }
+      ]
+    }
+  ]
+}

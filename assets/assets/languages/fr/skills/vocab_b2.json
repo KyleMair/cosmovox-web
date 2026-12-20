@@ -1,0 +1,595 @@
+{
+  "id": "vocab_b2",
+  "name": "Precise Words",
+  "concept": "Economy, science, character and idioms (B2)",
+  "description": "Vocabulary for nuance: the economy, science and health, character, debate, and the idioms everyone uses.",
+  "icon": "book",
+  "color": "#7E64C9",
+  "requires": {
+    "vocab_b1": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Wordsmith",
+      "label": "Title: Wordsmith"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Lexicographer",
+      "label": "Title: Lexicographer"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Nuance",
+      "label": "Title: Master of Nuance"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fb2_economy",
+      "title": "The Economy",
+      "description": "L'investissement, la croissance. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fb2_croissance",
+          "prompt": "la croissance",
+          "answer": "growth"
+        },
+        {
+          "id": "fb2_investissement",
+          "prompt": "l'investissement",
+          "answer": "investment"
+        },
+        {
+          "id": "fb2_dette",
+          "prompt": "la dette",
+          "answer": "the debt"
+        },
+        {
+          "id": "fb2_budget",
+          "prompt": "le budget",
+          "answer": "the budget"
+        },
+        {
+          "id": "fb2_benefices",
+          "prompt": "les bénéfices",
+          "answer": "profits"
+        },
+        {
+          "id": "fb2_pertes",
+          "prompt": "les pertes",
+          "answer": "losses"
+        },
+        {
+          "id": "fb2_marche_emploi",
+          "prompt": "le marché de l'emploi",
+          "answer": "the job market"
+        },
+        {
+          "id": "fb2_pouvoir_achat",
+          "prompt": "le pouvoir d'achat",
+          "answer": "purchasing power"
+        },
+        {
+          "id": "fb2_consommateur",
+          "prompt": "le consommateur",
+          "answer": "the consumer"
+        },
+        {
+          "id": "fb2_concurrence",
+          "prompt": "la concurrence",
+          "answer": "competition"
+        }
+      ]
+    },
+    {
+      "id": "fb2_science",
+      "title": "Science and Health",
+      "description": "La recherche, le traitement. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "fb2_recherche",
+          "prompt": "la recherche",
+          "answer": "research"
+        },
+        {
+          "id": "fb2_decouverte",
+          "prompt": "la découverte",
+          "answer": "the discovery"
+        },
+        {
+          "id": "fb2_traitement",
+          "prompt": "le traitement",
+          "answer": "the treatment"
+        },
+        {
+          "id": "fb2_vaccin",
+          "prompt": "le vaccin",
+          "answer": "the vaccine"
+        },
+        {
+          "id": "fb2_symptomes",
+          "prompt": "les symptômes",
+          "answer": "the symptoms"
+        },
+        {
+          "id": "fb2_essai",
+          "prompt": "l'essai clinique",
+          "answer": "the clinical trial"
+        },
+        {
+          "id": "fb2_echantillon",
+          "prompt": "l'échantillon",
+          "answer": "the sample"
+        },
+        {
+          "id": "fb2_donnees",
+          "prompt": "les données",
+          "answer": "the data"
+        },
+        {
+          "id": "fb2_chercheur",
+          "prompt": "le chercheur",
+          "answer": "the researcher"
+        },
+        {
+          "id": "fb2_progres",
+          "prompt": "les progrès",
+          "answer": "progress"
+        }
+      ]
+    },
+    {
+      "id": "fb2_character",
+      "title": "Character",
+      "description": "Têtu, naïf, radin. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fb2_tetu",
+          "prompt": "têtu",
+          "answer": "stubborn"
+        },
+        {
+          "id": "fb2_naif",
+          "prompt": "naïf",
+          "answer": "naive"
+        },
+        {
+          "id": "fb2_radin",
+          "prompt": "radin",
+          "answer": "stingy"
+        },
+        {
+          "id": "fb2_courageux",
+          "prompt": "courageux",
+          "answer": "brave"
+        },
+        {
+          "id": "fb2_jaloux",
+          "prompt": "jaloux",
+          "answer": "jealous"
+        },
+        {
+          "id": "fb2_reconnaissant",
+          "prompt": "reconnaissant",
+          "answer": "grateful"
+        },
+        {
+          "id": "fb2_exigeant",
+          "prompt": "exigeant",
+          "answer": "demanding"
+        },
+        {
+          "id": "fb2_distrait",
+          "prompt": "distrait",
+          "answer": "absent-minded"
+        },
+        {
+          "id": "fb2_raisonnable",
+          "prompt": "raisonnable",
+          "answer": "sensible",
+          "meaning": "sensible means sensitive"
+        },
+        {
+          "id": "fb2_susceptible",
+          "prompt": "susceptible",
+          "answer": "touchy",
+          "meaning": "not susceptible"
+        }
+      ]
+    },
+    {
+      "id": "fb2_idioms",
+      "title": "Everyday Idioms",
+      "description": "Coûter les yeux de la tête. (B2)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fb2_yeux_tete",
+          "prompt": "coûter les yeux de la tête",
+          "answer": "to cost an arm and a leg"
+        },
+        {
+          "id": "fb2_lune",
+          "prompt": "être dans la lune",
+          "answer": "to be daydreaming"
+        },
+        {
+          "id": "fb2_poser_lapin",
+          "prompt": "poser un lapin",
+          "answer": "to stand someone up"
+        },
+        {
+          "id": "fb2_gateau",
+          "prompt": "c'est du gâteau",
+          "answer": "it's a piece of cake"
+        },
+        {
+          "id": "fb2_pied_gauche",
+          "prompt": "se lever du pied gauche",
+          "answer": "to get up on the wrong side of the bed"
+        },
+        {
+          "id": "fb2_gaffe",
+          "prompt": "faire une gaffe",
+          "answer": "to put your foot in it"
+        },
+        {
+          "id": "fb2_nuit_blanche",
+          "prompt": "passer une nuit blanche",
+          "answer": "to have a sleepless night"
+        },
+        {
+          "id": "fb2_coup_main",
+          "prompt": "donner un coup de main",
+          "answer": "to lend a hand"
+        },
+        {
+          "id": "fb2_pleuvoir_cordes",
+          "prompt": "il pleut des cordes",
+          "answer": "it's pouring"
+        },
+        {
+          "id": "fb2_avoir_cafard",
+          "prompt": "avoir le cafard",
+          "answer": "to feel down"
+        }
+      ]
+    },
+    {
+      "id": "fb2_debate",
+      "title": "Arguing a Point",
+      "description": "Souligner, contester, nier. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fb2_souligner",
+          "prompt": "souligner",
+          "answer": "to stress; to underline"
+        },
+        {
+          "id": "fb2_mettre_avant",
+          "prompt": "mettre en avant",
+          "answer": "to highlight"
+        },
+        {
+          "id": "fb2_rejeter",
+          "prompt": "rejeter",
+          "answer": "to reject"
+        },
+        {
+          "id": "fb2_admettre",
+          "prompt": "admettre",
+          "answer": "to admit"
+        },
+        {
+          "id": "fb2_contester",
+          "prompt": "contester",
+          "answer": "to dispute"
+        },
+        {
+          "id": "fb2_defendre",
+          "prompt": "défendre",
+          "answer": "to defend"
+        },
+        {
+          "id": "fb2_affirmer",
+          "prompt": "affirmer",
+          "answer": "to assert"
+        },
+        {
+          "id": "fb2_nier",
+          "prompt": "nier",
+          "answer": "to deny"
+        },
+        {
+          "id": "fb2_aborder",
+          "prompt": "aborder",
+          "answer": "to tackle (an issue)"
+        },
+        {
+          "id": "fb2_convaincre",
+          "prompt": "convaincre",
+          "answer": "to convince"
+        }
+      ]
+    },
+    {
+      "id": "fb2_change",
+      "title": "Becoming and Feeling",
+      "description": "Devenir, se mettre en colère. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fb2_devenir",
+          "prompt": "devenir",
+          "answer": "to become"
+        },
+        {
+          "id": "fb2_colere",
+          "prompt": "se mettre en colère",
+          "answer": "to get angry"
+        },
+        {
+          "id": "fb2_rougir",
+          "prompt": "rougir",
+          "answer": "to blush"
+        },
+        {
+          "id": "fb2_s_ennuyer",
+          "prompt": "s'ennuyer",
+          "answer": "to be bored"
+        },
+        {
+          "id": "fb2_s_inquieter",
+          "prompt": "s'inquiéter",
+          "answer": "to worry"
+        },
+        {
+          "id": "fb2_se_vexer",
+          "prompt": "se vexer",
+          "answer": "to take offence"
+        },
+        {
+          "id": "fb2_s_habituer",
+          "prompt": "s'habituer à",
+          "answer": "to get used to"
+        },
+        {
+          "id": "fb2_se_detendre",
+          "prompt": "se détendre",
+          "answer": "to relax"
+        },
+        {
+          "id": "fb2_s_endormir",
+          "prompt": "s'endormir",
+          "answer": "to fall asleep"
+        },
+        {
+          "id": "fb2_grandir",
+          "prompt": "grandir",
+          "answer": "to grow up"
+        }
+      ]
+    },
+    {
+      "id": "fb2_problems",
+      "title": "When Things Go Wrong",
+      "description": "Complaints and mishaps. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "fb2_plainte",
+          "prompt": "la plainte",
+          "answer": "the complaint"
+        },
+        {
+          "id": "fb2_reclamation",
+          "prompt": "la réclamation",
+          "answer": "the formal claim"
+        },
+        {
+          "id": "fb2_panne",
+          "prompt": "la panne",
+          "answer": "the breakdown"
+        },
+        {
+          "id": "fb2_retard",
+          "prompt": "le retard",
+          "answer": "the delay"
+        },
+        {
+          "id": "fb2_remboursement",
+          "prompt": "le remboursement",
+          "answer": "the refund"
+        },
+        {
+          "id": "fb2_abime",
+          "prompt": "abîmé",
+          "answer": "damaged"
+        },
+        {
+          "id": "fb2_embouteillage",
+          "prompt": "l'embouteillage",
+          "answer": "the traffic jam"
+        },
+        {
+          "id": "fb2_malentendu",
+          "prompt": "le malentendu",
+          "answer": "the misunderstanding"
+        },
+        {
+          "id": "fb2_annuler",
+          "prompt": "annuler",
+          "answer": "to cancel"
+        },
+        {
+          "id": "fb2_dedommagement",
+          "prompt": "le dédommagement",
+          "answer": "the compensation"
+        }
+      ]
+    },
+    {
+      "id": "fb2_city",
+      "title": "City Life",
+      "description": "La banlieue, la mairie. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fb2_banlieue",
+          "prompt": "la banlieue",
+          "answer": "the suburbs"
+        },
+        {
+          "id": "fb2_quartier",
+          "prompt": "le quartier",
+          "answer": "the neighbourhood"
+        },
+        {
+          "id": "fb2_mairie",
+          "prompt": "la mairie",
+          "answer": "the town hall"
+        },
+        {
+          "id": "fb2_transports",
+          "prompt": "les transports en commun",
+          "answer": "public transport"
+        },
+        {
+          "id": "fb2_piste_cyclable",
+          "prompt": "la piste cyclable",
+          "answer": "the cycle lane"
+        },
+        {
+          "id": "fb2_trottoir",
+          "prompt": "le trottoir",
+          "answer": "the pavement; the sidewalk"
+        },
+        {
+          "id": "fb2_circulation",
+          "prompt": "la circulation",
+          "answer": "traffic"
+        },
+        {
+          "id": "fb2_chantier",
+          "prompt": "le chantier",
+          "answer": "the building site"
+        },
+        {
+          "id": "fb2_immeuble",
+          "prompt": "l'immeuble",
+          "answer": "the apartment block"
+        },
+        {
+          "id": "fb2_zone_pietonne",
+          "prompt": "la zone piétonne",
+          "answer": "the pedestrian zone"
+        }
+      ]
+    }
+  ]
+}

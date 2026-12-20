@@ -1,0 +1,241 @@
+{
+  "id": "basics",
+  "name": "First Words",
+  "concept": "Greetings and polite phrases",
+  "description": "Hallo, danke, bitte: the words of your first conversation, and the difference between du and Sie.",
+  "icon": "speech",
+  "color": "#5B8DEF",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Greeter",
+      "label": "Title: Greeter"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Smalltalker",
+      "label": "Title: Smalltalker"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Manners",
+      "label": "Title: Master of Manners"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "bas_hello",
+      "title": "Hello",
+      "description": "Greetings through the day. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "bas_hallo",
+          "prompt": "Hallo",
+          "answer": "hello"
+        },
+        {
+          "id": "bas_guten_morgen",
+          "prompt": "Guten Morgen",
+          "answer": "good morning"
+        },
+        {
+          "id": "bas_guten_tag",
+          "prompt": "Guten Tag",
+          "answer": "good day (hello)"
+        },
+        {
+          "id": "bas_guten_abend",
+          "prompt": "Guten Abend",
+          "answer": "good evening"
+        },
+        {
+          "id": "bas_gute_nacht",
+          "prompt": "Gute Nacht",
+          "answer": "good night"
+        },
+        {
+          "id": "bas_tschuess",
+          "prompt": "Tschüss",
+          "answer": "bye"
+        },
+        {
+          "id": "bas_auf_wiedersehen",
+          "prompt": "Auf Wiedersehen",
+          "answer": "goodbye (formal)"
+        },
+        {
+          "id": "bas_bis_bald",
+          "prompt": "Bis bald",
+          "answer": "see you soon"
+        }
+      ]
+    },
+    {
+      "id": "bas_polite",
+      "title": "Please and Thank You",
+      "description": "Being polite. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "bas_danke",
+          "prompt": "danke",
+          "answer": "thank you"
+        },
+        {
+          "id": "bas_bitte",
+          "prompt": "bitte",
+          "answer": "please; you are welcome"
+        },
+        {
+          "id": "bas_ja",
+          "prompt": "ja",
+          "answer": "yes"
+        },
+        {
+          "id": "bas_nein",
+          "prompt": "nein",
+          "answer": "no"
+        },
+        {
+          "id": "bas_entschuldigung",
+          "prompt": "Entschuldigung",
+          "answer": "excuse me; sorry"
+        },
+        {
+          "id": "bas_vielen_dank",
+          "prompt": "Vielen Dank",
+          "answer": "many thanks"
+        },
+        {
+          "id": "bas_gern",
+          "prompt": "gern geschehen",
+          "answer": "you're welcome; my pleasure"
+        },
+        {
+          "id": "bas_tut_mir_leid",
+          "prompt": "Es tut mir leid",
+          "answer": "I'm sorry"
+        }
+      ]
+    },
+    {
+      "id": "bas_meet",
+      "title": "Meeting People",
+      "description": "Names and how are you. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "bas_ich_heisse",
+          "prompt": "My name is",
+          "answer": "Ich heiße",
+          "audio": "Ich heiße",
+          "meaning": "heißen: to be called"
+        },
+        {
+          "id": "bas_wie_heisst_du",
+          "prompt": "What's your name? (du)",
+          "answer": "Wie heißt du",
+          "audio": "Wie heißt du",
+          "meaning": "du: friends, family, children"
+        },
+        {
+          "id": "bas_wie_heissen_sie",
+          "prompt": "What's your name? (Sie)",
+          "answer": "Wie heißen Sie",
+          "audio": "Wie heißen Sie",
+          "meaning": "Sie, always capitalised: the polite you"
+        },
+        {
+          "id": "bas_wie_gehts",
+          "prompt": "How are you? (du)",
+          "answer": "Wie geht es dir",
+          "audio": "Wie geht es dir"
+        },
+        {
+          "id": "bas_mir_gehts_gut",
+          "prompt": "I'm fine",
+          "answer": "Mir geht es gut",
+          "audio": "Mir geht es gut"
+        },
+        {
+          "id": "bas_freut_mich",
+          "prompt": "Nice to meet you",
+          "answer": "Freut mich",
+          "audio": "Freut mich"
+        },
+        {
+          "id": "bas_ich_komme_aus",
+          "prompt": "I'm from England",
+          "answer": "Ich komme aus England",
+          "audio": "Ich komme aus England"
+        }
+      ]
+    }
+  ]
+}

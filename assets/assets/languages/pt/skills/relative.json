@@ -1,0 +1,278 @@
+{
+  "id": "relative",
+  "name": "Relative Clauses",
+  "concept": "que, quem, onde, cujo",
+  "description": "que joins most clauses; quem after a preposition for people; cujo means whose.",
+  "icon": "link",
+  "color": "#457B9D",
+  "requires": {
+    "pronouns": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Describer",
+      "label": "Title: Describer"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Clause Weaver",
+      "label": "Title: Clause Weaver"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Relations",
+      "label": "Title: Master of Relations"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "rel_que",
+      "title": "que and quem",
+      "description": "Who, which, that. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rel_que",
+          "prompt": "the man who",
+          "answer": "o homem que",
+          "audio": "o homem que",
+          "example": "O homem que está ali é meu tio.",
+          "exampleMeaning": "The man over there is my uncle.",
+          "cloze": "O homem [que] está ali é meu tio.",
+          "clozeOptions": [
+            "quem",
+            "qual"
+          ],
+          "clozeMeaning": "The man over there is my uncle."
+        },
+        {
+          "id": "rel_que_obj",
+          "prompt": "the book I'm reading",
+          "answer": "o livro que leio",
+          "audio": "o livro que leio",
+          "example": "O livro que leio é muito bom.",
+          "exampleMeaning": "The book I'm reading is very good.",
+          "cloze": "O livro [que] leio é muito bom.",
+          "clozeOptions": [
+            "quem",
+            "onde"
+          ],
+          "clozeMeaning": "The book I'm reading is very good."
+        },
+        {
+          "id": "rel_com_quem",
+          "prompt": "with whom",
+          "answer": "com quem",
+          "audio": "com quem",
+          "meaning": "people after a preposition: quem",
+          "example": "É a pessoa com quem trabalho.",
+          "exampleMeaning": "She's the person I work with.",
+          "cloze": "É a pessoa com [quem] trabalho.",
+          "clozeOptions": [
+            "que",
+            "qual"
+          ],
+          "clozeMeaning": "She's the person I work with."
+        },
+        {
+          "id": "rel_onde",
+          "prompt": "where (relative)",
+          "answer": "onde",
+          "audio": "onde",
+          "example": "É a cidade onde nasci.",
+          "exampleMeaning": "It's the city where I was born.",
+          "cloze": "É a cidade [onde] nasci.",
+          "clozeOptions": [
+            "que",
+            "quando"
+          ],
+          "clozeMeaning": "It's the city where I was born."
+        },
+        {
+          "id": "rel_cujo",
+          "prompt": "whose",
+          "answer": "cujo",
+          "audio": "cujo",
+          "meaning": "cujo agrees with what follows",
+          "example": "É o escritor cujo livro li.",
+          "exampleMeaning": "He's the writer whose book I read.",
+          "cloze": "É o escritor [cujo] livro li.",
+          "clozeOptions": [
+            "que",
+            "quem"
+          ],
+          "clozeMeaning": "He's the writer whose book I read."
+        },
+        {
+          "id": "rel_o_qual",
+          "prompt": "which (formal)",
+          "answer": "o qual",
+          "audio": "o qual",
+          "example": "É o motivo pelo qual vim.",
+          "exampleMeaning": "It's the reason why I came.",
+          "cloze": "É o motivo pelo [qual] vim.",
+          "clozeOptions": [
+            "que",
+            "quem"
+          ],
+          "clozeMeaning": "It's the reason why I came."
+        }
+      ]
+    },
+    {
+      "id": "rel_o_que",
+      "title": "o que, tudo o que",
+      "description": "What and everything. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rel_o_que",
+          "prompt": "what (the thing that)",
+          "answer": "o que",
+          "audio": "o que",
+          "example": "Não entendo o que você diz.",
+          "exampleMeaning": "I don't understand what you're saying.",
+          "cloze": "Não entendo [o que] você diz.",
+          "clozeOptions": [
+            "que",
+            "qual"
+          ],
+          "clozeMeaning": "I don't understand what you're saying."
+        },
+        {
+          "id": "rel_tudo_o_que",
+          "prompt": "everything that",
+          "answer": "tudo o que",
+          "audio": "tudo o que",
+          "example": "Vou te contar tudo o que sei.",
+          "exampleMeaning": "I'll tell you everything I know.",
+          "cloze": "Vou te contar [tudo] o que sei.",
+          "clozeOptions": [
+            "todo",
+            "cada"
+          ],
+          "clozeMeaning": "I'll tell you everything I know."
+        },
+        {
+          "id": "rel_quem_b1",
+          "prompt": "whoever; those who",
+          "answer": "quem",
+          "audio": "quem",
+          "example": "Quem espera sempre alcança.",
+          "exampleMeaning": "Good things come to those who wait.",
+          "cloze": "[Quem] espera sempre alcança.",
+          "clozeOptions": [
+            "Que",
+            "Onde"
+          ],
+          "clozeMeaning": "Good things come to those who wait."
+        },
+        {
+          "id": "rel_aquilo_que",
+          "prompt": "that which",
+          "answer": "aquilo que",
+          "audio": "aquilo que",
+          "example": "Aquilo que importa é a saúde.",
+          "exampleMeaning": "What matters is health.",
+          "cloze": "[Aquilo] que importa é a saúde.",
+          "clozeOptions": [
+            "Quem",
+            "Onde"
+          ],
+          "clozeMeaning": "What matters is health."
+        },
+        {
+          "id": "rel_em_que",
+          "prompt": "in which",
+          "answer": "em que",
+          "audio": "em que",
+          "example": "Lembro do dia em que te conheci.",
+          "exampleMeaning": "I remember the day I met you.",
+          "cloze": "Lembro do dia [em] que te conheci.",
+          "clozeOptions": [
+            "de",
+            "por"
+          ],
+          "clozeMeaning": "I remember the day I met you."
+        },
+        {
+          "id": "rel_de_que",
+          "prompt": "that … of; about which",
+          "answer": "de que",
+          "audio": "de que",
+          "example": "É o filme de que te falei.",
+          "exampleMeaning": "It's the film I told you about.",
+          "cloze": "É o filme [de] que te falei.",
+          "clozeOptions": [
+            "em",
+            "por"
+          ],
+          "clozeMeaning": "It's the film I told you about."
+        }
+      ]
+    }
+  ]
+}

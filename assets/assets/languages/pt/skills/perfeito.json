@@ -1,0 +1,531 @@
+{
+  "id": "perfeito",
+  "name": "Pretérito Perfeito",
+  "concept": "The past: falei, comi, fui",
+  "description": "One simple past for finished actions: falei, comeu, abrimos. And the irregular ones everyone uses: fui, fiz, tive.",
+  "icon": "clock",
+  "color": "#E76F51",
+  "requires": {
+    "irregular": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Storyteller",
+      "label": "Title: Storyteller"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Chronicler",
+      "label": "Title: Chronicler"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Past",
+      "label": "Title: Master of the Past"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pp_regular",
+      "title": "Regular Verbs",
+      "description": "-ei, -eu, -iu. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pp_falei",
+          "prompt": "I spoke",
+          "answer": "eu falei",
+          "audio": "eu falei",
+          "meaning": "-ar: falei, falou",
+          "example": "Falei com a Ana ontem.",
+          "exampleMeaning": "I spoke to Ana yesterday.",
+          "cloze": "[Falei] com a Ana ontem.",
+          "clozeOptions": [
+            "Falo",
+            "Falou"
+          ],
+          "clozeMeaning": "I spoke to Ana yesterday."
+        },
+        {
+          "id": "pp_comprou",
+          "prompt": "you bought",
+          "answer": "você comprou",
+          "audio": "você comprou",
+          "example": "Você comprou pão?",
+          "exampleMeaning": "Did you buy bread?",
+          "cloze": "Você [comprou] pão?",
+          "clozeOptions": [
+            "compra",
+            "comprei"
+          ],
+          "clozeMeaning": "Did you buy bread?"
+        },
+        {
+          "id": "pp_comeu",
+          "prompt": "he ate",
+          "answer": "ele comeu",
+          "audio": "ele comeu",
+          "meaning": "-er: comi, comeu",
+          "example": "Ele comeu tudo.",
+          "exampleMeaning": "He ate everything.",
+          "cloze": "Ele [comeu] tudo.",
+          "clozeOptions": [
+            "come",
+            "comi"
+          ],
+          "clozeMeaning": "He ate everything."
+        },
+        {
+          "id": "pp_bebemos",
+          "prompt": "we drank",
+          "answer": "nós bebemos",
+          "audio": "nós bebemos",
+          "meaning": "nós: same as the present",
+          "example": "Bebemos um vinho ótimo.",
+          "exampleMeaning": "We drank a great wine.",
+          "cloze": "[Bebemos] um vinho ótimo.",
+          "clozeOptions": [
+            "Bebem",
+            "Bebi"
+          ],
+          "clozeMeaning": "We drank a great wine."
+        },
+        {
+          "id": "pp_abriu",
+          "prompt": "she opened",
+          "answer": "ela abriu",
+          "audio": "ela abriu",
+          "meaning": "-ir: abri, abriu",
+          "example": "Ela abriu a porta.",
+          "exampleMeaning": "She opened the door.",
+          "cloze": "Ela [abriu] a porta.",
+          "clozeOptions": [
+            "abre",
+            "abri"
+          ],
+          "clozeMeaning": "She opened the door."
+        },
+        {
+          "id": "pp_trabalharam",
+          "prompt": "they worked",
+          "answer": "eles trabalharam",
+          "audio": "eles trabalharam",
+          "meaning": "eles: -aram, -eram, -iram",
+          "example": "Eles trabalharam muito.",
+          "exampleMeaning": "They worked hard.",
+          "cloze": "Eles [trabalharam] muito.",
+          "clozeOptions": [
+            "trabalham",
+            "trabalhou"
+          ],
+          "clozeMeaning": "They worked hard."
+        }
+      ]
+    },
+    {
+      "id": "pp_irregular",
+      "title": "Irregular Verbs",
+      "description": "fui, fiz, tive. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "pp_fui",
+          "prompt": "I went; I was",
+          "answer": "eu fui",
+          "audio": "eu fui",
+          "meaning": "ir and ser share fui, foi",
+          "example": "Fui à praia no domingo.",
+          "exampleMeaning": "I went to the beach on Sunday.",
+          "cloze": "[Fui] à praia no domingo.",
+          "clozeOptions": [
+            "Vou",
+            "Foi"
+          ],
+          "clozeMeaning": "I went to the beach on Sunday."
+        },
+        {
+          "id": "pp_foi",
+          "prompt": "it was; he went",
+          "answer": "foi",
+          "audio": "foi",
+          "example": "Foi um dia lindo.",
+          "exampleMeaning": "It was a beautiful day.",
+          "cloze": "[Foi] um dia lindo.",
+          "clozeOptions": [
+            "Era",
+            "Fui"
+          ],
+          "clozeMeaning": "It was a beautiful day."
+        },
+        {
+          "id": "pp_fiz",
+          "prompt": "I did; I made",
+          "answer": "eu fiz",
+          "audio": "eu fiz",
+          "meaning": "fazer: fiz, fez",
+          "example": "Fiz um bolo.",
+          "exampleMeaning": "I made a cake.",
+          "cloze": "[Fiz] um bolo.",
+          "clozeOptions": [
+            "Faço",
+            "Fez"
+          ],
+          "clozeMeaning": "I made a cake."
+        },
+        {
+          "id": "pp_tive",
+          "prompt": "I had",
+          "answer": "eu tive",
+          "audio": "eu tive",
+          "meaning": "ter: tive, teve",
+          "example": "Tive um problema.",
+          "exampleMeaning": "I had a problem.",
+          "cloze": "[Tive] um problema.",
+          "clozeOptions": [
+            "Tenho",
+            "Teve"
+          ],
+          "clozeMeaning": "I had a problem."
+        },
+        {
+          "id": "pp_estive",
+          "prompt": "I was (somewhere)",
+          "answer": "estive",
+          "audio": "estive",
+          "meaning": "estar: estive, esteve",
+          "example": "Estive em Lisboa em março.",
+          "exampleMeaning": "I was in Lisbon in March.",
+          "cloze": "[Estive] em Lisboa em março.",
+          "clozeOptions": [
+            "Estou",
+            "Fui"
+          ],
+          "clozeMeaning": "I was in Lisbon in March."
+        },
+        {
+          "id": "pp_pude",
+          "prompt": "I couldn't",
+          "answer": "não pude",
+          "audio": "não pude",
+          "meaning": "poder: pude, pôde",
+          "example": "Não pude ir.",
+          "exampleMeaning": "I couldn't go.",
+          "cloze": "Não [pude] ir.",
+          "clozeOptions": [
+            "posso",
+            "pode"
+          ],
+          "clozeMeaning": "I couldn't go."
+        },
+        {
+          "id": "pp_disse",
+          "prompt": "he said",
+          "answer": "ele disse",
+          "audio": "ele disse",
+          "meaning": "dizer: disse",
+          "example": "O que ele disse?",
+          "exampleMeaning": "What did he say?",
+          "cloze": "O que ele [disse]?",
+          "clozeOptions": [
+            "diz",
+            "dizia"
+          ],
+          "clozeMeaning": "What did he say?"
+        }
+      ]
+    },
+    {
+      "id": "pp_more",
+      "title": "More Irregulars",
+      "description": "vim, quis, soube. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pp_veio",
+          "prompt": "she came",
+          "answer": "ela veio",
+          "audio": "ela veio",
+          "meaning": "vir: vim, veio",
+          "example": "Ela veio de carro.",
+          "exampleMeaning": "She came by car.",
+          "cloze": "Ela [veio] de carro.",
+          "clozeOptions": [
+            "vem",
+            "vim"
+          ],
+          "clozeMeaning": "She came by car."
+        },
+        {
+          "id": "pp_quis",
+          "prompt": "I wanted (and tried)",
+          "answer": "eu quis",
+          "audio": "eu quis",
+          "meaning": "querer: quis",
+          "example": "Quis ajudar, mas não deu.",
+          "exampleMeaning": "I wanted to help, but it didn't work out.",
+          "cloze": "[Quis] ajudar, mas não deu.",
+          "clozeOptions": [
+            "Quero",
+            "Queria"
+          ],
+          "clozeMeaning": "I wanted to help, but it didn't work out."
+        },
+        {
+          "id": "pp_soube",
+          "prompt": "found out",
+          "answer": "soube",
+          "audio": "soube",
+          "meaning": "saber in the past: to find out",
+          "example": "Soube a notícia ontem.",
+          "exampleMeaning": "I found out the news yesterday.",
+          "cloze": "[Soube] a notícia ontem.",
+          "clozeOptions": [
+            "Sei",
+            "Sabia"
+          ],
+          "clozeMeaning": "I found out the news yesterday."
+        },
+        {
+          "id": "pp_deu",
+          "prompt": "gave; it worked out",
+          "answer": "deu",
+          "audio": "deu",
+          "meaning": "dar: dei, deu",
+          "example": "Ele me deu um livro.",
+          "exampleMeaning": "He gave me a book.",
+          "cloze": "Ele me [deu] um livro.",
+          "clozeOptions": [
+            "dá",
+            "dei"
+          ],
+          "clozeMeaning": "He gave me a book."
+        },
+        {
+          "id": "pp_vi",
+          "prompt": "I saw",
+          "answer": "eu vi",
+          "audio": "eu vi",
+          "meaning": "ver: vi, viu",
+          "example": "Vi um filme ótimo.",
+          "exampleMeaning": "I saw a great film.",
+          "cloze": "[Vi] um filme ótimo.",
+          "clozeOptions": [
+            "Vejo",
+            "Viu"
+          ],
+          "clozeMeaning": "I saw a great film."
+        },
+        {
+          "id": "pp_pus",
+          "prompt": "I put",
+          "answer": "pus",
+          "audio": "pus",
+          "meaning": "pôr: pus, pôs",
+          "example": "Pus a chave na mesa.",
+          "exampleMeaning": "I put the key on the table.",
+          "cloze": "[Pus] a chave na mesa.",
+          "clozeOptions": [
+            "Ponho",
+            "Pôs"
+          ],
+          "clozeMeaning": "I put the key on the table."
+        },
+        {
+          "id": "pp_ja",
+          "prompt": "already; yet",
+          "answer": "já",
+          "audio": "já",
+          "example": "Você já comeu?",
+          "exampleMeaning": "Have you eaten yet?",
+          "cloze": "Você [já] comeu?",
+          "clozeOptions": [
+            "ainda",
+            "mais"
+          ],
+          "clozeMeaning": "Have you eaten yet?"
+        }
+      ]
+    },
+    {
+      "id": "pp_tinha",
+      "title": "Had Done",
+      "description": "tinha feito. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pp_tinha_comido",
+          "prompt": "had eaten",
+          "answer": "tinha comido",
+          "audio": "tinha comido",
+          "meaning": "tinha + participle",
+          "example": "Quando ele chegou, eu já tinha comido.",
+          "exampleMeaning": "When he arrived, I had already eaten.",
+          "cloze": "Quando ele chegou, eu já [tinha] comido.",
+          "clozeOptions": [
+            "tive",
+            "tenho"
+          ],
+          "clozeMeaning": "When he arrived, I had already eaten."
+        },
+        {
+          "id": "pp_tinha_saido",
+          "prompt": "had left",
+          "answer": "tinha saído",
+          "audio": "tinha saído",
+          "example": "O trem já tinha saído.",
+          "exampleMeaning": "The train had already left.",
+          "cloze": "O trem já tinha [saído].",
+          "clozeOptions": [
+            "saiu",
+            "sair"
+          ],
+          "clozeMeaning": "The train had already left."
+        },
+        {
+          "id": "pp_nunca_tinha",
+          "prompt": "had never seen",
+          "answer": "nunca tinha visto",
+          "audio": "nunca tinha visto",
+          "example": "Eu nunca tinha visto o mar.",
+          "exampleMeaning": "I had never seen the sea.",
+          "cloze": "Eu nunca tinha [visto] o mar.",
+          "clozeOptions": [
+            "vi",
+            "ver"
+          ],
+          "clozeMeaning": "I had never seen the sea."
+        },
+        {
+          "id": "pp_feito",
+          "prompt": "done; made",
+          "answer": "feito",
+          "audio": "feito",
+          "meaning": "fazer → feito",
+          "example": "Ele já tinha feito tudo.",
+          "exampleMeaning": "He had already done everything.",
+          "cloze": "Ele já tinha [feito] tudo.",
+          "clozeOptions": [
+            "fazido",
+            "fez"
+          ],
+          "clozeMeaning": "He had already done everything."
+        },
+        {
+          "id": "pp_escrito",
+          "prompt": "written",
+          "answer": "escrito",
+          "audio": "escrito",
+          "meaning": "escrever → escrito",
+          "example": "Ela tinha escrito uma carta.",
+          "exampleMeaning": "She had written a letter.",
+          "cloze": "Ela tinha [escrito] uma carta.",
+          "clozeOptions": [
+            "escrevido",
+            "escreveu"
+          ],
+          "clozeMeaning": "She had written a letter."
+        },
+        {
+          "id": "pp_tenho_feito",
+          "prompt": "I have been doing (lately)",
+          "answer": "tenho feito",
+          "audio": "tenho feito",
+          "meaning": "tenho + participle: repeated, up to now",
+          "example": "Tenho feito muito exercício.",
+          "exampleMeaning": "I've been doing a lot of exercise.",
+          "cloze": "[Tenho] feito muito exercício.",
+          "clozeOptions": [
+            "Tinha",
+            "Tive"
+          ],
+          "clozeMeaning": "I've been doing a lot of exercise."
+        }
+      ]
+    }
+  ]
+}

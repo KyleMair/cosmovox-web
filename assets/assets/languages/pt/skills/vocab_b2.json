@@ -1,0 +1,528 @@
+{
+  "id": "vocab_b2",
+  "name": "Precise Words",
+  "concept": "Economy, science, politics, health, idioms (B2)",
+  "description": "Vocabulary for discussions and the news, plus the idioms that make Portuguese colourful.",
+  "icon": "book",
+  "color": "#7E64C9",
+  "requires": {
+    "vocab_b1": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Wordsmith",
+      "label": "Title: Wordsmith"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Lexicographer",
+      "label": "Title: Lexicographer"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Nuance",
+      "label": "Title: Master of Nuance"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pv4_economy",
+      "title": "Economy",
+      "description": "A economia. (B2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pv4_economia",
+          "prompt": "a economia",
+          "answer": "the economy"
+        },
+        {
+          "id": "pv4_empresa",
+          "prompt": "a empresa",
+          "answer": "the company"
+        },
+        {
+          "id": "pv4_faturamento",
+          "prompt": "o faturamento",
+          "answer": "the turnover"
+        },
+        {
+          "id": "pv4_lucro",
+          "prompt": "o lucro",
+          "answer": "the profit"
+        },
+        {
+          "id": "pv4_prejuizo",
+          "prompt": "o prejuízo",
+          "answer": "the loss"
+        },
+        {
+          "id": "pv4_desemprego",
+          "prompt": "o desemprego",
+          "answer": "unemployment"
+        },
+        {
+          "id": "pv4_crescimento",
+          "prompt": "o crescimento",
+          "answer": "the growth"
+        },
+        {
+          "id": "pv4_inflacao",
+          "prompt": "a inflação",
+          "answer": "inflation"
+        },
+        {
+          "id": "pv4_cliente",
+          "prompt": "o cliente",
+          "answer": "the customer"
+        },
+        {
+          "id": "pv4_contrato",
+          "prompt": "o contrato",
+          "answer": "the contract"
+        }
+      ]
+    },
+    {
+      "id": "pv4_science",
+      "title": "Science and Technology",
+      "description": "A ciência. (B2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "pv4_pesquisa",
+          "prompt": "a pesquisa",
+          "answer": "the research; the survey"
+        },
+        {
+          "id": "pv4_resultado",
+          "prompt": "o resultado",
+          "answer": "the result"
+        },
+        {
+          "id": "pv4_experimento",
+          "prompt": "o experimento",
+          "answer": "the experiment"
+        },
+        {
+          "id": "pv4_descoberta",
+          "prompt": "a descoberta",
+          "answer": "the discovery"
+        },
+        {
+          "id": "pv4_invencao",
+          "prompt": "a invenção",
+          "answer": "the invention"
+        },
+        {
+          "id": "pv4_desenvolvimento",
+          "prompt": "o desenvolvimento",
+          "answer": "the development"
+        },
+        {
+          "id": "pv4_dados",
+          "prompt": "os dados",
+          "answer": "the data"
+        },
+        {
+          "id": "pv4_ia",
+          "prompt": "a inteligência artificial",
+          "answer": "artificial intelligence"
+        },
+        {
+          "id": "pv4_comprovar",
+          "prompt": "comprovar",
+          "answer": "to prove"
+        },
+        {
+          "id": "pv4_analisar",
+          "prompt": "analisar",
+          "answer": "to analyse"
+        }
+      ]
+    },
+    {
+      "id": "pv4_politics",
+      "title": "Politics",
+      "description": "A política. (B2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pv4_governo",
+          "prompt": "o governo",
+          "answer": "the government"
+        },
+        {
+          "id": "pv4_eleicoes",
+          "prompt": "as eleições",
+          "answer": "the elections"
+        },
+        {
+          "id": "pv4_partido",
+          "prompt": "o partido",
+          "answer": "the (political) party"
+        },
+        {
+          "id": "pv4_lei",
+          "prompt": "a lei",
+          "answer": "the law"
+        },
+        {
+          "id": "pv4_prefeito",
+          "prompt": "o prefeito",
+          "answer": "the mayor (Brazil)"
+        },
+        {
+          "id": "pv4_congresso",
+          "prompt": "o congresso",
+          "answer": "the congress"
+        },
+        {
+          "id": "pv4_democracia",
+          "prompt": "a democracia",
+          "answer": "democracy"
+        },
+        {
+          "id": "pv4_votar",
+          "prompt": "votar",
+          "answer": "to vote"
+        },
+        {
+          "id": "pv4_reforma",
+          "prompt": "a reforma",
+          "answer": "the reform"
+        },
+        {
+          "id": "pv4_medida",
+          "prompt": "a medida",
+          "answer": "the measure"
+        }
+      ]
+    },
+    {
+      "id": "pv4_health",
+      "title": "Health",
+      "description": "A saúde. (B2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pv4_saude",
+          "prompt": "a saúde",
+          "answer": "health"
+        },
+        {
+          "id": "pv4_tratamento",
+          "prompt": "o tratamento",
+          "answer": "the treatment"
+        },
+        {
+          "id": "pv4_cirurgia",
+          "prompt": "a cirurgia",
+          "answer": "the surgery"
+        },
+        {
+          "id": "pv4_receita_medica",
+          "prompt": "a receita médica",
+          "answer": "the prescription"
+        },
+        {
+          "id": "pv4_efeito",
+          "prompt": "o efeito colateral",
+          "answer": "the side effect"
+        },
+        {
+          "id": "pv4_vacina",
+          "prompt": "a vacina",
+          "answer": "the vaccine"
+        },
+        {
+          "id": "pv4_ferimento",
+          "prompt": "o ferimento",
+          "answer": "the injury"
+        },
+        {
+          "id": "pv4_pronto_socorro",
+          "prompt": "o pronto-socorro",
+          "answer": "A&E; the emergency room"
+        },
+        {
+          "id": "pv4_curar",
+          "prompt": "curar-se",
+          "answer": "to recover; to be cured"
+        },
+        {
+          "id": "pv4_prevenir",
+          "prompt": "prevenir",
+          "answer": "to prevent"
+        }
+      ]
+    },
+    {
+      "id": "pv4_idioms",
+      "title": "Idioms",
+      "description": "Expressões. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pv4_pagar_mico",
+          "prompt": "pagar mico",
+          "answer": "to embarrass yourself (Brazil)"
+        },
+        {
+          "id": "pv4_cara_de_pau",
+          "prompt": "ser cara de pau",
+          "answer": "to be shameless; to have a nerve"
+        },
+        {
+          "id": "pv4_custar_os_olhos",
+          "prompt": "custar os olhos da cara",
+          "answer": "to cost an arm and a leg"
+        },
+        {
+          "id": "pv4_enfiar_o_pe",
+          "prompt": "enfiar o pé na jaca",
+          "answer": "to overdo it; to go wild"
+        },
+        {
+          "id": "pv4_chutar_o_balde",
+          "prompt": "chutar o balde",
+          "answer": "to give up on everything"
+        },
+        {
+          "id": "pv4_quebrar_galho",
+          "prompt": "quebrar um galho",
+          "answer": "to help someone out"
+        },
+        {
+          "id": "pv4_pisar_na_bola",
+          "prompt": "pisar na bola",
+          "answer": "to mess up"
+        },
+        {
+          "id": "pv4_cair_a_ficha",
+          "prompt": "cair a ficha",
+          "answer": "to finally get it; the penny drops"
+        },
+        {
+          "id": "pv4_falar_pelos_cotovelos",
+          "prompt": "falar pelos cotovelos",
+          "answer": "to talk non-stop"
+        },
+        {
+          "id": "pv4_tirar_o_cavalinho",
+          "prompt": "tirar o cavalinho da chuva",
+          "answer": "to forget about it"
+        }
+      ]
+    },
+    {
+      "id": "pv4_abstract",
+      "title": "Abstract Words",
+      "description": "Conceitos. (B2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pv4_relacao",
+          "prompt": "a relação",
+          "answer": "the relationship; the connection"
+        },
+        {
+          "id": "pv4_requisito",
+          "prompt": "o requisito",
+          "answer": "the requirement"
+        },
+        {
+          "id": "pv4_consequencia",
+          "prompt": "a consequência",
+          "answer": "the consequence"
+        },
+        {
+          "id": "pv4_causa",
+          "prompt": "a causa",
+          "answer": "the cause"
+        },
+        {
+          "id": "pv4_objetivo",
+          "prompt": "o objetivo",
+          "answer": "the goal"
+        },
+        {
+          "id": "pv4_desafio",
+          "prompt": "o desafio",
+          "answer": "the challenge"
+        },
+        {
+          "id": "pv4_possibilidade",
+          "prompt": "a possibilidade",
+          "answer": "the possibility"
+        },
+        {
+          "id": "pv4_responsabilidade",
+          "prompt": "a responsabilidade",
+          "answer": "the responsibility"
+        },
+        {
+          "id": "pv4_decisao",
+          "prompt": "a decisão",
+          "answer": "the decision"
+        },
+        {
+          "id": "pv4_significado",
+          "prompt": "o significado",
+          "answer": "the meaning"
+        }
+      ]
+    },
+    {
+      "id": "pv4_expressions",
+      "title": "Everyday Expressions",
+      "description": "Gírias. (B2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "pv4_beleza",
+          "prompt": "Beleza!",
+          "answer": "Great! OK! (Brazil)"
+        },
+        {
+          "id": "pv4_nossa",
+          "prompt": "Nossa!",
+          "answer": "Wow! Gosh!"
+        },
+        {
+          "id": "pv4_cara",
+          "prompt": "cara",
+          "answer": "dude; mate (Brazil)"
+        },
+        {
+          "id": "pv4_tipo",
+          "prompt": "tipo",
+          "answer": "like (filler)"
+        },
+        {
+          "id": "pv4_saco",
+          "prompt": "Que saco!",
+          "answer": "What a drag!"
+        },
+        {
+          "id": "pv4_ainda_bem",
+          "prompt": "Ainda bem!",
+          "answer": "Thank goodness!"
+        },
+        {
+          "id": "pv4_fazer_o_que",
+          "prompt": "Fazer o quê?",
+          "answer": "What can you do?"
+        },
+        {
+          "id": "pv4_e_ai",
+          "prompt": "E aí?",
+          "answer": "What's up?"
+        },
+        {
+          "id": "pv4_massa",
+          "prompt": "massa",
+          "answer": "cool; awesome (Brazil)"
+        },
+        {
+          "id": "pv4_chato",
+          "prompt": "chato",
+          "answer": "annoying; boring"
+        }
+      ]
+    }
+  ]
+}

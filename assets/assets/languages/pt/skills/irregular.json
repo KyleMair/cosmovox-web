@@ -1,0 +1,422 @@
+{
+  "id": "irregular",
+  "name": "Irregular Verbs",
+  "concept": "ir, fazer, poder, querer, saber",
+  "description": "The most common verbs are irregular: vou, faço, posso, quero, sei. Learn them early.",
+  "icon": "verb",
+  "color": "#D4A373",
+  "requires": {
+    "present": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Shapeshifter",
+      "label": "Title: Shapeshifter"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Modal Mind",
+      "label": "Title: Modal Mind"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Change",
+      "label": "Title: Master of Change"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "irr_common",
+      "title": "Go, Do, Come",
+      "description": "ir, fazer, vir, dar. (A1)",
+      "xpPerCard": 13,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "irr_vou",
+          "prompt": "I go",
+          "answer": "eu vou",
+          "audio": "eu vou",
+          "meaning": "ir: vou, vai, vamos, vão",
+          "example": "Vou ao mercado.",
+          "exampleMeaning": "I'm going to the market.",
+          "cloze": "[Vou] ao mercado.",
+          "clozeOptions": [
+            "Vai",
+            "Vamos"
+          ],
+          "clozeMeaning": "I'm going to the market."
+        },
+        {
+          "id": "irr_vai",
+          "prompt": "you go",
+          "answer": "você vai",
+          "audio": "você vai",
+          "example": "Aonde você vai?",
+          "exampleMeaning": "Where are you going?",
+          "cloze": "Aonde você [vai]?",
+          "clozeOptions": [
+            "vou",
+            "vão"
+          ],
+          "clozeMeaning": "Where are you going?"
+        },
+        {
+          "id": "irr_vamos",
+          "prompt": "we go; let's go",
+          "answer": "vamos",
+          "audio": "vamos",
+          "example": "Vamos embora!",
+          "exampleMeaning": "Let's go!",
+          "cloze": "[Vamos] embora!",
+          "clozeOptions": [
+            "Vão",
+            "Vou"
+          ],
+          "clozeMeaning": "Let's go!"
+        },
+        {
+          "id": "irr_faco",
+          "prompt": "I do; I make",
+          "answer": "eu faço",
+          "audio": "eu faço",
+          "meaning": "fazer: faço, faz",
+          "example": "Faço o jantar.",
+          "exampleMeaning": "I'm making dinner.",
+          "cloze": "[Faço] o jantar.",
+          "clozeOptions": [
+            "Faz",
+            "Fazem"
+          ],
+          "clozeMeaning": "I'm making dinner."
+        },
+        {
+          "id": "irr_faz_calor",
+          "prompt": "it's hot",
+          "answer": "faz calor",
+          "audio": "faz calor",
+          "meaning": "weather also uses fazer",
+          "example": "Faz muito calor hoje.",
+          "exampleMeaning": "It's very hot today.",
+          "cloze": "[Faz] muito calor hoje.",
+          "clozeOptions": [
+            "Está",
+            "Tem"
+          ],
+          "clozeMeaning": "It's very hot today."
+        },
+        {
+          "id": "irr_venho",
+          "prompt": "I come",
+          "answer": "eu venho",
+          "audio": "eu venho",
+          "meaning": "vir: venho, vem, vêm",
+          "example": "Venho de Portugal.",
+          "exampleMeaning": "I come from Portugal.",
+          "cloze": "[Venho] de Portugal.",
+          "clozeOptions": [
+            "Vem",
+            "Vou"
+          ],
+          "clozeMeaning": "I come from Portugal."
+        },
+        {
+          "id": "irr_vou_comer",
+          "prompt": "I'm going to eat",
+          "answer": "vou comer",
+          "audio": "vou comer",
+          "meaning": "ir + infinitive: the near future",
+          "example": "Vou comer agora.",
+          "exampleMeaning": "I'm going to eat now.",
+          "cloze": "Vou [comer] agora.",
+          "clozeOptions": [
+            "como",
+            "comi"
+          ],
+          "clozeMeaning": "I'm going to eat now."
+        }
+      ]
+    },
+    {
+      "id": "irr_modal",
+      "title": "Want, Can, Know",
+      "description": "querer, poder, saber. (A1)",
+      "xpPerCard": 13,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "irr_quero",
+          "prompt": "I want",
+          "answer": "eu quero",
+          "audio": "eu quero",
+          "meaning": "querer: quero, quer",
+          "example": "Quero um sorvete.",
+          "exampleMeaning": "I want an ice cream.",
+          "cloze": "[Quero] um sorvete.",
+          "clozeOptions": [
+            "Quer",
+            "Posso"
+          ],
+          "clozeMeaning": "I want an ice cream."
+        },
+        {
+          "id": "irr_queria",
+          "prompt": "I'd like",
+          "answer": "eu queria",
+          "audio": "eu queria",
+          "meaning": "the polite way to want",
+          "example": "Queria um café, por favor.",
+          "exampleMeaning": "I'd like a coffee, please.",
+          "cloze": "[Queria] um café, por favor.",
+          "clozeOptions": [
+            "Quero",
+            "Quis"
+          ],
+          "clozeMeaning": "I'd like a coffee, please."
+        },
+        {
+          "id": "irr_posso",
+          "prompt": "I can; may I",
+          "answer": "posso",
+          "audio": "posso",
+          "meaning": "poder: posso, pode",
+          "example": "Posso entrar?",
+          "exampleMeaning": "May I come in?",
+          "cloze": "[Posso] entrar?",
+          "clozeOptions": [
+            "Pode",
+            "Quero"
+          ],
+          "clozeMeaning": "May I come in?"
+        },
+        {
+          "id": "irr_pode",
+          "prompt": "can you",
+          "answer": "você pode",
+          "audio": "você pode",
+          "example": "Você pode me ajudar?",
+          "exampleMeaning": "Can you help me?",
+          "cloze": "Você [pode] me ajudar?",
+          "clozeOptions": [
+            "posso",
+            "podem"
+          ],
+          "clozeMeaning": "Can you help me?"
+        },
+        {
+          "id": "irr_sei",
+          "prompt": "I know (a fact; how to)",
+          "answer": "eu sei",
+          "audio": "eu sei",
+          "meaning": "saber: sei, sabe",
+          "example": "Sei nadar.",
+          "exampleMeaning": "I can swim.",
+          "cloze": "[Sei] nadar.",
+          "clozeOptions": [
+            "Posso",
+            "Conheço"
+          ],
+          "clozeMeaning": "I can swim."
+        },
+        {
+          "id": "irr_conheco",
+          "prompt": "I know (a person, a place)",
+          "answer": "eu conheço",
+          "audio": "eu conheço",
+          "meaning": "conhecer: be familiar with",
+          "example": "Conheço o Rio muito bem.",
+          "exampleMeaning": "I know Rio very well.",
+          "cloze": "[Conheço] o Rio muito bem.",
+          "clozeOptions": [
+            "Sei",
+            "Sou"
+          ],
+          "clozeMeaning": "I know Rio very well."
+        },
+        {
+          "id": "irr_dou",
+          "prompt": "I give",
+          "answer": "eu dou",
+          "audio": "eu dou",
+          "meaning": "dar: dou, dá",
+          "example": "Dou um presente para ela.",
+          "exampleMeaning": "I give her a present.",
+          "cloze": "[Dou] um presente para ela.",
+          "clozeOptions": [
+            "Dá",
+            "Dão"
+          ],
+          "clozeMeaning": "I give her a present."
+        }
+      ]
+    },
+    {
+      "id": "irr_imperative",
+      "title": "Commands",
+      "description": "The imperative. (A2)",
+      "xpPerCard": 13,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "irr_olha",
+          "prompt": "Look! (casual)",
+          "answer": "Olha",
+          "audio": "Olha",
+          "meaning": "Brazil: the você form in speech",
+          "example": "Olha que lindo!",
+          "exampleMeaning": "Look how beautiful!",
+          "cloze": "[Olha] que lindo!",
+          "clozeOptions": [
+            "Olhe",
+            "Olho"
+          ],
+          "clozeMeaning": "Look how beautiful!"
+        },
+        {
+          "id": "irr_espera",
+          "prompt": "Hang on!",
+          "answer": "Espera aí",
+          "audio": "Espera aí",
+          "example": "Espera aí, já vou!",
+          "exampleMeaning": "Hang on, I'm coming!",
+          "cloze": "[Espera] aí, já vou!",
+          "clozeOptions": [
+            "Espero",
+            "Esperou"
+          ],
+          "clozeMeaning": "Hang on, I'm coming!"
+        },
+        {
+          "id": "irr_desculpe",
+          "prompt": "Excuse me; sorry (formal)",
+          "answer": "Desculpe",
+          "audio": "Desculpe",
+          "meaning": "formal: -e for -ar verbs",
+          "example": "Desculpe, onde fica a estação?",
+          "exampleMeaning": "Excuse me, where is the station?",
+          "cloze": "[Desculpe], onde fica a estação?",
+          "clozeOptions": [
+            "Desculpo",
+            "Desculpou"
+          ],
+          "clozeMeaning": "Excuse me, where is the station?"
+        },
+        {
+          "id": "irr_nao_toque",
+          "prompt": "Don't touch",
+          "answer": "Não toque",
+          "audio": "Não toque",
+          "meaning": "negative: -e for -ar verbs",
+          "example": "Não toque, está quente!",
+          "exampleMeaning": "Don't touch, it's hot!",
+          "cloze": "Não [toque], está quente!",
+          "clozeOptions": [
+            "toca",
+            "tocar"
+          ],
+          "clozeMeaning": "Don't touch, it's hot!"
+        },
+        {
+          "id": "irr_vem_ca",
+          "prompt": "Come here!",
+          "answer": "Vem cá",
+          "audio": "Vem cá",
+          "example": "Vem cá, rápido!",
+          "exampleMeaning": "Come here, quick!",
+          "cloze": "[Vem] cá, rápido!",
+          "clozeOptions": [
+            "Venho",
+            "Veio"
+          ],
+          "clozeMeaning": "Come here, quick!"
+        },
+        {
+          "id": "irr_vamos_la",
+          "prompt": "Let's go; come on",
+          "answer": "Vamos lá",
+          "audio": "Vamos lá",
+          "example": "Vamos lá, pessoal!",
+          "exampleMeaning": "Come on, everyone!",
+          "cloze": "Vamos [lá], pessoal!",
+          "clozeOptions": [
+            "cá",
+            "aí"
+          ],
+          "clozeMeaning": "Come on, everyone!"
+        }
+      ]
+    }
+  ]
+}

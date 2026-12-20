@@ -1,0 +1,281 @@
+{
+  "id": "relative",
+  "name": "Relative Clauses",
+  "concept": "che, cui, il quale",
+  "description": "che joins most clauses; after a preposition use cui: la ragazza con cui parlo.",
+  "icon": "link",
+  "color": "#457B9D",
+  "requires": {
+    "pronouns": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Describer",
+      "label": "Title: Describer"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Clause Weaver",
+      "label": "Title: Clause Weaver"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Relations",
+      "label": "Title: Master of Relations"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "rel_che_cui",
+      "title": "che and cui",
+      "description": "Who, which, that. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rel_che",
+          "prompt": "the man who",
+          "answer": "l'uomo che",
+          "audio": "l'uomo che",
+          "example": "L'uomo che parla è mio zio.",
+          "exampleMeaning": "The man who is talking is my uncle.",
+          "cloze": "L'uomo [che] parla è mio zio.",
+          "clozeOptions": [
+            "cui",
+            "chi"
+          ],
+          "clozeMeaning": "The man who is talking is my uncle."
+        },
+        {
+          "id": "rel_che_obj",
+          "prompt": "the book I'm reading",
+          "answer": "il libro che leggo",
+          "audio": "il libro che leggo",
+          "meaning": "che also for objects",
+          "example": "Il libro che leggo è giallo.",
+          "exampleMeaning": "The book I'm reading is a thriller.",
+          "cloze": "Il libro [che] leggo è giallo.",
+          "clozeOptions": [
+            "cui",
+            "quale"
+          ],
+          "clozeMeaning": "The book I'm reading is a thriller."
+        },
+        {
+          "id": "rel_con_cui",
+          "prompt": "with whom",
+          "answer": "con cui",
+          "audio": "con cui",
+          "meaning": "preposition + cui",
+          "example": "È la ragazza con cui esco.",
+          "exampleMeaning": "She's the girl I go out with.",
+          "cloze": "È la ragazza con [cui] esco.",
+          "clozeOptions": [
+            "che",
+            "chi"
+          ],
+          "clozeMeaning": "She's the girl I go out with."
+        },
+        {
+          "id": "rel_in_cui",
+          "prompt": "in which; where",
+          "answer": "in cui",
+          "audio": "in cui",
+          "example": "È la città in cui sono nato.",
+          "exampleMeaning": "It's the city where I was born.",
+          "cloze": "È la città in [cui] sono nato.",
+          "clozeOptions": [
+            "che",
+            "dove"
+          ],
+          "clozeMeaning": "It's the city where I was born."
+        },
+        {
+          "id": "rel_di_cui",
+          "prompt": "about which; of which",
+          "answer": "di cui",
+          "audio": "di cui",
+          "example": "È il film di cui ti ho parlato.",
+          "exampleMeaning": "It's the film I told you about.",
+          "cloze": "È il film di [cui] ti ho parlato.",
+          "clozeOptions": [
+            "che",
+            "quale"
+          ],
+          "clozeMeaning": "It's the film I told you about."
+        },
+        {
+          "id": "rel_il_cui",
+          "prompt": "whose",
+          "answer": "il cui",
+          "audio": "il cui",
+          "example": "È lo scrittore il cui libro ho letto.",
+          "exampleMeaning": "He's the writer whose book I read.",
+          "cloze": "È lo scrittore il [cui] libro ho letto.",
+          "clozeOptions": [
+            "che",
+            "quale"
+          ],
+          "clozeMeaning": "He's the writer whose book I read."
+        }
+      ]
+    },
+    {
+      "id": "rel_chi_quello",
+      "title": "chi, quello che",
+      "description": "Who and what. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rel_chi",
+          "prompt": "whoever; those who",
+          "answer": "chi",
+          "audio": "chi",
+          "meaning": "chi = la persona che",
+          "example": "Chi dorme non piglia pesci.",
+          "exampleMeaning": "The early bird catches the worm.",
+          "cloze": "[Chi] dorme non piglia pesci.",
+          "clozeOptions": [
+            "Che",
+            "Cui"
+          ],
+          "clozeMeaning": "The early bird catches the worm."
+        },
+        {
+          "id": "rel_quello_che",
+          "prompt": "what (the thing that)",
+          "answer": "quello che",
+          "audio": "quello che",
+          "example": "Non capisco quello che dici.",
+          "exampleMeaning": "I don't understand what you're saying.",
+          "cloze": "Non capisco [quello] che dici.",
+          "clozeOptions": [
+            "cui",
+            "chi"
+          ],
+          "clozeMeaning": "I don't understand what you're saying."
+        },
+        {
+          "id": "rel_tutto_quello",
+          "prompt": "everything that",
+          "answer": "tutto quello che",
+          "audio": "tutto quello che",
+          "example": "Ti dirò tutto quello che so.",
+          "exampleMeaning": "I'll tell you everything I know.",
+          "cloze": "Ti dirò [tutto] quello che so.",
+          "clozeOptions": [
+            "ogni",
+            "molto"
+          ],
+          "clozeMeaning": "I'll tell you everything I know."
+        },
+        {
+          "id": "rel_il_quale",
+          "prompt": "who; which (formal)",
+          "answer": "il quale",
+          "audio": "il quale",
+          "meaning": "formal for che",
+          "example": "Il signor Bianchi, il quale è avvocato, ha parlato.",
+          "exampleMeaning": "Mr Bianchi, who is a lawyer, spoke.",
+          "cloze": "Il signor Bianchi, il [quale] è avvocato, ha parlato.",
+          "clozeOptions": [
+            "cui",
+            "che"
+          ],
+          "clozeMeaning": "Mr Bianchi, who is a lawyer, spoke."
+        },
+        {
+          "id": "rel_dove",
+          "prompt": "where (relative)",
+          "answer": "dove",
+          "audio": "dove",
+          "example": "Il ristorante dove abbiamo mangiato era ottimo.",
+          "exampleMeaning": "The restaurant where we ate was excellent.",
+          "cloze": "Il ristorante [dove] abbiamo mangiato era ottimo.",
+          "clozeOptions": [
+            "che",
+            "quando"
+          ],
+          "clozeMeaning": "The restaurant where we ate was excellent."
+        },
+        {
+          "id": "rel_ci_che",
+          "prompt": "what; that which",
+          "answer": "ciò che",
+          "audio": "ciò che",
+          "meaning": "formal quello che",
+          "example": "Ciò che conta è la salute.",
+          "exampleMeaning": "What matters is health.",
+          "cloze": "[Ciò] che conta è la salute.",
+          "clozeOptions": [
+            "Chi",
+            "Cui"
+          ],
+          "clozeMeaning": "What matters is health."
+        }
+      ]
+    }
+  ]
+}

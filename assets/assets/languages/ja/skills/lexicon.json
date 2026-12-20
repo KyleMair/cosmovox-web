@@ -1,0 +1,548 @@
+{
+  "id": "lexicon",
+  "name": "Vocabulary",
+  "concept": "Core words (A1)",
+  "description": "A core vocabulary in kana: greetings, people, food, places and things. Each word also lists its kanji spelling.",
+  "icon": "book",
+  "color": "#6FBF73",
+  "requires": {
+    "hiragana": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which Japanese word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Word Diver",
+      "label": "Title: Word Diver"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Lexicon Keeper",
+      "label": "Title: Lexicon Keeper"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Words",
+      "label": "Title: Master of Words"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lex_greetings",
+      "title": "Greetings",
+      "description": "Hello, thank you, excuse me. (A1)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_konnichiwa",
+          "prompt": "こんにちは",
+          "answer": "hello",
+          "meaning": "the last は is said \"wa\"",
+          "written": [
+            "今日は"
+          ]
+        },
+        {
+          "id": "lex_ohayou",
+          "prompt": "おはようございます",
+          "answer": "good morning",
+          "meaning": "with friends just おはよう"
+        },
+        {
+          "id": "lex_konbanwa",
+          "prompt": "こんばんは",
+          "answer": "good evening",
+          "written": [
+            "今晩は"
+          ]
+        },
+        {
+          "id": "lex_sayounara",
+          "prompt": "さようなら",
+          "answer": "goodbye",
+          "meaning": "quite final; friends say じゃあね"
+        },
+        {
+          "id": "lex_arigatou",
+          "prompt": "ありがとうございます",
+          "answer": "thank you",
+          "meaning": "with friends just ありがとう"
+        },
+        {
+          "id": "lex_sumimasen",
+          "prompt": "すみません",
+          "answer": "excuse me; sorry",
+          "meaning": "also used to call a waiter"
+        },
+        {
+          "id": "lex_hai",
+          "prompt": "はい",
+          "answer": "yes"
+        },
+        {
+          "id": "lex_iie",
+          "prompt": "いいえ",
+          "answer": "no"
+        },
+        {
+          "id": "lex_oyasumi",
+          "prompt": "おやすみなさい",
+          "answer": "good night"
+        },
+        {
+          "id": "lex_itadakimasu",
+          "prompt": "いただきます",
+          "answer": "(said before eating)",
+          "meaning": "literally \"I humbly receive\""
+        }
+      ]
+    },
+    {
+      "id": "lex_people",
+      "title": "People",
+      "description": "I, you, friend, teacher. (A1)",
+      "xpPerCard": 11,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "lex_watashi",
+          "prompt": "わたし",
+          "answer": "I, me",
+          "example": "わたしはリサです。",
+          "exampleMeaning": "I'm Lisa.",
+          "written": [
+            "私"
+          ]
+        },
+        {
+          "id": "lex_anata",
+          "prompt": "あなた",
+          "answer": "you",
+          "meaning": "often avoided: use the person's name + さん",
+          "written": [
+            "貴方"
+          ]
+        },
+        {
+          "id": "lex_tomodachi",
+          "prompt": "ともだち",
+          "answer": "friend",
+          "example": "ともだちです。",
+          "exampleMeaning": "He's a friend.",
+          "written": [
+            "友達"
+          ]
+        },
+        {
+          "id": "lex_sensei",
+          "prompt": "せんせい",
+          "answer": "teacher",
+          "meaning": "said \"sensee\"",
+          "example": "せんせいです。",
+          "exampleMeaning": "She's a teacher.",
+          "written": [
+            "先生"
+          ]
+        },
+        {
+          "id": "lex_gakusei",
+          "prompt": "がくせい",
+          "answer": "student",
+          "example": "がくせいです。",
+          "exampleMeaning": "I'm a student.",
+          "written": [
+            "学生"
+          ]
+        },
+        {
+          "id": "lex_hito",
+          "prompt": "ひと",
+          "answer": "person",
+          "written": [
+            "人"
+          ]
+        },
+        {
+          "id": "lex_kazoku",
+          "prompt": "かぞく",
+          "answer": "family",
+          "written": [
+            "家族"
+          ]
+        },
+        {
+          "id": "lex_haha",
+          "prompt": "はは",
+          "answer": "my mother",
+          "meaning": "someone else's mother is おかあさん",
+          "written": [
+            "母"
+          ]
+        },
+        {
+          "id": "lex_chichi",
+          "prompt": "ちち",
+          "answer": "my father",
+          "meaning": "someone else's father is おとうさん",
+          "written": [
+            "父"
+          ]
+        },
+        {
+          "id": "lex_kodomo",
+          "prompt": "こども",
+          "answer": "child",
+          "written": [
+            "子供",
+            "子ども"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lex_food",
+      "title": "Food and Drink",
+      "description": "Rice, water, tea, fish. (A1)",
+      "xpPerCard": 11,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_gohan",
+          "prompt": "ごはん",
+          "answer": "rice; a meal",
+          "example": "ごはんをたべます。",
+          "exampleMeaning": "I eat a meal.",
+          "written": [
+            "ご飯"
+          ]
+        },
+        {
+          "id": "lex_mizu",
+          "prompt": "みず",
+          "answer": "water",
+          "example": "みずをください。",
+          "exampleMeaning": "Water, please.",
+          "written": [
+            "水"
+          ]
+        },
+        {
+          "id": "lex_ocha",
+          "prompt": "おちゃ",
+          "answer": "green tea",
+          "written": [
+            "お茶"
+          ]
+        },
+        {
+          "id": "lex_niku",
+          "prompt": "にく",
+          "answer": "meat",
+          "written": [
+            "肉"
+          ]
+        },
+        {
+          "id": "lex_sakana",
+          "prompt": "さかな",
+          "answer": "fish",
+          "written": [
+            "魚"
+          ]
+        },
+        {
+          "id": "lex_yasai",
+          "prompt": "やさい",
+          "answer": "vegetables",
+          "written": [
+            "野菜"
+          ]
+        },
+        {
+          "id": "lex_tamago",
+          "prompt": "たまご",
+          "answer": "egg",
+          "written": [
+            "卵"
+          ]
+        },
+        {
+          "id": "lex_kudamono",
+          "prompt": "くだもの",
+          "answer": "fruit",
+          "written": [
+            "果物"
+          ]
+        },
+        {
+          "id": "lex_asagohan",
+          "prompt": "あさごはん",
+          "answer": "breakfast",
+          "written": [
+            "朝ご飯"
+          ]
+        },
+        {
+          "id": "lex_bangohan",
+          "prompt": "ばんごはん",
+          "answer": "dinner",
+          "written": [
+            "晩ご飯"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lex_places",
+      "title": "Places",
+      "description": "House, school, station, shop. (A1)",
+      "xpPerCard": 11,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_ie",
+          "prompt": "いえ",
+          "answer": "house; home",
+          "written": [
+            "家"
+          ]
+        },
+        {
+          "id": "lex_gakkou",
+          "prompt": "がっこう",
+          "answer": "school",
+          "written": [
+            "学校"
+          ]
+        },
+        {
+          "id": "lex_eki",
+          "prompt": "えき",
+          "answer": "station",
+          "example": "えきはどこですか。",
+          "exampleMeaning": "Where is the station?",
+          "written": [
+            "駅"
+          ]
+        },
+        {
+          "id": "lex_mise",
+          "prompt": "みせ",
+          "answer": "shop",
+          "written": [
+            "店"
+          ]
+        },
+        {
+          "id": "lex_byouin",
+          "prompt": "びょういん",
+          "answer": "hospital",
+          "meaning": "careful: びよういん is a hair salon",
+          "written": [
+            "病院"
+          ]
+        },
+        {
+          "id": "lex_toshokan",
+          "prompt": "としょかん",
+          "answer": "library",
+          "written": [
+            "図書館"
+          ]
+        },
+        {
+          "id": "lex_toire",
+          "prompt": "トイレ",
+          "answer": "toilet"
+        },
+        {
+          "id": "lex_kaisha",
+          "prompt": "かいしゃ",
+          "answer": "company; office",
+          "written": [
+            "会社"
+          ]
+        },
+        {
+          "id": "lex_heya",
+          "prompt": "へや",
+          "answer": "room",
+          "written": [
+            "部屋"
+          ]
+        },
+        {
+          "id": "lex_machi",
+          "prompt": "まち",
+          "answer": "town",
+          "written": [
+            "町",
+            "街"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lex_things",
+      "title": "Things",
+      "description": "Book, car, phone, money. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_hon",
+          "prompt": "ほん",
+          "answer": "book",
+          "example": "これはほんです。",
+          "exampleMeaning": "This is a book.",
+          "written": [
+            "本"
+          ]
+        },
+        {
+          "id": "lex_kuruma",
+          "prompt": "くるま",
+          "answer": "car",
+          "written": [
+            "車"
+          ]
+        },
+        {
+          "id": "lex_denwa",
+          "prompt": "でんわ",
+          "answer": "telephone",
+          "written": [
+            "電話"
+          ]
+        },
+        {
+          "id": "lex_kaban",
+          "prompt": "かばん",
+          "answer": "bag",
+          "written": [
+            "鞄"
+          ]
+        },
+        {
+          "id": "lex_kasa",
+          "prompt": "かさ",
+          "answer": "umbrella",
+          "written": [
+            "傘"
+          ]
+        },
+        {
+          "id": "lex_tokei",
+          "prompt": "とけい",
+          "answer": "clock; watch",
+          "written": [
+            "時計"
+          ]
+        },
+        {
+          "id": "lex_tsukue",
+          "prompt": "つくえ",
+          "answer": "desk",
+          "written": [
+            "机"
+          ]
+        },
+        {
+          "id": "lex_isu",
+          "prompt": "いす",
+          "answer": "chair",
+          "written": [
+            "椅子"
+          ]
+        },
+        {
+          "id": "lex_kagi",
+          "prompt": "かぎ",
+          "answer": "key",
+          "written": [
+            "鍵"
+          ]
+        },
+        {
+          "id": "lex_okane",
+          "prompt": "おかね",
+          "answer": "money",
+          "written": [
+            "お金"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,611 @@
+{
+  "id": "numbers",
+  "name": "Numbers & Time",
+  "concept": "Counting, the clock and the week",
+  "description": "Count to ten thousand, tell the time and name the days. A few numbers have two readings.",
+  "icon": "number",
+  "color": "#F28F3B",
+  "requires": {
+    "lexicon": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which Japanese matches?",
+    "tiles": "Build it from kana",
+    "typed": "Type it in Japanese (romaji works)",
+    "listen_choice": "What did you hear?"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Counter",
+      "label": "Title: Counter"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Timekeeper",
+      "label": "Title: Timekeeper"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Numbers",
+      "label": "Title: Master of Numbers"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "num_1_10",
+      "title": "One to Ten",
+      "description": "いち to じゅう. (A1)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "num_1",
+          "prompt": "1",
+          "answer": "いち",
+          "audio": "いち",
+          "written": [
+            "一"
+          ]
+        },
+        {
+          "id": "num_2",
+          "prompt": "2",
+          "answer": "に",
+          "audio": "に",
+          "written": [
+            "二"
+          ]
+        },
+        {
+          "id": "num_3",
+          "prompt": "3",
+          "answer": "さん",
+          "audio": "さん",
+          "written": [
+            "三"
+          ]
+        },
+        {
+          "id": "num_4",
+          "prompt": "4",
+          "answer": "よん",
+          "audio": "よん",
+          "accept": [
+            "し"
+          ],
+          "meaning": "also し, but し sounds like \"death\"",
+          "written": [
+            "四"
+          ]
+        },
+        {
+          "id": "num_5",
+          "prompt": "5",
+          "answer": "ご",
+          "audio": "ご",
+          "written": [
+            "五"
+          ]
+        },
+        {
+          "id": "num_6",
+          "prompt": "6",
+          "answer": "ろく",
+          "audio": "ろく",
+          "written": [
+            "六"
+          ]
+        },
+        {
+          "id": "num_7",
+          "prompt": "7",
+          "answer": "なな",
+          "audio": "なな",
+          "accept": [
+            "しち"
+          ],
+          "meaning": "also しち",
+          "written": [
+            "七"
+          ]
+        },
+        {
+          "id": "num_8",
+          "prompt": "8",
+          "answer": "はち",
+          "audio": "はち",
+          "written": [
+            "八"
+          ]
+        },
+        {
+          "id": "num_9",
+          "prompt": "9",
+          "answer": "きゅう",
+          "audio": "きゅう",
+          "accept": [
+            "く"
+          ],
+          "meaning": "also く",
+          "written": [
+            "九"
+          ]
+        },
+        {
+          "id": "num_10",
+          "prompt": "10",
+          "answer": "じゅう",
+          "audio": "じゅう",
+          "written": [
+            "十"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "num_big",
+      "title": "Bigger Numbers",
+      "description": "Tens, hundreds and まん, ten thousand. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "num_11",
+          "prompt": "11",
+          "answer": "じゅういち",
+          "audio": "じゅういち",
+          "meaning": "10 + 1",
+          "written": [
+            "十一"
+          ]
+        },
+        {
+          "id": "num_20",
+          "prompt": "20",
+          "answer": "にじゅう",
+          "audio": "にじゅう",
+          "meaning": "2 × 10",
+          "written": [
+            "二十"
+          ]
+        },
+        {
+          "id": "num_35",
+          "prompt": "35",
+          "answer": "さんじゅうご",
+          "audio": "さんじゅうご",
+          "written": [
+            "三十五"
+          ]
+        },
+        {
+          "id": "num_100",
+          "prompt": "100",
+          "answer": "ひゃく",
+          "audio": "ひゃく",
+          "written": [
+            "百"
+          ]
+        },
+        {
+          "id": "num_300",
+          "prompt": "300",
+          "answer": "さんびゃく",
+          "audio": "さんびゃく",
+          "meaning": "ひゃく becomes びゃく after さん",
+          "written": [
+            "三百"
+          ]
+        },
+        {
+          "id": "num_1000",
+          "prompt": "1,000",
+          "answer": "せん",
+          "audio": "せん",
+          "written": [
+            "千"
+          ]
+        },
+        {
+          "id": "num_10000",
+          "prompt": "10,000",
+          "answer": "いちまん",
+          "audio": "いちまん",
+          "meaning": "Japanese counts in ten-thousands: まん",
+          "written": [
+            "一万"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "num_time",
+      "title": "Telling the Time",
+      "description": "なんじですか. (A1)",
+      "xpPerCard": 13,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "num_ichiji",
+          "prompt": "one o'clock",
+          "answer": "いちじ",
+          "audio": "いちじ",
+          "meaning": "じ: o'clock",
+          "written": [
+            "一時"
+          ]
+        },
+        {
+          "id": "num_yoji",
+          "prompt": "four o'clock",
+          "answer": "よじ",
+          "audio": "よじ",
+          "meaning": "not よんじ",
+          "written": [
+            "四時"
+          ]
+        },
+        {
+          "id": "num_kuji",
+          "prompt": "nine o'clock",
+          "answer": "くじ",
+          "audio": "くじ",
+          "meaning": "not きゅうじ",
+          "written": [
+            "九時"
+          ]
+        },
+        {
+          "id": "num_juujihan",
+          "prompt": "half past ten",
+          "answer": "じゅうじはん",
+          "audio": "じゅうじはん",
+          "meaning": "はん: half",
+          "written": [
+            "十時半"
+          ]
+        },
+        {
+          "id": "num_nanji",
+          "prompt": "what time",
+          "answer": "なんじ",
+          "audio": "なんじ",
+          "meaning": "なんじですか: what time is it?",
+          "written": [
+            "何時"
+          ]
+        },
+        {
+          "id": "num_gozen",
+          "prompt": "a.m.",
+          "answer": "ごぜん",
+          "audio": "ごぜん",
+          "meaning": "before the hour: ごぜんくじ, 9 a.m.",
+          "written": [
+            "午前"
+          ]
+        },
+        {
+          "id": "num_gogo",
+          "prompt": "p.m.",
+          "answer": "ごご",
+          "audio": "ごご",
+          "written": [
+            "午後"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "num_days",
+      "title": "Days",
+      "description": "Monday to Sunday, today and tomorrow. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "num_getsuyoubi",
+          "prompt": "Monday",
+          "answer": "げつようび",
+          "audio": "げつようび",
+          "meaning": "moon day",
+          "written": [
+            "月曜日"
+          ]
+        },
+        {
+          "id": "num_kayoubi",
+          "prompt": "Tuesday",
+          "answer": "かようび",
+          "audio": "かようび",
+          "meaning": "fire day",
+          "written": [
+            "火曜日"
+          ]
+        },
+        {
+          "id": "num_suiyoubi",
+          "prompt": "Wednesday",
+          "answer": "すいようび",
+          "audio": "すいようび",
+          "meaning": "water day",
+          "written": [
+            "水曜日"
+          ]
+        },
+        {
+          "id": "num_mokuyoubi",
+          "prompt": "Thursday",
+          "answer": "もくようび",
+          "audio": "もくようび",
+          "meaning": "wood day",
+          "written": [
+            "木曜日"
+          ]
+        },
+        {
+          "id": "num_kinyoubi",
+          "prompt": "Friday",
+          "answer": "きんようび",
+          "audio": "きんようび",
+          "meaning": "gold day",
+          "written": [
+            "金曜日"
+          ]
+        },
+        {
+          "id": "num_doyoubi",
+          "prompt": "Saturday",
+          "answer": "どようび",
+          "audio": "どようび",
+          "meaning": "earth day",
+          "written": [
+            "土曜日"
+          ]
+        },
+        {
+          "id": "num_nichiyoubi",
+          "prompt": "Sunday",
+          "answer": "にちようび",
+          "audio": "にちようび",
+          "meaning": "sun day",
+          "written": [
+            "日曜日"
+          ]
+        },
+        {
+          "id": "num_kyou",
+          "prompt": "today",
+          "answer": "きょう",
+          "audio": "きょう",
+          "written": [
+            "今日"
+          ]
+        },
+        {
+          "id": "num_ashita",
+          "prompt": "tomorrow",
+          "answer": "あした",
+          "audio": "あした",
+          "written": [
+            "明日"
+          ]
+        },
+        {
+          "id": "num_kinou",
+          "prompt": "yesterday",
+          "answer": "きのう",
+          "audio": "きのう",
+          "written": [
+            "昨日"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "num_counters",
+      "title": "Counting Things",
+      "description": "つ, 人, 本, 枚, 匹, 回. (A2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "num_hitotsu",
+          "prompt": "one (thing)",
+          "answer": "ひとつ",
+          "audio": "ひとつ",
+          "meaning": "general counter: ひとつ, ふたつ, みっつ",
+          "example": "りんごをひとつください。",
+          "exampleMeaning": "One apple, please.",
+          "cloze": "りんごを[ひとつ]ください。",
+          "clozeOptions": [
+            "いち",
+            "ひとり"
+          ],
+          "clozeMeaning": "One apple, please.",
+          "written": [
+            "一つ"
+          ]
+        },
+        {
+          "id": "num_futari",
+          "prompt": "two people",
+          "answer": "ふたり",
+          "audio": "ふたり",
+          "meaning": "people: ひとり, ふたり, then さんにん",
+          "example": "こどもがふたりいます。",
+          "exampleMeaning": "I have two children.",
+          "cloze": "こどもが[ふたり]います。",
+          "clozeOptions": [
+            "ににん",
+            "ふたつ"
+          ],
+          "clozeMeaning": "I have two children.",
+          "written": [
+            "二人"
+          ]
+        },
+        {
+          "id": "num_sanbon",
+          "prompt": "three (long things)",
+          "answer": "さんぼん",
+          "audio": "さんぼん",
+          "meaning": "ほん / ぼん / ぽん: bottles, pens",
+          "example": "ビールをさんぼんかいました。",
+          "exampleMeaning": "I bought three bottles of beer.",
+          "cloze": "ビールを[さんぼん]かいました。",
+          "clozeOptions": [
+            "さんまい",
+            "みっつ"
+          ],
+          "clozeMeaning": "I bought three bottles of beer.",
+          "written": [
+            "三本"
+          ]
+        },
+        {
+          "id": "num_nimai",
+          "prompt": "two (flat things)",
+          "answer": "にまい",
+          "audio": "にまい",
+          "meaning": "まい: tickets, paper, shirts",
+          "example": "きっぷをにまいください。",
+          "exampleMeaning": "Two tickets, please.",
+          "cloze": "きっぷを[にまい]ください。",
+          "clozeOptions": [
+            "にほん",
+            "ふたつ"
+          ],
+          "clozeMeaning": "Two tickets, please.",
+          "written": [
+            "二枚"
+          ]
+        },
+        {
+          "id": "num_ippiki",
+          "prompt": "one (small animal)",
+          "answer": "いっぴき",
+          "audio": "いっぴき",
+          "meaning": "ひき / びき / ぴき",
+          "example": "ねこがいっぴきいます。",
+          "exampleMeaning": "There is one cat.",
+          "cloze": "ねこが[いっぴき]います。",
+          "clozeOptions": [
+            "ひとり",
+            "ひとつ"
+          ],
+          "clozeMeaning": "There is one cat.",
+          "written": [
+            "一匹"
+          ]
+        },
+        {
+          "id": "num_nikai",
+          "prompt": "twice",
+          "answer": "にかい",
+          "audio": "にかい",
+          "meaning": "かい: times",
+          "example": "いっしゅうかんににかいおよぎます。",
+          "exampleMeaning": "I swim twice a week.",
+          "cloze": "いっしゅうかんに[にかい]およぎます。",
+          "clozeOptions": [
+            "にまい",
+            "にほん"
+          ],
+          "clozeMeaning": "I swim twice a week.",
+          "written": [
+            "二回"
+          ]
+        },
+        {
+          "id": "num_ikutsu",
+          "prompt": "how many",
+          "answer": "いくつ",
+          "audio": "いくつ",
+          "example": "りんごはいくつありますか。",
+          "exampleMeaning": "How many apples are there?",
+          "cloze": "りんごは[いくつ]ありますか。",
+          "clozeOptions": [
+            "いくら",
+            "なに"
+          ],
+          "clozeMeaning": "How many apples are there?"
+        }
+      ]
+    }
+  ]
+}

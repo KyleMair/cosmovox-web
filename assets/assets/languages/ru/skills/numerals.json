@@ -1,0 +1,1330 @@
+{
+  "id": "numerals",
+  "name": "Numbers & Cases",
+  "concept": "Numerals with the cases they govern (A2-B1)",
+  "description": "Count things, tell age and time, give dates and decline numerals themselves.",
+  "icon": "number",
+  "color": "#F2C14E",
+  "requires": {
+    "plurals": 10
+  },
+  "instructions": {
+    "choice": "Pick the right Russian form",
+    "reverse_choice": "What does this mean?",
+    "typed": "Type it in Russian (numbers as words)",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Counter",
+      "label": "Title: Counter"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Number Smith",
+      "label": "Title: Number Smith"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2,500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Numbers",
+      "label": "Title: Master of Numbers"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "num_one_two",
+      "title": "One and Two",
+      "description": "один/одна/одно agree; два/две + genitive singular. (A1-A2)",
+      "xpPerCard": 40,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "num_odin_stol",
+          "prompt": "one table",
+          "answer": "один стол",
+          "meaning": "masculine: один",
+          "example": "У нас один стол.",
+          "exampleMeaning": "We have one table.",
+          "audio": "один стол",
+          "cloze": "У нас [один] стол.",
+          "clozeOptions": [
+            "одна",
+            "одно",
+            "одни"
+          ],
+          "clozeMeaning": "We have one table."
+        },
+        {
+          "id": "num_odna_kniga",
+          "prompt": "one book",
+          "answer": "одна книга",
+          "meaning": "feminine: одна",
+          "example": "У меня только одна книга.",
+          "exampleMeaning": "I only have one book.",
+          "audio": "одна книга",
+          "cloze": "У меня только [одна] книга.",
+          "clozeOptions": [
+            "один",
+            "одно",
+            "одну"
+          ],
+          "clozeMeaning": "I only have one book."
+        },
+        {
+          "id": "num_odno_okno",
+          "prompt": "one window",
+          "answer": "одно окно",
+          "meaning": "neuter: одно",
+          "example": "В комнате одно окно.",
+          "exampleMeaning": "The room has one window.",
+          "audio": "одно окно",
+          "cloze": "В комнате [одно] окно.",
+          "clozeOptions": [
+            "один",
+            "одна",
+            "одни"
+          ],
+          "clozeMeaning": "The room has one window."
+        },
+        {
+          "id": "num_odin_rubl",
+          "prompt": "one rouble",
+          "answer": "один рубль",
+          "meaning": "один + nominative",
+          "example": "Это стоит один рубль.",
+          "exampleMeaning": "It costs one rouble.",
+          "audio": "один рубль",
+          "cloze": "Это стоит один [рубль].",
+          "clozeOptions": [
+            "рубля",
+            "рублей",
+            "рублю"
+          ],
+          "clozeMeaning": "It costs one rouble."
+        },
+        {
+          "id": "num_dva_brata",
+          "prompt": "two brothers",
+          "answer": "два брата",
+          "meaning": "два + genitive singular",
+          "example": "У меня два брата.",
+          "exampleMeaning": "I have two brothers.",
+          "audio": "два брата",
+          "cloze": "У меня два [брата].",
+          "clozeOptions": [
+            "брат",
+            "братьев",
+            "братья"
+          ],
+          "clozeMeaning": "I have two brothers."
+        },
+        {
+          "id": "num_dve_sestry",
+          "prompt": "two sisters",
+          "answer": "две сестры",
+          "meaning": "feminine: две",
+          "example": "У него две сестры.",
+          "exampleMeaning": "He has two sisters.",
+          "audio": "две сестры",
+          "cloze": "У него [две] сестры.",
+          "clozeOptions": [
+            "два",
+            "двух",
+            "двое"
+          ],
+          "clozeMeaning": "He has two sisters."
+        },
+        {
+          "id": "num_dva_okna",
+          "prompt": "two windows",
+          "answer": "два окна",
+          "meaning": "neuter: два",
+          "example": "На кухне два окна.",
+          "exampleMeaning": "The kitchen has two windows.",
+          "audio": "два окна",
+          "cloze": "На кухне [два] окна.",
+          "clozeOptions": [
+            "две",
+            "двух",
+            "двумя"
+          ],
+          "clozeMeaning": "The kitchen has two windows."
+        },
+        {
+          "id": "num_dva_chasa",
+          "prompt": "two hours",
+          "answer": "два часа",
+          "meaning": "час → часа",
+          "example": "Фильм идёт два часа.",
+          "exampleMeaning": "The film lasts two hours.",
+          "audio": "два часа",
+          "cloze": "Фильм идёт два [часа].",
+          "clozeOptions": [
+            "час",
+            "часов",
+            "часам"
+          ],
+          "clozeMeaning": "The film lasts two hours."
+        },
+        {
+          "id": "num_dva_dnya",
+          "prompt": "two days",
+          "answer": "два дня",
+          "meaning": "день → дня",
+          "example": "Я был там два дня.",
+          "exampleMeaning": "I was there for two days.",
+          "audio": "два дня",
+          "cloze": "Я был там два [дня].",
+          "clozeOptions": [
+            "день",
+            "дней",
+            "днём"
+          ],
+          "clozeMeaning": "I was there for two days."
+        },
+        {
+          "id": "num_dva_rublya",
+          "prompt": "two roubles",
+          "answer": "два рубля",
+          "meaning": "рубль → рубля",
+          "example": "Пакет стоит два рубля.",
+          "exampleMeaning": "A bag costs two roubles.",
+          "audio": "два рубля",
+          "cloze": "Пакет стоит два [рубля].",
+          "clozeOptions": [
+            "рубль",
+            "рублей",
+            "рублём"
+          ],
+          "clozeMeaning": "A bag costs two roubles."
+        },
+        {
+          "id": "num_odna_minuta",
+          "prompt": "one minute",
+          "answer": "одна минута",
+          "meaning": "feminine: одна",
+          "example": "Осталась одна минута.",
+          "exampleMeaning": "One minute is left.",
+          "audio": "одна минута",
+          "cloze": "Осталась [одна] минута.",
+          "clozeOptions": [
+            "один",
+            "одно",
+            "одну"
+          ],
+          "clozeMeaning": "One minute is left."
+        }
+      ]
+    },
+    {
+      "id": "num_three_five",
+      "title": "Three, Four, Five and More",
+      "description": "2-4 + genitive singular, 5-20 + genitive plural. (A2)",
+      "xpPerCard": 42,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "num_tri_bileta",
+          "prompt": "three tickets",
+          "answer": "три билета",
+          "meaning": "3: genitive singular",
+          "confusables": [
+            "num_pyat_biletov"
+          ],
+          "example": "Дайте три билета, пожалуйста.",
+          "exampleMeaning": "Three tickets, please.",
+          "audio": "три билета",
+          "cloze": "Дайте три [билета], пожалуйста.",
+          "clozeOptions": [
+            "билет",
+            "билетов",
+            "билеты"
+          ],
+          "clozeMeaning": "Three tickets, please."
+        },
+        {
+          "id": "num_pyat_biletov",
+          "prompt": "five tickets",
+          "answer": "пять билетов",
+          "meaning": "5: genitive plural",
+          "confusables": [
+            "num_tri_bileta"
+          ],
+          "example": "Я купил пять билетов.",
+          "exampleMeaning": "I bought five tickets.",
+          "audio": "пять билетов",
+          "cloze": "Я купил пять [билетов].",
+          "clozeOptions": [
+            "билета",
+            "билет",
+            "билеты"
+          ],
+          "clozeMeaning": "I bought five tickets."
+        },
+        {
+          "id": "num_chetyre_komnaty",
+          "prompt": "four rooms",
+          "answer": "четыре комнаты",
+          "meaning": "4: genitive singular",
+          "confusables": [
+            "num_pyat_komnat"
+          ],
+          "example": "В квартире четыре комнаты.",
+          "exampleMeaning": "The flat has four rooms.",
+          "audio": "четыре комнаты",
+          "cloze": "В квартире четыре [комнаты].",
+          "clozeOptions": [
+            "комната",
+            "комнат",
+            "комнатам"
+          ],
+          "clozeMeaning": "The flat has four rooms."
+        },
+        {
+          "id": "num_pyat_komnat",
+          "prompt": "five rooms",
+          "answer": "пять комнат",
+          "meaning": "5: genitive plural",
+          "confusables": [
+            "num_chetyre_komnaty"
+          ],
+          "example": "В доме пять комнат.",
+          "exampleMeaning": "The house has five rooms.",
+          "audio": "пять комнат",
+          "cloze": "В доме пять [комнат].",
+          "clozeOptions": [
+            "комнаты",
+            "комната",
+            "комнатам"
+          ],
+          "clozeMeaning": "The house has five rooms."
+        },
+        {
+          "id": "num_tri_minuty",
+          "prompt": "three minutes",
+          "answer": "три минуты",
+          "meaning": "3: genitive singular",
+          "confusables": [
+            "num_desyat_minut"
+          ],
+          "example": "Автобус будет через три минуты.",
+          "exampleMeaning": "The bus will come in three minutes.",
+          "audio": "три минуты",
+          "cloze": "Автобус будет через три [минуты].",
+          "clozeOptions": [
+            "минута",
+            "минут",
+            "минуту"
+          ],
+          "clozeMeaning": "The bus will come in three minutes."
+        },
+        {
+          "id": "num_desyat_minut",
+          "prompt": "ten minutes",
+          "answer": "десять минут",
+          "meaning": "10: genitive plural",
+          "confusables": [
+            "num_tri_minuty"
+          ],
+          "example": "Я жду уже десять минут.",
+          "exampleMeaning": "I've been waiting for ten minutes.",
+          "audio": "десять минут",
+          "cloze": "Я жду уже десять [минут].",
+          "clozeOptions": [
+            "минуты",
+            "минута",
+            "минуту"
+          ],
+          "clozeMeaning": "I've been waiting for ten minutes."
+        },
+        {
+          "id": "num_shest_dney",
+          "prompt": "six days",
+          "answer": "шесть дней",
+          "meaning": "6: genitive plural",
+          "example": "Я работаю шесть дней в неделю.",
+          "exampleMeaning": "I work six days a week.",
+          "audio": "шесть дней",
+          "cloze": "Я работаю шесть [дней] в неделю.",
+          "clozeOptions": [
+            "дня",
+            "день",
+            "дни"
+          ],
+          "clozeMeaning": "I work six days a week."
+        },
+        {
+          "id": "num_odinnadtsat_studentov",
+          "prompt": "eleven students",
+          "answer": "одиннадцать студентов",
+          "meaning": "11-19: genitive plural",
+          "example": "В группе одиннадцать студентов.",
+          "exampleMeaning": "There are eleven students in the group.",
+          "audio": "одиннадцать студентов",
+          "cloze": "В группе одиннадцать [студентов].",
+          "clozeOptions": [
+            "студента",
+            "студент",
+            "студенты"
+          ],
+          "clozeMeaning": "There are eleven students in the group."
+        },
+        {
+          "id": "num_tri_rublya",
+          "prompt": "three roubles",
+          "answer": "три рубля",
+          "meaning": "3: genitive singular",
+          "example": "Это стоит три рубля.",
+          "exampleMeaning": "It costs three roubles.",
+          "audio": "три рубля",
+          "cloze": "Это стоит три [рубля].",
+          "clozeOptions": [
+            "рубль",
+            "рублей",
+            "рубли"
+          ],
+          "clozeMeaning": "It costs three roubles."
+        },
+        {
+          "id": "num_sto_rubley",
+          "prompt": "a hundred roubles",
+          "answer": "сто рублей",
+          "meaning": "100: genitive plural",
+          "example": "Билет стоит сто рублей.",
+          "exampleMeaning": "A ticket costs a hundred roubles.",
+          "audio": "сто рублей",
+          "cloze": "Билет стоит сто [рублей].",
+          "clozeOptions": [
+            "рубля",
+            "рубль",
+            "рубли"
+          ],
+          "clozeMeaning": "A ticket costs a hundred roubles."
+        },
+        {
+          "id": "num_chetyre_goda",
+          "prompt": "four years",
+          "answer": "четыре года",
+          "meaning": "год → года",
+          "confusables": [
+            "num_pyat_let"
+          ],
+          "example": "Я учу русский четыре года.",
+          "exampleMeaning": "I've been learning Russian for four years.",
+          "audio": "четыре года",
+          "cloze": "Я учу русский четыре [года].",
+          "clozeOptions": [
+            "год",
+            "лет",
+            "годов"
+          ],
+          "clozeMeaning": "I've been learning Russian for four years."
+        },
+        {
+          "id": "num_pyat_let",
+          "prompt": "five years",
+          "answer": "пять лет",
+          "meaning": "5+: лет (not годов)",
+          "confusables": [
+            "num_chetyre_goda"
+          ],
+          "example": "Мы живём здесь пять лет.",
+          "exampleMeaning": "We've lived here for five years.",
+          "audio": "пять лет",
+          "cloze": "Мы живём здесь пять [лет].",
+          "clozeOptions": [
+            "года",
+            "год",
+            "годов"
+          ],
+          "clozeMeaning": "We've lived here for five years."
+        }
+      ]
+    },
+    {
+      "id": "num_compound",
+      "title": "Big Numbers",
+      "description": "The last word decides the case: двадцать один день, двадцать два дня. (A2)",
+      "xpPerCard": 44,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "num_21_den",
+          "prompt": "21 days",
+          "answer": "двадцать один день",
+          "accept": [
+            "21 день"
+          ],
+          "meaning": "ends in 1: nominative singular",
+          "example": "В месяце двадцать один рабочий день.",
+          "exampleMeaning": "There are 21 working days in the month.",
+          "audio": "двадцать один день",
+          "cloze": "В месяце двадцать один рабочий [день].",
+          "clozeOptions": [
+            "дня",
+            "дней",
+            "дни"
+          ],
+          "clozeMeaning": "There are 21 working days in the month."
+        },
+        {
+          "id": "num_22_studenta",
+          "prompt": "22 students",
+          "answer": "двадцать два студента",
+          "accept": [
+            "22 студента"
+          ],
+          "meaning": "ends in 2: genitive singular",
+          "example": "В классе двадцать два студента.",
+          "exampleMeaning": "There are 22 students in the class.",
+          "audio": "двадцать два студента",
+          "cloze": "В классе двадцать два [студента].",
+          "clozeOptions": [
+            "студент",
+            "студентов",
+            "студенты"
+          ],
+          "clozeMeaning": "There are 22 students in the class."
+        },
+        {
+          "id": "num_25_studentov",
+          "prompt": "25 students",
+          "answer": "двадцать пять студентов",
+          "accept": [
+            "25 студентов"
+          ],
+          "meaning": "ends in 5: genitive plural",
+          "example": "На курсе двадцать пять студентов.",
+          "exampleMeaning": "There are 25 students on the course.",
+          "audio": "двадцать пять студентов",
+          "cloze": "На курсе двадцать пять [студентов].",
+          "clozeOptions": [
+            "студента",
+            "студент",
+            "студенты"
+          ],
+          "clozeMeaning": "There are 25 students on the course."
+        },
+        {
+          "id": "num_32_komnaty",
+          "prompt": "32 rooms",
+          "answer": "тридцать две комнаты",
+          "accept": [
+            "32 комнаты"
+          ],
+          "meaning": "ends in 2 (f.): две",
+          "example": "В гостинице тридцать две комнаты.",
+          "exampleMeaning": "The hotel has 32 rooms.",
+          "audio": "тридцать две комнаты",
+          "cloze": "В гостинице тридцать [две] комнаты.",
+          "clozeOptions": [
+            "два",
+            "двух",
+            "двое"
+          ],
+          "clozeMeaning": "The hotel has 32 rooms."
+        },
+        {
+          "id": "num_41_kniga",
+          "prompt": "41 books",
+          "answer": "сорок одна книга",
+          "accept": [
+            "41 книга"
+          ],
+          "meaning": "ends in 1 (f.): одна книга",
+          "example": "На полке сорок одна книга.",
+          "exampleMeaning": "There are 41 books on the shelf.",
+          "audio": "сорок одна книга",
+          "cloze": "На полке сорок одна [книга].",
+          "clozeOptions": [
+            "книги",
+            "книг",
+            "книгу"
+          ],
+          "clozeMeaning": "There are 41 books on the shelf."
+        },
+        {
+          "id": "num_250_rubley",
+          "prompt": "250 roubles",
+          "answer": "двести пятьдесят рублей",
+          "accept": [
+            "250 рублей"
+          ],
+          "meaning": "ends in 50: genitive plural",
+          "example": "С вас двести пятьдесят рублей.",
+          "exampleMeaning": "That's 250 roubles.",
+          "audio": "двести пятьдесят рублей",
+          "cloze": "С вас двести пятьдесят [рублей].",
+          "clozeOptions": [
+            "рубля",
+            "рубль",
+            "рубли"
+          ],
+          "clozeMeaning": "That's 250 roubles."
+        },
+        {
+          "id": "num_1000_rubley",
+          "prompt": "1,000 roubles",
+          "answer": "тысяча рублей",
+          "accept": [
+            "1000 рублей"
+          ],
+          "meaning": "тысяча is a feminine noun",
+          "example": "Это стоит тысячу рублей.",
+          "exampleMeaning": "It costs a thousand roubles.",
+          "audio": "тысяча рублей",
+          "cloze": "Это стоит [тысячу] рублей.",
+          "clozeOptions": [
+            "тысяча",
+            "тысячи",
+            "тысяч"
+          ],
+          "clozeMeaning": "It costs a thousand roubles."
+        },
+        {
+          "id": "num_2000_rubley",
+          "prompt": "2,000 roubles",
+          "answer": "две тысячи рублей",
+          "accept": [
+            "2000 рублей"
+          ],
+          "meaning": "две тысячи: genitive singular",
+          "example": "Билет стоит две тысячи рублей.",
+          "exampleMeaning": "The ticket costs 2,000 roubles.",
+          "audio": "две тысячи рублей",
+          "cloze": "Билет стоит две [тысячи] рублей.",
+          "clozeOptions": [
+            "тысяча",
+            "тысяч",
+            "тысячу"
+          ],
+          "clozeMeaning": "The ticket costs 2,000 roubles."
+        },
+        {
+          "id": "num_5000_rubley",
+          "prompt": "5,000 roubles",
+          "answer": "пять тысяч рублей",
+          "accept": [
+            "5000 рублей"
+          ],
+          "meaning": "пять тысяч: genitive plural",
+          "example": "У меня пять тысяч рублей.",
+          "exampleMeaning": "I have 5,000 roubles.",
+          "audio": "пять тысяч рублей",
+          "cloze": "У меня пять [тысяч] рублей.",
+          "clozeOptions": [
+            "тысячи",
+            "тысяча",
+            "тысячу"
+          ],
+          "clozeMeaning": "I have 5,000 roubles."
+        },
+        {
+          "id": "num_100_gramm",
+          "prompt": "100 grams",
+          "answer": "сто граммов",
+          "accept": [
+            "сто грамм",
+            "100 граммов",
+            "100 грамм"
+          ],
+          "meaning": "colloquial: сто грамм",
+          "example": "Дайте сто граммов сыра.",
+          "exampleMeaning": "A hundred grams of cheese, please.",
+          "audio": "сто граммов",
+          "cloze": "Дайте сто граммов [сыра].",
+          "clozeOptions": [
+            "сыр",
+            "сыром",
+            "сыре"
+          ],
+          "clozeMeaning": "A hundred grams of cheese, please."
+        }
+      ]
+    },
+    {
+      "id": "num_age_time",
+      "title": "Age & Clock Time",
+      "description": "Мне двадцать один год; в два часа; через, назад. (A2)",
+      "xpPerCard": 46,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "num_mne_21_god",
+          "prompt": "I'm 21",
+          "answer": "мне двадцать один год",
+          "accept": [
+            "мне 21 год"
+          ],
+          "meaning": "1: год",
+          "confusables": [
+            "num_emu_3_goda"
+          ],
+          "example": "Мне двадцать один год.",
+          "exampleMeaning": "I'm 21 years old.",
+          "audio": "мне двадцать один год",
+          "cloze": "Мне двадцать один [год].",
+          "clozeOptions": [
+            "года",
+            "лет",
+            "году"
+          ],
+          "clozeMeaning": "I'm 21 years old."
+        },
+        {
+          "id": "num_emu_3_goda",
+          "prompt": "he's 3",
+          "answer": "ему три года",
+          "accept": [
+            "ему 3 года"
+          ],
+          "meaning": "2-4: года",
+          "confusables": [
+            "num_ey_18_let"
+          ],
+          "example": "Его сыну три года.",
+          "exampleMeaning": "His son is three.",
+          "audio": "ему три года",
+          "cloze": "Его сыну три [года].",
+          "clozeOptions": [
+            "год",
+            "лет",
+            "году"
+          ],
+          "clozeMeaning": "His son is three."
+        },
+        {
+          "id": "num_ey_18_let",
+          "prompt": "she's 18",
+          "answer": "ей восемнадцать лет",
+          "accept": [
+            "ей 18 лет"
+          ],
+          "meaning": "5-20: лет",
+          "confusables": [
+            "num_mne_21_god"
+          ],
+          "example": "Ей восемнадцать лет.",
+          "exampleMeaning": "She's eighteen.",
+          "audio": "ей восемнадцать лет",
+          "cloze": "Ей восемнадцать [лет].",
+          "clozeOptions": [
+            "года",
+            "год",
+            "годов"
+          ],
+          "clozeMeaning": "She's eighteen."
+        },
+        {
+          "id": "num_skolko_tebe_let",
+          "prompt": "how old are you? (informal)",
+          "answer": "сколько тебе лет",
+          "meaning": "dative + лет",
+          "example": "А сколько тебе лет?",
+          "exampleMeaning": "And how old are you?",
+          "audio": "сколько тебе лет",
+          "cloze": "А сколько [тебе] лет?",
+          "clozeOptions": [
+            "ты",
+            "тебя",
+            "тобой"
+          ],
+          "clozeMeaning": "And how old are you?"
+        },
+        {
+          "id": "num_v_chas",
+          "prompt": "at one o'clock",
+          "answer": "в час",
+          "meaning": "one o'clock: just час",
+          "example": "Обед в час.",
+          "exampleMeaning": "Lunch is at one.",
+          "audio": "в час",
+          "cloze": "Обед в [час].",
+          "clozeOptions": [
+            "часа",
+            "часов",
+            "часам"
+          ],
+          "clozeMeaning": "Lunch is at one."
+        },
+        {
+          "id": "num_v_dva_chasa",
+          "prompt": "at two o'clock",
+          "answer": "в два часа",
+          "meaning": "2-4: часа",
+          "confusables": [
+            "num_v_pyat_chasov"
+          ],
+          "example": "Встречаемся в два часа.",
+          "exampleMeaning": "We're meeting at two o'clock.",
+          "audio": "в два часа",
+          "cloze": "Встречаемся в два [часа].",
+          "clozeOptions": [
+            "час",
+            "часов",
+            "часу"
+          ],
+          "clozeMeaning": "We're meeting at two o'clock."
+        },
+        {
+          "id": "num_v_pyat_chasov",
+          "prompt": "at five o'clock",
+          "answer": "в пять часов",
+          "meaning": "5-12: часов",
+          "confusables": [
+            "num_v_dva_chasa"
+          ],
+          "example": "Я заканчиваю в пять часов.",
+          "exampleMeaning": "I finish at five o'clock.",
+          "audio": "в пять часов",
+          "cloze": "Я заканчиваю в пять [часов].",
+          "clozeOptions": [
+            "часа",
+            "час",
+            "часу"
+          ],
+          "clozeMeaning": "I finish at five o'clock."
+        },
+        {
+          "id": "num_seychas_tri_chasa",
+          "prompt": "it's three o'clock now",
+          "answer": "сейчас три часа",
+          "accept": [
+            "три часа"
+          ],
+          "meaning": "сейчас + time",
+          "example": "Сейчас три часа дня.",
+          "exampleMeaning": "It's three in the afternoon.",
+          "audio": "сейчас три часа",
+          "cloze": "Сейчас три [часа] дня.",
+          "clozeOptions": [
+            "час",
+            "часов",
+            "часу"
+          ],
+          "clozeMeaning": "It's three in the afternoon."
+        },
+        {
+          "id": "num_kotory_chas",
+          "prompt": "what time is it?",
+          "answer": "который час",
+          "accept": [
+            "сколько времени"
+          ],
+          "meaning": "also: сколько времени?",
+          "example": "Извините, который час?",
+          "exampleMeaning": "Excuse me, what time is it?",
+          "audio": "который час",
+          "cloze": "Извините, [который] час?",
+          "clozeOptions": [
+            "которая",
+            "которое",
+            "котором"
+          ],
+          "clozeMeaning": "Excuse me, what time is it?"
+        },
+        {
+          "id": "num_cherez_10_minut",
+          "prompt": "in ten minutes",
+          "answer": "через десять минут",
+          "meaning": "через + accusative: in (future)",
+          "example": "Поезд будет через десять минут.",
+          "exampleMeaning": "The train will come in ten minutes.",
+          "audio": "через десять минут",
+          "cloze": "Поезд будет через десять [минут].",
+          "clozeOptions": [
+            "минуты",
+            "минута",
+            "минутам"
+          ],
+          "clozeMeaning": "The train will come in ten minutes."
+        },
+        {
+          "id": "num_dva_chasa_nazad",
+          "prompt": "two hours ago",
+          "answer": "два часа назад",
+          "meaning": "time + назад: ago",
+          "example": "Он звонил два часа назад.",
+          "exampleMeaning": "He called two hours ago.",
+          "audio": "два часа назад",
+          "cloze": "Он звонил два [часа] назад.",
+          "clozeOptions": [
+            "час",
+            "часов",
+            "часу"
+          ],
+          "clozeMeaning": "He called two hours ago."
+        },
+        {
+          "id": "num_v_polovine_tretyego",
+          "prompt": "at half past two",
+          "answer": "в половине третьего",
+          "meaning": "literally: in the half of the third (hour)",
+          "example": "Фильм начинается в половине третьего.",
+          "exampleMeaning": "The film starts at half past two.",
+          "audio": "в половине третьего",
+          "cloze": "Фильм начинается в половине [третьего].",
+          "clozeOptions": [
+            "третий",
+            "третьем",
+            "третьей"
+          ],
+          "clozeMeaning": "The film starts at half past two."
+        }
+      ]
+    },
+    {
+      "id": "num_ordinals",
+      "title": "Ordinals & Dates",
+      "description": "Ordinals are adjectives: первый, второй; dates use the genitive. (A2)",
+      "xpPerCard": 48,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "num_pervy_den",
+          "prompt": "the first day",
+          "answer": "первый день",
+          "meaning": "ordinal: an adjective",
+          "example": "Сегодня первый день отпуска.",
+          "exampleMeaning": "Today is the first day of the holiday.",
+          "audio": "первый день",
+          "cloze": "Сегодня [первый] день отпуска.",
+          "clozeOptions": [
+            "первая",
+            "первое",
+            "первого"
+          ],
+          "clozeMeaning": "Today is the first day of the holiday."
+        },
+        {
+          "id": "num_vtoroy_urok",
+          "prompt": "the second lesson",
+          "answer": "второй урок",
+          "meaning": "второй",
+          "example": "Второй урок — математика.",
+          "exampleMeaning": "The second lesson is maths.",
+          "audio": "второй урок",
+          "cloze": "[Второй] урок — математика.",
+          "clozeOptions": [
+            "Вторая",
+            "Второе",
+            "Второго"
+          ],
+          "clozeMeaning": "The second lesson is maths."
+        },
+        {
+          "id": "num_na_tretyem_etazhe",
+          "prompt": "on the third floor",
+          "answer": "на третьем этаже",
+          "meaning": "третий → третьем",
+          "example": "Я живу на третьем этаже.",
+          "exampleMeaning": "I live on the third floor.",
+          "audio": "на третьем этаже",
+          "cloze": "Я живу на [третьем] этаже.",
+          "clozeOptions": [
+            "третий",
+            "третьей",
+            "третьего"
+          ],
+          "clozeMeaning": "I live on the third floor."
+        },
+        {
+          "id": "num_pervoe_maya",
+          "prompt": "the first of May",
+          "answer": "первое мая",
+          "meaning": "date: neuter ordinal + month in genitive",
+          "example": "Первое мая — праздник.",
+          "exampleMeaning": "The first of May is a holiday.",
+          "audio": "первое мая",
+          "cloze": "[Первое] мая — праздник.",
+          "clozeOptions": [
+            "Первый",
+            "Первая",
+            "Первом"
+          ],
+          "clozeMeaning": "The first of May is a holiday."
+        },
+        {
+          "id": "num_vosmogo_marta",
+          "prompt": "on the eighth of March",
+          "answer": "восьмого марта",
+          "meaning": "on a date: genitive",
+          "example": "Восьмого марта мы дарим цветы.",
+          "exampleMeaning": "On the eighth of March we give flowers.",
+          "audio": "восьмого марта",
+          "cloze": "[Восьмого] марта мы дарим цветы.",
+          "clozeOptions": [
+            "Восьмое",
+            "Восьмой",
+            "Восьмому"
+          ],
+          "clozeMeaning": "On the eighth of March we give flowers."
+        },
+        {
+          "id": "num_pervogo_sentyabrya",
+          "prompt": "on the first of September",
+          "answer": "первого сентября",
+          "meaning": "on a date: genitive",
+          "example": "Первого сентября дети идут в школу.",
+          "exampleMeaning": "On the first of September children go to school.",
+          "audio": "первого сентября",
+          "cloze": "[Первого] сентября дети идут в школу.",
+          "clozeOptions": [
+            "Первое",
+            "Первый",
+            "Первому"
+          ],
+          "clozeMeaning": "On the first of September children go to school."
+        },
+        {
+          "id": "num_kakoe_chislo",
+          "prompt": "what's the date today?",
+          "answer": "какое сегодня число",
+          "meaning": "число: date",
+          "example": "Какое сегодня число? — Пятое.",
+          "exampleMeaning": "What's the date today? — The fifth.",
+          "audio": "какое сегодня число",
+          "cloze": "[Какое] сегодня число? — Пятое.",
+          "clozeOptions": [
+            "Какой",
+            "Какая",
+            "Каким"
+          ],
+          "clozeMeaning": "What's the date today? — The fifth."
+        },
+        {
+          "id": "num_v_kakom_godu",
+          "prompt": "in what year?",
+          "answer": "в каком году",
+          "meaning": "в + prepositional: году",
+          "example": "В каком году вы родились?",
+          "exampleMeaning": "What year were you born in?",
+          "audio": "в каком году",
+          "cloze": "В каком [году] вы родились?",
+          "clozeOptions": [
+            "год",
+            "года",
+            "годе"
+          ],
+          "clozeMeaning": "What year were you born in?"
+        },
+        {
+          "id": "num_v_2020_godu",
+          "prompt": "in 2020",
+          "answer": "в две тысячи двадцатом году",
+          "accept": [
+            "в 2020 году"
+          ],
+          "meaning": "only the last word is an ordinal",
+          "example": "Я окончил школу в две тысячи двадцатом году.",
+          "exampleMeaning": "I finished school in 2020.",
+          "audio": "в две тысячи двадцатом году",
+          "cloze": "Я окончил школу в две тысячи [двадцатом] году.",
+          "clozeOptions": [
+            "двадцатый",
+            "двадцатого",
+            "двадцать"
+          ],
+          "clozeMeaning": "I finished school in 2020."
+        },
+        {
+          "id": "num_v_21_veke",
+          "prompt": "in the 21st century",
+          "answer": "в двадцать первом веке",
+          "meaning": "век → веке",
+          "example": "Мы живём в двадцать первом веке.",
+          "exampleMeaning": "We live in the 21st century.",
+          "audio": "в двадцать первом веке",
+          "cloze": "Мы живём в двадцать [первом] веке.",
+          "clozeOptions": [
+            "первый",
+            "первого",
+            "одном"
+          ],
+          "clozeMeaning": "We live in the 21st century."
+        }
+      ]
+    },
+    {
+      "id": "num_cases",
+      "title": "Numbers in Every Case",
+      "description": "Numerals decline: с двумя, до пяти, около трёхсот; collectives двое, оба. (B1)",
+      "xpPerCard": 52,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "arcology"
+      ],
+      "cards": [
+        {
+          "id": "num_s_dvumya_druzyami",
+          "prompt": "with two friends",
+          "answer": "с двумя друзьями",
+          "meaning": "instr.: двумя + instr. pl.",
+          "example": "Я ездил на море с двумя друзьями.",
+          "exampleMeaning": "I went to the seaside with two friends.",
+          "audio": "с двумя друзьями",
+          "cloze": "Я ездил на море с [двумя] друзьями.",
+          "clozeOptions": [
+            "два",
+            "двух",
+            "двум"
+          ],
+          "clozeMeaning": "I went to the seaside with two friends."
+        },
+        {
+          "id": "num_s_pyati_do_semi",
+          "prompt": "from five to seven",
+          "answer": "с пяти до семи",
+          "meaning": "gen.: пяти, семи",
+          "example": "Я работаю с пяти до семи.",
+          "exampleMeaning": "I work from five to seven.",
+          "audio": "с пяти до семи",
+          "cloze": "Я работаю с пяти до [семи].",
+          "clozeOptions": [
+            "семь",
+            "семью"
+          ],
+          "clozeMeaning": "I work from five to seven."
+        },
+        {
+          "id": "num_do_dvukh_chasov",
+          "prompt": "until two o'clock",
+          "answer": "до двух часов",
+          "meaning": "gen.: двух + gen. pl.",
+          "example": "Магазин закрыт до двух часов.",
+          "exampleMeaning": "The shop is closed until two.",
+          "audio": "до двух часов",
+          "cloze": "Магазин закрыт до [двух] часов.",
+          "clozeOptions": [
+            "два",
+            "двум",
+            "двумя"
+          ],
+          "clozeMeaning": "The shop is closed until two."
+        },
+        {
+          "id": "num_okolo_tryokhsot",
+          "prompt": "about three hundred people",
+          "answer": "около трёхсот человек",
+          "accept": [
+            "около трехсот человек"
+          ],
+          "meaning": "gen.: трёхсот; человек after numbers",
+          "example": "На концерте было около трёхсот человек.",
+          "exampleMeaning": "There were about three hundred people at the concert.",
+          "audio": "около трёхсот человек",
+          "cloze": "На концерте было около [трёхсот] человек.",
+          "clozeOptions": [
+            "триста",
+            "трёмстам",
+            "тремястами"
+          ],
+          "clozeMeaning": "There were about three hundred people at the concert."
+        },
+        {
+          "id": "num_s_pyatyu_detmi",
+          "prompt": "with five children",
+          "answer": "с пятью детьми",
+          "meaning": "instr.: пятью",
+          "example": "Они живут с пятью детьми.",
+          "exampleMeaning": "They live with five children.",
+          "audio": "с пятью детьми",
+          "cloze": "Они живут с [пятью] детьми.",
+          "clozeOptions": [
+            "пять",
+            "пяти"
+          ],
+          "clozeMeaning": "They live with five children."
+        },
+        {
+          "id": "num_dvoe_detey",
+          "prompt": "two children (collective)",
+          "answer": "двое детей",
+          "meaning": "collective: двое + gen. pl.",
+          "example": "У них двое детей.",
+          "exampleMeaning": "They have two children.",
+          "audio": "двое детей",
+          "cloze": "У них [двое] детей.",
+          "clozeOptions": [
+            "два",
+            "двух",
+            "две"
+          ],
+          "clozeMeaning": "They have two children."
+        },
+        {
+          "id": "num_nas_troe",
+          "prompt": "there are three of us",
+          "answer": "нас трое",
+          "meaning": "collective: трое",
+          "example": "Нас трое: я, брат и сестра.",
+          "exampleMeaning": "There are three of us: me, my brother and my sister.",
+          "audio": "нас трое",
+          "cloze": "Нас [трое]: я, брат и сестра.",
+          "clozeOptions": [
+            "три",
+            "троих",
+            "трём"
+          ],
+          "clozeMeaning": "There are three of us: me, my brother and my sister."
+        },
+        {
+          "id": "num_oba_brata",
+          "prompt": "both brothers",
+          "answer": "оба брата",
+          "meaning": "оба (m./n.) + gen. sg.",
+          "example": "Оба брата живут в Москве.",
+          "exampleMeaning": "Both brothers live in Moscow.",
+          "audio": "оба брата",
+          "cloze": "[Оба] брата живут в Москве.",
+          "clozeOptions": [
+            "Обе",
+            "Обоих",
+            "Обоим"
+          ],
+          "clozeMeaning": "Both brothers live in Moscow."
+        },
+        {
+          "id": "num_obe_sestry",
+          "prompt": "both sisters",
+          "answer": "обе сестры",
+          "meaning": "обе (f.) + gen. sg.",
+          "example": "Обе сестры — врачи.",
+          "exampleMeaning": "Both sisters are doctors.",
+          "audio": "обе сестры",
+          "cloze": "[Обе] сестры — врачи.",
+          "clozeOptions": [
+            "Оба",
+            "Обеих",
+            "Обеим"
+          ],
+          "clozeMeaning": "Both sisters are doctors."
+        },
+        {
+          "id": "num_polchasa",
+          "prompt": "half an hour",
+          "answer": "полчаса",
+          "meaning": "пол- + genitive",
+          "example": "Я буду через полчаса.",
+          "exampleMeaning": "I'll be there in half an hour.",
+          "audio": "полчаса"
+        },
+        {
+          "id": "num_poltora_chasa",
+          "prompt": "an hour and a half",
+          "answer": "полтора часа",
+          "meaning": "полтора + gen. sg.",
+          "example": "Дорога заняла полтора часа.",
+          "exampleMeaning": "The trip took an hour and a half.",
+          "audio": "полтора часа",
+          "cloze": "Дорога заняла полтора [часа].",
+          "clozeOptions": [
+            "час",
+            "часов",
+            "часу"
+          ],
+          "clozeMeaning": "The trip took an hour and a half."
+        },
+        {
+          "id": "num_pyati_studentam",
+          "prompt": "to five students",
+          "answer": "пяти студентам",
+          "meaning": "dat.: пяти + dat. pl.",
+          "example": "Учитель дал книги пяти студентам.",
+          "exampleMeaning": "The teacher gave books to five students.",
+          "audio": "пяти студентам",
+          "cloze": "Учитель дал книги [пяти] студентам.",
+          "clozeOptions": [
+            "пять",
+            "пятью"
+          ],
+          "clozeMeaning": "The teacher gave books to five students."
+        }
+      ]
+    }
+  ]
+}

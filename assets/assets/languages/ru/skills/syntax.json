@@ -1,0 +1,1268 @@
+{
+  "id": "syntax",
+  "name": "Sentences",
+  "concept": "Questions, conjunctions, word order and complex sentences (A2-B1)",
+  "description": "Build real sentences: ask questions, join clauses with и, а, но, потому что, если, который and чтобы.",
+  "icon": "speech",
+  "color": "#5BC0EB",
+  "requires": {
+    "reading": 15,
+    "cases": 20
+  },
+  "instructions": {
+    "choice": "What does this sentence mean?",
+    "reverse_choice": "Which Russian sentence says this?",
+    "listen_choice": "Which sentence did you hear?",
+    "speak": "Read the sentence aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Clause Builder",
+      "label": "Title: Clause Builder"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Syntax Architect",
+      "label": "Title: Syntax Architect"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2,500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Sentences",
+      "label": "Title: Master of Sentences"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "syn_questions",
+      "title": "Question Words",
+      "description": "Где, куда, когда, почему, чей, с кем... (A1-A2)",
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which Russian sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud"
+      },
+      "xpPerCard": 34,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "syn_gde_zhivyosh",
+          "prompt": "Где ты живёшь?",
+          "answer": "Where do you live?",
+          "meaning": "где: location",
+          "confusables": [
+            "syn_kuda_idyosh"
+          ],
+          "exampleMeaning": "Where do you live?",
+          "order": "Где ты живёшь?",
+          "orderAccept": [
+            "Ты где живёшь",
+            "Где живёшь ты"
+          ]
+        },
+        {
+          "id": "syn_kuda_idyosh",
+          "prompt": "Куда ты идёшь?",
+          "answer": "Where are you going?",
+          "meaning": "куда: direction",
+          "confusables": [
+            "syn_gde_zhivyosh"
+          ],
+          "exampleMeaning": "Where are you going?",
+          "order": "Куда ты идёшь?",
+          "orderAccept": [
+            "Ты куда идёшь",
+            "Куда идёшь ты"
+          ]
+        },
+        {
+          "id": "syn_kogda_film",
+          "prompt": "Когда начинается фильм?",
+          "answer": "When does the film start?",
+          "exampleMeaning": "When does the film start?",
+          "order": "Когда начинается фильм?",
+          "orderAccept": [
+            "Когда фильм начинается",
+            "Фильм когда начинается"
+          ]
+        },
+        {
+          "id": "syn_pochemu_ne_spish",
+          "prompt": "Почему ты не спишь?",
+          "answer": "Why aren't you asleep?",
+          "exampleMeaning": "Why aren't you asleep?",
+          "order": "Почему ты не спишь?",
+          "orderAccept": [
+            "Ты почему не спишь"
+          ]
+        },
+        {
+          "id": "syn_skolko_tebe_let",
+          "prompt": "Сколько тебе лет?",
+          "answer": "How old are you?",
+          "meaning": "dative of the person",
+          "exampleMeaning": "How old are you?",
+          "order": "Сколько тебе лет?",
+          "orderAccept": [
+            "Тебе сколько лет",
+            "Сколько лет тебе"
+          ]
+        },
+        {
+          "id": "syn_chey_telefon",
+          "prompt": "Чей это телефон?",
+          "answer": "Whose phone is this?",
+          "meaning": "чей, чья, чьё, чьи",
+          "exampleMeaning": "Whose phone is this?",
+          "order": "Чей это телефон?",
+          "orderAccept": [
+            "Это чей телефон"
+          ]
+        },
+        {
+          "id": "syn_kakoy_den",
+          "prompt": "Какой сегодня день?",
+          "answer": "What day is it today?",
+          "exampleMeaning": "What day is it today?",
+          "order": "Какой сегодня день?",
+          "orderAccept": [
+            "Какой день сегодня",
+            "Сегодня какой день"
+          ]
+        },
+        {
+          "id": "syn_komu_zvonish",
+          "prompt": "Кому ты звонишь?",
+          "answer": "Who are you calling?",
+          "meaning": "кому: dative of кто",
+          "exampleMeaning": "Who are you calling?",
+          "order": "Кому ты звонишь?",
+          "orderAccept": [
+            "Ты кому звонишь"
+          ]
+        },
+        {
+          "id": "syn_o_chyom_kniga",
+          "prompt": "О чём эта книга?",
+          "answer": "What is this book about?",
+          "meaning": "о чём: prepositional of что",
+          "exampleMeaning": "What is this book about?",
+          "order": "О чём эта книга?",
+          "orderAccept": [
+            "Эта книга о чём"
+          ]
+        },
+        {
+          "id": "syn_s_kem_zhivyosh",
+          "prompt": "С кем ты живёшь?",
+          "answer": "Who do you live with?",
+          "meaning": "с кем: instrumental of кто",
+          "exampleMeaning": "Who do you live with?",
+          "order": "С кем ты живёшь?",
+          "orderAccept": [
+            "Ты с кем живёшь"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "syn_and_but",
+      "title": "And, But, Or",
+      "description": "и joins, а contrasts, но objects, или offers a choice. (A2)",
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which Russian sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud"
+      },
+      "xpPerCard": 36,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "syn_ya_chitayu_a_on",
+          "prompt": "Я читаю, а он спит.",
+          "answer": "I'm reading and he's sleeping.",
+          "meaning": "а: contrast between two people",
+          "exampleMeaning": "I'm reading and he's sleeping.",
+          "order": "Я читаю, а он спит.",
+          "orderAccept": [
+            "Он спит а я читаю"
+          ]
+        },
+        {
+          "id": "syn_chay_a_ona_kofe",
+          "prompt": "Я люблю чай, а она — кофе.",
+          "answer": "I like tea, and she likes coffee.",
+          "meaning": "the dash replaces a repeated verb",
+          "exampleMeaning": "I like tea, and she likes coffee.",
+          "order": "Я люблю чай, а она — кофе."
+        },
+        {
+          "id": "syn_khochet_no",
+          "prompt": "Он хочет пойти, но у него нет времени.",
+          "answer": "He wants to go, but he has no time.",
+          "meaning": "но: but (an obstacle)"
+        },
+        {
+          "id": "syn_moskva_i_peterburg",
+          "prompt": "Мы были в Москве и в Петербурге.",
+          "answer": "We were in Moscow and St Petersburg.",
+          "meaning": "и: and",
+          "exampleMeaning": "We were in Moscow and St Petersburg.",
+          "order": "Мы были в Москве и в Петербурге.",
+          "orderAccept": [
+            "Мы были в Петербурге и в Москве"
+          ]
+        },
+        {
+          "id": "syn_ne_chay_a_kofe",
+          "prompt": "Это не чай, а кофе.",
+          "answer": "This isn't tea, it's coffee.",
+          "meaning": "не ..., а ...: not X but Y",
+          "exampleMeaning": "This isn't tea, it's coffee.",
+          "order": "Это не чай, а кофе.",
+          "orderAccept": [
+            "Это кофе а не чай"
+          ]
+        },
+        {
+          "id": "syn_dorogo_no_vkusno",
+          "prompt": "Дорого, но очень вкусно.",
+          "answer": "Expensive, but very tasty.",
+          "exampleMeaning": "Expensive, but very tasty.",
+          "order": "Дорого, но очень вкусно.",
+          "orderAccept": [
+            "Очень вкусно но дорого"
+          ]
+        },
+        {
+          "id": "syn_chay_ili_kofe",
+          "prompt": "Ты хочешь чай или кофе?",
+          "answer": "Do you want tea or coffee?",
+          "meaning": "или: or",
+          "exampleMeaning": "Do you want tea or coffee?",
+          "order": "Ты хочешь чай или кофе?",
+          "orderAccept": [
+            "Ты хочешь кофе или чай",
+            "Ты чай или кофе хочешь"
+          ]
+        },
+        {
+          "id": "syn_ni_ni",
+          "prompt": "У меня нет ни брата, ни сестры.",
+          "answer": "I have neither a brother nor a sister.",
+          "meaning": "ни ..., ни ...: neither ... nor",
+          "exampleMeaning": "I have neither a brother nor a sister.",
+          "order": "У меня нет ни брата, ни сестры.",
+          "orderAccept": [
+            "У меня нет ни сестры ни брата",
+            "Нет у меня ни брата ни сестры"
+          ]
+        },
+        {
+          "id": "syn_i_ya_tozhe",
+          "prompt": "Я тоже хочу пойти.",
+          "answer": "I want to go too.",
+          "meaning": "тоже: too, also",
+          "exampleMeaning": "I want to go too.",
+          "order": "Я тоже хочу пойти."
+        }
+      ]
+    },
+    {
+      "id": "syn_word_order",
+      "title": "Word Order & Focus",
+      "description": "New information goes at the end of a Russian sentence. (A2)",
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which Russian sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud"
+      },
+      "xpPerCard": 38,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "syn_mama_kupila_khleb",
+          "prompt": "Мама купила хлеб.",
+          "answer": "Mum bought bread.",
+          "meaning": "new information: хлеб",
+          "confusables": [
+            "syn_khleb_kupila_mama"
+          ],
+          "exampleMeaning": "Mum bought bread.",
+          "order": "Мама купила хлеб."
+        },
+        {
+          "id": "syn_khleb_kupila_mama",
+          "prompt": "Хлеб купила мама.",
+          "answer": "It was Mum who bought the bread.",
+          "meaning": "new information: мама",
+          "confusables": [
+            "syn_mama_kupila_khleb"
+          ],
+          "exampleMeaning": "It was Mum who bought the bread.",
+          "order": "Хлеб купила мама."
+        },
+        {
+          "id": "syn_v_komnate_stol",
+          "prompt": "В комнате стоит стол.",
+          "answer": "There's a table in the room.",
+          "meaning": "new thing at the end",
+          "confusables": [
+            "syn_stol_v_komnate"
+          ],
+          "exampleMeaning": "There's a table in the room.",
+          "order": "В комнате стоит стол."
+        },
+        {
+          "id": "syn_stol_v_komnate",
+          "prompt": "Стол стоит в комнате.",
+          "answer": "The table is in the room.",
+          "meaning": "new place at the end",
+          "confusables": [
+            "syn_v_komnate_stol"
+          ],
+          "exampleMeaning": "The table is in the room.",
+          "order": "Стол стоит в комнате."
+        },
+        {
+          "id": "syn_vchera_priekhal_brat",
+          "prompt": "Вчера приехал брат.",
+          "answer": "Yesterday my brother arrived.",
+          "meaning": "who arrived? new: брат",
+          "confusables": [
+            "syn_brat_priekhal_vchera"
+          ],
+          "exampleMeaning": "Yesterday my brother arrived.",
+          "order": "Вчера приехал брат."
+        },
+        {
+          "id": "syn_brat_priekhal_vchera",
+          "prompt": "Брат приехал вчера.",
+          "answer": "My brother arrived yesterday (not today).",
+          "meaning": "when? new: вчера",
+          "confusables": [
+            "syn_vchera_priekhal_brat"
+          ],
+          "exampleMeaning": "My brother arrived yesterday (not today).",
+          "order": "Брат приехал вчера."
+        },
+        {
+          "id": "syn_kak_zovut_tvoego_brata",
+          "prompt": "Как зовут твоего брата?",
+          "answer": "What's your brother's name?",
+          "meaning": "question word first",
+          "exampleMeaning": "What's your brother's name?",
+          "order": "Как зовут твоего брата?",
+          "orderAccept": [
+            "Как твоего брата зовут"
+          ]
+        },
+        {
+          "id": "syn_razve_ty_ne_znal",
+          "prompt": "Разве ты не знал?",
+          "answer": "Didn't you know?",
+          "meaning": "разве: surprised question",
+          "exampleMeaning": "Didn't you know?",
+          "order": "Разве ты не знал?",
+          "orderAccept": [
+            "Ты разве не знал"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "syn_cause",
+      "title": "Because & So",
+      "description": "потому что, поэтому, из-за, благодаря. (A2-B1)",
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which Russian sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud"
+      },
+      "xpPerCard": 40,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "syn_doma_potomu_chto",
+          "prompt": "Я дома, потому что я болею.",
+          "answer": "I'm at home because I'm ill.",
+          "meaning": "потому что: because",
+          "confusables": [
+            "syn_boleyu_poetomu"
+          ],
+          "exampleMeaning": "I'm at home because I'm ill.",
+          "order": "Я дома, потому что я болею."
+        },
+        {
+          "id": "syn_boleyu_poetomu",
+          "prompt": "Я болею, поэтому я дома.",
+          "answer": "I'm ill, so I'm at home.",
+          "meaning": "поэтому: so, that's why",
+          "confusables": [
+            "syn_doma_potomu_chto"
+          ],
+          "exampleMeaning": "I'm ill, so I'm at home.",
+          "order": "Я болею, поэтому я дома."
+        },
+        {
+          "id": "syn_ne_poshli_dozhd",
+          "prompt": "Мы не пошли гулять, потому что шёл дождь.",
+          "answer": "We didn't go for a walk because it was raining."
+        },
+        {
+          "id": "syn_dozhd_ostalis",
+          "prompt": "Шёл дождь, поэтому мы остались дома.",
+          "answer": "It was raining, so we stayed at home.",
+          "exampleMeaning": "It was raining, so we stayed at home.",
+          "order": "Шёл дождь, поэтому мы остались дома.",
+          "orderAccept": [
+            "Шёл дождь поэтому мы дома остались",
+            "Дождь шёл поэтому мы остались дома"
+          ]
+        },
+        {
+          "id": "syn_ne_pozvonil_zabyl",
+          "prompt": "Я не позвонил, потому что забыл.",
+          "answer": "I didn't call because I forgot.",
+          "exampleMeaning": "I didn't call because I forgot.",
+          "order": "Я не позвонил, потому что забыл."
+        },
+        {
+          "id": "syn_vot_pochemu",
+          "prompt": "Вот почему я опоздал.",
+          "answer": "That's why I was late.",
+          "exampleMeaning": "That's why I was late.",
+          "order": "Вот почему я опоздал."
+        },
+        {
+          "id": "syn_iz_za_dozhdya",
+          "prompt": "Из-за дождя мы опоздали.",
+          "answer": "Because of the rain we were late.",
+          "meaning": "из-за + genitive: bad cause (B1)",
+          "exampleMeaning": "Because of the rain we were late.",
+          "order": "Из-за дождя мы опоздали.",
+          "orderAccept": [
+            "Мы опоздали из-за дождя"
+          ]
+        },
+        {
+          "id": "syn_blagodarya_tebe",
+          "prompt": "Благодаря тебе я сдал экзамен.",
+          "answer": "Thanks to you I passed the exam.",
+          "meaning": "благодаря + dative: good cause (B1)",
+          "exampleMeaning": "Thanks to you I passed the exam.",
+          "order": "Благодаря тебе я сдал экзамен.",
+          "orderAccept": [
+            "Я сдал экзамен благодаря тебе",
+            "Я благодаря тебе сдал экзамен"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "syn_reported",
+      "title": "Reported Speech",
+      "description": "что, где, когда, ли in complex sentences. (A2-B1)",
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which Russian sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud"
+      },
+      "xpPerCard": 42,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "syn_skazal_chto_pridyot",
+          "prompt": "Он сказал, что придёт.",
+          "answer": "He said he would come.",
+          "meaning": "что: that",
+          "exampleMeaning": "He said he would come.",
+          "order": "Он сказал, что придёт."
+        },
+        {
+          "id": "syn_znayu_gde_zhivyot",
+          "prompt": "Я знаю, где она живёт.",
+          "answer": "I know where she lives.",
+          "exampleMeaning": "I know where she lives.",
+          "order": "Я знаю, где она живёт."
+        },
+        {
+          "id": "syn_ne_znayu_kogda",
+          "prompt": "Я не знаю, когда начинается урок.",
+          "answer": "I don't know when the lesson starts.",
+          "exampleMeaning": "I don't know when the lesson starts.",
+          "order": "Я не знаю, когда начинается урок.",
+          "orderAccept": [
+            "Я не знаю когда урок начинается"
+          ]
+        },
+        {
+          "id": "syn_sprosila_skolko",
+          "prompt": "Она спросила, сколько это стоит.",
+          "answer": "She asked how much it costs.",
+          "exampleMeaning": "She asked how much it costs.",
+          "order": "Она спросила, сколько это стоит."
+        },
+        {
+          "id": "syn_dumayu_chto_pravda",
+          "prompt": "Я думаю, что это правда.",
+          "answer": "I think that's true.",
+          "exampleMeaning": "I think that's true.",
+          "order": "Я думаю, что это правда."
+        },
+        {
+          "id": "syn_sprosil_est_li",
+          "prompt": "Он спросил, есть ли у меня время.",
+          "answer": "He asked whether I had time.",
+          "meaning": "ли: whether (B1)",
+          "confusables": [
+            "syn_ne_znayu_pridyot_li"
+          ],
+          "exampleMeaning": "He asked whether I had time.",
+          "order": "Он спросил, есть ли у меня время."
+        },
+        {
+          "id": "syn_ne_znayu_pridyot_li",
+          "prompt": "Я не знаю, придёт ли он.",
+          "answer": "I don't know whether he'll come.",
+          "meaning": "verb + ли (B1)",
+          "confusables": [
+            "syn_sprosil_est_li"
+          ],
+          "exampleMeaning": "I don't know whether he'll come.",
+          "order": "Я не знаю, придёт ли он."
+        },
+        {
+          "id": "syn_skazala_chtoby",
+          "prompt": "Мама сказала, чтобы я купил хлеб.",
+          "answer": "Mum told me to buy bread.",
+          "meaning": "чтобы + past: a request (B1)",
+          "exampleMeaning": "Mum told me to buy bread.",
+          "order": "Мама сказала, чтобы я купил хлеб.",
+          "orderAccept": [
+            "Мама сказала чтобы я хлеб купил"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "syn_when_if",
+      "title": "When, If, While",
+      "description": "Time and condition clauses: когда, если, пока, после того как. (A2)",
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which Russian sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud"
+      },
+      "xpPerCard": 44,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "syn_kogda_byl_malenkim",
+          "prompt": "Когда я был маленьким, я жил в деревне.",
+          "answer": "When I was little, I lived in a village."
+        },
+        {
+          "id": "syn_esli_budet_vremya",
+          "prompt": "Если будет время, я позвоню.",
+          "answer": "If I have time, I'll call.",
+          "meaning": "Russian uses the future after если",
+          "exampleMeaning": "If I have time, I'll call.",
+          "order": "Если будет время, я позвоню.",
+          "orderAccept": [
+            "Я позвоню если будет время"
+          ]
+        },
+        {
+          "id": "syn_esli_khochesh",
+          "prompt": "Если хочешь, пойдём в кино.",
+          "answer": "If you like, let's go to the cinema.",
+          "exampleMeaning": "If you like, let's go to the cinema.",
+          "order": "Если хочешь, пойдём в кино.",
+          "orderAccept": [
+            "Пойдём в кино если хочешь"
+          ]
+        },
+        {
+          "id": "syn_kogda_pridyosh",
+          "prompt": "Когда придёшь домой, позвони мне.",
+          "answer": "When you get home, call me.",
+          "meaning": "Russian uses the future after когда",
+          "exampleMeaning": "When you get home, call me.",
+          "order": "Когда придёшь домой, позвони мне.",
+          "orderAccept": [
+            "Позвони мне когда придёшь домой"
+          ]
+        },
+        {
+          "id": "syn_poka_gotovil",
+          "prompt": "Пока я готовил ужин, он читал.",
+          "answer": "While I was cooking dinner, he was reading.",
+          "exampleMeaning": "While I was cooking dinner, he was reading.",
+          "order": "Пока я готовил ужин, он читал.",
+          "orderAccept": [
+            "Он читал пока я готовил ужин"
+          ]
+        },
+        {
+          "id": "syn_posle_togo_kak",
+          "prompt": "После того как мы поели, мы пошли гулять.",
+          "answer": "After we ate, we went for a walk."
+        },
+        {
+          "id": "syn_pered_tem_kak",
+          "prompt": "Перед тем как выйти, закрой окно.",
+          "answer": "Before you go out, close the window.",
+          "exampleMeaning": "Before you go out, close the window.",
+          "order": "Перед тем как выйти, закрой окно.",
+          "orderAccept": [
+            "Закрой окно перед тем как выйти"
+          ]
+        },
+        {
+          "id": "syn_kak_tolko",
+          "prompt": "Как только он пришёл, начался дождь.",
+          "answer": "As soon as he arrived, it started to rain.",
+          "exampleMeaning": "As soon as he arrived, it started to rain.",
+          "order": "Как только он пришёл, начался дождь.",
+          "orderAccept": [
+            "Начался дождь как только он пришёл"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "syn_kotory",
+      "title": "Который Clauses",
+      "description": "который agrees with its noun in gender and number; its case comes from its own clause. (A2-B1)",
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which Russian sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud"
+      },
+      "xpPerCard": 46,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "syn_drug_kotory",
+          "prompt": "Это друг, который живёт в Москве.",
+          "answer": "This is a friend who lives in Moscow.",
+          "meaning": "nominative: который",
+          "exampleMeaning": "This is a friend who lives in Moscow.",
+          "order": "Это друг, который живёт в Москве."
+        },
+        {
+          "id": "syn_kniga_kotoruyu",
+          "prompt": "Это книга, которую я читаю.",
+          "answer": "This is the book I'm reading.",
+          "meaning": "accusative f.: которую",
+          "exampleMeaning": "This is the book I'm reading.",
+          "order": "Это книга, которую я читаю."
+        },
+        {
+          "id": "syn_devushka_s_kotoroy",
+          "prompt": "Девушка, с которой я работаю, — врач.",
+          "answer": "The girl I work with is a doctor.",
+          "meaning": "instrumental f.: с которой",
+          "exampleMeaning": "The girl I work with is a doctor.",
+          "order": "Девушка, с которой я работаю, — врач."
+        },
+        {
+          "id": "syn_dom_v_kotorom",
+          "prompt": "Дом, в котором я живу, очень старый.",
+          "answer": "The house I live in is very old.",
+          "meaning": "prepositional m.: в котором",
+          "exampleMeaning": "The house I live in is very old.",
+          "order": "Дом, в котором я живу, очень старый."
+        },
+        {
+          "id": "syn_chelovek_kotoromu",
+          "prompt": "Человек, которому я звонил, не ответил.",
+          "answer": "The person I called didn't answer.",
+          "meaning": "dative m.: которому",
+          "exampleMeaning": "The person I called didn't answer.",
+          "order": "Человек, которому я звонил, не ответил."
+        },
+        {
+          "id": "syn_film_kotory_smotreli",
+          "prompt": "Фильм, который мы смотрели, был интересным.",
+          "answer": "The film we watched was interesting.",
+          "meaning": "accusative m. thing: который",
+          "exampleMeaning": "The film we watched was interesting.",
+          "order": "Фильм, который мы смотрели, был интересным."
+        },
+        {
+          "id": "syn_gorod_gde",
+          "prompt": "Город, где я родился, маленький.",
+          "answer": "The town where I was born is small.",
+          "meaning": "где can replace в котором",
+          "exampleMeaning": "The town where I was born is small.",
+          "order": "Город, где я родился, маленький."
+        },
+        {
+          "id": "syn_studenty_kotorykh",
+          "prompt": "Студенты, которых я знаю, хорошо говорят по-русски.",
+          "answer": "The students I know speak Russian well.",
+          "meaning": "accusative plural animate: которых"
+        }
+      ]
+    },
+    {
+      "id": "syn_purpose",
+      "title": "Purpose & Would",
+      "description": "чтобы for purpose and wishes, бы for the conditional. (B1)",
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which Russian sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud"
+      },
+      "xpPerCard": 50,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [
+        "arcology"
+      ],
+      "cards": [
+        {
+          "id": "syn_uchu_chtoby_chitat",
+          "prompt": "Я учу русский, чтобы читать Толстого.",
+          "answer": "I'm learning Russian to read Tolstoy.",
+          "meaning": "чтобы + infinitive: same subject",
+          "exampleMeaning": "I'm learning Russian to read Tolstoy.",
+          "order": "Я учу русский, чтобы читать Толстого.",
+          "orderAccept": [
+            "Чтобы читать Толстого я учу русский"
+          ]
+        },
+        {
+          "id": "syn_prishyol_chtoby_pomoch",
+          "prompt": "Я пришёл, чтобы помочь.",
+          "answer": "I came to help.",
+          "exampleMeaning": "I came to help.",
+          "order": "Я пришёл, чтобы помочь."
+        },
+        {
+          "id": "syn_khochu_chtoby_ty",
+          "prompt": "Я хочу, чтобы ты пришёл.",
+          "answer": "I want you to come.",
+          "meaning": "чтобы + past: different subject",
+          "exampleMeaning": "I want you to come.",
+          "order": "Я хочу, чтобы ты пришёл."
+        },
+        {
+          "id": "syn_ya_by_khotel",
+          "prompt": "Я бы хотел чаю.",
+          "answer": "I'd like some tea.",
+          "meaning": "бы + past: polite wish",
+          "exampleMeaning": "I'd like some tea.",
+          "order": "Я бы хотел чаю.",
+          "orderAccept": [
+            "Я хотел бы чаю"
+          ]
+        },
+        {
+          "id": "syn_esli_by_bylo_vremya",
+          "prompt": "Если бы у меня было время, я бы поехал.",
+          "answer": "If I had time, I would go.",
+          "meaning": "если бы ... бы: unreal condition"
+        },
+        {
+          "id": "syn_bylo_by_khorosho",
+          "prompt": "Было бы хорошо отдохнуть.",
+          "answer": "It would be good to have a rest.",
+          "exampleMeaning": "It would be good to have a rest.",
+          "order": "Было бы хорошо отдохнуть.",
+          "orderAccept": [
+            "Хорошо было бы отдохнуть"
+          ]
+        },
+        {
+          "id": "syn_chtoby_ne_opozdat",
+          "prompt": "Чтобы не опоздать, мы взяли такси.",
+          "answer": "So as not to be late, we took a taxi.",
+          "exampleMeaning": "So as not to be late, we took a taxi.",
+          "order": "Чтобы не опоздать, мы взяли такси.",
+          "orderAccept": [
+            "Мы взяли такси чтобы не опоздать"
+          ]
+        },
+        {
+          "id": "syn_skazhi_chtoby_pozvonil",
+          "prompt": "Скажи ему, чтобы он позвонил.",
+          "answer": "Tell him to call.",
+          "meaning": "request through a third person",
+          "exampleMeaning": "Tell him to call.",
+          "order": "Скажи ему, чтобы он позвонил."
+        }
+      ]
+    },
+    {
+      "id": "rb1_esli_by",
+      "title": "If Only",
+      "description": "Если бы… (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rb1_esli_by_znal",
+          "prompt": "if I had known; if I knew",
+          "answer": "если бы я знал",
+          "audio": "если бы я знал",
+          "meaning": "бы + past tense: unreal, present or past",
+          "example": "Если бы я знал, я бы пришёл.",
+          "exampleMeaning": "If I had known, I would have come.",
+          "cloze": "Если [бы] я знал, я бы пришёл.",
+          "clozeOptions": [
+            "ли",
+            "же"
+          ],
+          "clozeMeaning": "If I had known, I would have come."
+        },
+        {
+          "id": "rb1_ya_by_kupil",
+          "prompt": "I would buy",
+          "answer": "я бы купил",
+          "audio": "я бы купил",
+          "example": "Я бы купил этот дом.",
+          "exampleMeaning": "I would buy this house.",
+          "cloze": "Я [бы] купил этот дом.",
+          "clozeOptions": [
+            "ли",
+            "же"
+          ],
+          "clozeMeaning": "I would buy this house."
+        },
+        {
+          "id": "rb1_bylo_vremya",
+          "prompt": "if I had time",
+          "answer": "если бы у меня было время",
+          "audio": "если бы у меня было время",
+          "example": "Если бы у меня было время, я бы путешествовал.",
+          "exampleMeaning": "If I had time, I'd travel.",
+          "cloze": "Если бы у меня [было] время, я бы путешествовал.",
+          "clozeOptions": [
+            "был",
+            "будет"
+          ],
+          "clozeMeaning": "If I had time, I'd travel."
+        },
+        {
+          "id": "rb1_khotel_by",
+          "prompt": "I would like",
+          "answer": "я хотел бы",
+          "audio": "я хотел бы",
+          "meaning": "polite: хотел бы, хотела бы",
+          "example": "Я хотел бы заказать столик.",
+          "exampleMeaning": "I'd like to book a table.",
+          "cloze": "Я [хотел бы] заказать столик.",
+          "clozeOptions": [
+            "хочу бы",
+            "хотел ли"
+          ],
+          "clozeMeaning": "I'd like to book a table."
+        },
+        {
+          "id": "rb1_ty_by_mog",
+          "prompt": "could you (please)",
+          "answer": "ты бы не мог",
+          "audio": "ты бы не мог",
+          "meaning": "a soft request",
+          "example": "Ты бы не мог мне помочь?",
+          "exampleMeaning": "Could you help me?",
+          "cloze": "Ты бы не [мог] мне помочь?",
+          "clozeOptions": [
+            "можешь",
+            "сможешь"
+          ],
+          "clozeMeaning": "Could you help me?"
+        },
+        {
+          "id": "rb1_luchshe_by",
+          "prompt": "it would be better if; you'd better",
+          "answer": "лучше бы",
+          "audio": "лучше бы",
+          "example": "Лучше бы ты остался дома.",
+          "exampleMeaning": "You should have stayed at home.",
+          "cloze": "[Лучше бы] ты остался дома.",
+          "clozeOptions": [
+            "Лучше",
+            "Хорошо бы ли"
+          ],
+          "clozeMeaning": "You should have stayed at home."
+        }
+      ]
+    },
+    {
+      "id": "rb2_concession",
+      "title": "Although, Whatever",
+      "description": "Хотя, несмотря на, как бы ни. (B2)",
+      "xpPerCard": 19,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rb2_khotya",
+          "prompt": "although",
+          "answer": "хотя",
+          "audio": "хотя",
+          "example": "Хотя было поздно, мы пошли гулять.",
+          "exampleMeaning": "Although it was late, we went for a walk.",
+          "cloze": "[Хотя] было поздно, мы пошли гулять.",
+          "clozeOptions": [
+            "Потому что",
+            "Поэтому"
+          ],
+          "clozeMeaning": "Although it was late, we went for a walk."
+        },
+        {
+          "id": "rb2_nesmotrya",
+          "prompt": "despite",
+          "answer": "несмотря на",
+          "audio": "несмотря на",
+          "meaning": "+ accusative",
+          "example": "Несмотря на дождь, матч состоялся.",
+          "exampleMeaning": "Despite the rain, the match took place.",
+          "cloze": "[Несмотря на] дождь, матч состоялся.",
+          "clozeOptions": [
+            "Благодаря",
+            "Из-за"
+          ],
+          "clozeMeaning": "Despite the rain, the match took place."
+        },
+        {
+          "id": "rb2_nesmotrya_chto",
+          "prompt": "even though",
+          "answer": "несмотря на то что",
+          "audio": "несмотря на то что",
+          "example": "Несмотря на то что он устал, он продолжал работать.",
+          "exampleMeaning": "Even though he was tired, he kept working.",
+          "cloze": "[Несмотря на то что] он устал, он продолжал работать.",
+          "clozeOptions": [
+            "Потому что",
+            "Так как"
+          ],
+          "clozeMeaning": "Even though he was tired, he kept working."
+        },
+        {
+          "id": "rb2_kak_by_ni",
+          "prompt": "however (much)",
+          "answer": "как бы ни",
+          "audio": "как бы ни",
+          "meaning": "ни + past tense: no matter how",
+          "example": "Как бы я ни старался, ничего не получается.",
+          "exampleMeaning": "However hard I try, nothing works.",
+          "cloze": "Как бы я [ни] старался, ничего не получается.",
+          "clozeOptions": [
+            "не",
+            "ли"
+          ],
+          "clozeMeaning": "However hard I try, nothing works."
+        },
+        {
+          "id": "rb2_chto_by_ni",
+          "prompt": "whatever happens",
+          "answer": "что бы ни случилось",
+          "audio": "что бы ни случилось",
+          "example": "Что бы ни случилось, я буду рядом.",
+          "exampleMeaning": "Whatever happens, I'll be there.",
+          "cloze": "Что бы [ни] случилось, я буду рядом.",
+          "clozeOptions": [
+            "не",
+            "ли"
+          ],
+          "clozeMeaning": "Whatever happens, I'll be there."
+        },
+        {
+          "id": "rb2_dazhe_esli",
+          "prompt": "even if",
+          "answer": "даже если",
+          "audio": "даже если",
+          "example": "Даже если пойдёт дождь, мы поедем.",
+          "exampleMeaning": "Even if it rains, we'll go.",
+          "cloze": "[Даже если] пойдёт дождь, мы поедем.",
+          "clozeOptions": [
+            "Хотя бы",
+            "Если бы"
+          ],
+          "clozeMeaning": "Even if it rains, we'll go."
+        }
+      ]
+    },
+    {
+      "id": "rb2_connectors",
+      "title": "Connectors",
+      "description": "Однако, тем не менее, зато. (B2)",
+      "xpPerCard": 19,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "rb2_odnako",
+          "prompt": "however",
+          "answer": "однако",
+          "audio": "однако",
+          "example": "Это дорого. Однако качество отличное.",
+          "exampleMeaning": "It's expensive. However, the quality is excellent.",
+          "cloze": "Это дорого. [Однако] качество отличное.",
+          "clozeOptions": [
+            "Поэтому",
+            "Итак"
+          ],
+          "clozeMeaning": "It's expensive. However, the quality is excellent."
+        },
+        {
+          "id": "rb2_tem_ne_menee",
+          "prompt": "nevertheless",
+          "answer": "тем не менее",
+          "audio": "тем не менее",
+          "example": "Он много занимался, тем не менее не сдал.",
+          "exampleMeaning": "He studied a lot; nevertheless, he failed.",
+          "cloze": "Он много занимался, [тем не менее] не сдал.",
+          "clozeOptions": [
+            "поэтому",
+            "к тому же"
+          ],
+          "clozeMeaning": "He studied a lot; nevertheless, he failed."
+        },
+        {
+          "id": "rb2_zato",
+          "prompt": "but on the plus side",
+          "answer": "зато",
+          "audio": "зато",
+          "meaning": "a good side to make up for a bad one",
+          "example": "Квартира маленькая, зато в центре.",
+          "exampleMeaning": "The flat is small, but it's in the centre.",
+          "cloze": "Квартира маленькая, [зато] в центре.",
+          "clozeOptions": [
+            "поэтому",
+            "итак"
+          ],
+          "clozeMeaning": "The flat is small, but it's in the centre."
+        },
+        {
+          "id": "rb2_k_tomu_zhe",
+          "prompt": "besides; what is more",
+          "answer": "к тому же",
+          "audio": "к тому же",
+          "example": "Уже поздно, к тому же идёт дождь.",
+          "exampleMeaning": "It's already late, and besides, it's raining.",
+          "cloze": "Уже поздно, [к тому же] идёт дождь.",
+          "clozeOptions": [
+            "зато",
+            "однако"
+          ],
+          "clozeMeaning": "It's already late, and besides, it's raining."
+        },
+        {
+          "id": "rb2_vprochem",
+          "prompt": "then again; anyway",
+          "answer": "впрочем",
+          "audio": "впрочем",
+          "example": "Можно пойти в кино. Впрочем, как хочешь.",
+          "exampleMeaning": "We could go to the cinema. Then again, as you like.",
+          "cloze": "Можно пойти в кино. [Впрочем], как хочешь.",
+          "clozeOptions": [
+            "Поэтому",
+            "Зато"
+          ],
+          "clozeMeaning": "We could go to the cinema. Then again, as you like."
+        },
+        {
+          "id": "rb2_itak",
+          "prompt": "so; thus",
+          "answer": "итак",
+          "audio": "итак",
+          "meaning": "sums up or moves on",
+          "example": "Итак, начнём.",
+          "exampleMeaning": "So, let's begin.",
+          "cloze": "[Итак], начнём.",
+          "clozeOptions": [
+            "Однако",
+            "Зато"
+          ],
+          "clozeMeaning": "So, let's begin."
+        }
+      ]
+    },
+    {
+      "id": "rb2_sentences",
+      "title": "Complex Sentences",
+      "description": "Всё вместе. (B2)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rb2_s_esli_by",
+          "prompt": "Если бы у меня было больше времени, я бы выучил китайский.",
+          "answer": "If I had more time, I would learn Chinese.",
+          "exampleMeaning": "If I had more time, I would learn Chinese."
+        },
+        {
+          "id": "rb2_s_kak_by",
+          "prompt": "Как бы он ни старался, у него ничего не получалось.",
+          "answer": "However hard he tried, nothing worked out for him.",
+          "exampleMeaning": "However hard he tried, nothing worked out for him."
+        },
+        {
+          "id": "rb2_s_skazal",
+          "prompt": "Он сказал, что не сможет прийти, потому что заболел.",
+          "answer": "He said he wouldn't be able to come because he'd fallen ill.",
+          "exampleMeaning": "He said he wouldn't be able to come because he'd fallen ill."
+        },
+        {
+          "id": "rb2_s_govoryat",
+          "prompt": "Говорят, что музей откроют в следующем году.",
+          "answer": "They say the museum will open next year.",
+          "exampleMeaning": "They say the museum will open next year.",
+          "order": "Говорят, что музей откроют в следующем году."
+        },
+        {
+          "id": "rb2_s_nesmotrya",
+          "prompt": "Несмотря на плохую погоду, мы поехали на дачу.",
+          "answer": "Despite the bad weather, we went to the dacha.",
+          "exampleMeaning": "Despite the bad weather, we went to the dacha."
+        },
+        {
+          "id": "rb2_s_zato",
+          "prompt": "Зарплата небольшая, зато работа интересная.",
+          "answer": "The pay isn't great, but the work is interesting.",
+          "exampleMeaning": "The pay isn't great, but the work is interesting.",
+          "order": "Зарплата небольшая, зато работа интересная."
+        }
+      ]
+    }
+  ]
+}

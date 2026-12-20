@@ -1,0 +1,468 @@
+{
+  "stories": [
+    {
+      "id": "lore_morgen",
+      "planet": "morgen",
+      "title": "Guten Morgen, Morgen",
+      "titleMeaning": "Good Morning, Morgen",
+      "sentences": [
+        [
+          "Hallo! Ich heiße Radar.",
+          "Hello! My name is Radar."
+        ],
+        [
+          "Ich bin ein Roboter und ich bin Pilot.",
+          "I'm a robot and I'm a pilot."
+        ],
+        [
+          "Mein Schiff ist klein, aber schnell.",
+          "My ship is small but fast."
+        ],
+        [
+          "Morgen ist ein ruhiger Planet.",
+          "Morgen is a quiet planet."
+        ],
+        [
+          "Am Morgen ist der Himmel rosa.",
+          "In the morning the sky is pink."
+        ],
+        [
+          "Tschüss, und bis bald!",
+          "Bye, and see you soon!"
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What is Radar?",
+          "options": [
+            "A robot pilot",
+            "A teacher",
+            "A planet",
+            "A child"
+          ],
+          "answer": "A robot pilot"
+        },
+        {
+          "q": "What colour is the morning sky?",
+          "options": [
+            "Pink",
+            "Blue",
+            "Green",
+            "Grey"
+          ],
+          "answer": "Pink"
+        }
+      ],
+      "requires": {
+        "skill": "lexicon",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_woerter",
+      "planet": "woerter",
+      "title": "Der Markt",
+      "titleMeaning": "The Market",
+      "sentences": [
+        [
+          "Auf Wörter gibt es einen Markt.",
+          "On Wörter there is a market."
+        ],
+        [
+          "Radar möchte Brot und Käse kaufen.",
+          "Radar wants to buy bread and cheese."
+        ],
+        [
+          "„Guten Tag! Was kostet das Brot?“",
+          "\"Good day! How much is the bread?\""
+        ],
+        [
+          "„Drei Euro. Noch etwas?“",
+          "\"Three euros. Anything else?\""
+        ],
+        [
+          "„Nein, danke. Stimmt so.“",
+          "\"No, thank you. Keep the change.\""
+        ],
+        [
+          "Radar ist glücklich.",
+          "Radar is happy."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What does the bread cost?",
+          "options": [
+            "Three euros",
+            "Ten euros",
+            "Two euros",
+            "Five euros"
+          ],
+          "answer": "Three euros"
+        },
+        {
+          "q": "How does Radar feel?",
+          "options": [
+            "Happy",
+            "Tired",
+            "Ill",
+            "Angry"
+          ],
+          "answer": "Happy"
+        }
+      ],
+      "requires": {
+        "skill": "false_friends",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_werkstatt",
+      "planet": "werkstatt",
+      "title": "Die Werkstatt",
+      "titleMeaning": "The Workshop",
+      "sentences": [
+        [
+          "Auf Werkstatt arbeiten alle Leute.",
+          "On Werkstatt, everyone works."
+        ],
+        [
+          "Der Chef heißt Herr Klein, aber er ist sehr groß.",
+          "The boss is called Mr Klein, but he is very tall."
+        ],
+        [
+          "Er repariert Schiffe und er kocht gern.",
+          "He repairs ships and he likes cooking."
+        ],
+        [
+          "„Kannst du mir helfen?“, fragt er.",
+          "\"Can you help me?\" he asks."
+        ],
+        [
+          "„Ja, natürlich!“, sagt Radar.",
+          "\"Yes, of course!\" says Radar."
+        ],
+        [
+          "Zusammen reparieren sie das Schiff.",
+          "Together they repair the ship."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "Who is Herr Klein?",
+          "options": [
+            "The boss",
+            "A cook",
+            "A child",
+            "A pilot"
+          ],
+          "answer": "The boss"
+        },
+        {
+          "q": "What do they repair?",
+          "options": [
+            "The ship",
+            "The house",
+            "The car",
+            "The clock"
+          ],
+          "answer": "The ship"
+        }
+      ],
+      "requires": {
+        "skill": "irregular",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_satzbau",
+      "planet": "satzbau",
+      "title": "Ordnung",
+      "titleMeaning": "Order",
+      "sentences": [
+        [
+          "Auf Satzbau hat alles seinen Platz.",
+          "On Satzbau, everything has its place."
+        ],
+        [
+          "Das Verb steht immer an zweiter Stelle.",
+          "The verb always stands in second place."
+        ],
+        [
+          "Heute lernt Radar diese Regel.",
+          "Today Radar learns this rule."
+        ],
+        [
+          "Morgen kann er schon lange Sätze bauen.",
+          "Tomorrow he can already build long sentences."
+        ],
+        [
+          "Die Leute sagen: „Sehr gut, Radar!“",
+          "The people say: \"Very good, Radar!\""
+        ],
+        [
+          "Ordnung muss sein.",
+          "There must be order."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "Where does the verb stand?",
+          "options": [
+            "In second place",
+            "At the start",
+            "At the end",
+            "Anywhere"
+          ],
+          "answer": "In second place"
+        },
+        {
+          "q": "What do the people say?",
+          "options": [
+            "Very good, Radar!",
+            "Goodbye!",
+            "Help!",
+            "No idea"
+          ],
+          "answer": "Very good, Radar!"
+        }
+      ],
+      "requires": {
+        "skill": "sentences",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_vergangen",
+      "planet": "vergangen",
+      "title": "Gestern",
+      "titleMeaning": "Yesterday",
+      "sentences": [
+        [
+          "Gestern ist Radar nach Vergangen geflogen.",
+          "Yesterday Radar flew to Vergangen."
+        ],
+        [
+          "Dort hat er einen alten Mann getroffen.",
+          "There he met an old man."
+        ],
+        [
+          "Der Mann hat ihm viele Geschichten erzählt.",
+          "The man told him many stories."
+        ],
+        [
+          "Als er jung war, war der Planet grün.",
+          "When he was young, the planet was green."
+        ],
+        [
+          "Jetzt ist alles orange, aber trotzdem schön.",
+          "Now everything is orange, but beautiful anyway."
+        ],
+        [
+          "Radar hat zugehört und viel gelernt.",
+          "Radar listened and learned a lot."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "Whom did Radar meet?",
+          "options": [
+            "An old man",
+            "A child",
+            "A robot",
+            "A teacher"
+          ],
+          "answer": "An old man"
+        },
+        {
+          "q": "What colour was the planet long ago?",
+          "options": [
+            "Green",
+            "Orange",
+            "Blue",
+            "Grey"
+          ],
+          "answer": "Green"
+        }
+      ],
+      "requires": {
+        "skill": "perfekt",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_moeglich",
+      "planet": "moeglich",
+      "title": "Was wäre, wenn …",
+      "titleMeaning": "What If …",
+      "sentences": [
+        [
+          "Auf Möglich fragen alle Leute: „Was wäre, wenn …?“",
+          "On Möglich, everyone asks: \"What if …?\""
+        ],
+        [
+          "„Wenn ich Flügel hätte, würde ich fliegen“, sagt ein Kind.",
+          "\"If I had wings, I would fly,\" says a child."
+        ],
+        [
+          "„Wenn ich jünger wäre, würde ich tanzen“, sagt eine alte Frau.",
+          "\"If I were younger, I would dance,\" says an old woman."
+        ],
+        [
+          "Radar denkt lange nach.",
+          "Radar thinks for a long time."
+        ],
+        [
+          "„Wenn ich alle Sprachen könnte, wäre ich nie allein.“",
+          "\"If I knew every language, I would never be alone.\""
+        ],
+        [
+          "Die Leute lächeln. Das wäre schön.",
+          "The people smile. That would be nice."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What would the child do with wings?",
+          "options": [
+            "Fly",
+            "Dance",
+            "Sing",
+            "Sleep"
+          ],
+          "answer": "Fly"
+        },
+        {
+          "q": "What does Radar wish for?",
+          "options": [
+            "To know every language",
+            "Wings",
+            "To be younger",
+            "A new ship"
+          ],
+          "answer": "To know every language"
+        }
+      ],
+      "requires": {
+        "skill": "konjunktiv",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_presse",
+      "planet": "presse",
+      "title": "Die Zeitung von Presse",
+      "titleMeaning": "The Newspaper of Presse",
+      "sentences": [
+        [
+          "Auf Presse erscheint jeden Morgen eine Zeitung.",
+          "On Presse a newspaper comes out every morning."
+        ],
+        [
+          "Heute steht darin, ein Roboter sei gelandet.",
+          "Today it says a robot has landed."
+        ],
+        [
+          "Er habe ein kleines, schnelles Schiff.",
+          "He supposedly has a small, fast ship."
+        ],
+        [
+          "Angeblich spreche er viele Sprachen.",
+          "Supposedly he speaks many languages."
+        ],
+        [
+          "Radar liest den Artikel und lacht.",
+          "Radar reads the article and laughs."
+        ],
+        [
+          "„Das stimmt alles“, sagt er, „aber ich lerne noch.“",
+          "\"That's all true,\" he says, \"but I'm still learning.\""
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What does the newspaper report?",
+          "options": [
+            "A robot has landed",
+            "A storm is coming",
+            "A new law",
+            "A festival"
+          ],
+          "answer": "A robot has landed"
+        },
+        {
+          "q": "How does Radar react?",
+          "options": [
+            "He laughs",
+            "He gets angry",
+            "He leaves",
+            "He cries"
+          ],
+          "answer": "He laughs"
+        }
+      ],
+      "requires": {
+        "skill": "indirect",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_gipfel",
+      "planet": "gipfel",
+      "title": "Der Gipfelrat",
+      "titleMeaning": "The Summit Council",
+      "sentences": [
+        [
+          "Auf Gipfel tagt alle hundert Jahre der Rat aller Sprachen.",
+          "On Gipfel, the council of all languages meets every hundred years."
+        ],
+        [
+          "Die diesjährige Sitzung begann im Morgengrauen.",
+          "This year's session began at dawn."
+        ],
+        [
+          "Die Vorsitzende betonte, alle Sprachen seien gleichwertig.",
+          "The chair stressed that all languages were of equal value."
+        ],
+        [
+          "Einige Delegierte äußerten dennoch Vorbehalte.",
+          "Some delegates nevertheless expressed reservations."
+        ],
+        [
+          "Nach langer Debatte einigte man sich schließlich.",
+          "After a long debate they finally agreed."
+        ],
+        [
+          "„Was auch geschieht, ich lerne weiter“, sagte Radar.",
+          "\"Whatever happens, I'll keep learning,\" said Radar."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "How often does the council meet?",
+          "options": [
+            "Every hundred years",
+            "Every year",
+            "Every ten years",
+            "Every month"
+          ],
+          "answer": "Every hundred years"
+        },
+        {
+          "q": "What did some delegates express?",
+          "options": [
+            "Reservations",
+            "Joy",
+            "Anger",
+            "Nothing"
+          ],
+          "answer": "Reservations"
+        }
+      ],
+      "requires": {
+        "skill": "formal",
+        "stages": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,406 @@
+{
+  "id": "ja",
+  "name": "Japanese",
+  "nativeName": "日本語",
+  "from": "en",
+  "skills": [
+    "skills/hiragana.json",
+    "skills/katakana.json",
+    "skills/sounds.json",
+    "skills/lexicon.json",
+    "skills/particles.json",
+    "skills/verbs.json",
+    "skills/adjectives.json",
+    "skills/numbers.json",
+    "skills/listening.json",
+    "skills/sentences.json",
+    "skills/te_form.json",
+    "skills/plain.json",
+    "skills/vocab_a2.json",
+    "skills/conditional.json",
+    "skills/giving.json",
+    "skills/voice.json",
+    "skills/vocab_b1.json",
+    "skills/reading.json",
+    "skills/keigo.json",
+    "skills/vocab_b2.json",
+    "skills/written.json",
+    "skills/nuance.json",
+    "skills/vocab_c1.json"
+  ],
+  "speech": {
+    "locale": "ja-JP",
+    "locales": [
+      "ja-JP"
+    ]
+  },
+  "fonts": [
+    {
+      "family": "NotoSansJP",
+      "asset": "fonts/NotoSansJP-Regular.ttf"
+    },
+    {
+      "family": "NotoSansJP",
+      "asset": "fonts/NotoSansJP-Bold.ttf"
+    }
+  ],
+  "planets": [
+    {
+      "id": "hikari",
+      "name": "Hikari",
+      "skills": [
+        "hiragana"
+      ],
+      "palette": {
+        "base": "#E88FA6",
+        "shade": "#7A3A4E",
+        "highlight": "#F9C8D5",
+        "accent": "#F2A7B8"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {},
+      "subtitle": "Bright world of the first letters"
+    },
+    {
+      "id": "kaze",
+      "name": "Kaze",
+      "skills": [
+        "katakana",
+        "sounds"
+      ],
+      "palette": {
+        "base": "#6F9FC9",
+        "shade": "#33506B",
+        "highlight": "#B8D6F0",
+        "accent": "#8FBCE0"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "hiragana": 12
+        }
+      },
+      "subtitle": "Windswept world of borrowed words"
+    },
+    {
+      "id": "kotoba",
+      "name": "Kotoba",
+      "skills": [
+        "lexicon"
+      ],
+      "palette": {
+        "base": "#3E9E5C",
+        "shade": "#1D5230",
+        "highlight": "#8FDB9F",
+        "accent": "#6FBF73"
+      },
+      "features": {
+        "rings": false,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "katakana": 10
+        }
+      },
+      "subtitle": "Garden world of words"
+    },
+    {
+      "id": "joshi",
+      "name": "Joshi",
+      "skills": [
+        "particles"
+      ],
+      "palette": {
+        "base": "#C9628A",
+        "shade": "#6E2C49",
+        "highlight": "#F0A8C4",
+        "accent": "#E07A9B"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "lexicon": 15
+        }
+      },
+      "subtitle": "Ringed world of little words"
+    },
+    {
+      "id": "doushi",
+      "name": "Doushi",
+      "skills": [
+        "verbs"
+      ],
+      "palette": {
+        "base": "#C9A13B",
+        "shade": "#6B521B",
+        "highlight": "#F0D98A",
+        "accent": "#E0C84F"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "particles": 15
+        }
+      },
+      "subtitle": "Forge world of verbs"
+    },
+    {
+      "id": "iro",
+      "name": "Iro",
+      "skills": [
+        "adjectives"
+      ],
+      "palette": {
+        "base": "#3B86C4",
+        "shade": "#1B4468",
+        "highlight": "#8CCBF0",
+        "accent": "#5BC0EB"
+      },
+      "features": {
+        "rings": true,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "verbs": 15
+        }
+      },
+      "subtitle": "Painted world of describing words"
+    },
+    {
+      "id": "kazu",
+      "name": "Kazu",
+      "skills": [
+        "numbers",
+        "listening"
+      ],
+      "palette": {
+        "base": "#D9773A",
+        "shade": "#73381A",
+        "highlight": "#F6B784",
+        "accent": "#F28F3B"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "adjectives": 12
+        }
+      },
+      "subtitle": "Clockwork moon of numbers and voices"
+    },
+    {
+      "id": "bunsho",
+      "name": "Bunsho",
+      "skills": [
+        "sentences"
+      ],
+      "palette": {
+        "base": "#7E64C9",
+        "shade": "#3D2B70",
+        "highlight": "#C4B2F2",
+        "accent": "#9B7FE0"
+      },
+      "features": {
+        "rings": true,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "numbers": 12,
+          "listening": 10
+        }
+      },
+      "subtitle": "Crystal world of sentences"
+    },
+    {
+      "id": "nichijou",
+      "name": "Nichijou",
+      "skills": [
+        "vocab_a2"
+      ],
+      "palette": {
+        "base": "#4FA36B",
+        "shade": "#22512F",
+        "highlight": "#9ED9AE",
+        "accent": "#4FA36B"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "lexicon": 15,
+          "sentences": 6
+        }
+      },
+      "subtitle": "Busy world of everyday life"
+    },
+    {
+      "id": "tsunagi",
+      "name": "Tsunagi",
+      "skills": [
+        "te_form",
+        "plain"
+      ],
+      "palette": {
+        "base": "#E07A9B",
+        "shade": "#7A2E4A",
+        "highlight": "#F5B8CB",
+        "accent": "#5B8DEF"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "verbs": 10,
+          "vocab_a2": 8
+        }
+      },
+      "subtitle": "Woven world where actions link up"
+    },
+    {
+      "id": "jouken",
+      "name": "Jouken",
+      "skills": [
+        "conditional",
+        "giving"
+      ],
+      "palette": {
+        "base": "#C9A13B",
+        "shade": "#6B5218",
+        "highlight": "#F0D88A",
+        "accent": "#F28F3B"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "plain": 10,
+          "te_form": 10
+        }
+      },
+      "subtitle": "Branching world of ifs and favours"
+    },
+    {
+      "id": "sekai",
+      "name": "Sekai",
+      "skills": [
+        "voice",
+        "vocab_b1",
+        "reading"
+      ],
+      "palette": {
+        "base": "#3B86C4",
+        "shade": "#1B4468",
+        "highlight": "#8CCBF0",
+        "accent": "#6D597A"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "conditional": 8,
+          "vocab_a2": 15
+        }
+      },
+      "subtitle": "Crowded world of people and news"
+    },
+    {
+      "id": "keii",
+      "name": "Keii",
+      "skills": [
+        "keigo"
+      ],
+      "palette": {
+        "base": "#B5838D",
+        "shade": "#5E3A43",
+        "highlight": "#E5C1C9",
+        "accent": "#B5838D"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "giving": 10,
+          "voice": 10
+        }
+      },
+      "subtitle": "Graceful world of respect"
+    },
+    {
+      "id": "chishiki",
+      "name": "Chishiki",
+      "skills": [
+        "vocab_b2"
+      ],
+      "palette": {
+        "base": "#7E64C9",
+        "shade": "#3D2B70",
+        "highlight": "#C4B2F2",
+        "accent": "#7E64C9"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "vocab_b1": 12,
+          "reading": 6
+        }
+      },
+      "subtitle": "Library world of precise words"
+    },
+    {
+      "id": "chouten",
+      "name": "Chouten",
+      "skills": [
+        "written",
+        "nuance",
+        "vocab_c1"
+      ],
+      "palette": {
+        "base": "#1A6B5C",
+        "shade": "#0D3B32",
+        "highlight": "#7FC8B5",
+        "accent": "#6D597A"
+      },
+      "features": {
+        "rings": true,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "keigo": 15,
+          "vocab_b2": 15
+        }
+      },
+      "subtitle": "Summit world of eloquence"
+    }
+  ]
+}

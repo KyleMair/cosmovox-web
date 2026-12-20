@@ -1,0 +1,593 @@
+{
+  "id": "vocab_c1",
+  "name": "Advanced Vocabulary",
+  "concept": "Abstract words, sayings and regional German (C1)",
+  "description": "The words of essays and sharp conversation, the proverbs every German knows, and how Austria and Switzerland say it.",
+  "icon": "book",
+  "color": "#1A6B5C",
+  "requires": {
+    "vocab_b2": 15
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Erudite",
+      "label": "Title: Erudite"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Polyglot",
+      "label": "Title: Polyglot"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Lexicon",
+      "label": "Title: Master of the Lexicon"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "dv5_abstract",
+      "title": "Abstract Nouns",
+      "description": "Begriffe. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "dv5_ansatz",
+          "prompt": "der Ansatz",
+          "answer": "the approach"
+        },
+        {
+          "id": "dv5_sachverhalt",
+          "prompt": "der Sachverhalt",
+          "answer": "the facts of the matter"
+        },
+        {
+          "id": "dv5_anliegen",
+          "prompt": "das Anliegen",
+          "answer": "the concern; the request"
+        },
+        {
+          "id": "dv5_massstab",
+          "prompt": "der Maßstab",
+          "answer": "the standard; the yardstick"
+        },
+        {
+          "id": "dv5_tragweite",
+          "prompt": "die Tragweite",
+          "answer": "the significance; the scope"
+        },
+        {
+          "id": "dv5_widerspruch",
+          "prompt": "der Widerspruch",
+          "answer": "the contradiction"
+        },
+        {
+          "id": "dv5_vorbehalt",
+          "prompt": "der Vorbehalt",
+          "answer": "the reservation"
+        },
+        {
+          "id": "dv5_gesichtspunkt",
+          "prompt": "der Gesichtspunkt",
+          "answer": "the point of view"
+        },
+        {
+          "id": "dv5_rahmenbedingungen",
+          "prompt": "die Rahmenbedingungen",
+          "answer": "the general conditions"
+        },
+        {
+          "id": "dv5_wandel",
+          "prompt": "der Wandel",
+          "answer": "the change; the transformation"
+        }
+      ]
+    },
+    {
+      "id": "dv5_verbs",
+      "title": "Precise Verbs",
+      "description": "Verben. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "dv5_bewaeltigen",
+          "prompt": "bewältigen",
+          "answer": "to cope with; to master"
+        },
+        {
+          "id": "dv5_beruecksichtigen",
+          "prompt": "berücksichtigen",
+          "answer": "to take into account"
+        },
+        {
+          "id": "dv5_beeintraechtigen",
+          "prompt": "beeinträchtigen",
+          "answer": "to impair"
+        },
+        {
+          "id": "dv5_hervorheben",
+          "prompt": "hervorheben",
+          "answer": "to emphasise"
+        },
+        {
+          "id": "dv5_erlaeutern",
+          "prompt": "erläutern",
+          "answer": "to explain in detail"
+        },
+        {
+          "id": "dv5_veranlassen",
+          "prompt": "veranlassen",
+          "answer": "to cause; to arrange"
+        },
+        {
+          "id": "dv5_gewaehrleisten",
+          "prompt": "gewährleisten",
+          "answer": "to guarantee"
+        },
+        {
+          "id": "dv5_verzichten",
+          "prompt": "verzichten auf",
+          "answer": "to do without"
+        },
+        {
+          "id": "dv5_befuerworten",
+          "prompt": "befürworten",
+          "answer": "to advocate"
+        },
+        {
+          "id": "dv5_einraeumen",
+          "prompt": "einräumen",
+          "answer": "to concede"
+        }
+      ]
+    },
+    {
+      "id": "dv5_adj",
+      "title": "Sharp Adjectives",
+      "description": "Adjektive. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "dv5_nachhaltig",
+          "prompt": "nachhaltig",
+          "answer": "sustainable; lasting"
+        },
+        {
+          "id": "dv5_eindeutig",
+          "prompt": "eindeutig",
+          "answer": "unambiguous; clear"
+        },
+        {
+          "id": "dv5_zwiespaeltig",
+          "prompt": "zwiespältig",
+          "answer": "ambivalent"
+        },
+        {
+          "id": "dv5_unerlaesslich",
+          "prompt": "unerlässlich",
+          "answer": "essential"
+        },
+        {
+          "id": "dv5_fragwuerdig",
+          "prompt": "fragwürdig",
+          "answer": "questionable"
+        },
+        {
+          "id": "dv5_ausschlaggebend",
+          "prompt": "ausschlaggebend",
+          "answer": "decisive"
+        },
+        {
+          "id": "dv5_beachtlich",
+          "prompt": "beachtlich",
+          "answer": "considerable"
+        },
+        {
+          "id": "dv5_vorlaeufig",
+          "prompt": "vorläufig",
+          "answer": "provisional"
+        },
+        {
+          "id": "dv5_umstritten",
+          "prompt": "umstritten",
+          "answer": "controversial"
+        },
+        {
+          "id": "dv5_sachlich",
+          "prompt": "sachlich",
+          "answer": "objective; matter-of-fact"
+        }
+      ]
+    },
+    {
+      "id": "dv5_proverbs",
+      "title": "Proverbs",
+      "description": "Sprichwörter. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "dv5_uebung",
+          "prompt": "Übung macht den Meister.",
+          "answer": "Practice makes perfect."
+        },
+        {
+          "id": "dv5_morgenstund",
+          "prompt": "Morgenstund hat Gold im Mund.",
+          "answer": "The early bird catches the worm."
+        },
+        {
+          "id": "dv5_aller_anfang",
+          "prompt": "Aller Anfang ist schwer.",
+          "answer": "Every beginning is hard."
+        },
+        {
+          "id": "dv5_wer_a_sagt",
+          "prompt": "Wer A sagt, muss auch B sagen.",
+          "answer": "In for a penny, in for a pound."
+        },
+        {
+          "id": "dv5_stille_wasser",
+          "prompt": "Stille Wasser sind tief.",
+          "answer": "Still waters run deep."
+        },
+        {
+          "id": "dv5_hunde_bellen",
+          "prompt": "Hunde, die bellen, beißen nicht.",
+          "answer": "His bark is worse than his bite."
+        },
+        {
+          "id": "dv5_rom",
+          "prompt": "Rom wurde nicht an einem Tag erbaut.",
+          "answer": "Rome wasn't built in a day."
+        },
+        {
+          "id": "dv5_ende_gut",
+          "prompt": "Ende gut, alles gut.",
+          "answer": "All's well that ends well."
+        },
+        {
+          "id": "dv5_apfel",
+          "prompt": "Der Apfel fällt nicht weit vom Stamm.",
+          "answer": "Like father, like son."
+        },
+        {
+          "id": "dv5_lügen",
+          "prompt": "Lügen haben kurze Beine.",
+          "answer": "Lies will be found out."
+        }
+      ]
+    },
+    {
+      "id": "dv5_idioms",
+      "title": "More Idioms",
+      "description": "Redewendungen. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "dv5_katze_sack",
+          "prompt": "die Katze im Sack kaufen",
+          "answer": "to buy a pig in a poke"
+        },
+        {
+          "id": "dv5_hand_feuer",
+          "prompt": "für jemanden die Hand ins Feuer legen",
+          "answer": "to vouch for someone"
+        },
+        {
+          "id": "dv5_sack_reis",
+          "prompt": "Da ist in China ein Sack Reis umgefallen.",
+          "answer": "Who cares? Nobody cares."
+        },
+        {
+          "id": "dv5_kirschen",
+          "prompt": "Mit ihm ist nicht gut Kirschen essen.",
+          "answer": "He's hard to get along with."
+        },
+        {
+          "id": "dv5_holzweg",
+          "prompt": "auf dem Holzweg sein",
+          "answer": "to be on the wrong track"
+        },
+        {
+          "id": "dv5_gruen",
+          "prompt": "auf keinen grünen Zweig kommen",
+          "answer": "to get nowhere"
+        },
+        {
+          "id": "dv5_dach",
+          "prompt": "jemandem aufs Dach steigen",
+          "answer": "to give someone a piece of your mind"
+        },
+        {
+          "id": "dv5_bahnhof",
+          "prompt": "Ich verstehe nur Bahnhof.",
+          "answer": "It's all Greek to me."
+        },
+        {
+          "id": "dv5_kloss",
+          "prompt": "einen Kloß im Hals haben",
+          "answer": "to have a lump in your throat"
+        },
+        {
+          "id": "dv5_pudel",
+          "prompt": "des Pudels Kern",
+          "answer": "the heart of the matter"
+        }
+      ]
+    },
+    {
+      "id": "dv5_regional",
+      "title": "Austria and Switzerland",
+      "description": "Regional words. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "dv5_servus",
+          "prompt": "Servus",
+          "answer": "hi; bye (Austria, Bavaria)"
+        },
+        {
+          "id": "dv5_gruezi",
+          "prompt": "Grüezi",
+          "answer": "hello (Switzerland)"
+        },
+        {
+          "id": "dv5_jaenner",
+          "prompt": "der Jänner",
+          "answer": "January (Austria)"
+        },
+        {
+          "id": "dv5_paradeiser",
+          "prompt": "der Paradeiser",
+          "answer": "the tomato (Austria)"
+        },
+        {
+          "id": "dv5_erdapfel",
+          "prompt": "der Erdapfel",
+          "answer": "the potato (Austria)"
+        },
+        {
+          "id": "dv5_velo",
+          "prompt": "das Velo",
+          "answer": "the bicycle (Switzerland)"
+        },
+        {
+          "id": "dv5_merci",
+          "prompt": "merci",
+          "answer": "thanks (Switzerland)"
+        },
+        {
+          "id": "dv5_gell",
+          "prompt": "gell",
+          "answer": "isn't it; right? (south)"
+        },
+        {
+          "id": "dv5_moin",
+          "prompt": "Moin",
+          "answer": "hello (north Germany)"
+        },
+        {
+          "id": "dv5_semmel",
+          "prompt": "die Semmel",
+          "answer": "the bread roll (south)"
+        }
+      ]
+    },
+    {
+      "id": "dv5_formal",
+      "title": "Formal Words",
+      "description": "Amtsdeutsch. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "dv5_bezueglich",
+          "prompt": "bezüglich",
+          "answer": "concerning"
+        },
+        {
+          "id": "dv5_gemaess",
+          "prompt": "gemäß",
+          "answer": "in accordance with"
+        },
+        {
+          "id": "dv5_seitens",
+          "prompt": "seitens",
+          "answer": "on the part of"
+        },
+        {
+          "id": "dv5_zwecks",
+          "prompt": "zwecks",
+          "answer": "for the purpose of"
+        },
+        {
+          "id": "dv5_mithin",
+          "prompt": "mithin",
+          "answer": "consequently"
+        },
+        {
+          "id": "dv5_ferner",
+          "prompt": "ferner",
+          "answer": "furthermore"
+        },
+        {
+          "id": "dv5_ueberdies",
+          "prompt": "überdies",
+          "answer": "moreover"
+        },
+        {
+          "id": "dv5_demnach",
+          "prompt": "demnach",
+          "answer": "accordingly"
+        },
+        {
+          "id": "dv5_umgehend",
+          "prompt": "umgehend",
+          "answer": "immediately; by return"
+        },
+        {
+          "id": "dv5_hiermit",
+          "prompt": "hiermit",
+          "answer": "hereby"
+        }
+      ]
+    },
+    {
+      "id": "dv5_feelings",
+      "title": "Untranslatable Words",
+      "description": "Gefühle. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "dv5_schadenfreude",
+          "prompt": "die Schadenfreude",
+          "answer": "joy at others' misfortune"
+        },
+        {
+          "id": "dv5_fernweh",
+          "prompt": "das Fernweh",
+          "answer": "longing for far-off places"
+        },
+        {
+          "id": "dv5_sehnsucht",
+          "prompt": "die Sehnsucht",
+          "answer": "longing; yearning"
+        },
+        {
+          "id": "dv5_gemuetlichkeit",
+          "prompt": "die Gemütlichkeit",
+          "answer": "cosiness; warm comfort"
+        },
+        {
+          "id": "dv5_torschlusspanik",
+          "prompt": "die Torschlusspanik",
+          "answer": "fear that time is running out"
+        },
+        {
+          "id": "dv5_weltschmerz",
+          "prompt": "der Weltschmerz",
+          "answer": "world-weariness"
+        },
+        {
+          "id": "dv5_fremdschaemen",
+          "prompt": "sich fremdschämen",
+          "answer": "to feel embarrassed for someone"
+        },
+        {
+          "id": "dv5_kummerspeck",
+          "prompt": "der Kummerspeck",
+          "answer": "weight gained from comfort eating"
+        },
+        {
+          "id": "dv5_feierabend",
+          "prompt": "Feierabend machen",
+          "answer": "to call it a day"
+        },
+        {
+          "id": "dv5_verschlimmbessern",
+          "prompt": "verschlimmbessern",
+          "answer": "to make worse by trying to improve"
+        }
+      ]
+    }
+  ]
+}

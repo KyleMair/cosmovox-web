@@ -1,0 +1,402 @@
+{
+  "id": "future",
+  "name": "Future & Conditional",
+  "concept": "Ir a, the future and would",
+  "description": "Talk about plans with ir a, predictions with the future (hablaré), and polite wishes with the conditional (hablaría).",
+  "icon": "motion",
+  "color": "#5B8DEF",
+  "requires": {
+    "past": 6
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Planner",
+      "label": "Title: Planner"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Forecaster",
+      "label": "Title: Forecaster"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Future",
+      "label": "Title: Master of the Future"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fut_ir_a",
+      "title": "Ir a + Verb",
+      "description": "Voy a comer: plans. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fut_voy_a_comer",
+          "prompt": "I'm going to eat",
+          "answer": "voy a comer",
+          "audio": "voy a comer",
+          "example": "Voy a comer con mi abuela.",
+          "exampleMeaning": "I'm going to eat with my grandmother.",
+          "cloze": "Voy [a] comer con mi abuela.",
+          "clozeOptions": [
+            "de",
+            "en"
+          ],
+          "clozeMeaning": "I'm going to eat with my grandmother."
+        },
+        {
+          "id": "fut_vas_a_venir",
+          "prompt": "you're going to come",
+          "answer": "vas a venir",
+          "audio": "vas a venir",
+          "example": "¿Vas a venir a la fiesta?",
+          "exampleMeaning": "Are you going to come to the party?",
+          "cloze": "¿[Vas] a venir a la fiesta?",
+          "clozeOptions": [
+            "Vienes",
+            "Vino"
+          ],
+          "clozeMeaning": "Are you going to come to the party?"
+        },
+        {
+          "id": "fut_va_a_llover",
+          "prompt": "it's going to rain",
+          "answer": "va a llover",
+          "audio": "va a llover",
+          "example": "Mira el cielo: va a llover.",
+          "exampleMeaning": "Look at the sky: it's going to rain.",
+          "cloze": "Mira el cielo: va a [llover].",
+          "clozeOptions": [
+            "llueve",
+            "llovió"
+          ],
+          "clozeMeaning": "Look at the sky: it's going to rain."
+        },
+        {
+          "id": "fut_vamos_a_ver",
+          "prompt": "let's see; we're going to see",
+          "answer": "vamos a ver",
+          "audio": "vamos a ver",
+          "example": "Vamos a ver una película.",
+          "exampleMeaning": "We're going to watch a film.",
+          "cloze": "[Vamos] a ver una película.",
+          "clozeOptions": [
+            "Van",
+            "Voy"
+          ],
+          "clozeMeaning": "We're going to watch a film."
+        },
+        {
+          "id": "fut_van_a_mudarse",
+          "prompt": "they're going to move",
+          "answer": "van a mudarse",
+          "audio": "van a mudarse",
+          "meaning": "mudarse: to move house",
+          "example": "Mis vecinos van a mudarse.",
+          "exampleMeaning": "My neighbours are going to move.",
+          "cloze": "Mis vecinos [van] a mudarse.",
+          "clozeOptions": [
+            "vamos",
+            "va"
+          ],
+          "clozeMeaning": "My neighbours are going to move."
+        },
+        {
+          "id": "fut_no_voy_a",
+          "prompt": "I'm not going to say anything",
+          "answer": "no voy a decir nada",
+          "audio": "no voy a decir nada",
+          "example": "Tranquilo, no voy a decir nada.",
+          "exampleMeaning": "Relax, I'm not going to say anything.",
+          "cloze": "Tranquilo, no voy a decir [nada].",
+          "clozeOptions": [
+            "algo",
+            "nadie"
+          ],
+          "clozeMeaning": "Relax, I'm not going to say anything."
+        }
+      ]
+    },
+    {
+      "id": "fut_simple",
+      "title": "The Simple Future",
+      "description": "Hablaré, comeré, viviré. (A2)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "fut_hablare",
+          "prompt": "I will speak",
+          "answer": "hablaré",
+          "audio": "hablaré",
+          "meaning": "infinitive + é",
+          "example": "Mañana hablaré con él.",
+          "exampleMeaning": "I'll talk to him tomorrow.",
+          "cloze": "Mañana [hablaré] con él.",
+          "clozeOptions": [
+            "hablo",
+            "hablé"
+          ],
+          "clozeMeaning": "I'll talk to him tomorrow."
+        },
+        {
+          "id": "fut_comeras",
+          "prompt": "you will eat",
+          "answer": "comerás",
+          "audio": "comerás",
+          "example": "Comerás muy bien allí.",
+          "exampleMeaning": "You'll eat very well there.",
+          "cloze": "[Comerás] muy bien allí.",
+          "clozeOptions": [
+            "Comes",
+            "Comiste"
+          ],
+          "clozeMeaning": "You'll eat very well there."
+        },
+        {
+          "id": "fut_tendre",
+          "prompt": "I will have",
+          "answer": "tendré",
+          "audio": "tendré",
+          "meaning": "irregular stem: tendr-",
+          "example": "Tendré tiempo el sábado.",
+          "exampleMeaning": "I'll have time on Saturday.",
+          "cloze": "[Tendré] tiempo el sábado.",
+          "clozeOptions": [
+            "Tengo",
+            "Tuve"
+          ],
+          "clozeMeaning": "I'll have time on Saturday."
+        },
+        {
+          "id": "fut_hara",
+          "prompt": "he will do; it will be (weather)",
+          "answer": "hará",
+          "audio": "hará",
+          "meaning": "irregular stem: har-",
+          "example": "Mañana hará frío.",
+          "exampleMeaning": "It'll be cold tomorrow.",
+          "cloze": "Mañana [hará] frío.",
+          "clozeOptions": [
+            "hace",
+            "hizo"
+          ],
+          "clozeMeaning": "It'll be cold tomorrow."
+        },
+        {
+          "id": "fut_podremos",
+          "prompt": "we will be able to",
+          "answer": "podremos",
+          "audio": "podremos",
+          "meaning": "irregular stem: podr-",
+          "example": "Así podremos descansar.",
+          "exampleMeaning": "That way we'll be able to rest.",
+          "cloze": "Así [podremos] descansar.",
+          "clozeOptions": [
+            "podemos",
+            "pudimos"
+          ],
+          "clozeMeaning": "That way we'll be able to rest."
+        },
+        {
+          "id": "fut_saldran",
+          "prompt": "they will leave",
+          "answer": "saldrán",
+          "audio": "saldrán",
+          "meaning": "irregular stem: saldr-",
+          "example": "Saldrán a las ocho.",
+          "exampleMeaning": "They'll leave at eight.",
+          "cloze": "[Saldrán] a las ocho.",
+          "clozeOptions": [
+            "Salen",
+            "Salieron"
+          ],
+          "clozeMeaning": "They'll leave at eight."
+        },
+        {
+          "id": "fut_sera",
+          "prompt": "it will be; it must be",
+          "answer": "será",
+          "audio": "será",
+          "meaning": "the future also guesses: será verdad, it must be true",
+          "example": "¿Quién será a esta hora?",
+          "exampleMeaning": "Who could it be at this hour?",
+          "cloze": "¿Quién [será] a esta hora?",
+          "clozeOptions": [
+            "es",
+            "fue"
+          ],
+          "clozeMeaning": "Who could it be at this hour?"
+        }
+      ]
+    },
+    {
+      "id": "fut_conditional",
+      "title": "Would: The Conditional",
+      "description": "Me gustaría, podría. (A2)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fut_me_gustaria",
+          "prompt": "I would like",
+          "answer": "me gustaría",
+          "audio": "me gustaría",
+          "meaning": "polite: softer than quiero",
+          "example": "Me gustaría reservar una mesa.",
+          "exampleMeaning": "I'd like to book a table.",
+          "cloze": "Me [gustaría] reservar una mesa.",
+          "clozeOptions": [
+            "gusta",
+            "gustó"
+          ],
+          "clozeMeaning": "I'd like to book a table."
+        },
+        {
+          "id": "fut_podria",
+          "prompt": "could you…? (polite)",
+          "answer": "¿podría…?",
+          "audio": "¿podría…?",
+          "example": "¿Podría ayudarme, por favor?",
+          "exampleMeaning": "Could you help me, please?",
+          "cloze": "¿[Podría] ayudarme, por favor?",
+          "clozeOptions": [
+            "Puede",
+            "Pudo"
+          ],
+          "clozeMeaning": "Could you help me, please?"
+        },
+        {
+          "id": "fut_deberias",
+          "prompt": "you should",
+          "answer": "deberías",
+          "audio": "deberías",
+          "example": "Deberías descansar más.",
+          "exampleMeaning": "You should rest more.",
+          "cloze": "[Deberías] descansar más.",
+          "clozeOptions": [
+            "Debes",
+            "Debiste"
+          ],
+          "clozeMeaning": "You should rest more."
+        },
+        {
+          "id": "fut_viviria",
+          "prompt": "I would live",
+          "answer": "viviría",
+          "audio": "viviría",
+          "example": "Yo viviría cerca del mar.",
+          "exampleMeaning": "I'd live near the sea.",
+          "cloze": "Yo [viviría] cerca del mar.",
+          "clozeOptions": [
+            "vivo",
+            "viví"
+          ],
+          "clozeMeaning": "I'd live near the sea."
+        },
+        {
+          "id": "fut_harias",
+          "prompt": "what would you do?",
+          "answer": "¿qué harías?",
+          "audio": "¿qué harías?",
+          "example": "¿Qué harías tú en mi lugar?",
+          "exampleMeaning": "What would you do in my place?",
+          "cloze": "¿Qué [harías] tú en mi lugar?",
+          "clozeOptions": [
+            "haces",
+            "hiciste"
+          ],
+          "clozeMeaning": "What would you do in my place?"
+        },
+        {
+          "id": "fut_seria",
+          "prompt": "it would be",
+          "answer": "sería",
+          "audio": "sería",
+          "example": "Sería mejor esperar.",
+          "exampleMeaning": "It would be better to wait.",
+          "cloze": "[Sería] mejor esperar.",
+          "clozeOptions": [
+            "Es",
+            "Fue"
+          ],
+          "clozeMeaning": "It would be better to wait."
+        }
+      ]
+    }
+  ]
+}

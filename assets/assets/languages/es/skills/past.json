@@ -1,0 +1,735 @@
+{
+  "id": "past",
+  "name": "Past Tenses",
+  "concept": "Preterite and imperfect (A2)",
+  "description": "Two past tenses: the preterite for finished events (hablé, fui), the imperfect for background and habits (hablaba, era).",
+  "icon": "verb",
+  "color": "#D96C4F",
+  "requires": {
+    "sentences": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which Spanish form matches?",
+    "typed": "Type it in Spanish",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Pick the right past form"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Time Traveller",
+      "label": "Title: Time Traveller"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Chronicle Keeper",
+      "label": "Title: Chronicle Keeper"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2,500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Past",
+      "label": "Title: Master of the Past"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pas_pret_ar",
+      "title": "Preterite: -ar Verbs",
+      "description": "Hablé, hablaste, habló, hablamos, hablaron. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pas_hable",
+          "prompt": "I spoke",
+          "answer": "hablé",
+          "meaning": "yo: -é, with the accent",
+          "example": "Ayer hablé con mi madre.",
+          "exampleMeaning": "Yesterday I spoke with my mother.",
+          "audio": "hablé",
+          "cloze": "Ayer [hablé] con mi madre.",
+          "clozeOptions": [
+            "hablo",
+            "habló"
+          ],
+          "clozeMeaning": "Yesterday I spoke with my mother."
+        },
+        {
+          "id": "pas_hablaste",
+          "prompt": "you spoke",
+          "answer": "hablaste",
+          "meaning": "tú: -aste",
+          "example": "¿Hablaste con él?",
+          "exampleMeaning": "Did you speak to him?",
+          "audio": "hablaste",
+          "cloze": "¿[Hablaste] con él?",
+          "clozeOptions": [
+            "Hablas",
+            "Habló"
+          ],
+          "clozeMeaning": "Did you speak to him?"
+        },
+        {
+          "id": "pas_hablo",
+          "prompt": "she spoke",
+          "answer": "habló",
+          "meaning": "él / ella: -ó, with the accent",
+          "example": "Ella habló muy bien.",
+          "exampleMeaning": "She spoke very well.",
+          "audio": "habló",
+          "cloze": "Ella [habló] muy bien.",
+          "clozeOptions": [
+            "hablé",
+            "habla"
+          ],
+          "clozeMeaning": "She spoke very well."
+        },
+        {
+          "id": "pas_hablamos",
+          "prompt": "we spoke yesterday",
+          "answer": "hablamos ayer",
+          "meaning": "nosotros: same as the present",
+          "example": "Hablamos ayer por teléfono.",
+          "exampleMeaning": "We spoke on the phone yesterday.",
+          "audio": "hablamos ayer",
+          "cloze": "[Hablamos] ayer por teléfono.",
+          "clozeOptions": [
+            "Hablaron",
+            "Hablé"
+          ],
+          "clozeMeaning": "We spoke on the phone yesterday."
+        },
+        {
+          "id": "pas_hablaron",
+          "prompt": "they spoke",
+          "answer": "hablaron",
+          "meaning": "ellos / ustedes: -aron",
+          "example": "Hablaron toda la noche.",
+          "exampleMeaning": "They talked all night.",
+          "audio": "hablaron",
+          "cloze": "[Hablaron] toda la noche.",
+          "clozeOptions": [
+            "Hablamos",
+            "Habló"
+          ],
+          "clozeMeaning": "They talked all night."
+        },
+        {
+          "id": "pas_compre",
+          "prompt": "I bought",
+          "answer": "compré",
+          "example": "Compré un libro.",
+          "exampleMeaning": "I bought a book.",
+          "audio": "compré",
+          "cloze": "[Compré] un libro.",
+          "clozeOptions": [
+            "Compro",
+            "Compró"
+          ],
+          "clozeMeaning": "I bought a book."
+        },
+        {
+          "id": "pas_llegue",
+          "prompt": "I arrived",
+          "answer": "llegué",
+          "meaning": "g becomes gu before é",
+          "example": "Llegué tarde.",
+          "exampleMeaning": "I arrived late.",
+          "audio": "llegué",
+          "cloze": "[Llegué] tarde.",
+          "clozeOptions": [
+            "Llegé",
+            "Llegó"
+          ],
+          "clozeMeaning": "I arrived late."
+        },
+        {
+          "id": "pas_trabajo",
+          "prompt": "he worked",
+          "answer": "trabajó",
+          "example": "Trabajó en Lima un año.",
+          "exampleMeaning": "He worked in Lima for a year.",
+          "audio": "trabajó",
+          "cloze": "[Trabajó] en Lima un año.",
+          "clozeOptions": [
+            "Trabaja",
+            "Trabajé"
+          ],
+          "clozeMeaning": "He worked in Lima for a year."
+        }
+      ]
+    },
+    {
+      "id": "pas_pret_er_ir",
+      "title": "Preterite: -er and -ir",
+      "description": "Comí, comiste, comió; viví, vivieron. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "pas_comi",
+          "prompt": "I ate",
+          "answer": "comí",
+          "meaning": "yo: -í",
+          "example": "Comí arroz con pollo.",
+          "exampleMeaning": "I ate chicken and rice.",
+          "audio": "comí",
+          "cloze": "[Comí] arroz con pollo.",
+          "clozeOptions": [
+            "Como",
+            "Comió"
+          ],
+          "clozeMeaning": "I ate chicken and rice."
+        },
+        {
+          "id": "pas_comiste",
+          "prompt": "you ate",
+          "answer": "comiste",
+          "meaning": "tú: -iste",
+          "example": "¿Qué comiste?",
+          "exampleMeaning": "What did you eat?",
+          "audio": "comiste",
+          "cloze": "¿Qué [comiste]?",
+          "clozeOptions": [
+            "comes",
+            "comió"
+          ],
+          "clozeMeaning": "What did you eat?"
+        },
+        {
+          "id": "pas_comio",
+          "prompt": "he ate",
+          "answer": "comió",
+          "meaning": "él: -ió",
+          "example": "Él comió mucho.",
+          "exampleMeaning": "He ate a lot.",
+          "audio": "comió",
+          "cloze": "Él [comió] mucho.",
+          "clozeOptions": [
+            "comí",
+            "come"
+          ],
+          "clozeMeaning": "He ate a lot."
+        },
+        {
+          "id": "pas_vivimos",
+          "prompt": "we lived there",
+          "answer": "vivimos allí",
+          "meaning": "nosotros: same as the present",
+          "example": "Vivimos allí dos años.",
+          "exampleMeaning": "We lived there for two years.",
+          "audio": "vivimos allí",
+          "cloze": "[Vivimos] allí dos años.",
+          "clozeOptions": [
+            "Vivieron",
+            "Viví"
+          ],
+          "clozeMeaning": "We lived there for two years."
+        },
+        {
+          "id": "pas_vivieron",
+          "prompt": "they lived",
+          "answer": "vivieron",
+          "meaning": "ellos: -ieron",
+          "example": "Vivieron en Perú.",
+          "exampleMeaning": "They lived in Peru.",
+          "audio": "vivieron",
+          "cloze": "[Vivieron] en Perú.",
+          "clozeOptions": [
+            "Vivimos",
+            "Vivió"
+          ],
+          "clozeMeaning": "They lived in Peru."
+        },
+        {
+          "id": "pas_escribi",
+          "prompt": "I wrote",
+          "answer": "escribí",
+          "example": "Te escribí un correo.",
+          "exampleMeaning": "I wrote you an email.",
+          "audio": "escribí",
+          "cloze": "Te [escribí] un correo.",
+          "clozeOptions": [
+            "escribo",
+            "escribió"
+          ],
+          "clozeMeaning": "I wrote you an email."
+        },
+        {
+          "id": "pas_salio",
+          "prompt": "she left",
+          "answer": "salió",
+          "example": "Salió a las seis.",
+          "exampleMeaning": "She left at six.",
+          "audio": "salió",
+          "cloze": "[Salió] a las seis.",
+          "clozeOptions": [
+            "Salí",
+            "Sale"
+          ],
+          "clozeMeaning": "She left at six."
+        },
+        {
+          "id": "pas_leyo",
+          "prompt": "he read",
+          "answer": "leyó",
+          "meaning": "i becomes y between vowels",
+          "example": "Leyó el libro entero.",
+          "exampleMeaning": "He read the whole book.",
+          "audio": "leyó",
+          "cloze": "[Leyó] el libro entero.",
+          "clozeOptions": [
+            "Leió",
+            "Leí"
+          ],
+          "clozeMeaning": "He read the whole book."
+        }
+      ]
+    },
+    {
+      "id": "pas_irregular",
+      "title": "Irregular Preterites",
+      "description": "Fui, tuve, hice, estuve, pude, dijo. (A2)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pas_fui",
+          "prompt": "I went",
+          "answer": "fui",
+          "meaning": "ir and ser share it: also \"I was\"",
+          "example": "Fui a la playa.",
+          "exampleMeaning": "I went to the beach.",
+          "audio": "fui",
+          "cloze": "[Fui] a la playa.",
+          "clozeOptions": [
+            "Iba",
+            "Fue"
+          ],
+          "clozeMeaning": "I went to the beach."
+        },
+        {
+          "id": "pas_fue",
+          "prompt": "it was (an event)",
+          "answer": "fue",
+          "meaning": "ser: fue; also \"he went\"",
+          "example": "Fue un día increíble.",
+          "exampleMeaning": "It was an incredible day.",
+          "audio": "fue",
+          "cloze": "[Fue] un día increíble.",
+          "clozeOptions": [
+            "Era",
+            "Fui"
+          ],
+          "clozeMeaning": "It was an incredible day."
+        },
+        {
+          "id": "pas_tuve",
+          "prompt": "I had",
+          "answer": "tuve",
+          "meaning": "tener: tuv-",
+          "example": "Tuve un problema.",
+          "exampleMeaning": "I had a problem.",
+          "audio": "tuve",
+          "cloze": "[Tuve] un problema.",
+          "clozeOptions": [
+            "Tení",
+            "Tuvo"
+          ],
+          "clozeMeaning": "I had a problem."
+        },
+        {
+          "id": "pas_hice",
+          "prompt": "I made",
+          "answer": "hice",
+          "meaning": "hacer: hic-, no accent",
+          "example": "Hice la cena.",
+          "exampleMeaning": "I made dinner.",
+          "audio": "hice",
+          "cloze": "[Hice] la cena.",
+          "clozeOptions": [
+            "Hací",
+            "Hizo"
+          ],
+          "clozeMeaning": "I made dinner."
+        },
+        {
+          "id": "pas_hizo",
+          "prompt": "he did",
+          "answer": "hizo",
+          "meaning": "c becomes z before o",
+          "example": "¿Qué hizo ayer?",
+          "exampleMeaning": "What did he do yesterday?",
+          "audio": "hizo",
+          "cloze": "¿Qué [hizo] ayer?",
+          "clozeOptions": [
+            "hició",
+            "hice"
+          ],
+          "clozeMeaning": "What did he do yesterday?"
+        },
+        {
+          "id": "pas_estuve",
+          "prompt": "I was (somewhere)",
+          "answer": "estuve",
+          "meaning": "estar: estuv-",
+          "example": "Estuve en Cuba.",
+          "exampleMeaning": "I was in Cuba.",
+          "audio": "estuve",
+          "cloze": "[Estuve] en Cuba.",
+          "clozeOptions": [
+            "Estaba",
+            "Estuvo"
+          ],
+          "clozeMeaning": "I was in Cuba."
+        },
+        {
+          "id": "pas_pude",
+          "prompt": "I could (managed to)",
+          "answer": "pude",
+          "meaning": "poder: pud-",
+          "example": "No pude dormir.",
+          "exampleMeaning": "I couldn't sleep.",
+          "audio": "pude",
+          "cloze": "No [pude] dormir.",
+          "clozeOptions": [
+            "podí",
+            "pudo"
+          ],
+          "clozeMeaning": "I couldn't sleep."
+        },
+        {
+          "id": "pas_dijo",
+          "prompt": "she said",
+          "answer": "dijo",
+          "meaning": "decir: dij-",
+          "example": "Me dijo la verdad.",
+          "exampleMeaning": "She told me the truth.",
+          "audio": "dijo",
+          "cloze": "Me [dijo] la verdad.",
+          "clozeOptions": [
+            "dició",
+            "dije"
+          ],
+          "clozeMeaning": "She told me the truth."
+        }
+      ]
+    },
+    {
+      "id": "pas_imperfect",
+      "title": "The Imperfect",
+      "description": "Was doing, used to do: hablaba, comía, era, iba. (A2)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pas_hablaba",
+          "prompt": "I used to speak",
+          "answer": "hablaba",
+          "meaning": "-ar verbs: -aba",
+          "example": "De niño hablaba francés.",
+          "exampleMeaning": "As a child I used to speak French.",
+          "audio": "hablaba",
+          "cloze": "De niño [hablaba] francés.",
+          "clozeOptions": [
+            "hablé",
+            "hablo"
+          ],
+          "clozeMeaning": "As a child I used to speak French."
+        },
+        {
+          "id": "pas_comia",
+          "prompt": "I used to eat",
+          "answer": "comía",
+          "meaning": "-er and -ir verbs: -ía",
+          "example": "Siempre comía con mis abuelos.",
+          "exampleMeaning": "I always used to eat with my grandparents.",
+          "audio": "comía",
+          "cloze": "Siempre [comía] con mis abuelos.",
+          "clozeOptions": [
+            "comí",
+            "como"
+          ],
+          "clozeMeaning": "I always used to eat with my grandparents."
+        },
+        {
+          "id": "pas_vivian",
+          "prompt": "they used to live",
+          "answer": "vivían",
+          "example": "Vivían en el campo.",
+          "exampleMeaning": "They used to live in the countryside.",
+          "audio": "vivían",
+          "cloze": "[Vivían] en el campo.",
+          "clozeOptions": [
+            "Vivieron",
+            "Viven"
+          ],
+          "clozeMeaning": "They used to live in the countryside."
+        },
+        {
+          "id": "pas_era",
+          "prompt": "it was (background)",
+          "answer": "era",
+          "meaning": "ser: era, irregular",
+          "example": "Era un día tranquilo.",
+          "exampleMeaning": "It was a quiet day.",
+          "audio": "era",
+          "cloze": "[Era] un día tranquilo.",
+          "clozeOptions": [
+            "Fue",
+            "Es"
+          ],
+          "clozeMeaning": "It was a quiet day."
+        },
+        {
+          "id": "pas_iba",
+          "prompt": "I used to go",
+          "answer": "iba",
+          "meaning": "ir: iba, irregular",
+          "example": "Iba a la escuela a pie.",
+          "exampleMeaning": "I used to walk to school.",
+          "audio": "iba",
+          "cloze": "[Iba] a la escuela a pie.",
+          "clozeOptions": [
+            "Fui",
+            "Voy"
+          ],
+          "clozeMeaning": "I used to walk to school."
+        },
+        {
+          "id": "pas_estaba",
+          "prompt": "I was (feeling)",
+          "answer": "estaba",
+          "example": "Estaba muy cansada.",
+          "exampleMeaning": "I was very tired.",
+          "audio": "estaba",
+          "cloze": "[Estaba] muy cansada.",
+          "clozeOptions": [
+            "Estuve",
+            "Estoy"
+          ],
+          "clozeMeaning": "I was very tired."
+        },
+        {
+          "id": "pas_habia",
+          "prompt": "there was",
+          "answer": "había",
+          "meaning": "hay becomes había",
+          "example": "Había mucha gente.",
+          "exampleMeaning": "There were a lot of people.",
+          "audio": "había",
+          "cloze": "[Había] mucha gente.",
+          "clozeOptions": [
+            "Hubo",
+            "Hay"
+          ],
+          "clozeMeaning": "There were a lot of people."
+        },
+        {
+          "id": "pas_tenia",
+          "prompt": "she was ten (years old)",
+          "answer": "tenía diez años",
+          "meaning": "age in the past: imperfect",
+          "example": "Tenía diez años.",
+          "exampleMeaning": "She was ten years old.",
+          "audio": "tenía diez años",
+          "cloze": "[Tenía] diez años.",
+          "clozeOptions": [
+            "Tuvo",
+            "Tiene"
+          ],
+          "clozeMeaning": "She was ten years old."
+        }
+      ]
+    },
+    {
+      "id": "pas_contrast",
+      "title": "Preterite or Imperfect?",
+      "description": "The scene (imperfect) and what happened (preterite). (A2-B1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pas_c_llovia",
+          "prompt": "it was raining when...",
+          "answer": "llovía cuando",
+          "meaning": "the background: imperfect",
+          "example": "Llovía cuando salí.",
+          "exampleMeaning": "It was raining when I went out.",
+          "audio": "llovía cuando",
+          "cloze": "[Llovía] cuando salí.",
+          "clozeOptions": [
+            "Llovió",
+            "Llueve"
+          ],
+          "clozeMeaning": "It was raining when I went out."
+        },
+        {
+          "id": "pas_c_sali",
+          "prompt": "...when I went out",
+          "answer": "cuando salí",
+          "meaning": "the event: preterite",
+          "example": "Llovía cuando salí.",
+          "exampleMeaning": "It was raining when I went out.",
+          "audio": "cuando salí",
+          "cloze": "Llovía cuando [salí].",
+          "clozeOptions": [
+            "salía",
+            "salgo"
+          ],
+          "clozeMeaning": "It was raining when I went out."
+        },
+        {
+          "id": "pas_c_dormia",
+          "prompt": "I was sleeping when...",
+          "answer": "dormía cuando",
+          "example": "Dormía cuando sonó el teléfono.",
+          "exampleMeaning": "I was sleeping when the phone rang.",
+          "audio": "dormía cuando",
+          "cloze": "[Dormía] cuando sonó el teléfono.",
+          "clozeOptions": [
+            "Dormí",
+            "Duermo"
+          ],
+          "clozeMeaning": "I was sleeping when the phone rang."
+        },
+        {
+          "id": "pas_c_sono",
+          "prompt": "...the phone rang",
+          "answer": "sonó el teléfono",
+          "example": "Dormía cuando sonó el teléfono.",
+          "exampleMeaning": "I was sleeping when the phone rang.",
+          "audio": "sonó el teléfono",
+          "cloze": "Dormía cuando [sonó] el teléfono.",
+          "clozeOptions": [
+            "sonaba",
+            "suena"
+          ],
+          "clozeMeaning": "I was sleeping when the phone rang."
+        },
+        {
+          "id": "pas_c_todos_dias",
+          "prompt": "every day I used to walk",
+          "answer": "todos los días caminaba",
+          "meaning": "habits: imperfect",
+          "example": "Todos los días caminaba al trabajo.",
+          "exampleMeaning": "Every day I used to walk to work.",
+          "audio": "todos los días caminaba",
+          "cloze": "Todos los días [caminaba] al trabajo.",
+          "clozeOptions": [
+            "caminé",
+            "camino"
+          ],
+          "clozeMeaning": "Every day I used to walk to work."
+        },
+        {
+          "id": "pas_c_una_vez",
+          "prompt": "once I saw",
+          "answer": "una vez vi",
+          "meaning": "a one-off event: preterite",
+          "example": "Una vez vi un oso.",
+          "exampleMeaning": "Once I saw a bear.",
+          "audio": "una vez vi",
+          "cloze": "Una vez [vi] un oso.",
+          "clozeOptions": [
+            "veía",
+            "veo"
+          ],
+          "clozeMeaning": "Once I saw a bear."
+        },
+        {
+          "id": "pas_c_ayer",
+          "prompt": "yesterday I went",
+          "answer": "ayer fui",
+          "meaning": "ayer, anoche, el lunes: usually preterite",
+          "example": "Ayer fui al cine.",
+          "exampleMeaning": "Yesterday I went to the cinema.",
+          "audio": "ayer fui",
+          "cloze": "Ayer [fui] al cine.",
+          "clozeOptions": [
+            "iba",
+            "voy"
+          ],
+          "clozeMeaning": "Yesterday I went to the cinema."
+        }
+      ]
+    }
+  ]
+}

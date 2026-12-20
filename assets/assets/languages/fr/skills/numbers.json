@@ -1,0 +1,377 @@
+{
+  "id": "numbers",
+  "name": "Numbers & Time",
+  "concept": "Counting, prices and the clock",
+  "description": "Count to a hundred, read prices and tell the time. Seventy is sixty-ten and eighty is four-twenties.",
+  "icon": "number",
+  "color": "#D9773A",
+  "requires": {
+    "lexicon": 8
+  },
+  "instructions": {
+    "choice": "What number is this?",
+    "reverse_choice": "Which French matches?",
+    "typed": "Type it in French",
+    "listen_choice": "What did you hear?",
+    "speak": "Say it aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Counter",
+      "label": "Title: Counter"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Timekeeper",
+      "label": "Title: Timekeeper"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Numbers",
+      "label": "Title: Master of Numbers"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "num_1_10",
+      "title": "One to Ten",
+      "description": "un, deux, trois… dix. (A1)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "num_1",
+          "prompt": "1",
+          "answer": "un",
+          "audio": "un",
+          "meaning": "une for feminine nouns"
+        },
+        {
+          "id": "num_2",
+          "prompt": "2",
+          "answer": "deux",
+          "audio": "deux"
+        },
+        {
+          "id": "num_3",
+          "prompt": "3",
+          "answer": "trois",
+          "audio": "trois"
+        },
+        {
+          "id": "num_4",
+          "prompt": "4",
+          "answer": "quatre",
+          "audio": "quatre"
+        },
+        {
+          "id": "num_5",
+          "prompt": "5",
+          "answer": "cinq",
+          "audio": "cinq",
+          "meaning": "the q is said: \"sank\""
+        },
+        {
+          "id": "num_6",
+          "prompt": "6",
+          "answer": "six",
+          "audio": "six",
+          "meaning": "said \"sees\""
+        },
+        {
+          "id": "num_7",
+          "prompt": "7",
+          "answer": "sept",
+          "audio": "sept",
+          "meaning": "the p is silent: \"set\""
+        },
+        {
+          "id": "num_8",
+          "prompt": "8",
+          "answer": "huit",
+          "audio": "huit",
+          "meaning": "said \"weet\""
+        },
+        {
+          "id": "num_9",
+          "prompt": "9",
+          "answer": "neuf",
+          "audio": "neuf"
+        },
+        {
+          "id": "num_10",
+          "prompt": "10",
+          "answer": "dix",
+          "audio": "dix",
+          "meaning": "said \"dees\""
+        }
+      ]
+    },
+    {
+      "id": "num_11_100",
+      "title": "Eleven to a Hundred",
+      "description": "onze, vingt, soixante-dix, quatre-vingts. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "num_11",
+          "prompt": "11",
+          "answer": "onze",
+          "audio": "onze"
+        },
+        {
+          "id": "num_16",
+          "prompt": "16",
+          "answer": "seize",
+          "audio": "seize"
+        },
+        {
+          "id": "num_17",
+          "prompt": "17",
+          "answer": "dix-sept",
+          "audio": "dix-sept",
+          "meaning": "10 + 7"
+        },
+        {
+          "id": "num_20",
+          "prompt": "20",
+          "answer": "vingt",
+          "audio": "vingt",
+          "meaning": "said \"van\""
+        },
+        {
+          "id": "num_21",
+          "prompt": "21",
+          "answer": "vingt et un",
+          "audio": "vingt et un",
+          "accept": [
+            "vingt-et-un"
+          ],
+          "meaning": "et un: and one"
+        },
+        {
+          "id": "num_30",
+          "prompt": "30",
+          "answer": "trente",
+          "audio": "trente"
+        },
+        {
+          "id": "num_50",
+          "prompt": "50",
+          "answer": "cinquante",
+          "audio": "cinquante"
+        },
+        {
+          "id": "num_70",
+          "prompt": "70",
+          "answer": "soixante-dix",
+          "audio": "soixante-dix",
+          "meaning": "sixty-ten"
+        },
+        {
+          "id": "num_80",
+          "prompt": "80",
+          "answer": "quatre-vingts",
+          "audio": "quatre-vingts",
+          "meaning": "four twenties"
+        },
+        {
+          "id": "num_90",
+          "prompt": "90",
+          "answer": "quatre-vingt-dix",
+          "audio": "quatre-vingt-dix",
+          "meaning": "four twenties and ten"
+        },
+        {
+          "id": "num_100",
+          "prompt": "100",
+          "answer": "cent",
+          "audio": "cent"
+        }
+      ]
+    },
+    {
+      "id": "num_time",
+      "title": "Telling the Time",
+      "description": "Quelle heure est-il ? (A1)",
+      "xpPerCard": 13,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "num_une_heure",
+          "prompt": "one o'clock",
+          "answer": "une heure",
+          "audio": "une heure",
+          "meaning": "heure is feminine: une"
+        },
+        {
+          "id": "num_deux_heures",
+          "prompt": "two o'clock",
+          "answer": "deux heures",
+          "audio": "deux heures",
+          "meaning": "the x links: \"deu-zeur\""
+        },
+        {
+          "id": "num_et_demie",
+          "prompt": "half past three",
+          "answer": "trois heures et demie",
+          "audio": "trois heures et demie"
+        },
+        {
+          "id": "num_et_quart",
+          "prompt": "quarter past four",
+          "answer": "quatre heures et quart",
+          "audio": "quatre heures et quart"
+        },
+        {
+          "id": "num_moins_le_quart",
+          "prompt": "quarter to five",
+          "answer": "cinq heures moins le quart",
+          "audio": "cinq heures moins le quart",
+          "meaning": "five hours minus the quarter"
+        },
+        {
+          "id": "num_midi",
+          "prompt": "noon",
+          "answer": "midi",
+          "audio": "midi"
+        },
+        {
+          "id": "num_minuit",
+          "prompt": "midnight",
+          "answer": "minuit",
+          "audio": "minuit"
+        },
+        {
+          "id": "num_quelle_heure",
+          "prompt": "what time is it",
+          "answer": "quelle heure est-il",
+          "audio": "quelle heure est-il"
+        }
+      ]
+    },
+    {
+      "id": "num_days",
+      "title": "Days of the Week",
+      "description": "lundi to dimanche. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "num_lundi",
+          "prompt": "Monday",
+          "answer": "lundi",
+          "audio": "lundi",
+          "meaning": "no capital letter"
+        },
+        {
+          "id": "num_mardi",
+          "prompt": "Tuesday",
+          "answer": "mardi",
+          "audio": "mardi"
+        },
+        {
+          "id": "num_mercredi",
+          "prompt": "Wednesday",
+          "answer": "mercredi",
+          "audio": "mercredi"
+        },
+        {
+          "id": "num_jeudi",
+          "prompt": "Thursday",
+          "answer": "jeudi",
+          "audio": "jeudi"
+        },
+        {
+          "id": "num_vendredi",
+          "prompt": "Friday",
+          "answer": "vendredi",
+          "audio": "vendredi"
+        },
+        {
+          "id": "num_samedi",
+          "prompt": "Saturday",
+          "answer": "samedi",
+          "audio": "samedi"
+        },
+        {
+          "id": "num_dimanche",
+          "prompt": "Sunday",
+          "answer": "dimanche",
+          "audio": "dimanche"
+        },
+        {
+          "id": "num_le_week_end",
+          "prompt": "the weekend",
+          "answer": "le week-end",
+          "audio": "le week-end"
+        }
+      ]
+    }
+  ]
+}

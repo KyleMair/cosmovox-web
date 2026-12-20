@@ -1,0 +1,390 @@
+{
+  "id": "congiuntivo",
+  "name": "Congiuntivo",
+  "concept": "Penso che sia, voglio che tu venga",
+  "description": "The subjunctive follows verbs of opinion, wish, doubt and feeling: penso che sia vero, spero che tu stia bene.",
+  "icon": "verb",
+  "color": "#E07A9B",
+  "requires": {
+    "futuro": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Doubter",
+      "label": "Title: Doubter"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Wisher",
+      "label": "Title: Wisher"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Moods",
+      "label": "Title: Master of Moods"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "cong_opinion",
+      "title": "Opinions",
+      "description": "penso che, credo che. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "cong_sia",
+          "prompt": "that it is (subjunctive)",
+          "answer": "che sia",
+          "audio": "che sia",
+          "meaning": "essere → sia",
+          "example": "Penso che sia vero.",
+          "exampleMeaning": "I think it is true.",
+          "cloze": "Penso che [sia] vero.",
+          "clozeOptions": [
+            "è",
+            "sarà"
+          ],
+          "clozeMeaning": "I think it is true."
+        },
+        {
+          "id": "cong_abbia",
+          "prompt": "that he has (subjunctive)",
+          "answer": "che abbia",
+          "audio": "che abbia",
+          "meaning": "avere → abbia",
+          "example": "Credo che abbia ragione.",
+          "exampleMeaning": "I think he is right.",
+          "cloze": "Credo che [abbia] ragione.",
+          "clozeOptions": [
+            "ha",
+            "avrà"
+          ],
+          "clozeMeaning": "I think he is right."
+        },
+        {
+          "id": "cong_parli",
+          "prompt": "that she speaks (subjunctive)",
+          "answer": "che parli",
+          "audio": "che parli",
+          "meaning": "-are → -i",
+          "example": "Penso che parli bene il tedesco.",
+          "exampleMeaning": "I think she speaks German well.",
+          "cloze": "Penso che [parli] bene il tedesco.",
+          "clozeOptions": [
+            "parla",
+            "parlerà"
+          ],
+          "clozeMeaning": "I think she speaks German well."
+        },
+        {
+          "id": "cong_viva",
+          "prompt": "that he lives (subjunctive)",
+          "answer": "che viva",
+          "audio": "che viva",
+          "meaning": "-ere, -ire → -a",
+          "example": "Credo che viva a Milano.",
+          "exampleMeaning": "I think he lives in Milan.",
+          "cloze": "Credo che [viva] a Milano.",
+          "clozeOptions": [
+            "vive",
+            "vivrà"
+          ],
+          "clozeMeaning": "I think he lives in Milan."
+        },
+        {
+          "id": "cong_sembra",
+          "prompt": "it seems to me that",
+          "answer": "mi sembra che",
+          "audio": "mi sembra che",
+          "example": "Mi sembra che sia stanco.",
+          "exampleMeaning": "He seems tired to me.",
+          "cloze": "Mi [sembra] che sia stanco.",
+          "clozeOptions": [
+            "pare",
+            "pensa"
+          ],
+          "clozeMeaning": "He seems tired to me."
+        },
+        {
+          "id": "cong_non_credo",
+          "prompt": "I don't think that",
+          "answer": "non credo che",
+          "audio": "non credo che",
+          "example": "Non credo che venga.",
+          "exampleMeaning": "I don't think he's coming.",
+          "cloze": "Non credo che [venga].",
+          "clozeOptions": [
+            "viene",
+            "verrà"
+          ],
+          "clozeMeaning": "I don't think he's coming."
+        }
+      ]
+    },
+    {
+      "id": "cong_wish",
+      "title": "Wishes and Feelings",
+      "description": "voglio che, spero che. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "cong_venga",
+          "prompt": "that you come (subjunctive)",
+          "answer": "che tu venga",
+          "audio": "che tu venga",
+          "meaning": "venire → venga",
+          "example": "Voglio che tu venga con me.",
+          "exampleMeaning": "I want you to come with me.",
+          "cloze": "Voglio che tu [venga] con me.",
+          "clozeOptions": [
+            "vieni",
+            "verrai"
+          ],
+          "clozeMeaning": "I want you to come with me."
+        },
+        {
+          "id": "cong_stia",
+          "prompt": "that you're well",
+          "answer": "che tu stia bene",
+          "audio": "che tu stia bene",
+          "meaning": "stare → stia",
+          "example": "Spero che tu stia bene.",
+          "exampleMeaning": "I hope you are well.",
+          "cloze": "Spero che tu [stia] bene.",
+          "clozeOptions": [
+            "stai",
+            "starai"
+          ],
+          "clozeMeaning": "I hope you are well."
+        },
+        {
+          "id": "cong_faccia",
+          "prompt": "that it is (weather, subjunctive)",
+          "answer": "che faccia",
+          "audio": "che faccia",
+          "meaning": "fare → faccia",
+          "example": "Spero che faccia bel tempo.",
+          "exampleMeaning": "I hope the weather is nice.",
+          "cloze": "Spero che [faccia] bel tempo.",
+          "clozeOptions": [
+            "fa",
+            "farà"
+          ],
+          "clozeMeaning": "I hope the weather is nice."
+        },
+        {
+          "id": "cong_possa",
+          "prompt": "that he can (subjunctive)",
+          "answer": "che possa",
+          "audio": "che possa",
+          "meaning": "potere → possa",
+          "example": "Sono contento che possa venire.",
+          "exampleMeaning": "I'm glad he can come.",
+          "cloze": "Sono contento che [possa] venire.",
+          "clozeOptions": [
+            "può",
+            "potrà"
+          ],
+          "clozeMeaning": "I'm glad he can come."
+        },
+        {
+          "id": "cong_vada",
+          "prompt": "that she goes (subjunctive)",
+          "answer": "che vada",
+          "audio": "che vada",
+          "meaning": "andare → vada",
+          "example": "Preferisco che vada lei.",
+          "exampleMeaning": "I'd rather she went.",
+          "cloze": "Preferisco che [vada] lei.",
+          "clozeOptions": [
+            "va",
+            "andrà"
+          ],
+          "clozeMeaning": "I'd rather she went."
+        },
+        {
+          "id": "cong_sappia",
+          "prompt": "that you know (subjunctive)",
+          "answer": "che tu sappia",
+          "audio": "che tu sappia",
+          "meaning": "sapere → sappia",
+          "example": "È importante che tu lo sappia.",
+          "exampleMeaning": "It's important that you know.",
+          "cloze": "È importante che tu lo [sappia].",
+          "clozeOptions": [
+            "sai",
+            "saprai"
+          ],
+          "clozeMeaning": "It's important that you know."
+        }
+      ]
+    },
+    {
+      "id": "cong_triggers",
+      "title": "Triggers",
+      "description": "bisogna che, prima che, benché. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "cong_bisogna",
+          "prompt": "it is necessary that",
+          "answer": "bisogna che",
+          "audio": "bisogna che",
+          "example": "Bisogna che tu parta subito.",
+          "exampleMeaning": "You need to leave at once.",
+          "cloze": "[Bisogna] che tu parta subito.",
+          "clozeOptions": [
+            "Basta",
+            "Sembra"
+          ],
+          "clozeMeaning": "You need to leave at once."
+        },
+        {
+          "id": "cong_prima_che",
+          "prompt": "before (+ subjunctive)",
+          "answer": "prima che",
+          "audio": "prima che",
+          "example": "Torno prima che arrivi lui.",
+          "exampleMeaning": "I'll be back before he arrives.",
+          "cloze": "Torno [prima che] arrivi lui.",
+          "clozeOptions": [
+            "dopo che",
+            "perché"
+          ],
+          "clozeMeaning": "I'll be back before he arrives."
+        },
+        {
+          "id": "cong_benche",
+          "prompt": "although",
+          "answer": "benché",
+          "audio": "benché",
+          "example": "Benché sia tardi, esco.",
+          "exampleMeaning": "Although it's late, I'm going out.",
+          "cloze": "[Benché] sia tardi, esco.",
+          "clozeOptions": [
+            "Perché",
+            "Siccome"
+          ],
+          "clozeMeaning": "Although it's late, I'm going out."
+        },
+        {
+          "id": "cong_affinche",
+          "prompt": "so that",
+          "answer": "affinché",
+          "audio": "affinché",
+          "example": "Parlo piano affinché tu capisca.",
+          "exampleMeaning": "I speak slowly so that you understand.",
+          "cloze": "Parlo piano [affinché] tu capisca.",
+          "clozeOptions": [
+            "perciò",
+            "benché"
+          ],
+          "clozeMeaning": "I speak slowly so that you understand."
+        },
+        {
+          "id": "cong_a_meno_che",
+          "prompt": "unless",
+          "answer": "a meno che",
+          "audio": "a meno che",
+          "example": "Vengo, a meno che non piova.",
+          "exampleMeaning": "I'll come, unless it rains.",
+          "cloze": "Vengo, a [meno] che non piova.",
+          "clozeOptions": [
+            "più",
+            "poco"
+          ],
+          "clozeMeaning": "I'll come, unless it rains."
+        },
+        {
+          "id": "cong_qualunque",
+          "prompt": "whatever",
+          "answer": "qualunque cosa",
+          "audio": "qualunque cosa",
+          "example": "Qualunque cosa succeda, ti aiuto.",
+          "exampleMeaning": "Whatever happens, I'll help you.",
+          "cloze": "[Qualunque] cosa succeda, ti aiuto.",
+          "clozeOptions": [
+            "Qualche",
+            "Ogni"
+          ],
+          "clozeMeaning": "Whatever happens, I'll help you."
+        }
+      ]
+    }
+  ]
+}

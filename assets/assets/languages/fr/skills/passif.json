@@ -1,0 +1,282 @@
+{
+  "id": "passif",
+  "name": "Passive & Impersonal",
+  "concept": "Être + participe, on, se vendre",
+  "description": "Say what is done without saying who does it: la loi a été votée, on dit que, ça se mange froid.",
+  "icon": "cases",
+  "color": "#5BC0EB",
+  "requires": {
+    "relatives": 6
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Observer",
+      "label": "Title: Observer"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Reporter",
+      "label": "Title: Reporter"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Passive",
+      "label": "Title: Master of the Passive"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fpa_passive",
+      "title": "The Passive Voice",
+      "description": "A été construit, sera publié. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fpa_a_ete_construit",
+          "prompt": "was built",
+          "answer": "a été construit",
+          "audio": "a été construit",
+          "meaning": "être + participle; the participle agrees",
+          "example": "Le pont a été construit en 1900.",
+          "exampleMeaning": "The bridge was built in 1900.",
+          "cloze": "Le pont [a été] construit en 1900.",
+          "clozeOptions": [
+            "était",
+            "est"
+          ],
+          "clozeMeaning": "The bridge was built in 1900."
+        },
+        {
+          "id": "fpa_a_ete_ecrite",
+          "prompt": "was written by",
+          "answer": "a été écrite par",
+          "audio": "a été écrite par",
+          "example": "Cette lettre a été écrite par ma grand-mère.",
+          "exampleMeaning": "This letter was written by my grandmother.",
+          "cloze": "Cette lettre a été [écrite] par ma grand-mère.",
+          "clozeOptions": [
+            "écrit",
+            "écrire"
+          ],
+          "clozeMeaning": "This letter was written by my grandmother."
+        },
+        {
+          "id": "fpa_sera_publie",
+          "prompt": "will be published",
+          "answer": "sera publié",
+          "audio": "sera publié",
+          "example": "Le rapport sera publié lundi.",
+          "exampleMeaning": "The report will be published on Monday.",
+          "cloze": "Le rapport [sera] publié lundi.",
+          "clozeOptions": [
+            "est",
+            "était"
+          ],
+          "clozeMeaning": "The report will be published on Monday."
+        },
+        {
+          "id": "fpa_est_ferme",
+          "prompt": "is closed",
+          "answer": "est fermé",
+          "audio": "est fermé",
+          "example": "Le musée est fermé le mardi.",
+          "exampleMeaning": "The museum is closed on Tuesdays.",
+          "cloze": "Le musée [est] fermé le mardi.",
+          "clozeOptions": [
+            "a",
+            "sera été"
+          ],
+          "clozeMeaning": "The museum is closed on Tuesdays."
+        },
+        {
+          "id": "fpa_ont_ete_arretes",
+          "prompt": "were arrested",
+          "answer": "ont été arrêtés",
+          "audio": "ont été arrêtés",
+          "example": "Deux suspects ont été arrêtés.",
+          "exampleMeaning": "Two suspects were arrested.",
+          "cloze": "Deux suspects ont été [arrêtés].",
+          "clozeOptions": [
+            "arrêté",
+            "arrêter"
+          ],
+          "clozeMeaning": "Two suspects were arrested."
+        },
+        {
+          "id": "fpa_est_aime_de",
+          "prompt": "is loved by all",
+          "answer": "est aimé de tous",
+          "audio": "est aimé de tous",
+          "meaning": "de instead of par with feelings",
+          "example": "Ce professeur est aimé de tous.",
+          "exampleMeaning": "This teacher is loved by everyone.",
+          "cloze": "Ce professeur est aimé [de] tous.",
+          "clozeOptions": [
+            "par",
+            "à"
+          ],
+          "clozeMeaning": "This teacher is loved by everyone."
+        }
+      ]
+    },
+    {
+      "id": "fpa_impersonal",
+      "title": "On, Se, Il",
+      "description": "Impersonal French. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "fpa_on_dit",
+          "prompt": "they say that",
+          "answer": "on dit que",
+          "audio": "on dit que",
+          "meaning": "on: people in general; often replaces the passive",
+          "example": "On dit que ce restaurant est excellent.",
+          "exampleMeaning": "They say this restaurant is excellent.",
+          "cloze": "[On dit] que ce restaurant est excellent.",
+          "clozeOptions": [
+            "Il dit",
+            "Se dit"
+          ],
+          "clozeMeaning": "They say this restaurant is excellent."
+        },
+        {
+          "id": "fpa_ca_se_mange",
+          "prompt": "it's eaten cold",
+          "answer": "ça se mange froid",
+          "audio": "ça se mange froid",
+          "meaning": "pronominal passive: how things are done",
+          "example": "Ce plat se mange froid.",
+          "exampleMeaning": "This dish is eaten cold.",
+          "cloze": "Ce plat [se mange] froid.",
+          "clozeOptions": [
+            "est mange",
+            "mange"
+          ],
+          "clozeMeaning": "This dish is eaten cold."
+        },
+        {
+          "id": "fpa_ca_ne_se_fait_pas",
+          "prompt": "that's not done",
+          "answer": "ça ne se fait pas",
+          "audio": "ça ne se fait pas",
+          "example": "Ça ne se fait pas, voyons !",
+          "exampleMeaning": "Come on, that's just not done!",
+          "cloze": "Ça ne [se fait] pas, voyons !",
+          "clozeOptions": [
+            "fait",
+            "est fait"
+          ],
+          "clozeMeaning": "Come on, that's just not done!"
+        },
+        {
+          "id": "fpa_il_est_interdit",
+          "prompt": "it is forbidden to",
+          "answer": "il est interdit de",
+          "audio": "il est interdit de",
+          "example": "Il est interdit de stationner ici.",
+          "exampleMeaning": "Parking here is forbidden.",
+          "cloze": "Il est [interdit] de stationner ici.",
+          "clozeOptions": [
+            "interdite",
+            "interdire"
+          ],
+          "clozeMeaning": "Parking here is forbidden."
+        },
+        {
+          "id": "fpa_il_s_agit",
+          "prompt": "it's about; it's a matter of",
+          "answer": "il s'agit de",
+          "audio": "il s'agit de",
+          "example": "Il s'agit d'une question de respect.",
+          "exampleMeaning": "It's a matter of respect.",
+          "cloze": "Il [s'agit] d'une question de respect.",
+          "clozeOptions": [
+            "agit",
+            "est agi"
+          ],
+          "clozeMeaning": "It's a matter of respect."
+        },
+        {
+          "id": "fpa_il_parait",
+          "prompt": "apparently; I hear that",
+          "answer": "il paraît que",
+          "audio": "il paraît que",
+          "example": "Il paraît qu'ils vont se marier.",
+          "exampleMeaning": "Apparently they're getting married.",
+          "cloze": "Il [paraît] qu'ils vont se marier.",
+          "clozeOptions": [
+            "semble",
+            "apparaît"
+          ],
+          "clozeMeaning": "Apparently they're getting married."
+        }
+      ]
+    }
+  ]
+}

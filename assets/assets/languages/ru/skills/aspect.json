@@ -1,0 +1,1114 @@
+{
+  "id": "aspect",
+  "name": "Aspect",
+  "concept": "Perfective and imperfective aspect (A2)",
+  "description": "Choose between process and result: aspect pairs in the past, future and commands.",
+  "icon": "verb",
+  "color": "#5FE0B4",
+  "requires": {
+    "conjugation": 20
+  },
+  "instructions": {
+    "choice": "Pick the right Russian form",
+    "reverse_choice": "What does this mean?",
+    "typed": "Type it in Russian",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Aspect Scout",
+      "label": "Title: Aspect Scout"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Time Weaver",
+      "label": "Title: Time Weaver"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2,500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Aspect",
+      "label": "Title: Master of Aspect"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "asp_pairs",
+      "title": "Aspect Pairs",
+      "description": "Each verb has two partners: imperfective (process) and perfective (result). (A2)",
+      "xpPerCard": 30,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "asp_sdelat",
+          "prompt": "to do (pf.: get it done)",
+          "answer": "сделать",
+          "meaning": "impf. делать",
+          "example": "Я хочу сделать это сегодня.",
+          "exampleMeaning": "I want to get it done today.",
+          "audio": "сделать"
+        },
+        {
+          "id": "asp_napisat",
+          "prompt": "to write (pf.)",
+          "answer": "написать",
+          "meaning": "impf. писать",
+          "example": "Надо написать письмо.",
+          "exampleMeaning": "I need to write a letter.",
+          "audio": "написать"
+        },
+        {
+          "id": "asp_prochitat",
+          "prompt": "to read (pf.)",
+          "answer": "прочитать",
+          "meaning": "impf. читать",
+          "example": "Я хочу прочитать эту книгу.",
+          "exampleMeaning": "I want to read this book.",
+          "audio": "прочитать"
+        },
+        {
+          "id": "asp_posmotret",
+          "prompt": "to watch (pf.)",
+          "answer": "посмотреть",
+          "meaning": "impf. смотреть",
+          "example": "Давай посмотрим фильм.",
+          "exampleMeaning": "Let's watch a film.",
+          "audio": "посмотреть"
+        },
+        {
+          "id": "asp_kupit",
+          "prompt": "to buy (pf.)",
+          "answer": "купить",
+          "meaning": "impf. покупать",
+          "example": "Мне надо купить хлеб.",
+          "exampleMeaning": "I need to buy bread.",
+          "audio": "купить"
+        },
+        {
+          "id": "asp_skazat",
+          "prompt": "to say (pf.)",
+          "answer": "сказать",
+          "meaning": "impf. говорить",
+          "example": "Что ты хочешь сказать?",
+          "exampleMeaning": "What do you want to say?",
+          "audio": "сказать"
+        },
+        {
+          "id": "asp_vzyat",
+          "prompt": "to take (pf.)",
+          "answer": "взять",
+          "meaning": "impf. брать",
+          "example": "Можно взять?",
+          "exampleMeaning": "May I take it?",
+          "audio": "взять"
+        },
+        {
+          "id": "asp_ponyat",
+          "prompt": "to understand (pf.)",
+          "answer": "понять",
+          "meaning": "impf. понимать",
+          "example": "Я не могу понять.",
+          "exampleMeaning": "I can't understand.",
+          "audio": "понять"
+        },
+        {
+          "id": "asp_nachat",
+          "prompt": "to begin (pf.)",
+          "answer": "начать",
+          "meaning": "impf. начинать",
+          "example": "Пора начать урок.",
+          "exampleMeaning": "It's time to start the lesson.",
+          "audio": "начать"
+        },
+        {
+          "id": "asp_vyuchit",
+          "prompt": "to learn (pf.: learn by heart)",
+          "answer": "выучить",
+          "meaning": "impf. учить",
+          "example": "Надо выучить слова.",
+          "exampleMeaning": "I need to learn the words.",
+          "audio": "выучить"
+        },
+        {
+          "id": "asp_pozvonit",
+          "prompt": "to call (pf.)",
+          "answer": "позвонить",
+          "meaning": "impf. звонить",
+          "example": "Я должен позвонить маме.",
+          "exampleMeaning": "I must call mum.",
+          "audio": "позвонить"
+        },
+        {
+          "id": "asp_dat",
+          "prompt": "to give (pf.)",
+          "answer": "дать",
+          "meaning": "impf. давать",
+          "example": "Можете дать мне ручку?",
+          "exampleMeaning": "Could you give me a pen?",
+          "audio": "дать"
+        }
+      ]
+    },
+    {
+      "id": "asp_past",
+      "title": "Past: Process or Result",
+      "description": "Imperfective for process and habit, perfective for a finished result. (A2)",
+      "xpPerCard": 34,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "asp_on_pisal",
+          "prompt": "he was writing the letter (for a while)",
+          "answer": "он писал письмо",
+          "meaning": "impf.: process",
+          "confusables": [
+            "asp_on_napisal"
+          ],
+          "example": "Он писал письмо весь вечер.",
+          "exampleMeaning": "He was writing the letter all evening.",
+          "audio": "он писал письмо",
+          "cloze": "Он [писал] письмо весь вечер.",
+          "clozeOptions": [
+            "написал",
+            "пишет",
+            "писала"
+          ],
+          "clozeMeaning": "He was writing the letter all evening."
+        },
+        {
+          "id": "asp_on_napisal",
+          "prompt": "he wrote the letter (and finished)",
+          "answer": "он написал письмо",
+          "meaning": "pf.: result",
+          "confusables": [
+            "asp_on_pisal"
+          ],
+          "example": "Он написал письмо и пошёл спать.",
+          "exampleMeaning": "He wrote the letter and went to bed.",
+          "audio": "он написал письмо",
+          "cloze": "Он [написал] письмо и пошёл спать.",
+          "clozeOptions": [
+            "писал",
+            "напишет",
+            "написала"
+          ],
+          "clozeMeaning": "He wrote the letter and went to bed."
+        },
+        {
+          "id": "asp_ona_chitala",
+          "prompt": "she was reading the book",
+          "answer": "она читала книгу",
+          "meaning": "impf.: process",
+          "confusables": [
+            "asp_ona_prochitala"
+          ],
+          "example": "Вчера она читала книгу.",
+          "exampleMeaning": "Yesterday she was reading a book.",
+          "audio": "она читала книгу",
+          "cloze": "Вчера она [читала] книгу.",
+          "clozeOptions": [
+            "читал",
+            "читает",
+            "читали"
+          ],
+          "clozeMeaning": "Yesterday she was reading a book."
+        },
+        {
+          "id": "asp_ona_prochitala",
+          "prompt": "she has read the book (to the end)",
+          "answer": "она прочитала книгу",
+          "meaning": "pf.: result",
+          "confusables": [
+            "asp_ona_chitala"
+          ],
+          "example": "Она прочитала книгу за два дня.",
+          "exampleMeaning": "She read the book in two days.",
+          "audio": "она прочитала книгу",
+          "cloze": "Она [прочитала] книгу за два дня.",
+          "clozeOptions": [
+            "читала",
+            "прочитал",
+            "прочитает"
+          ],
+          "clozeMeaning": "She read the book in two days."
+        },
+        {
+          "id": "asp_my_posmotreli",
+          "prompt": "we watched the film (all of it)",
+          "answer": "мы посмотрели фильм",
+          "meaning": "pf.: result",
+          "confusables": [
+            "asp_my_smotreli"
+          ],
+          "example": "Мы посмотрели фильм и пошли гулять.",
+          "exampleMeaning": "We watched the film and went for a walk.",
+          "audio": "мы посмотрели фильм",
+          "cloze": "Мы [посмотрели] фильм и пошли гулять.",
+          "clozeOptions": [
+            "смотрели",
+            "посмотрел",
+            "посмотрим"
+          ],
+          "clozeMeaning": "We watched the film and went for a walk."
+        },
+        {
+          "id": "asp_my_smotreli",
+          "prompt": "we used to watch films",
+          "answer": "мы смотрели фильмы",
+          "meaning": "impf.: repeated",
+          "confusables": [
+            "asp_my_posmotreli"
+          ],
+          "example": "Раньше мы часто смотрели фильмы.",
+          "exampleMeaning": "We used to watch films a lot.",
+          "audio": "мы смотрели фильмы",
+          "cloze": "Раньше мы часто [смотрели] фильмы.",
+          "clozeOptions": [
+            "посмотрели",
+            "смотрим",
+            "смотрел"
+          ],
+          "clozeMeaning": "We used to watch films a lot."
+        },
+        {
+          "id": "asp_vy_kupili",
+          "prompt": "did you buy the bread? (formal)",
+          "answer": "вы купили хлеб",
+          "meaning": "pf.: asking about the result",
+          "example": "Вы купили хлеб?",
+          "exampleMeaning": "Did you buy the bread?",
+          "audio": "вы купили хлеб",
+          "cloze": "Вы [купили] хлеб?",
+          "clozeOptions": [
+            "купил",
+            "купила",
+            "купить"
+          ],
+          "clozeMeaning": "Did you buy the bread?"
+        },
+        {
+          "id": "asp_on_vsyo_ponyal",
+          "prompt": "he understood everything",
+          "answer": "он всё понял",
+          "accept": [
+            "он все понял"
+          ],
+          "meaning": "pf.: result",
+          "example": "Он всё понял с первого раза.",
+          "exampleMeaning": "He understood everything the first time.",
+          "audio": "он всё понял",
+          "cloze": "Он всё [понял] с первого раза.",
+          "clozeOptions": [
+            "понимал",
+            "поняла",
+            "поймёт"
+          ],
+          "clozeMeaning": "He understood everything the first time."
+        },
+        {
+          "id": "asp_ya_uzhe_eto_delal",
+          "prompt": "I've done it before (man)",
+          "answer": "я уже это делал",
+          "accept": [
+            "уже это делал",
+            "я это уже делал",
+            "это уже делал"
+          ],
+          "meaning": "impf.: the fact of the action",
+          "example": "Я уже это делал раньше.",
+          "exampleMeaning": "I've done this before.",
+          "audio": "я уже это делал",
+          "cloze": "Я уже это [делал] раньше.",
+          "clozeOptions": [
+            "делаю",
+            "делает",
+            "делали"
+          ],
+          "clozeMeaning": "I've done this before."
+        },
+        {
+          "id": "asp_ona_skazala",
+          "prompt": "she said",
+          "answer": "она сказала",
+          "meaning": "pf.: one statement",
+          "example": "Она сказала «спасибо».",
+          "exampleMeaning": "She said \"thank you\".",
+          "audio": "она сказала",
+          "cloze": "Она [сказала] «спасибо».",
+          "clozeOptions": [
+            "сказал",
+            "сказали",
+            "сказать"
+          ],
+          "clozeMeaning": "She said \"thank you\"."
+        }
+      ]
+    },
+    {
+      "id": "asp_future",
+      "title": "Future: Process or Result",
+      "description": "Perfective present forms mean future: я напишу. (A2)",
+      "xpPerCard": 38,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "asp_ya_napishu",
+          "prompt": "I'll write the letter (and finish it)",
+          "answer": "я напишу письмо",
+          "accept": [
+            "напишу письмо"
+          ],
+          "meaning": "pf. future: напишу",
+          "confusables": [
+            "asp_budu_pisat"
+          ],
+          "example": "Я напишу письмо завтра.",
+          "exampleMeaning": "I'll write the letter tomorrow.",
+          "audio": "я напишу письмо",
+          "cloze": "Я [напишу] письмо завтра.",
+          "clozeOptions": [
+            "напишет",
+            "написал",
+            "напишут"
+          ],
+          "clozeMeaning": "I'll write the letter tomorrow."
+        },
+        {
+          "id": "asp_budu_pisat",
+          "prompt": "I'll be writing letters",
+          "answer": "я буду писать письма",
+          "accept": [
+            "буду писать письма"
+          ],
+          "meaning": "impf. future: буду + infinitive",
+          "confusables": [
+            "asp_ya_napishu"
+          ],
+          "example": "Я буду писать письма каждую неделю.",
+          "exampleMeaning": "I'll write letters every week.",
+          "audio": "я буду писать письма",
+          "cloze": "Я буду [писать] письма каждую неделю.",
+          "clozeOptions": [
+            "написать",
+            "пишу",
+            "писал"
+          ],
+          "clozeMeaning": "I'll write letters every week."
+        },
+        {
+          "id": "asp_pozvonyu_zavtra",
+          "prompt": "I'll call you tomorrow (informal)",
+          "answer": "я позвоню тебе завтра",
+          "accept": [
+            "позвоню тебе завтра",
+            "я тебе позвоню завтра",
+            "тебе позвоню завтра",
+            "я позвоню завтра тебе",
+            "позвоню завтра тебе"
+          ],
+          "meaning": "pf. future: once",
+          "confusables": [
+            "asp_budu_zvonit"
+          ],
+          "example": "Я позвоню тебе завтра утром.",
+          "exampleMeaning": "I'll call you tomorrow morning.",
+          "audio": "я позвоню тебе завтра",
+          "cloze": "Я [позвоню] тебе завтра утром.",
+          "clozeOptions": [
+            "позвонил",
+            "позвонит",
+            "звонил"
+          ],
+          "clozeMeaning": "I'll call you tomorrow morning."
+        },
+        {
+          "id": "asp_budu_zvonit",
+          "prompt": "I'll call every day",
+          "answer": "я буду звонить каждый день",
+          "accept": [
+            "буду звонить каждый день"
+          ],
+          "meaning": "impf. future: repeated",
+          "confusables": [
+            "asp_pozvonyu_zavtra"
+          ],
+          "example": "Я буду звонить тебе каждый день.",
+          "exampleMeaning": "I'll call you every day.",
+          "audio": "я буду звонить каждый день",
+          "cloze": "Я буду [звонить] тебе каждый день.",
+          "clozeOptions": [
+            "позвонить",
+            "звоню",
+            "звонил"
+          ],
+          "clozeMeaning": "I'll call you every day."
+        },
+        {
+          "id": "asp_my_kupim",
+          "prompt": "we'll buy a ticket",
+          "answer": "мы купим билет",
+          "meaning": "pf. future: купим",
+          "example": "Мы купим билет на вокзале.",
+          "exampleMeaning": "We'll buy a ticket at the station.",
+          "audio": "мы купим билет",
+          "cloze": "Мы [купим] билет на вокзале.",
+          "clozeOptions": [
+            "купят",
+            "куплю",
+            "купит"
+          ],
+          "clozeMeaning": "We'll buy a ticket at the station."
+        },
+        {
+          "id": "asp_ona_poymyot",
+          "prompt": "she will understand",
+          "answer": "она поймёт",
+          "accept": [
+            "она поймет"
+          ],
+          "meaning": "pf. future: поймёт",
+          "example": "Не волнуйся, она поймёт.",
+          "exampleMeaning": "Don't worry, she'll understand.",
+          "audio": "она поймёт",
+          "cloze": "Не волнуйся, она [поймёт].",
+          "clozeOptions": [
+            "поймут",
+            "пойму",
+            "понять"
+          ],
+          "clozeMeaning": "Don't worry, she'll understand."
+        },
+        {
+          "id": "asp_vy_pomozhete",
+          "prompt": "will you help? (formal)",
+          "answer": "вы поможете",
+          "meaning": "pf. future: поможете",
+          "example": "Вы мне поможете?",
+          "exampleMeaning": "Will you help me?",
+          "audio": "вы поможете",
+          "cloze": "Вы мне [поможете]?",
+          "clozeOptions": [
+            "поможет",
+            "помогу",
+            "помочь"
+          ],
+          "clozeMeaning": "Will you help me?"
+        },
+        {
+          "id": "asp_ya_sdelayu",
+          "prompt": "I'll do it",
+          "answer": "я сделаю это",
+          "accept": [
+            "сделаю это",
+            "я это сделаю",
+            "это сделаю"
+          ],
+          "meaning": "pf. future: сделаю",
+          "example": "Я сделаю это завтра.",
+          "exampleMeaning": "I'll do it tomorrow.",
+          "audio": "я сделаю это",
+          "cloze": "Я [сделаю] это завтра.",
+          "clozeOptions": [
+            "сделал",
+            "сделает",
+            "сделать"
+          ],
+          "clozeMeaning": "I'll do it tomorrow."
+        },
+        {
+          "id": "asp_ya_vozmu",
+          "prompt": "I'll take this one",
+          "answer": "я возьму это",
+          "accept": [
+            "возьму это",
+            "я это возьму",
+            "это возьму"
+          ],
+          "meaning": "pf. future: возьму",
+          "example": "Я возьму это, спасибо.",
+          "exampleMeaning": "I'll take this one, thank you.",
+          "audio": "я возьму это",
+          "cloze": "Я [возьму] это, спасибо.",
+          "clozeOptions": [
+            "возьмёт",
+            "возьмут",
+            "взять"
+          ],
+          "clozeMeaning": "I'll take this one, thank you."
+        },
+        {
+          "id": "asp_nachnyom",
+          "prompt": "we'll begin",
+          "answer": "мы начнём",
+          "accept": [
+            "мы начнем"
+          ],
+          "meaning": "pf. future: начнём",
+          "example": "Мы начнём урок в девять.",
+          "exampleMeaning": "We'll begin the lesson at nine.",
+          "audio": "мы начнём",
+          "cloze": "Мы [начнём] урок в девять.",
+          "clozeOptions": [
+            "начнут",
+            "начну",
+            "начал"
+          ],
+          "clozeMeaning": "We'll begin the lesson at nine."
+        }
+      ]
+    },
+    {
+      "id": "asp_markers",
+      "title": "Time Words & Aspect",
+      "description": "Always, often, suddenly, already: signals for aspect. (A2)",
+      "xpPerCard": 42,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "asp_vsegda_chitaet",
+          "prompt": "he always reads",
+          "answer": "он всегда читает",
+          "meaning": "всегда → impf.",
+          "example": "Он всегда читает перед сном.",
+          "exampleMeaning": "He always reads before bed.",
+          "audio": "он всегда читает",
+          "cloze": "Он всегда [читает] перед сном.",
+          "clozeOptions": [
+            "прочитал",
+            "читаю",
+            "читают"
+          ],
+          "clozeMeaning": "He always reads before bed."
+        },
+        {
+          "id": "asp_chasto_zvonila",
+          "prompt": "she often called",
+          "answer": "она часто звонила",
+          "meaning": "часто → impf.",
+          "example": "Раньше она часто звонила.",
+          "exampleMeaning": "She used to call often.",
+          "audio": "она часто звонила",
+          "cloze": "Раньше она часто [звонила].",
+          "clozeOptions": [
+            "позвонила",
+            "звонил",
+            "звонит"
+          ],
+          "clozeMeaning": "She used to call often."
+        },
+        {
+          "id": "asp_vdrug_ponyal",
+          "prompt": "he suddenly understood",
+          "answer": "он вдруг понял",
+          "meaning": "вдруг → pf.",
+          "example": "И вдруг он всё понял.",
+          "exampleMeaning": "And suddenly he understood everything.",
+          "audio": "он вдруг понял",
+          "cloze": "И вдруг он всё [понял].",
+          "clozeOptions": [
+            "понимал",
+            "поняла",
+            "понимает"
+          ],
+          "clozeMeaning": "And suddenly he understood everything."
+        },
+        {
+          "id": "asp_uzhe_sdelala",
+          "prompt": "she has already done it",
+          "answer": "она уже сделала",
+          "meaning": "уже + result → pf.",
+          "example": "Она уже сделала домашнее задание.",
+          "exampleMeaning": "She's already done her homework.",
+          "audio": "она уже сделала",
+          "cloze": "Она уже [сделала] домашнее задание.",
+          "clozeOptions": [
+            "сделал",
+            "сделает",
+            "сделать"
+          ],
+          "clozeMeaning": "She's already done her homework."
+        },
+        {
+          "id": "asp_nakonets_kupili",
+          "prompt": "we finally bought",
+          "answer": "мы наконец купили",
+          "meaning": "наконец → pf.",
+          "example": "Мы наконец купили квартиру.",
+          "exampleMeaning": "We finally bought a flat.",
+          "audio": "мы наконец купили",
+          "cloze": "Мы наконец [купили] квартиру.",
+          "clozeOptions": [
+            "покупали",
+            "купил",
+            "купила"
+          ],
+          "clozeMeaning": "We finally bought a flat."
+        },
+        {
+          "id": "asp_obychno_zavtrakayu",
+          "prompt": "I usually have breakfast",
+          "answer": "я обычно завтракаю",
+          "accept": [
+            "обычно завтракаю"
+          ],
+          "meaning": "обычно → impf.",
+          "example": "Я обычно завтракаю в восемь.",
+          "exampleMeaning": "I usually have breakfast at eight.",
+          "audio": "я обычно завтракаю",
+          "cloze": "Я обычно [завтракаю] в восемь.",
+          "clozeOptions": [
+            "позавтракаю",
+            "завтракает",
+            "завтракают"
+          ],
+          "clozeMeaning": "I usually have breakfast at eight."
+        },
+        {
+          "id": "asp_chital_chas",
+          "prompt": "he read for an hour",
+          "answer": "он читал час",
+          "meaning": "duration → impf.",
+          "confusables": [
+            "asp_prochital_za_chas"
+          ],
+          "example": "Он читал час, потом спал.",
+          "exampleMeaning": "He read for an hour, then slept.",
+          "audio": "он читал час",
+          "cloze": "Он [читал] час, потом спал.",
+          "clozeOptions": [
+            "прочитал",
+            "читала",
+            "читает"
+          ],
+          "clozeMeaning": "He read for an hour, then slept."
+        },
+        {
+          "id": "asp_prochital_za_chas",
+          "prompt": "he read the book in an hour",
+          "answer": "он прочитал книгу за час",
+          "meaning": "за + time → pf.",
+          "confusables": [
+            "asp_chital_chas"
+          ],
+          "example": "Он прочитал книгу за час.",
+          "exampleMeaning": "He read the book in an hour.",
+          "audio": "он прочитал книгу за час",
+          "cloze": "Он [прочитал] книгу за час.",
+          "clozeOptions": [
+            "читал",
+            "прочитала",
+            "прочитали"
+          ],
+          "clozeMeaning": "He read the book in an hour."
+        },
+        {
+          "id": "asp_nachal_rabotat",
+          "prompt": "he started working",
+          "answer": "он начал работать",
+          "meaning": "начать + impf. infinitive",
+          "example": "Он начал работать в девять.",
+          "exampleMeaning": "He started working at nine.",
+          "audio": "он начал работать",
+          "cloze": "Он начал [работать] в девять.",
+          "clozeOptions": [
+            "поработать",
+            "работает",
+            "работал"
+          ],
+          "clozeMeaning": "He started working at nine."
+        },
+        {
+          "id": "asp_zakonchil_chitat",
+          "prompt": "he finished reading",
+          "answer": "он закончил читать",
+          "meaning": "закончить + impf. infinitive",
+          "example": "Он закончил читать и выключил свет.",
+          "exampleMeaning": "He finished reading and turned off the light.",
+          "audio": "он закончил читать",
+          "cloze": "Он закончил [читать] и выключил свет.",
+          "clozeOptions": [
+            "прочитать",
+            "читает",
+            "читал"
+          ],
+          "clozeMeaning": "He finished reading and turned off the light."
+        }
+      ]
+    },
+    {
+      "id": "asp_imperative",
+      "title": "Aspect in Commands",
+      "description": "Perfective for one-off requests, imperfective for invitations and 'don't'. (A2)",
+      "xpPerCard": 46,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "arcology"
+      ],
+      "cards": [
+        {
+          "id": "asp_napishite",
+          "prompt": "write it down (formal)",
+          "answer": "напишите",
+          "meaning": "pf.: a specific request",
+          "confusables": [
+            "asp_pishite"
+          ],
+          "example": "Напишите, пожалуйста, ваш адрес.",
+          "exampleMeaning": "Please write down your address.",
+          "audio": "напишите",
+          "cloze": "[Напишите], пожалуйста, ваш адрес.",
+          "clozeOptions": [
+            "Напишет",
+            "Написал",
+            "Напишу"
+          ],
+          "clozeMeaning": "Please write down your address."
+        },
+        {
+          "id": "asp_pishite",
+          "prompt": "go on writing (formal)",
+          "answer": "пишите",
+          "meaning": "impf.: start or continue",
+          "confusables": [
+            "asp_napishite"
+          ],
+          "example": "Пишите, я слушаю.",
+          "exampleMeaning": "Go ahead and write, I'm listening.",
+          "audio": "пишите",
+          "cloze": "[Пишите], я слушаю.",
+          "clozeOptions": [
+            "Пишет",
+            "Писал",
+            "Пишу"
+          ],
+          "clozeMeaning": "Go ahead and write, I'm listening."
+        },
+        {
+          "id": "asp_pozvonite_zavtra",
+          "prompt": "call me tomorrow (formal)",
+          "answer": "позвоните мне завтра",
+          "accept": [
+            "позвоните завтра мне"
+          ],
+          "meaning": "pf.: one call",
+          "confusables": [
+            "asp_ne_zvonite"
+          ],
+          "example": "Позвоните мне завтра утром.",
+          "exampleMeaning": "Call me tomorrow morning.",
+          "audio": "позвоните мне завтра",
+          "cloze": "[Позвоните] мне завтра утром.",
+          "clozeOptions": [
+            "Позвонит",
+            "Позвонил",
+            "Позвоню"
+          ],
+          "clozeMeaning": "Call me tomorrow morning."
+        },
+        {
+          "id": "asp_ne_zvonite",
+          "prompt": "don't call (formal)",
+          "answer": "не звоните",
+          "meaning": "не + impf.: prohibition",
+          "confusables": [
+            "asp_pozvonite_zavtra"
+          ],
+          "example": "Не звоните мне после десяти.",
+          "exampleMeaning": "Don't call me after ten.",
+          "audio": "не звоните",
+          "cloze": "Не [звоните] мне после десяти.",
+          "clozeOptions": [
+            "позвоните",
+            "звонит",
+            "звонил"
+          ],
+          "clozeMeaning": "Don't call me after ten."
+        },
+        {
+          "id": "asp_vozmite",
+          "prompt": "take it (formal)",
+          "answer": "возьмите",
+          "meaning": "pf.: one action",
+          "example": "Возьмите, пожалуйста.",
+          "exampleMeaning": "Here you are, take it.",
+          "audio": "возьмите",
+          "cloze": "[Возьмите], пожалуйста.",
+          "clozeOptions": [
+            "Возьмёт",
+            "Взял",
+            "Возьму"
+          ],
+          "clozeMeaning": "Here you are, take it."
+        },
+        {
+          "id": "asp_prochitayte_tekst",
+          "prompt": "read this text (formal)",
+          "answer": "прочитайте этот текст",
+          "meaning": "pf.: read to the end",
+          "example": "Прочитайте этот текст дома.",
+          "exampleMeaning": "Read this text at home.",
+          "audio": "прочитайте этот текст",
+          "cloze": "[Прочитайте] этот текст дома.",
+          "clozeOptions": [
+            "Прочитает",
+            "Прочитал",
+            "Прочитаю"
+          ],
+          "clozeMeaning": "Read this text at home."
+        },
+        {
+          "id": "asp_ne_zabudte",
+          "prompt": "don't forget (formal)",
+          "answer": "не забудьте",
+          "meaning": "не + pf.: warning",
+          "example": "Не забудьте паспорт!",
+          "exampleMeaning": "Don't forget your passport!",
+          "audio": "не забудьте",
+          "cloze": "Не [забудьте] паспорт!",
+          "clozeOptions": [
+            "забудет",
+            "забыл",
+            "забуду"
+          ],
+          "clozeMeaning": "Don't forget your passport!"
+        },
+        {
+          "id": "asp_ne_opazdyvayte",
+          "prompt": "don't be late (formal)",
+          "answer": "не опаздывайте",
+          "meaning": "не + impf.: prohibition",
+          "example": "Не опаздывайте на урок.",
+          "exampleMeaning": "Don't be late for class.",
+          "audio": "не опаздывайте",
+          "cloze": "Не [опаздывайте] на урок.",
+          "clozeOptions": [
+            "опаздывает",
+            "опаздывал",
+            "опаздываю"
+          ],
+          "clozeMeaning": "Don't be late for class."
+        },
+        {
+          "id": "asp_kupi_moloko",
+          "prompt": "buy some milk (informal)",
+          "answer": "купи молоко",
+          "meaning": "pf.: one purchase",
+          "confusables": [
+            "asp_ne_pokupay"
+          ],
+          "example": "Купи молоко, пожалуйста.",
+          "exampleMeaning": "Buy some milk, please.",
+          "audio": "купи молоко",
+          "cloze": "[Купи] молоко, пожалуйста.",
+          "clozeOptions": [
+            "Купит",
+            "Купил",
+            "Куплю"
+          ],
+          "clozeMeaning": "Buy some milk, please."
+        },
+        {
+          "id": "asp_ne_pokupay",
+          "prompt": "don't buy it (informal)",
+          "answer": "не покупай",
+          "meaning": "не + impf.",
+          "confusables": [
+            "asp_kupi_moloko"
+          ],
+          "example": "Не покупай это, это дорого.",
+          "exampleMeaning": "Don't buy it, it's expensive.",
+          "audio": "не покупай",
+          "cloze": "Не [покупай] это, это дорого.",
+          "clozeOptions": [
+            "купи",
+            "покупает",
+            "покупал"
+          ],
+          "clozeMeaning": "Don't buy it, it's expensive."
+        }
+      ]
+    },
+    {
+      "id": "rb2_aspect_nuance",
+      "title": "Aspect and Negation",
+      "description": "Не надо звонить, нельзя открыть. (B2)",
+      "xpPerCard": 19,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rb2_ne_nado_zvonit",
+          "prompt": "don't call; there's no need to call",
+          "answer": "не надо звонить",
+          "audio": "не надо звонить",
+          "meaning": "не надо + imperfective",
+          "example": "Не надо звонить, я сам приду.",
+          "exampleMeaning": "No need to call, I'll come myself.",
+          "cloze": "Не надо [звонить], я сам приду.",
+          "clozeOptions": [
+            "позвонить",
+            "звонил"
+          ],
+          "clozeMeaning": "No need to call, I'll come myself."
+        },
+        {
+          "id": "rb2_nelzya_otkryt",
+          "prompt": "it can't be opened",
+          "answer": "нельзя открыть",
+          "audio": "нельзя открыть",
+          "meaning": "нельзя + perfective: impossible",
+          "example": "Окно нельзя открыть, оно сломано.",
+          "exampleMeaning": "The window can't be opened, it's broken.",
+          "cloze": "Окно нельзя [открыть], оно сломано.",
+          "clozeOptions": [
+            "открывать",
+            "открыл"
+          ],
+          "clozeMeaning": "The window can't be opened, it's broken."
+        },
+        {
+          "id": "rb2_nelzya_otkryvat",
+          "prompt": "you mustn't open",
+          "answer": "нельзя открывать",
+          "audio": "нельзя открывать",
+          "meaning": "нельзя + imperfective: forbidden",
+          "example": "Эту дверь нельзя открывать.",
+          "exampleMeaning": "You mustn't open this door.",
+          "cloze": "Эту дверь нельзя [открывать].",
+          "clozeOptions": [
+            "открыть",
+            "открыл"
+          ],
+          "clozeMeaning": "You mustn't open this door."
+        },
+        {
+          "id": "rb2_ne_zabud",
+          "prompt": "don't forget",
+          "answer": "не забудь",
+          "audio": "не забудь",
+          "meaning": "warnings use the perfective",
+          "example": "Не забудь ключи!",
+          "exampleMeaning": "Don't forget your keys!",
+          "cloze": "Не [забудь] ключи!",
+          "clozeOptions": [
+            "забывай",
+            "забыл"
+          ],
+          "clozeMeaning": "Don't forget your keys!"
+        },
+        {
+          "id": "rb2_ty_chital",
+          "prompt": "have you read this book?",
+          "answer": "ты читал эту книгу",
+          "audio": "ты читал эту книгу",
+          "meaning": "imperfective past: did it ever happen?",
+          "example": "Ты читал эту книгу?",
+          "exampleMeaning": "Have you read this book?",
+          "cloze": "Ты [читал] эту книгу?",
+          "clozeOptions": [
+            "прочитаешь",
+            "читаешь"
+          ],
+          "clozeMeaning": "Have you read this book?"
+        },
+        {
+          "id": "rb2_kto_otkryval",
+          "prompt": "who opened the window (earlier)?",
+          "answer": "кто открывал окно",
+          "audio": "кто открывал окно",
+          "meaning": "opened and closed again: imperfective",
+          "example": "Кто открывал окно? Здесь холодно.",
+          "exampleMeaning": "Who's had the window open? It's cold in here.",
+          "cloze": "Кто [открывал] окно? Здесь холодно.",
+          "clozeOptions": [
+            "открыл",
+            "откроет"
+          ],
+          "clozeMeaning": "Who's had the window open? It's cold in here."
+        }
+      ]
+    }
+  ]
+}

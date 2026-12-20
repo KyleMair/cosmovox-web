@@ -1,0 +1,919 @@
+{
+  "id": "vocab_c1",
+  "name": "Advanced Vocabulary",
+  "concept": "Abstract words, idioms and proverbs (C1)",
+  "description": "The words of essays and sharp conversation: abstract nouns, four-character idioms, proverbs, body idioms and subtle feelings.",
+  "icon": "book",
+  "color": "#1A6B5C",
+  "requires": {
+    "vocab_b2": 15
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Erudite",
+      "label": "Title: Erudite"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Polyglot",
+      "label": "Title: Polyglot"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Lexicon",
+      "label": "Title: Master of the Lexicon"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "jv5_abstract",
+      "title": "Abstract Nouns",
+      "description": "がいねん, けいこう, はいけい. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jv5_gainen",
+          "prompt": "がいねん",
+          "answer": "concept",
+          "written": [
+            "概念"
+          ]
+        },
+        {
+          "id": "jv5_keikou",
+          "prompt": "けいこう",
+          "answer": "tendency; trend",
+          "written": [
+            "傾向"
+          ]
+        },
+        {
+          "id": "jv5_kanousei",
+          "prompt": "かのうせい",
+          "answer": "possibility",
+          "written": [
+            "可能性"
+          ]
+        },
+        {
+          "id": "jv5_hitsuyousei",
+          "prompt": "ひつようせい",
+          "answer": "necessity",
+          "written": [
+            "必要性"
+          ]
+        },
+        {
+          "id": "jv5_kakusa",
+          "prompt": "かくさ",
+          "answer": "gap; inequality",
+          "written": [
+            "格差"
+          ]
+        },
+        {
+          "id": "jv5_houshin",
+          "prompt": "ほうしん",
+          "answer": "policy; course of action",
+          "written": [
+            "方針"
+          ]
+        },
+        {
+          "id": "jv5_shisei",
+          "prompt": "しせい",
+          "answer": "stance; attitude",
+          "written": [
+            "姿勢"
+          ]
+        },
+        {
+          "id": "jv5_haikei",
+          "prompt": "はいけい",
+          "answer": "background",
+          "written": [
+            "背景"
+          ]
+        },
+        {
+          "id": "jv5_youso",
+          "prompt": "ようそ",
+          "answer": "element; factor",
+          "written": [
+            "要素"
+          ]
+        },
+        {
+          "id": "jv5_honshitsu",
+          "prompt": "ほんしつ",
+          "answer": "essence",
+          "written": [
+            "本質"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv5_verbs",
+      "title": "Precise Verbs",
+      "description": "もたらす, うながす, みなおす. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "jv5_motarasu",
+          "prompt": "もたらす",
+          "answer": "to bring about"
+        },
+        {
+          "id": "jv5_unagasu",
+          "prompt": "うながす",
+          "answer": "to urge; to encourage",
+          "written": [
+            "促す"
+          ]
+        },
+        {
+          "id": "jv5_oginau",
+          "prompt": "おぎなう",
+          "answer": "to make up for",
+          "written": [
+            "補う"
+          ]
+        },
+        {
+          "id": "jv5_fukumu",
+          "prompt": "ふくむ",
+          "answer": "to include",
+          "written": [
+            "含む"
+          ]
+        },
+        {
+          "id": "jv5_oyobosu",
+          "prompt": "およぼす",
+          "answer": "to exert (an influence)",
+          "written": [
+            "及ぼす"
+          ]
+        },
+        {
+          "id": "jv5_sasaeru",
+          "prompt": "ささえる",
+          "answer": "to support",
+          "written": [
+            "支える"
+          ]
+        },
+        {
+          "id": "jv5_minaosu",
+          "prompt": "みなおす",
+          "answer": "to reconsider",
+          "written": [
+            "見直す"
+          ]
+        },
+        {
+          "id": "jv5_tamotsu",
+          "prompt": "たもつ",
+          "answer": "to maintain",
+          "written": [
+            "保つ"
+          ]
+        },
+        {
+          "id": "jv5_tomonau",
+          "prompt": "ともなう",
+          "answer": "to accompany; to entail",
+          "written": [
+            "伴う"
+          ]
+        },
+        {
+          "id": "jv5_yudaneru",
+          "prompt": "ゆだねる",
+          "answer": "to entrust",
+          "written": [
+            "委ねる"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv5_adj",
+      "title": "Sharp Adjectives",
+      "description": "あいまい, しんこく, ふかけつ. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jv5_aimai",
+          "prompt": "あいまい",
+          "answer": "ambiguous",
+          "written": [
+            "曖昧"
+          ]
+        },
+        {
+          "id": "jv5_kencho",
+          "prompt": "けんちょ",
+          "answer": "remarkable; marked",
+          "written": [
+            "顕著"
+          ]
+        },
+        {
+          "id": "jv5_shinkoku",
+          "prompt": "しんこく",
+          "answer": "serious; grave",
+          "written": [
+            "深刻"
+          ]
+        },
+        {
+          "id": "jv5_yuueki",
+          "prompt": "ゆうえき",
+          "answer": "beneficial",
+          "written": [
+            "有益"
+          ]
+        },
+        {
+          "id": "jv5_datou",
+          "prompt": "だとう",
+          "answer": "reasonable; valid",
+          "written": [
+            "妥当"
+          ]
+        },
+        {
+          "id": "jv5_fukaketsu",
+          "prompt": "ふかけつ",
+          "answer": "indispensable",
+          "written": [
+            "不可欠"
+          ]
+        },
+        {
+          "id": "jv5_kakujitsu",
+          "prompt": "かくじつ",
+          "answer": "certain; reliable",
+          "written": [
+            "確実"
+          ]
+        },
+        {
+          "id": "jv5_bimyou",
+          "prompt": "びみょう",
+          "answer": "subtle; iffy",
+          "written": [
+            "微妙"
+          ]
+        },
+        {
+          "id": "jv5_kichou",
+          "prompt": "きちょう",
+          "answer": "precious; valuable",
+          "written": [
+            "貴重"
+          ]
+        },
+        {
+          "id": "jv5_bakuzen",
+          "prompt": "ばくぜん",
+          "answer": "vague; hazy",
+          "written": [
+            "漠然"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv5_yoji",
+      "title": "Four-Character Idioms",
+      "description": "いっせきにちょう, いちごいちえ. (C1)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jv5_isseki",
+          "prompt": "いっせきにちょう",
+          "answer": "two birds with one stone",
+          "written": [
+            "一石二鳥"
+          ]
+        },
+        {
+          "id": "jv5_ichigo",
+          "prompt": "いちごいちえ",
+          "answer": "a once-in-a-lifetime encounter",
+          "written": [
+            "一期一会"
+          ]
+        },
+        {
+          "id": "jv5_jigou",
+          "prompt": "じごうじとく",
+          "answer": "you reap what you sow",
+          "written": [
+            "自業自得"
+          ]
+        },
+        {
+          "id": "jv5_isshou",
+          "prompt": "いっしょうけんめい",
+          "answer": "with all your might",
+          "written": [
+            "一生懸命"
+          ]
+        },
+        {
+          "id": "jv5_nanakorobi",
+          "prompt": "ななころびやおき",
+          "answer": "fall seven times, get up eight",
+          "written": [
+            "七転び八起き"
+          ]
+        },
+        {
+          "id": "jv5_juunin",
+          "prompt": "じゅうにんといろ",
+          "answer": "to each their own",
+          "written": [
+            "十人十色"
+          ]
+        },
+        {
+          "id": "jv5_yudan",
+          "prompt": "ゆだんたいてき",
+          "answer": "carelessness is the great enemy",
+          "written": [
+            "油断大敵"
+          ]
+        },
+        {
+          "id": "jv5_ishin",
+          "prompt": "いしんでんしん",
+          "answer": "unspoken understanding",
+          "written": [
+            "以心伝心"
+          ]
+        },
+        {
+          "id": "jv5_zettai",
+          "prompt": "ぜったいぜつめい",
+          "answer": "a desperate situation",
+          "written": [
+            "絶体絶命"
+          ]
+        },
+        {
+          "id": "jv5_gori",
+          "prompt": "ごりむちゅう",
+          "answer": "completely at a loss",
+          "written": [
+            "五里霧中"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv5_proverbs",
+      "title": "Proverbs",
+      "description": "さるもきからおちる. (C1)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jv5_saru",
+          "prompt": "さるもきからおちる",
+          "answer": "even monkeys fall from trees",
+          "written": [
+            "猿も木から落ちる"
+          ]
+        },
+        {
+          "id": "jv5_chiri",
+          "prompt": "ちりもつもればやまとなる",
+          "answer": "every little bit adds up",
+          "written": [
+            "塵も積もれば山となる"
+          ]
+        },
+        {
+          "id": "jv5_isogaba",
+          "prompt": "いそがばまわれ",
+          "answer": "more haste, less speed",
+          "written": [
+            "急がば回れ"
+          ]
+        },
+        {
+          "id": "jv5_hanayori",
+          "prompt": "はなよりだんご",
+          "answer": "substance over style",
+          "written": [
+            "花より団子"
+          ]
+        },
+        {
+          "id": "jv5_nekoni",
+          "prompt": "ねこにこばん",
+          "answer": "pearls before swine",
+          "written": [
+            "猫に小判"
+          ]
+        },
+        {
+          "id": "jv5_ishinoue",
+          "prompt": "いしのうえにもさんねん",
+          "answer": "perseverance pays off",
+          "written": [
+            "石の上にも三年"
+          ]
+        },
+        {
+          "id": "jv5_usomo",
+          "prompt": "うそもほうべん",
+          "answer": "a white lie can be useful",
+          "written": [
+            "嘘も方便"
+          ]
+        },
+        {
+          "id": "jv5_nouaru",
+          "prompt": "のうあるたかはつめをかくす",
+          "answer": "still waters run deep",
+          "written": [
+            "能ある鷹は爪を隠す"
+          ]
+        },
+        {
+          "id": "jv5_kaeru",
+          "prompt": "かえるのこはかえる",
+          "answer": "like father, like son",
+          "written": [
+            "蛙の子は蛙"
+          ]
+        },
+        {
+          "id": "jv5_shiranu",
+          "prompt": "しらぬがほとけ",
+          "answer": "ignorance is bliss",
+          "written": [
+            "知らぬが仏"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv5_body",
+      "title": "Body Idioms",
+      "description": "かおがひろい, めがない. (C1)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jv5_kao",
+          "prompt": "かおがひろい",
+          "answer": "well-connected",
+          "written": [
+            "顔が広い"
+          ]
+        },
+        {
+          "id": "jv5_atama",
+          "prompt": "あたまがかたい",
+          "answer": "inflexible; stubborn",
+          "written": [
+            "頭が固い"
+          ]
+        },
+        {
+          "id": "jv5_ude",
+          "prompt": "うでがいい",
+          "answer": "skilled",
+          "written": [
+            "腕がいい"
+          ]
+        },
+        {
+          "id": "jv5_mimi",
+          "prompt": "みみがいたい",
+          "answer": "it hits a nerve",
+          "written": [
+            "耳が痛い"
+          ]
+        },
+        {
+          "id": "jv5_hara",
+          "prompt": "はらがたつ",
+          "answer": "to be angry",
+          "written": [
+            "腹が立つ"
+          ]
+        },
+        {
+          "id": "jv5_kuchi",
+          "prompt": "くちがかるい",
+          "answer": "can't keep a secret",
+          "written": [
+            "口が軽い"
+          ]
+        },
+        {
+          "id": "jv5_me",
+          "prompt": "めがない",
+          "answer": "to have a weakness for",
+          "written": [
+            "目がない"
+          ]
+        },
+        {
+          "id": "jv5_te",
+          "prompt": "てがかかる",
+          "answer": "to need a lot of care",
+          "written": [
+            "手がかかる"
+          ]
+        },
+        {
+          "id": "jv5_ashi",
+          "prompt": "あしをひっぱる",
+          "answer": "to hold others back",
+          "written": [
+            "足を引っ張る"
+          ]
+        },
+        {
+          "id": "jv5_hana",
+          "prompt": "はながたかい",
+          "answer": "proud",
+          "written": [
+            "鼻が高い"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv5_politics",
+      "title": "Law and Politics",
+      "description": "かいかく, さいばん, はんけつ. (C1)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "jv5_kaikaku",
+          "prompt": "かいかく",
+          "answer": "reform",
+          "written": [
+            "改革"
+          ]
+        },
+        {
+          "id": "jv5_touhyou",
+          "prompt": "とうひょう",
+          "answer": "vote; voting",
+          "written": [
+            "投票"
+          ]
+        },
+        {
+          "id": "jv5_saiban",
+          "prompt": "さいばん",
+          "answer": "trial",
+          "written": [
+            "裁判"
+          ]
+        },
+        {
+          "id": "jv5_kensatsu",
+          "prompt": "けんさつ",
+          "answer": "the prosecution",
+          "written": [
+            "検察"
+          ]
+        },
+        {
+          "id": "jv5_hanketsu",
+          "prompt": "はんけつ",
+          "answer": "ruling; verdict",
+          "written": [
+            "判決"
+          ]
+        },
+        {
+          "id": "jv5_haishi",
+          "prompt": "はいし",
+          "answer": "abolition",
+          "written": [
+            "廃止"
+          ]
+        },
+        {
+          "id": "jv5_shikou",
+          "prompt": "しこう",
+          "answer": "coming into force",
+          "written": [
+            "施行"
+          ]
+        },
+        {
+          "id": "jv5_renritsu",
+          "prompt": "れんりつ",
+          "answer": "coalition",
+          "written": [
+            "連立"
+          ]
+        },
+        {
+          "id": "jv5_giin",
+          "prompt": "ぎいん",
+          "answer": "member of parliament",
+          "written": [
+            "議員"
+          ]
+        },
+        {
+          "id": "jv5_shuken",
+          "prompt": "しゅけん",
+          "answer": "sovereignty",
+          "written": [
+            "主権"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv5_feelings",
+      "title": "Subtle Feelings",
+      "description": "せつない, くやしい, きまずい. (C1)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jv5_setsunai",
+          "prompt": "せつない",
+          "answer": "heart-wrenching",
+          "written": [
+            "切ない"
+          ]
+        },
+        {
+          "id": "jv5_modokashii",
+          "prompt": "もどかしい",
+          "answer": "frustratingly slow"
+        },
+        {
+          "id": "jv5_munashii",
+          "prompt": "むなしい",
+          "answer": "empty; futile",
+          "written": [
+            "虚しい"
+          ]
+        },
+        {
+          "id": "jv5_kuyashii",
+          "prompt": "くやしい",
+          "answer": "galling; frustrated",
+          "written": [
+            "悔しい"
+          ]
+        },
+        {
+          "id": "jv5_itooshii",
+          "prompt": "いとおしい",
+          "answer": "dear; beloved",
+          "written": [
+            "愛おしい"
+          ]
+        },
+        {
+          "id": "jv5_ushirometai",
+          "prompt": "うしろめたい",
+          "answer": "guilty",
+          "written": [
+            "後ろめたい"
+          ]
+        },
+        {
+          "id": "jv5_kimazui",
+          "prompt": "きまずい",
+          "answer": "awkward",
+          "written": [
+            "気まずい"
+          ]
+        },
+        {
+          "id": "jv5_kokorobosoi",
+          "prompt": "こころぼそい",
+          "answer": "lonely; helpless",
+          "written": [
+            "心細い"
+          ]
+        },
+        {
+          "id": "jv5_sugasugashii",
+          "prompt": "すがすがしい",
+          "answer": "refreshing",
+          "written": [
+            "清々しい"
+          ]
+        },
+        {
+          "id": "jv5_monotarinai",
+          "prompt": "ものたりない",
+          "answer": "not quite enough",
+          "written": [
+            "物足りない"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv5_formal",
+      "title": "Formal Words",
+      "description": "およそ, ただちに, ゆえに. (C1)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jv5_oyoso",
+          "prompt": "およそ",
+          "answer": "approximately"
+        },
+        {
+          "id": "jv5_tadachini",
+          "prompt": "ただちに",
+          "answer": "immediately",
+          "written": [
+            "直ちに"
+          ]
+        },
+        {
+          "id": "jv5_izen",
+          "prompt": "いぜんとして",
+          "answer": "still; as before",
+          "written": [
+            "依然として"
+          ]
+        },
+        {
+          "id": "jv5_sudeni",
+          "prompt": "すでに",
+          "answer": "already",
+          "written": [
+            "既に"
+          ]
+        },
+        {
+          "id": "jv5_nao",
+          "prompt": "なお",
+          "answer": "furthermore; please note",
+          "written": [
+            "尚"
+          ]
+        },
+        {
+          "id": "jv5_katsu",
+          "prompt": "かつ",
+          "answer": "and also",
+          "written": [
+            "且つ"
+          ]
+        },
+        {
+          "id": "jv5_moshikuwa",
+          "prompt": "もしくは",
+          "answer": "or (formal)",
+          "written": [
+            "若しくは"
+          ]
+        },
+        {
+          "id": "jv5_narabini",
+          "prompt": "ならびに",
+          "answer": "as well as",
+          "written": [
+            "並びに"
+          ]
+        },
+        {
+          "id": "jv5_yueni",
+          "prompt": "ゆえに",
+          "answer": "therefore",
+          "written": [
+            "故に"
+          ]
+        },
+        {
+          "id": "jv5_ippou",
+          "prompt": "いっぽう",
+          "answer": "on the other hand",
+          "written": [
+            "一方"
+          ]
+        }
+      ]
+    }
+  ]
+}

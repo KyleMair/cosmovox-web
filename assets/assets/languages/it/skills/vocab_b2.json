@@ -1,0 +1,528 @@
+{
+  "id": "vocab_b2",
+  "name": "Precise Words",
+  "concept": "Economy, science, politics, health, idioms (B2)",
+  "description": "Vocabulary for discussions and the news, plus the idioms that make Italian colourful.",
+  "icon": "book",
+  "color": "#7E64C9",
+  "requires": {
+    "vocab_b1": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Wordsmith",
+      "label": "Title: Wordsmith"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Lexicographer",
+      "label": "Title: Lexicographer"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Nuance",
+      "label": "Title: Master of Nuance"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "iv4_economy",
+      "title": "Economy",
+      "description": "L'economia. (B2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "iv4_economia",
+          "prompt": "l'economia",
+          "answer": "the economy"
+        },
+        {
+          "id": "iv4_azienda",
+          "prompt": "l'azienda",
+          "answer": "the company"
+        },
+        {
+          "id": "iv4_fatturato",
+          "prompt": "il fatturato",
+          "answer": "the turnover"
+        },
+        {
+          "id": "iv4_guadagno",
+          "prompt": "il guadagno",
+          "answer": "the earnings"
+        },
+        {
+          "id": "iv4_perdita",
+          "prompt": "la perdita",
+          "answer": "the loss"
+        },
+        {
+          "id": "iv4_disoccupazione",
+          "prompt": "la disoccupazione",
+          "answer": "unemployment"
+        },
+        {
+          "id": "iv4_crescita",
+          "prompt": "la crescita",
+          "answer": "the growth"
+        },
+        {
+          "id": "iv4_aumento",
+          "prompt": "l'aumento dei prezzi",
+          "answer": "the price rise"
+        },
+        {
+          "id": "iv4_cliente",
+          "prompt": "il cliente",
+          "answer": "the customer"
+        },
+        {
+          "id": "iv4_contratto",
+          "prompt": "il contratto",
+          "answer": "the contract"
+        }
+      ]
+    },
+    {
+      "id": "iv4_science",
+      "title": "Science and Technology",
+      "description": "La scienza. (B2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "iv4_ricerca",
+          "prompt": "la ricerca",
+          "answer": "the research"
+        },
+        {
+          "id": "iv4_risultato",
+          "prompt": "il risultato",
+          "answer": "the result"
+        },
+        {
+          "id": "iv4_esperimento",
+          "prompt": "l'esperimento",
+          "answer": "the experiment"
+        },
+        {
+          "id": "iv4_scoperta",
+          "prompt": "la scoperta",
+          "answer": "the discovery"
+        },
+        {
+          "id": "iv4_invenzione",
+          "prompt": "l'invenzione",
+          "answer": "the invention"
+        },
+        {
+          "id": "iv4_sviluppo",
+          "prompt": "lo sviluppo",
+          "answer": "the development"
+        },
+        {
+          "id": "iv4_dati",
+          "prompt": "i dati",
+          "answer": "the data"
+        },
+        {
+          "id": "iv4_intelligenza",
+          "prompt": "l'intelligenza artificiale",
+          "answer": "artificial intelligence"
+        },
+        {
+          "id": "iv4_dimostrare",
+          "prompt": "dimostrare",
+          "answer": "to prove; to show"
+        },
+        {
+          "id": "iv4_analizzare",
+          "prompt": "analizzare",
+          "answer": "to analyse"
+        }
+      ]
+    },
+    {
+      "id": "iv4_politics",
+      "title": "Politics",
+      "description": "La politica. (B2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "iv4_governo",
+          "prompt": "il governo",
+          "answer": "the government"
+        },
+        {
+          "id": "iv4_elezioni",
+          "prompt": "le elezioni",
+          "answer": "the elections"
+        },
+        {
+          "id": "iv4_partito",
+          "prompt": "il partito",
+          "answer": "the (political) party"
+        },
+        {
+          "id": "iv4_legge",
+          "prompt": "la legge",
+          "answer": "the law"
+        },
+        {
+          "id": "iv4_sindaco",
+          "prompt": "il sindaco",
+          "answer": "the mayor"
+        },
+        {
+          "id": "iv4_parlamento",
+          "prompt": "il parlamento",
+          "answer": "the parliament"
+        },
+        {
+          "id": "iv4_democrazia",
+          "prompt": "la democrazia",
+          "answer": "democracy"
+        },
+        {
+          "id": "iv4_votare",
+          "prompt": "votare",
+          "answer": "to vote"
+        },
+        {
+          "id": "iv4_riforma",
+          "prompt": "la riforma",
+          "answer": "the reform"
+        },
+        {
+          "id": "iv4_provvedimento",
+          "prompt": "il provvedimento",
+          "answer": "the measure"
+        }
+      ]
+    },
+    {
+      "id": "iv4_health",
+      "title": "Health",
+      "description": "La salute. (B2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "iv4_salute",
+          "prompt": "la salute",
+          "answer": "health"
+        },
+        {
+          "id": "iv4_cura",
+          "prompt": "la cura",
+          "answer": "the treatment; the care"
+        },
+        {
+          "id": "iv4_intervento",
+          "prompt": "l'intervento",
+          "answer": "the operation"
+        },
+        {
+          "id": "iv4_ricetta_medica",
+          "prompt": "la ricetta medica",
+          "answer": "the prescription"
+        },
+        {
+          "id": "iv4_effetto",
+          "prompt": "l'effetto collaterale",
+          "answer": "the side effect"
+        },
+        {
+          "id": "iv4_vaccino",
+          "prompt": "il vaccino",
+          "answer": "the vaccine"
+        },
+        {
+          "id": "iv4_ferita",
+          "prompt": "la ferita",
+          "answer": "the wound"
+        },
+        {
+          "id": "iv4_pronto_soccorso",
+          "prompt": "il pronto soccorso",
+          "answer": "the A&E department"
+        },
+        {
+          "id": "iv4_guarire",
+          "prompt": "guarire",
+          "answer": "to recover; to heal"
+        },
+        {
+          "id": "iv4_prevenire",
+          "prompt": "prevenire",
+          "answer": "to prevent"
+        }
+      ]
+    },
+    {
+      "id": "iv4_idioms",
+      "title": "Idioms",
+      "description": "Modi di dire. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "iv4_in_bocca",
+          "prompt": "In bocca al lupo!",
+          "answer": "Good luck! (into the wolf's mouth)"
+        },
+        {
+          "id": "iv4_crepi",
+          "prompt": "Crepi!",
+          "answer": "Thanks! (reply to in bocca al lupo)"
+        },
+        {
+          "id": "iv4_acqua_in_bocca",
+          "prompt": "Acqua in bocca!",
+          "answer": "Mum's the word!"
+        },
+        {
+          "id": "iv4_costare_occhio",
+          "prompt": "costare un occhio della testa",
+          "answer": "to cost an arm and a leg"
+        },
+        {
+          "id": "iv4_avere_grilli",
+          "prompt": "avere grilli per la testa",
+          "answer": "to have strange ideas"
+        },
+        {
+          "id": "iv4_non_vedo_ora",
+          "prompt": "non vedo l'ora",
+          "answer": "I can't wait"
+        },
+        {
+          "id": "iv4_prendere_in_giro",
+          "prompt": "prendere in giro",
+          "answer": "to tease; to make fun of"
+        },
+        {
+          "id": "iv4_essere_al_verde",
+          "prompt": "essere al verde",
+          "answer": "to be broke"
+        },
+        {
+          "id": "iv4_ogni_morte",
+          "prompt": "ogni morte di papa",
+          "answer": "once in a blue moon"
+        },
+        {
+          "id": "iv4_tutto_fumo",
+          "prompt": "tutto fumo e niente arrosto",
+          "answer": "all talk and no action"
+        }
+      ]
+    },
+    {
+      "id": "iv4_abstract",
+      "title": "Abstract Words",
+      "description": "Concetti. (B2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "iv4_rapporto",
+          "prompt": "il rapporto",
+          "answer": "the relationship; the report"
+        },
+        {
+          "id": "iv4_requisito",
+          "prompt": "il requisito",
+          "answer": "the requirement"
+        },
+        {
+          "id": "iv4_conseguenza",
+          "prompt": "la conseguenza",
+          "answer": "the consequence"
+        },
+        {
+          "id": "iv4_causa",
+          "prompt": "la causa",
+          "answer": "the cause"
+        },
+        {
+          "id": "iv4_obiettivo",
+          "prompt": "l'obiettivo",
+          "answer": "the goal"
+        },
+        {
+          "id": "iv4_sfida",
+          "prompt": "la sfida",
+          "answer": "the challenge"
+        },
+        {
+          "id": "iv4_possibilita",
+          "prompt": "la possibilità",
+          "answer": "the possibility"
+        },
+        {
+          "id": "iv4_responsabilita",
+          "prompt": "la responsabilità",
+          "answer": "the responsibility"
+        },
+        {
+          "id": "iv4_decisione",
+          "prompt": "la decisione",
+          "answer": "the decision"
+        },
+        {
+          "id": "iv4_significato",
+          "prompt": "il significato",
+          "answer": "the meaning"
+        }
+      ]
+    },
+    {
+      "id": "iv4_gestures",
+      "title": "Everyday Expressions",
+      "description": "Espressioni. (B2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "iv4_boh",
+          "prompt": "Boh!",
+          "answer": "Dunno!"
+        },
+        {
+          "id": "iv4_magari_b2",
+          "prompt": "Magari!",
+          "answer": "I wish! If only!"
+        },
+        {
+          "id": "iv4_mica",
+          "prompt": "mica",
+          "answer": "not at all; hardly"
+        },
+        {
+          "id": "iv4_insomma",
+          "prompt": "insomma",
+          "answer": "so-so; in short"
+        },
+        {
+          "id": "iv4_figurati_b2",
+          "prompt": "Ma figurati!",
+          "answer": "Not at all! Of course not!"
+        },
+        {
+          "id": "iv4_ci_mancherebbe",
+          "prompt": "Ci mancherebbe!",
+          "answer": "Of course! That's the least I could do!"
+        },
+        {
+          "id": "iv4_che_palle",
+          "prompt": "Che noia!",
+          "answer": "How boring!"
+        },
+        {
+          "id": "iv4_meno_male",
+          "prompt": "Meno male!",
+          "answer": "Thank goodness!"
+        },
+        {
+          "id": "iv4_vabbe",
+          "prompt": "Vabbè.",
+          "answer": "Oh well. Fine."
+        },
+        {
+          "id": "iv4_basta",
+          "prompt": "Basta!",
+          "answer": "Enough!"
+        }
+      ]
+    }
+  ]
+}

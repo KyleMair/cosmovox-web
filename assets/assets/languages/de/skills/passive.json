@@ -1,0 +1,389 @@
+{
+  "id": "passive",
+  "name": "Passive",
+  "concept": "wird gemacht, wurde gebaut",
+  "description": "The passive puts the action first: werden + participle. Der Brief wird geschrieben. Das Haus wurde 1900 gebaut.",
+  "icon": "gear",
+  "color": "#6C757D",
+  "requires": {
+    "praeteritum": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Observer",
+      "label": "Title: Observer"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Reporter",
+      "label": "Title: Reporter"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Passive",
+      "label": "Title: Master of the Passive"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pas_present",
+      "title": "Present Passive",
+      "description": "wird + participle. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pas_wird_gebaut",
+          "prompt": "is being built",
+          "answer": "wird gebaut",
+          "audio": "wird gebaut",
+          "example": "Hier wird eine neue Schule gebaut.",
+          "exampleMeaning": "A new school is being built here.",
+          "cloze": "Hier [wird] eine neue Schule gebaut.",
+          "clozeOptions": [
+            "ist",
+            "hat"
+          ],
+          "clozeMeaning": "A new school is being built here."
+        },
+        {
+          "id": "pas_werden_verkauft",
+          "prompt": "are sold",
+          "answer": "werden verkauft",
+          "audio": "werden verkauft",
+          "example": "Hier werden Fahrräder verkauft.",
+          "exampleMeaning": "Bikes are sold here.",
+          "cloze": "Hier [werden] Fahrräder verkauft.",
+          "clozeOptions": [
+            "sind",
+            "wird"
+          ],
+          "clozeMeaning": "Bikes are sold here."
+        },
+        {
+          "id": "pas_wird_gesprochen",
+          "prompt": "is spoken",
+          "answer": "wird gesprochen",
+          "audio": "wird gesprochen",
+          "example": "In Österreich wird Deutsch gesprochen.",
+          "exampleMeaning": "German is spoken in Austria.",
+          "cloze": "In Österreich wird Deutsch [gesprochen].",
+          "clozeOptions": [
+            "gesprecht",
+            "sprechen"
+          ],
+          "clozeMeaning": "German is spoken in Austria."
+        },
+        {
+          "id": "pas_von",
+          "prompt": "by (an agent)",
+          "answer": "von",
+          "audio": "von",
+          "meaning": "passive + von: by whom",
+          "example": "Das Essen wird von meinem Vater gekocht.",
+          "exampleMeaning": "The food is cooked by my father.",
+          "cloze": "Das Essen wird [von] meinem Vater gekocht.",
+          "clozeOptions": [
+            "durch",
+            "mit"
+          ],
+          "clozeMeaning": "The food is cooked by my father."
+        },
+        {
+          "id": "pas_es_wird",
+          "prompt": "there is dancing",
+          "answer": "es wird getanzt",
+          "audio": "es wird getanzt",
+          "meaning": "impersonal passive",
+          "example": "Auf der Party wird viel getanzt.",
+          "exampleMeaning": "There's a lot of dancing at the party.",
+          "cloze": "Auf der Party wird viel [getanzt].",
+          "clozeOptions": [
+            "tanzen",
+            "tanzt"
+          ],
+          "clozeMeaning": "There's a lot of dancing at the party."
+        },
+        {
+          "id": "pas_zustand",
+          "prompt": "is closed (a state)",
+          "answer": "ist geschlossen",
+          "audio": "ist geschlossen",
+          "meaning": "sein + participle: the result",
+          "example": "Das Geschäft ist heute geschlossen.",
+          "exampleMeaning": "The shop is closed today.",
+          "cloze": "Das Geschäft [ist] heute geschlossen.",
+          "clozeOptions": [
+            "wird",
+            "hat"
+          ],
+          "clozeMeaning": "The shop is closed today."
+        }
+      ]
+    },
+    {
+      "id": "pas_past",
+      "title": "Past Passive",
+      "description": "wurde and ist … worden. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "pas_wurde_gebaut",
+          "prompt": "was built",
+          "answer": "wurde gebaut",
+          "audio": "wurde gebaut",
+          "meaning": "Präteritum: wurde + participle",
+          "example": "Das Schloss wurde 1850 gebaut.",
+          "exampleMeaning": "The castle was built in 1850.",
+          "cloze": "Das Schloss [wurde] 1850 gebaut.",
+          "clozeOptions": [
+            "wird",
+            "war"
+          ],
+          "clozeMeaning": "The castle was built in 1850."
+        },
+        {
+          "id": "pas_wurden_eingeladen",
+          "prompt": "were invited",
+          "answer": "wurden eingeladen",
+          "audio": "wurden eingeladen",
+          "example": "Alle Nachbarn wurden eingeladen.",
+          "exampleMeaning": "All the neighbours were invited.",
+          "cloze": "Alle Nachbarn [wurden] eingeladen.",
+          "clozeOptions": [
+            "waren",
+            "werden"
+          ],
+          "clozeMeaning": "All the neighbours were invited."
+        },
+        {
+          "id": "pas_worden",
+          "prompt": "has been (done)",
+          "answer": "ist … worden",
+          "audio": "ist … worden",
+          "meaning": "Perfekt passive: worden, not geworden",
+          "example": "Das Auto ist repariert worden.",
+          "exampleMeaning": "The car has been repaired.",
+          "cloze": "Das Auto ist repariert [worden].",
+          "clozeOptions": [
+            "geworden",
+            "wurde"
+          ],
+          "clozeMeaning": "The car has been repaired."
+        },
+        {
+          "id": "pas_erfunden",
+          "prompt": "was invented",
+          "answer": "wurde erfunden",
+          "audio": "wurde erfunden",
+          "example": "Der Buchdruck wurde in Mainz erfunden.",
+          "exampleMeaning": "Printing was invented in Mainz.",
+          "cloze": "Der Buchdruck wurde in Mainz [erfunden].",
+          "clozeOptions": [
+            "erfand",
+            "erfinden"
+          ],
+          "clozeMeaning": "Printing was invented in Mainz."
+        },
+        {
+          "id": "pas_geboren",
+          "prompt": "was born",
+          "answer": "wurde geboren",
+          "audio": "wurde geboren",
+          "meaning": "for the dead: wurde geboren; the living: bin geboren",
+          "example": "Goethe wurde 1749 geboren.",
+          "exampleMeaning": "Goethe was born in 1749.",
+          "cloze": "Goethe [wurde] 1749 geboren.",
+          "clozeOptions": [
+            "ist",
+            "hat"
+          ],
+          "clozeMeaning": "Goethe was born in 1749."
+        },
+        {
+          "id": "pas_verletzt",
+          "prompt": "was injured",
+          "answer": "wurde verletzt",
+          "audio": "wurde verletzt",
+          "example": "Bei dem Unfall wurde niemand verletzt.",
+          "exampleMeaning": "No one was injured in the accident.",
+          "cloze": "Bei dem Unfall wurde niemand [verletzt].",
+          "clozeOptions": [
+            "verletzen",
+            "verletzte"
+          ],
+          "clozeMeaning": "No one was injured in the accident."
+        }
+      ]
+    },
+    {
+      "id": "pas_modal",
+      "title": "Passive with Modals",
+      "description": "muss gemacht werden. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pas_muss_werden",
+          "prompt": "must be repaired",
+          "answer": "muss repariert werden",
+          "audio": "muss repariert werden",
+          "meaning": "modal + participle + werden",
+          "example": "Die Heizung muss repariert werden.",
+          "exampleMeaning": "The heating must be repaired.",
+          "cloze": "Die Heizung muss repariert [werden].",
+          "clozeOptions": [
+            "wird",
+            "worden"
+          ],
+          "clozeMeaning": "The heating must be repaired."
+        },
+        {
+          "id": "pas_kann_werden",
+          "prompt": "can be paid",
+          "answer": "kann bezahlt werden",
+          "audio": "kann bezahlt werden",
+          "example": "Die Rechnung kann online bezahlt werden.",
+          "exampleMeaning": "The bill can be paid online.",
+          "cloze": "Die Rechnung [kann] online bezahlt werden.",
+          "clozeOptions": [
+            "wird",
+            "ist"
+          ],
+          "clozeMeaning": "The bill can be paid online."
+        },
+        {
+          "id": "pas_darf_nicht",
+          "prompt": "smoking is not allowed",
+          "answer": "darf nicht geraucht werden",
+          "audio": "darf nicht geraucht werden",
+          "example": "Hier darf nicht geraucht werden.",
+          "exampleMeaning": "Smoking is not allowed here.",
+          "cloze": "Hier [darf] nicht geraucht werden.",
+          "clozeOptions": [
+            "muss",
+            "soll"
+          ],
+          "clozeMeaning": "Smoking is not allowed here."
+        },
+        {
+          "id": "pas_sollte",
+          "prompt": "should be checked",
+          "answer": "sollte geprüft werden",
+          "audio": "sollte geprüft werden",
+          "example": "Der Vertrag sollte genau geprüft werden.",
+          "exampleMeaning": "The contract should be checked carefully.",
+          "cloze": "Der Vertrag [sollte] genau geprüft werden.",
+          "clozeOptions": [
+            "wurde",
+            "würde"
+          ],
+          "clozeMeaning": "The contract should be checked carefully."
+        },
+        {
+          "id": "pas_laesst_sich",
+          "prompt": "can be (done)",
+          "answer": "lässt sich",
+          "audio": "lässt sich",
+          "meaning": "sich lassen: a passive alternative",
+          "example": "Das Problem lässt sich leicht lösen.",
+          "exampleMeaning": "The problem can easily be solved.",
+          "cloze": "Das Problem [lässt] sich leicht lösen.",
+          "clozeOptions": [
+            "ist",
+            "wird"
+          ],
+          "clozeMeaning": "The problem can easily be solved."
+        },
+        {
+          "id": "pas_ist_zu",
+          "prompt": "is to be; must be",
+          "answer": "ist zu",
+          "audio": "ist zu",
+          "meaning": "sein + zu + infinitive",
+          "example": "Der Antrag ist bis Montag abzugeben.",
+          "exampleMeaning": "The application must be handed in by Monday.",
+          "cloze": "Der Antrag [ist] bis Montag abzugeben.",
+          "clozeOptions": [
+            "wird",
+            "hat"
+          ],
+          "clozeMeaning": "The application must be handed in by Monday."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,396 @@
+{
+  "id": "articles",
+  "name": "Articles",
+  "concept": "o, a, os, as, um, uma and contractions",
+  "description": "The article matches gender and number, and merges with de and em: do, da, no, na.",
+  "icon": "cube",
+  "color": "#E07A5F",
+  "requires": {
+    "lexicon": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Sorter",
+      "label": "Title: Sorter"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Gender Guesser",
+      "label": "Title: Gender Guesser"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Articles",
+      "label": "Title: Master of Articles"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "art_def",
+      "title": "o, a, os, as",
+      "description": "The definite article. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "art_o_gato",
+          "prompt": "the cat",
+          "answer": "o gato",
+          "audio": "o gato",
+          "meaning": "masculine: o",
+          "example": "O gato dorme.",
+          "exampleMeaning": "The cat is sleeping.",
+          "cloze": "[O] gato dorme.",
+          "clozeOptions": [
+            "A",
+            "Os"
+          ],
+          "clozeMeaning": "The cat is sleeping."
+        },
+        {
+          "id": "art_a_menina",
+          "prompt": "the girl",
+          "answer": "a menina",
+          "audio": "a menina",
+          "meaning": "feminine: a",
+          "example": "A menina canta.",
+          "exampleMeaning": "The girl is singing.",
+          "cloze": "[A] menina canta.",
+          "clozeOptions": [
+            "O",
+            "As"
+          ],
+          "clozeMeaning": "The girl is singing."
+        },
+        {
+          "id": "art_os_livros",
+          "prompt": "the books",
+          "answer": "os livros",
+          "audio": "os livros",
+          "meaning": "plural: os, as + -s",
+          "example": "Os livros são novos.",
+          "exampleMeaning": "The books are new.",
+          "cloze": "[Os] livros são novos.",
+          "clozeOptions": [
+            "As",
+            "O"
+          ],
+          "clozeMeaning": "The books are new."
+        },
+        {
+          "id": "art_as_casas",
+          "prompt": "the houses",
+          "answer": "as casas",
+          "audio": "as casas",
+          "example": "As casas são grandes.",
+          "exampleMeaning": "The houses are big.",
+          "cloze": "[As] casas são grandes.",
+          "clozeOptions": [
+            "Os",
+            "A"
+          ],
+          "clozeMeaning": "The houses are big."
+        },
+        {
+          "id": "art_o_problema",
+          "prompt": "the problem",
+          "answer": "o problema",
+          "audio": "o problema",
+          "meaning": "-ma words are often masculine",
+          "example": "O problema é sério.",
+          "exampleMeaning": "The problem is serious.",
+          "cloze": "[O] problema é sério.",
+          "clozeOptions": [
+            "A",
+            "Um"
+          ],
+          "clozeMeaning": "The problem is serious."
+        },
+        {
+          "id": "art_a_viagem",
+          "prompt": "the trip",
+          "answer": "a viagem",
+          "audio": "a viagem",
+          "meaning": "-agem words are feminine",
+          "example": "A viagem foi ótima.",
+          "exampleMeaning": "The trip was great.",
+          "cloze": "[A] viagem foi ótima.",
+          "clozeOptions": [
+            "O",
+            "Os"
+          ],
+          "clozeMeaning": "The trip was great."
+        }
+      ]
+    },
+    {
+      "id": "art_indef",
+      "title": "um, uma",
+      "description": "A and an. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "art_um_cachorro",
+          "prompt": "a dog",
+          "answer": "um cachorro",
+          "audio": "um cachorro",
+          "meaning": "masculine: um",
+          "example": "Tenho um cachorro.",
+          "exampleMeaning": "I have a dog.",
+          "cloze": "Tenho [um] cachorro.",
+          "clozeOptions": [
+            "uma",
+            "uns"
+          ],
+          "clozeMeaning": "I have a dog."
+        },
+        {
+          "id": "art_uma_casa",
+          "prompt": "a house",
+          "answer": "uma casa",
+          "audio": "uma casa",
+          "meaning": "feminine: uma",
+          "example": "Procuro uma casa.",
+          "exampleMeaning": "I'm looking for a house.",
+          "cloze": "Procuro [uma] casa.",
+          "clozeOptions": [
+            "um",
+            "umas"
+          ],
+          "clozeMeaning": "I'm looking for a house."
+        },
+        {
+          "id": "art_uns_amigos",
+          "prompt": "some friends",
+          "answer": "uns amigos",
+          "audio": "uns amigos",
+          "meaning": "plural: uns, umas",
+          "example": "Vou sair com uns amigos.",
+          "exampleMeaning": "I'm going out with some friends.",
+          "cloze": "Vou sair com [uns] amigos.",
+          "clozeOptions": [
+            "umas",
+            "um"
+          ],
+          "clozeMeaning": "I'm going out with some friends."
+        },
+        {
+          "id": "art_umas_perguntas",
+          "prompt": "some questions",
+          "answer": "umas perguntas",
+          "audio": "umas perguntas",
+          "example": "Tenho umas perguntas.",
+          "exampleMeaning": "I have some questions.",
+          "cloze": "Tenho [umas] perguntas.",
+          "clozeOptions": [
+            "uns",
+            "uma"
+          ],
+          "clozeMeaning": "I have some questions."
+        },
+        {
+          "id": "art_os_irmaos",
+          "prompt": "the brothers; the siblings",
+          "answer": "os irmãos",
+          "audio": "os irmãos",
+          "meaning": "-ão → -ãos",
+          "example": "Os irmãos são altos.",
+          "exampleMeaning": "The brothers are tall.",
+          "cloze": "Os [irmãos] são altos.",
+          "clozeOptions": [
+            "irmões",
+            "irmães"
+          ],
+          "clozeMeaning": "The brothers are tall."
+        },
+        {
+          "id": "art_os_paes",
+          "prompt": "the breads; the rolls",
+          "answer": "os pães",
+          "audio": "os pães",
+          "meaning": "-ão → -ães",
+          "example": "Os pães estão quentes.",
+          "exampleMeaning": "The rolls are warm.",
+          "cloze": "Os [pães] estão quentes.",
+          "clozeOptions": [
+            "pãos",
+            "pões"
+          ],
+          "clozeMeaning": "The rolls are warm."
+        }
+      ]
+    },
+    {
+      "id": "art_contr",
+      "title": "do, da, no, na",
+      "description": "Contractions. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "art_do",
+          "prompt": "from Brazil; of Brazil",
+          "answer": "do Brasil",
+          "audio": "do Brasil",
+          "meaning": "de + o → do",
+          "example": "Sou do Brasil.",
+          "exampleMeaning": "I'm from Brazil.",
+          "cloze": "Sou [do] Brasil.",
+          "clozeOptions": [
+            "da",
+            "no"
+          ],
+          "clozeMeaning": "I'm from Brazil."
+        },
+        {
+          "id": "art_da",
+          "prompt": "mother's (of the mother)",
+          "answer": "da mãe",
+          "audio": "da mãe",
+          "meaning": "de + a → da",
+          "example": "É o carro da mãe.",
+          "exampleMeaning": "It's mum's car.",
+          "cloze": "É o carro [da] mãe.",
+          "clozeOptions": [
+            "do",
+            "na"
+          ],
+          "clozeMeaning": "It's mum's car."
+        },
+        {
+          "id": "art_no",
+          "prompt": "in Rio",
+          "answer": "no Rio",
+          "audio": "no Rio",
+          "meaning": "em + o → no",
+          "example": "Moro no Rio.",
+          "exampleMeaning": "I live in Rio.",
+          "cloze": "Moro [no] Rio.",
+          "clozeOptions": [
+            "na",
+            "do"
+          ],
+          "clozeMeaning": "I live in Rio."
+        },
+        {
+          "id": "art_na",
+          "prompt": "on the beach; at the beach",
+          "answer": "na praia",
+          "audio": "na praia",
+          "meaning": "em + a → na",
+          "example": "Estamos na praia.",
+          "exampleMeaning": "We're at the beach.",
+          "cloze": "Estamos [na] praia.",
+          "clozeOptions": [
+            "no",
+            "da"
+          ],
+          "clozeMeaning": "We're at the beach."
+        },
+        {
+          "id": "art_ao",
+          "prompt": "to the cinema",
+          "answer": "ao cinema",
+          "audio": "ao cinema",
+          "meaning": "a + o → ao",
+          "example": "Vamos ao cinema?",
+          "exampleMeaning": "Shall we go to the cinema?",
+          "cloze": "Vamos [ao] cinema?",
+          "clozeOptions": [
+            "à",
+            "no"
+          ],
+          "clozeMeaning": "Shall we go to the cinema?"
+        },
+        {
+          "id": "art_a_crase",
+          "prompt": "to school",
+          "answer": "à escola",
+          "audio": "à escola",
+          "meaning": "a + a → à",
+          "example": "Vou à escola.",
+          "exampleMeaning": "I'm going to school.",
+          "cloze": "Vou [à] escola.",
+          "clozeOptions": [
+            "ao",
+            "na"
+          ],
+          "clozeMeaning": "I'm going to school."
+        }
+      ]
+    }
+  ]
+}

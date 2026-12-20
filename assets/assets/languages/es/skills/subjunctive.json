@@ -1,0 +1,718 @@
+{
+  "id": "subjunctive",
+  "name": "Subjunctive",
+  "concept": "Wishes, doubts and feelings (B1)",
+  "description": "The mood for things that aren't facts yet: quiero que vengas, ojalá llueva, cuando llegues.",
+  "icon": "speech",
+  "color": "#E05B7F",
+  "requires": {
+    "por_para": 6,
+    "reading": 4
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which Spanish matches?",
+    "typed": "Type it in Spanish",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Indicative or subjunctive?"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Wishmaker",
+      "label": "Title: Wishmaker"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Mood Bender",
+      "label": "Title: Mood Bender"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2,500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Subjunctive",
+      "label": "Title: Master of the Subjunctive"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "sub_forms",
+      "title": "Forming It",
+      "description": "Swap the vowel: hable, coma, viva. (B1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sub_hable",
+          "prompt": "(that) I speak",
+          "answer": "que hable",
+          "meaning": "-ar verbs take -e",
+          "example": "Quieren que hable más.",
+          "exampleMeaning": "They want me to speak more.",
+          "audio": "que hable",
+          "cloze": "Quieren que [hable] más.",
+          "clozeOptions": [
+            "hablo",
+            "hablar"
+          ],
+          "clozeMeaning": "They want me to speak more."
+        },
+        {
+          "id": "sub_comas",
+          "prompt": "(that) you eat",
+          "answer": "que comas",
+          "meaning": "-er and -ir verbs take -a",
+          "example": "Quiero que comas bien.",
+          "exampleMeaning": "I want you to eat well.",
+          "audio": "que comas",
+          "cloze": "Quiero que [comas] bien.",
+          "clozeOptions": [
+            "comes",
+            "comer"
+          ],
+          "clozeMeaning": "I want you to eat well."
+        },
+        {
+          "id": "sub_viva",
+          "prompt": "(that) she lives",
+          "answer": "que viva",
+          "example": "Espero que viva cerca.",
+          "exampleMeaning": "I hope she lives nearby.",
+          "audio": "que viva",
+          "cloze": "Espero que [viva] cerca.",
+          "clozeOptions": [
+            "vive",
+            "vivir"
+          ],
+          "clozeMeaning": "I hope she lives nearby."
+        },
+        {
+          "id": "sub_tengas",
+          "prompt": "have a good day",
+          "answer": "que tengas un buen día",
+          "meaning": "built from the yo form: tengo, tenga",
+          "example": "Que tengas un buen día.",
+          "exampleMeaning": "Have a good day.",
+          "audio": "que tengas un buen día",
+          "cloze": "Que [tengas] un buen día.",
+          "clozeOptions": [
+            "tienes",
+            "tener"
+          ],
+          "clozeMeaning": "Have a good day."
+        },
+        {
+          "id": "sub_haga",
+          "prompt": "(that) he does it",
+          "answer": "que lo haga",
+          "meaning": "hago, haga",
+          "example": "Es importante que lo haga hoy.",
+          "exampleMeaning": "It's important that he does it today.",
+          "audio": "que lo haga",
+          "cloze": "Es importante que lo [haga] hoy.",
+          "clozeOptions": [
+            "hace",
+            "hacer"
+          ],
+          "clozeMeaning": "It's important that he does it today."
+        },
+        {
+          "id": "sub_vaya",
+          "prompt": "(that) she goes",
+          "answer": "que vaya",
+          "meaning": "ir: vaya, irregular",
+          "example": "Prefiero que vaya en tren.",
+          "exampleMeaning": "I'd rather she went by train.",
+          "audio": "que vaya",
+          "cloze": "Prefiero que [vaya] en tren.",
+          "clozeOptions": [
+            "va",
+            "ir"
+          ],
+          "clozeMeaning": "I'd rather she went by train."
+        },
+        {
+          "id": "sub_sea",
+          "prompt": "I hope it's true",
+          "answer": "ojalá sea verdad",
+          "meaning": "ser: sea, irregular",
+          "example": "Ojalá sea verdad.",
+          "exampleMeaning": "I hope it's true.",
+          "audio": "ojalá sea verdad",
+          "cloze": "Ojalá [sea] verdad.",
+          "clozeOptions": [
+            "es",
+            "ser"
+          ],
+          "clozeMeaning": "I hope it's true."
+        }
+      ]
+    },
+    {
+      "id": "sub_wishes",
+      "title": "Wishes and Requests",
+      "description": "Quiero que, espero que, ojalá. (B1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "sub_quiero_que_vengas",
+          "prompt": "I want you to come",
+          "answer": "quiero que vengas",
+          "meaning": "two people: que + subjunctive",
+          "example": "Quiero que vengas a mi fiesta.",
+          "exampleMeaning": "I want you to come to my party.",
+          "audio": "quiero que vengas",
+          "cloze": "Quiero que [vengas] a mi fiesta.",
+          "clozeOptions": [
+            "vienes",
+            "venir"
+          ],
+          "clozeMeaning": "I want you to come to my party."
+        },
+        {
+          "id": "sub_quiero_venir",
+          "prompt": "I want to come",
+          "answer": "quiero venir",
+          "meaning": "one person: the infinitive, no que",
+          "example": "Quiero venir contigo.",
+          "exampleMeaning": "I want to come with you.",
+          "audio": "quiero venir",
+          "cloze": "Quiero [venir] contigo.",
+          "clozeOptions": [
+            "venga",
+            "vengo"
+          ],
+          "clozeMeaning": "I want to come with you."
+        },
+        {
+          "id": "sub_espero_que",
+          "prompt": "I hope you get better",
+          "answer": "espero que te mejores",
+          "example": "Espero que te mejores pronto.",
+          "exampleMeaning": "I hope you get better soon.",
+          "audio": "espero que te mejores",
+          "cloze": "Espero que te [mejores] pronto.",
+          "clozeOptions": [
+            "mejoras",
+            "mejorar"
+          ],
+          "clozeMeaning": "I hope you get better soon."
+        },
+        {
+          "id": "sub_ojala",
+          "prompt": "I hope it doesn't rain",
+          "answer": "ojalá no llueva",
+          "meaning": "ojalá: always the subjunctive",
+          "example": "Ojalá no llueva mañana.",
+          "exampleMeaning": "I hope it doesn't rain tomorrow.",
+          "audio": "ojalá no llueva",
+          "cloze": "Ojalá no [llueva] mañana.",
+          "clozeOptions": [
+            "llueve",
+            "llover"
+          ],
+          "clozeMeaning": "I hope it doesn't rain tomorrow."
+        },
+        {
+          "id": "sub_pide_que",
+          "prompt": "she asks me to call",
+          "answer": "me pide que llame",
+          "example": "Mi jefa me pide que llame al cliente.",
+          "exampleMeaning": "My boss asks me to call the client.",
+          "audio": "me pide que llame",
+          "cloze": "Mi jefa me pide que [llame] al cliente.",
+          "clozeOptions": [
+            "llamo",
+            "llamar"
+          ],
+          "clozeMeaning": "My boss asks me to call the client."
+        },
+        {
+          "id": "sub_necesito_que",
+          "prompt": "I need you to help me",
+          "answer": "necesito que me ayudes",
+          "example": "Necesito que me ayudes.",
+          "exampleMeaning": "I need you to help me.",
+          "audio": "necesito que me ayudes",
+          "cloze": "Necesito que me [ayudes].",
+          "clozeOptions": [
+            "ayudas",
+            "ayudar"
+          ],
+          "clozeMeaning": "I need you to help me."
+        }
+      ]
+    },
+    {
+      "id": "sub_feelings",
+      "title": "Feelings and Doubt",
+      "description": "Me alegra que, no creo que, es posible que. (B1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sub_me_alegra",
+          "prompt": "I'm glad you're here",
+          "answer": "me alegra que estés aquí",
+          "meaning": "feelings: subjunctive",
+          "example": "Me alegra que estés aquí.",
+          "exampleMeaning": "I'm glad you're here.",
+          "audio": "me alegra que estés aquí",
+          "cloze": "Me alegra que [estés] aquí.",
+          "clozeOptions": [
+            "estás",
+            "estar"
+          ],
+          "clozeMeaning": "I'm glad you're here."
+        },
+        {
+          "id": "sub_no_creo",
+          "prompt": "I don't think it's true",
+          "answer": "no creo que sea verdad",
+          "meaning": "doubt: subjunctive",
+          "example": "No creo que sea verdad.",
+          "exampleMeaning": "I don't think it's true.",
+          "audio": "no creo que sea verdad",
+          "cloze": "No creo que [sea] verdad.",
+          "clozeOptions": [
+            "es",
+            "ser"
+          ],
+          "clozeMeaning": "I don't think it's true."
+        },
+        {
+          "id": "sub_creo_que",
+          "prompt": "I think it's true",
+          "answer": "creo que es verdad",
+          "meaning": "belief: the ordinary form",
+          "example": "Creo que es verdad.",
+          "exampleMeaning": "I think it's true.",
+          "audio": "creo que es verdad",
+          "cloze": "Creo que [es] verdad.",
+          "clozeOptions": [
+            "sea",
+            "ser"
+          ],
+          "clozeMeaning": "I think it's true."
+        },
+        {
+          "id": "sub_es_posible",
+          "prompt": "he might come later",
+          "answer": "es posible que venga",
+          "example": "Es posible que venga más tarde.",
+          "exampleMeaning": "He might come later.",
+          "audio": "es posible que venga",
+          "cloze": "Es posible que [venga] más tarde.",
+          "clozeOptions": [
+            "viene",
+            "venir"
+          ],
+          "clozeMeaning": "He might come later."
+        },
+        {
+          "id": "sub_siento_que",
+          "prompt": "I'm sorry you're ill",
+          "answer": "siento que estés enfermo",
+          "example": "Siento que estés enfermo.",
+          "exampleMeaning": "I'm sorry you're ill.",
+          "audio": "siento que estés enfermo",
+          "cloze": "Siento que [estés] enfermo.",
+          "clozeOptions": [
+            "estás",
+            "estar"
+          ],
+          "clozeMeaning": "I'm sorry you're ill."
+        },
+        {
+          "id": "sub_me_molesta",
+          "prompt": "it bothers me that he shouts",
+          "answer": "me molesta que grite",
+          "example": "Me molesta que grite tanto.",
+          "exampleMeaning": "It bothers me that he shouts so much.",
+          "audio": "me molesta que grite",
+          "cloze": "Me molesta que [grite] tanto.",
+          "clozeOptions": [
+            "grita",
+            "gritar"
+          ],
+          "clozeMeaning": "It bothers me that he shouts so much."
+        }
+      ]
+    },
+    {
+      "id": "sub_when",
+      "title": "Cuando, Para Que",
+      "description": "A future \"when\" and \"so that\" take the subjunctive. (B1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sub_cuando_llegues",
+          "prompt": "when you arrive",
+          "answer": "cuando llegues",
+          "meaning": "a future \"when\": subjunctive",
+          "example": "Llámame cuando llegues.",
+          "exampleMeaning": "Call me when you arrive.",
+          "audio": "cuando llegues",
+          "cloze": "Llámame cuando [llegues].",
+          "clozeOptions": [
+            "llegas",
+            "llegar"
+          ],
+          "clozeMeaning": "Call me when you arrive."
+        },
+        {
+          "id": "sub_cuando_llego",
+          "prompt": "when I get home (every day)",
+          "answer": "cuando llego a casa",
+          "meaning": "a habit: the ordinary form",
+          "example": "Cuando llego a casa, ceno.",
+          "exampleMeaning": "When I get home, I have dinner.",
+          "audio": "cuando llego a casa",
+          "cloze": "Cuando [llego] a casa, ceno.",
+          "clozeOptions": [
+            "llegue",
+            "llegar"
+          ],
+          "clozeMeaning": "When I get home, I have dinner."
+        },
+        {
+          "id": "sub_para_que",
+          "prompt": "so that you understand",
+          "answer": "para que entiendas",
+          "meaning": "para que: always the subjunctive",
+          "example": "Hablo despacio para que entiendas.",
+          "exampleMeaning": "I speak slowly so that you understand.",
+          "audio": "para que entiendas",
+          "cloze": "Hablo despacio para que [entiendas].",
+          "clozeOptions": [
+            "entiendes",
+            "entender"
+          ],
+          "clozeMeaning": "I speak slowly so that you understand."
+        },
+        {
+          "id": "sub_antes_de_que",
+          "prompt": "before you leave",
+          "answer": "antes de que te vayas",
+          "meaning": "antes de que: always the subjunctive",
+          "example": "Come algo antes de que te vayas.",
+          "exampleMeaning": "Eat something before you leave.",
+          "audio": "antes de que te vayas",
+          "cloze": "Come algo antes de que te [vayas].",
+          "clozeOptions": [
+            "vas",
+            "ir"
+          ],
+          "clozeMeaning": "Eat something before you leave."
+        },
+        {
+          "id": "sub_hasta_que",
+          "prompt": "until it stops raining",
+          "answer": "hasta que deje de llover",
+          "example": "Espera hasta que deje de llover.",
+          "exampleMeaning": "Wait until it stops raining.",
+          "audio": "hasta que deje de llover",
+          "cloze": "Espera hasta que [deje] de llover.",
+          "clozeOptions": [
+            "deja",
+            "dejar"
+          ],
+          "clozeMeaning": "Wait until it stops raining."
+        },
+        {
+          "id": "sub_en_cuanto",
+          "prompt": "as soon as I can",
+          "answer": "en cuanto pueda",
+          "example": "Te llamo en cuanto pueda.",
+          "exampleMeaning": "I'll call you as soon as I can.",
+          "audio": "en cuanto pueda",
+          "cloze": "Te llamo en cuanto [pueda].",
+          "clozeOptions": [
+            "puedo",
+            "poder"
+          ],
+          "clozeMeaning": "I'll call you as soon as I can."
+        }
+      ]
+    },
+    {
+      "id": "sub_b1_opinion",
+      "title": "Doubt and Denial",
+      "description": "No creo que, dudo que. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sub_no_creo_que",
+          "prompt": "I don't think it is",
+          "answer": "no creo que sea",
+          "audio": "no creo que sea",
+          "meaning": "denying or doubting takes the subjunctive",
+          "example": "No creo que sea tan fácil.",
+          "exampleMeaning": "I don't think it's that easy.",
+          "cloze": "No creo que [sea] tan fácil.",
+          "clozeOptions": [
+            "es",
+            "está"
+          ],
+          "clozeMeaning": "I don't think it's that easy."
+        },
+        {
+          "id": "sub_dudo_que",
+          "prompt": "I doubt he will come",
+          "answer": "dudo que venga",
+          "audio": "dudo que venga",
+          "example": "Dudo que venga hoy.",
+          "exampleMeaning": "I doubt he will come today.",
+          "cloze": "Dudo que [venga] hoy.",
+          "clozeOptions": [
+            "viene",
+            "vendrá"
+          ],
+          "clozeMeaning": "I doubt he will come today."
+        },
+        {
+          "id": "sub_b1_posible",
+          "prompt": "it may rain",
+          "answer": "es posible que llueva",
+          "audio": "es posible que llueva",
+          "example": "Es posible que llueva esta tarde.",
+          "exampleMeaning": "It may rain this afternoon.",
+          "cloze": "Es posible que [llueva] esta tarde.",
+          "clozeOptions": [
+            "llueve",
+            "lloverá"
+          ],
+          "clozeMeaning": "It may rain this afternoon."
+        },
+        {
+          "id": "sub_creo_que_es",
+          "prompt": "I think it is",
+          "answer": "creo que es",
+          "audio": "creo que es",
+          "meaning": "believing takes the indicative",
+          "example": "Creo que es una buena idea.",
+          "exampleMeaning": "I think it's a good idea.",
+          "cloze": "Creo que [es] una buena idea.",
+          "clozeOptions": [
+            "sea",
+            "esté"
+          ],
+          "clozeMeaning": "I think it's a good idea."
+        },
+        {
+          "id": "sub_b1_ojala",
+          "prompt": "I hope; if only",
+          "answer": "ojalá",
+          "audio": "ojalá",
+          "meaning": "always followed by the subjunctive",
+          "example": "Ojalá haga buen tiempo mañana.",
+          "exampleMeaning": "I hope the weather is nice tomorrow.",
+          "cloze": "Ojalá [haga] buen tiempo mañana.",
+          "clozeOptions": [
+            "hace",
+            "hará"
+          ],
+          "clozeMeaning": "I hope the weather is nice tomorrow."
+        },
+        {
+          "id": "sub_quizas",
+          "prompt": "maybe he is right",
+          "answer": "quizás tenga razón",
+          "audio": "quizás tenga razón",
+          "meaning": "quizás / tal vez: subjunctive for real doubt",
+          "example": "Quizás tenga razón.",
+          "exampleMeaning": "Maybe he is right.",
+          "cloze": "Quizás [tenga] razón.",
+          "clozeOptions": [
+            "tiene",
+            "tuvo"
+          ],
+          "clozeMeaning": "Maybe he is right."
+        }
+      ]
+    },
+    {
+      "id": "sub_b1_advice",
+      "title": "Advice and Necessity",
+      "description": "Es importante que, te recomiendo que. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sub_es_importante",
+          "prompt": "it's important that you study",
+          "answer": "es importante que estudies",
+          "audio": "es importante que estudies",
+          "example": "Es importante que estudies cada día.",
+          "exampleMeaning": "It's important that you study every day.",
+          "cloze": "Es importante que [estudies] cada día.",
+          "clozeOptions": [
+            "estudias",
+            "estudiar"
+          ],
+          "clozeMeaning": "It's important that you study every day."
+        },
+        {
+          "id": "sub_te_recomiendo",
+          "prompt": "I recommend you try",
+          "answer": "te recomiendo que pruebes",
+          "audio": "te recomiendo que pruebes",
+          "example": "Te recomiendo que pruebes la paella.",
+          "exampleMeaning": "I recommend you try the paella.",
+          "cloze": "Te recomiendo que [pruebes] la paella.",
+          "clozeOptions": [
+            "pruebas",
+            "probar"
+          ],
+          "clozeMeaning": "I recommend you try the paella."
+        },
+        {
+          "id": "sub_hace_falta",
+          "prompt": "you need to come",
+          "answer": "hace falta que vengas",
+          "audio": "hace falta que vengas",
+          "example": "Hace falta que vengas temprano.",
+          "exampleMeaning": "You need to come early.",
+          "cloze": "Hace falta que [vengas] temprano.",
+          "clozeOptions": [
+            "vienes",
+            "venir"
+          ],
+          "clozeMeaning": "You need to come early."
+        },
+        {
+          "id": "sub_b1_antes",
+          "prompt": "before you go out",
+          "answer": "antes de que salgas",
+          "audio": "antes de que salgas",
+          "meaning": "antes de que always takes the subjunctive",
+          "example": "Llámame antes de que salgas.",
+          "exampleMeaning": "Call me before you leave.",
+          "cloze": "Llámame antes de que [salgas].",
+          "clozeOptions": [
+            "sales",
+            "saliste"
+          ],
+          "clozeMeaning": "Call me before you leave."
+        },
+        {
+          "id": "sub_sin_que",
+          "prompt": "without him knowing",
+          "answer": "sin que lo sepa",
+          "audio": "sin que lo sepa",
+          "example": "Lo hicimos sin que lo sepa nadie.",
+          "exampleMeaning": "We did it without anyone knowing.",
+          "cloze": "Lo hicimos sin que lo [sepa] nadie.",
+          "clozeOptions": [
+            "sabe",
+            "supo"
+          ],
+          "clozeMeaning": "We did it without anyone knowing."
+        },
+        {
+          "id": "sub_aunque",
+          "prompt": "even if it rains",
+          "answer": "aunque llueva",
+          "audio": "aunque llueva",
+          "meaning": "aunque + subjunctive: even if; + indicative: although",
+          "example": "Iremos aunque llueva.",
+          "exampleMeaning": "We'll go even if it rains.",
+          "cloze": "Iremos aunque [llueva].",
+          "clozeOptions": [
+            "llueve",
+            "lloverá"
+          ],
+          "clozeMeaning": "We'll go even if it rains."
+        }
+      ]
+    }
+  ]
+}

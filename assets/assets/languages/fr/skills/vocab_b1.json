@@ -1,0 +1,475 @@
+{
+  "id": "vocab_b1",
+  "name": "Ideas & Opinions",
+  "concept": "Society, media and the environment (B1)",
+  "description": "Words for the news, technology, the environment, work and study, and for saying what you think.",
+  "icon": "book",
+  "color": "#3B86C4",
+  "requires": {
+    "vocab_a2": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Commentator",
+      "label": "Title: Commentator"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Columnist",
+      "label": "Title: Columnist"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Ideas",
+      "label": "Title: Master of Ideas"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fb1_opinion",
+      "title": "Giving Opinions",
+      "description": "À mon avis, je pense que. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fb1_a_mon_avis",
+          "prompt": "à mon avis",
+          "answer": "in my opinion"
+        },
+        {
+          "id": "fb1_je_pense_que",
+          "prompt": "je pense que",
+          "answer": "I think that"
+        },
+        {
+          "id": "fb1_d_accord",
+          "prompt": "je suis d'accord",
+          "answer": "I agree"
+        },
+        {
+          "id": "fb1_pas_sur",
+          "prompt": "je ne suis pas sûr",
+          "answer": "I'm not sure"
+        },
+        {
+          "id": "fb1_ca_depend",
+          "prompt": "ça dépend",
+          "answer": "it depends"
+        },
+        {
+          "id": "fb1_d_un_cote",
+          "prompt": "d'un côté",
+          "answer": "on the one hand"
+        },
+        {
+          "id": "fb1_de_l_autre",
+          "prompt": "de l'autre côté",
+          "answer": "on the other hand"
+        },
+        {
+          "id": "fb1_tu_as_raison",
+          "prompt": "tu as raison",
+          "answer": "you're right"
+        },
+        {
+          "id": "fb1_tu_as_tort",
+          "prompt": "tu as tort",
+          "answer": "you're wrong"
+        },
+        {
+          "id": "fb1_selon_moi",
+          "prompt": "selon moi",
+          "answer": "as I see it"
+        }
+      ]
+    },
+    {
+      "id": "fb1_media",
+      "title": "News and Technology",
+      "description": "Les infos, les réseaux sociaux. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "fb1_infos",
+          "prompt": "les infos",
+          "answer": "the news"
+        },
+        {
+          "id": "fb1_journal",
+          "prompt": "le journal",
+          "answer": "the newspaper; the news bulletin"
+        },
+        {
+          "id": "fb1_reseaux",
+          "prompt": "les réseaux sociaux",
+          "answer": "social media"
+        },
+        {
+          "id": "fb1_appli",
+          "prompt": "l'appli",
+          "answer": "the app"
+        },
+        {
+          "id": "fb1_telecharger",
+          "prompt": "télécharger",
+          "answer": "to download"
+        },
+        {
+          "id": "fb1_mot_de_passe",
+          "prompt": "le mot de passe",
+          "answer": "the password"
+        },
+        {
+          "id": "fb1_ecran",
+          "prompt": "l'écran",
+          "answer": "the screen"
+        },
+        {
+          "id": "fb1_lien",
+          "prompt": "le lien",
+          "answer": "the link"
+        },
+        {
+          "id": "fb1_publier",
+          "prompt": "publier",
+          "answer": "to post; to publish"
+        },
+        {
+          "id": "fb1_sondage",
+          "prompt": "le sondage",
+          "answer": "the poll"
+        }
+      ]
+    },
+    {
+      "id": "fb1_environment",
+      "title": "The Environment",
+      "description": "Recycler, le réchauffement climatique. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fb1_environnement",
+          "prompt": "l'environnement",
+          "answer": "the environment"
+        },
+        {
+          "id": "fb1_rechauffement",
+          "prompt": "le réchauffement climatique",
+          "answer": "global warming"
+        },
+        {
+          "id": "fb1_pollution",
+          "prompt": "la pollution",
+          "answer": "pollution"
+        },
+        {
+          "id": "fb1_recycler",
+          "prompt": "recycler",
+          "answer": "to recycle"
+        },
+        {
+          "id": "fb1_dechets",
+          "prompt": "les déchets",
+          "answer": "waste; rubbish"
+        },
+        {
+          "id": "fb1_energie",
+          "prompt": "l'énergie",
+          "answer": "energy"
+        },
+        {
+          "id": "fb1_economiser",
+          "prompt": "économiser",
+          "answer": "to save (energy, money)"
+        },
+        {
+          "id": "fb1_ressources",
+          "prompt": "les ressources",
+          "answer": "resources"
+        },
+        {
+          "id": "fb1_secheresse",
+          "prompt": "la sécheresse",
+          "answer": "the drought"
+        },
+        {
+          "id": "fb1_proteger",
+          "prompt": "protéger",
+          "answer": "to protect"
+        }
+      ]
+    },
+    {
+      "id": "fb1_society",
+      "title": "Society",
+      "description": "Le gouvernement, les droits. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fb1_gouvernement",
+          "prompt": "le gouvernement",
+          "answer": "the government"
+        },
+        {
+          "id": "fb1_loi",
+          "prompt": "la loi",
+          "answer": "the law"
+        },
+        {
+          "id": "fb1_droits",
+          "prompt": "les droits",
+          "answer": "rights"
+        },
+        {
+          "id": "fb1_elections",
+          "prompt": "les élections",
+          "answer": "the elections"
+        },
+        {
+          "id": "fb1_citoyen",
+          "prompt": "le citoyen",
+          "answer": "the citizen"
+        },
+        {
+          "id": "fb1_chomage",
+          "prompt": "le chômage",
+          "answer": "unemployment"
+        },
+        {
+          "id": "fb1_logement",
+          "prompt": "le logement",
+          "answer": "housing"
+        },
+        {
+          "id": "fb1_pauvrete",
+          "prompt": "la pauvreté",
+          "answer": "poverty"
+        },
+        {
+          "id": "fb1_greve",
+          "prompt": "la grève",
+          "answer": "the strike"
+        },
+        {
+          "id": "fb1_impots",
+          "prompt": "les impôts",
+          "answer": "taxes"
+        }
+      ]
+    },
+    {
+      "id": "fb1_study",
+      "title": "Work and Study",
+      "description": "Le diplôme, le stage. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fb1_diplome",
+          "prompt": "le diplôme",
+          "answer": "the degree; the qualification"
+        },
+        {
+          "id": "fb1_bourse",
+          "prompt": "la bourse",
+          "answer": "the scholarship",
+          "meaning": "also the stock exchange"
+        },
+        {
+          "id": "fb1_stage",
+          "prompt": "le stage",
+          "answer": "the internship"
+        },
+        {
+          "id": "fb1_cv",
+          "prompt": "le CV",
+          "answer": "the CV; the résumé"
+        },
+        {
+          "id": "fb1_embaucher",
+          "prompt": "embaucher",
+          "answer": "to hire"
+        },
+        {
+          "id": "fb1_licencier",
+          "prompt": "licencier",
+          "answer": "to lay off; to fire"
+        },
+        {
+          "id": "fb1_promotion",
+          "prompt": "la promotion",
+          "answer": "the promotion",
+          "meaning": "also a special offer"
+        },
+        {
+          "id": "fb1_retraite",
+          "prompt": "la retraite",
+          "answer": "retirement"
+        },
+        {
+          "id": "fb1_horaires",
+          "prompt": "les horaires",
+          "answer": "the schedule; the hours"
+        },
+        {
+          "id": "fb1_delai",
+          "prompt": "le délai",
+          "answer": "the deadline; the time allowed"
+        }
+      ]
+    },
+    {
+      "id": "fb1_verbs",
+      "title": "Useful B1 Verbs",
+      "description": "Réussir, se rendre compte, avoir l'habitude. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fb1_reussir",
+          "prompt": "réussir",
+          "answer": "to succeed; to pass (an exam)"
+        },
+        {
+          "id": "fb1_se_rendre_compte",
+          "prompt": "se rendre compte",
+          "answer": "to realize"
+        },
+        {
+          "id": "fb1_avoir_l_habitude",
+          "prompt": "j'ai l'habitude de",
+          "answer": "I'm used to"
+        },
+        {
+          "id": "fb1_venir_de",
+          "prompt": "je viens de manger",
+          "answer": "I've just eaten",
+          "meaning": "venir de: to have just"
+        },
+        {
+          "id": "fb1_arreter_de",
+          "prompt": "j'ai arrêté de fumer",
+          "answer": "I stopped smoking"
+        },
+        {
+          "id": "fb1_manquer",
+          "prompt": "tu me manques",
+          "answer": "I miss you",
+          "meaning": "literally: you are missing to me"
+        },
+        {
+          "id": "fb1_mettre_temps",
+          "prompt": "ça met combien de temps ?",
+          "answer": "how long does it take?"
+        },
+        {
+          "id": "fb1_profiter",
+          "prompt": "profiter de",
+          "answer": "to make the most of"
+        },
+        {
+          "id": "fb1_supporter",
+          "prompt": "je ne le supporte pas",
+          "answer": "I can't stand him"
+        },
+        {
+          "id": "fb1_avoir_envie",
+          "prompt": "j'ai envie de",
+          "answer": "I feel like"
+        },
+        {
+          "id": "fb1_avoir_besoin",
+          "prompt": "j'ai besoin de",
+          "answer": "I need"
+        },
+        {
+          "id": "fb1_se_debrouiller",
+          "prompt": "se débrouiller",
+          "answer": "to manage; to get by"
+        }
+      ]
+    }
+  ]
+}

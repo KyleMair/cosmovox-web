@@ -1,0 +1,382 @@
+{
+  "id": "connectors",
+  "name": "Connectors",
+  "concept": "purché, sebbene, quindi, pertanto",
+  "description": "The words that build an argument: conditions, concessions, causes and consequences.",
+  "icon": "link",
+  "color": "#3A86FF",
+  "requires": {
+    "congiuntivo": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Linker",
+      "label": "Title: Linker"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Debater",
+      "label": "Title: Debater"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Connection",
+      "label": "Title: Master of Connection"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "con_cause",
+      "title": "Cause and Consequence",
+      "description": "siccome, quindi, dato che. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "con_siccome",
+          "prompt": "since; as",
+          "answer": "siccome",
+          "audio": "siccome",
+          "meaning": "siccome: at the start",
+          "example": "Siccome pioveva, siamo rimasti a casa.",
+          "exampleMeaning": "As it was raining, we stayed home.",
+          "cloze": "[Siccome] pioveva, siamo rimasti a casa.",
+          "clozeOptions": [
+            "Quindi",
+            "Benché"
+          ],
+          "clozeMeaning": "As it was raining, we stayed home."
+        },
+        {
+          "id": "con_quindi",
+          "prompt": "so; therefore",
+          "answer": "quindi",
+          "audio": "quindi",
+          "example": "Sono stanco, quindi vado a letto.",
+          "exampleMeaning": "I'm tired, so I'm going to bed.",
+          "cloze": "Sono stanco, [quindi] vado a letto.",
+          "clozeOptions": [
+            "perché",
+            "siccome"
+          ],
+          "clozeMeaning": "I'm tired, so I'm going to bed."
+        },
+        {
+          "id": "con_dato_che",
+          "prompt": "given that",
+          "answer": "dato che",
+          "audio": "dato che",
+          "example": "Dato che sei qui, aiutami.",
+          "exampleMeaning": "Since you're here, help me.",
+          "cloze": "[Dato] che sei qui, aiutami.",
+          "clozeOptions": [
+            "Detto",
+            "Visto"
+          ],
+          "clozeMeaning": "Since you're here, help me."
+        },
+        {
+          "id": "con_pertanto",
+          "prompt": "therefore (formal)",
+          "answer": "pertanto",
+          "audio": "pertanto",
+          "example": "Il negozio è chiuso, pertanto non possiamo entrare.",
+          "exampleMeaning": "The shop is closed, therefore we can't go in.",
+          "cloze": "Il negozio è chiuso, [pertanto] non possiamo entrare.",
+          "clozeOptions": [
+            "sebbene",
+            "purché"
+          ],
+          "clozeMeaning": "The shop is closed, therefore we can't go in."
+        },
+        {
+          "id": "con_grazie_a",
+          "prompt": "thanks to",
+          "answer": "grazie a",
+          "audio": "grazie a",
+          "example": "Grazie a te, ho trovato lavoro.",
+          "exampleMeaning": "Thanks to you, I found a job.",
+          "cloze": "[Grazie] a te, ho trovato lavoro.",
+          "clozeOptions": [
+            "Per",
+            "Dato"
+          ],
+          "clozeMeaning": "Thanks to you, I found a job."
+        },
+        {
+          "id": "con_a_causa_di",
+          "prompt": "because of",
+          "answer": "a causa di",
+          "audio": "a causa di",
+          "example": "A causa della neve, il volo è cancellato.",
+          "exampleMeaning": "Because of the snow, the flight is cancelled.",
+          "cloze": "A [causa] della neve, il volo è cancellato.",
+          "clozeOptions": [
+            "grazie",
+            "motivo"
+          ],
+          "clozeMeaning": "Because of the snow, the flight is cancelled."
+        }
+      ]
+    },
+    {
+      "id": "con_concession",
+      "title": "Conditions and Concessions",
+      "description": "purché, sebbene, anche se. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "con_purche",
+          "prompt": "as long as; provided that",
+          "answer": "purché",
+          "audio": "purché",
+          "meaning": "purché + subjunctive",
+          "example": "Puoi uscire, purché torni presto.",
+          "exampleMeaning": "You can go out as long as you come back early.",
+          "cloze": "Puoi uscire, [purché] torni presto.",
+          "clozeOptions": [
+            "sebbene",
+            "quindi"
+          ],
+          "clozeMeaning": "You can go out as long as you come back early."
+        },
+        {
+          "id": "con_sebbene",
+          "prompt": "although",
+          "answer": "sebbene",
+          "audio": "sebbene",
+          "meaning": "sebbene + subjunctive",
+          "example": "Sebbene sia tardi, continuiamo.",
+          "exampleMeaning": "Although it's late, we'll carry on.",
+          "cloze": "[Sebbene] sia tardi, continuiamo.",
+          "clozeOptions": [
+            "Purché",
+            "Quindi"
+          ],
+          "clozeMeaning": "Although it's late, we'll carry on."
+        },
+        {
+          "id": "con_anche_se",
+          "prompt": "even if; even though",
+          "answer": "anche se",
+          "audio": "anche se",
+          "meaning": "anche se + indicative",
+          "example": "Vengo anche se sono stanco.",
+          "exampleMeaning": "I'll come even though I'm tired.",
+          "cloze": "Vengo [anche se] sono stanco.",
+          "clozeOptions": [
+            "come se",
+            "purché"
+          ],
+          "clozeMeaning": "I'll come even though I'm tired."
+        },
+        {
+          "id": "con_tuttavia",
+          "prompt": "however; nevertheless",
+          "answer": "tuttavia",
+          "audio": "tuttavia",
+          "example": "È caro; tuttavia lo compro.",
+          "exampleMeaning": "It's expensive; nevertheless I'll buy it.",
+          "cloze": "È caro; [tuttavia] lo compro.",
+          "clozeOptions": [
+            "quindi",
+            "perciò"
+          ],
+          "clozeMeaning": "It's expensive; nevertheless I'll buy it."
+        },
+        {
+          "id": "con_invece_di",
+          "prompt": "instead of",
+          "answer": "invece di",
+          "audio": "invece di",
+          "example": "Invece di lamentarti, fai qualcosa.",
+          "exampleMeaning": "Instead of complaining, do something.",
+          "cloze": "[Invece] di lamentarti, fai qualcosa.",
+          "clozeOptions": [
+            "Prima",
+            "Dopo"
+          ],
+          "clozeMeaning": "Instead of complaining, do something."
+        },
+        {
+          "id": "con_mentre_b2",
+          "prompt": "whereas; while",
+          "answer": "mentre",
+          "audio": "mentre",
+          "example": "Lui ama il mare, mentre lei preferisce la montagna.",
+          "exampleMeaning": "He loves the sea, whereas she prefers the mountains.",
+          "cloze": "Lui ama il mare, [mentre] lei preferisce la montagna.",
+          "clozeOptions": [
+            "quindi",
+            "purché"
+          ],
+          "clozeMeaning": "He loves the sea, whereas she prefers the mountains."
+        }
+      ]
+    },
+    {
+      "id": "con_c1",
+      "title": "Precise Connectors",
+      "description": "laddove, onde, altrimenti. (C1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "con_altrimenti",
+          "prompt": "otherwise",
+          "answer": "altrimenti",
+          "audio": "altrimenti",
+          "example": "Sbrigati, altrimenti perdiamo il treno.",
+          "exampleMeaning": "Hurry up, otherwise we'll miss the train.",
+          "cloze": "Sbrigati, [altrimenti] perdiamo il treno.",
+          "clozeOptions": [
+            "purché",
+            "sebbene"
+          ],
+          "clozeMeaning": "Hurry up, otherwise we'll miss the train."
+        },
+        {
+          "id": "con_laddove",
+          "prompt": "whereas; where (formal)",
+          "answer": "laddove",
+          "audio": "laddove",
+          "example": "Lui è prudente, laddove lei rischia.",
+          "exampleMeaning": "He is cautious, whereas she takes risks.",
+          "cloze": "Lui è prudente, [laddove] lei rischia.",
+          "clozeOptions": [
+            "purché",
+            "affinché"
+          ],
+          "clozeMeaning": "He is cautious, whereas she takes risks."
+        },
+        {
+          "id": "con_in_quanto",
+          "prompt": "inasmuch as; because",
+          "answer": "in quanto",
+          "audio": "in quanto",
+          "example": "Non posso firmare, in quanto non sono il titolare.",
+          "exampleMeaning": "I can't sign, as I am not the holder.",
+          "cloze": "Non posso firmare, in [quanto] non sono il titolare.",
+          "clozeOptions": [
+            "tanto",
+            "modo"
+          ],
+          "clozeMeaning": "I can't sign, as I am not the holder."
+        },
+        {
+          "id": "con_dunque",
+          "prompt": "therefore; so",
+          "answer": "dunque",
+          "audio": "dunque",
+          "example": "Penso, dunque sono.",
+          "exampleMeaning": "I think, therefore I am.",
+          "cloze": "Penso, [dunque] sono.",
+          "clozeOptions": [
+            "benché",
+            "eppure"
+          ],
+          "clozeMeaning": "I think, therefore I am."
+        },
+        {
+          "id": "con_ciononostante",
+          "prompt": "nonetheless",
+          "answer": "ciononostante",
+          "audio": "ciononostante",
+          "example": "Era malato; ciononostante è venuto.",
+          "exampleMeaning": "He was ill; nonetheless he came.",
+          "cloze": "Era malato; [ciononostante] è venuto.",
+          "clozeOptions": [
+            "quindi",
+            "siccome"
+          ],
+          "clozeMeaning": "He was ill; nonetheless he came."
+        },
+        {
+          "id": "con_tant_e",
+          "prompt": "so much so that",
+          "answer": "tant'è che",
+          "audio": "tant'è che",
+          "example": "Era stanchissimo, tant'è che si è addormentato.",
+          "exampleMeaning": "He was exhausted, so much so that he fell asleep.",
+          "cloze": "Era stanchissimo, [tant'è] che si è addormentato.",
+          "clozeOptions": [
+            "quanto",
+            "così"
+          ],
+          "clozeMeaning": "He was exhausted, so much so that he fell asleep."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "id": "passive",
+  "name": "Passive",
+  "concept": "foi construído, vende-se, aluga-se",
+  "description": "The passive with ser and a participle that agrees, and the se of shop signs: vende-se, aluga-se.",
+  "icon": "gear",
+  "color": "#6C757D",
+  "requires": {
+    "perfeito": 15
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Observer",
+      "label": "Title: Observer"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Reporter",
+      "label": "Title: Reporter"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Passive",
+      "label": "Title: Master of the Passive"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pas_ser",
+      "title": "ser + participle",
+      "description": "The passive. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pas_foi_construida",
+          "prompt": "was built (feminine)",
+          "answer": "foi construída",
+          "audio": "foi construída",
+          "meaning": "the participle agrees",
+          "example": "A ponte foi construída em 1974.",
+          "exampleMeaning": "The bridge was built in 1974.",
+          "cloze": "A ponte foi [construída] em 1974.",
+          "clozeOptions": [
+            "construído",
+            "construiu"
+          ],
+          "clozeMeaning": "The bridge was built in 1974."
+        },
+        {
+          "id": "pas_e_servido",
+          "prompt": "is served",
+          "answer": "é servido",
+          "audio": "é servido",
+          "example": "O almoço é servido ao meio-dia.",
+          "exampleMeaning": "Lunch is served at midday.",
+          "cloze": "O almoço [é] servido ao meio-dia.",
+          "clozeOptions": [
+            "está",
+            "tem"
+          ],
+          "clozeMeaning": "Lunch is served at midday."
+        },
+        {
+          "id": "pas_por",
+          "prompt": "by (an agent)",
+          "answer": "pelo",
+          "audio": "pelo",
+          "meaning": "por + o → pelo",
+          "example": "O livro foi escrito pelo Machado de Assis.",
+          "exampleMeaning": "The book was written by Machado de Assis.",
+          "cloze": "O livro foi escrito [pelo] Machado de Assis.",
+          "clozeOptions": [
+            "do",
+            "para o"
+          ],
+          "clozeMeaning": "The book was written by Machado de Assis."
+        },
+        {
+          "id": "pas_foram_presos",
+          "prompt": "were arrested",
+          "answer": "foram presos",
+          "audio": "foram presos",
+          "example": "Os ladrões foram presos ontem.",
+          "exampleMeaning": "The thieves were arrested yesterday.",
+          "cloze": "Os ladrões [foram] presos ontem.",
+          "clozeOptions": [
+            "estavam",
+            "tinham"
+          ],
+          "clozeMeaning": "The thieves were arrested yesterday."
+        },
+        {
+          "id": "pas_sera_anunciado",
+          "prompt": "will be announced",
+          "answer": "será anunciado",
+          "audio": "será anunciado",
+          "example": "O vencedor será anunciado amanhã.",
+          "exampleMeaning": "The winner will be announced tomorrow.",
+          "cloze": "O vencedor [será] anunciado amanhã.",
+          "clozeOptions": [
+            "seria",
+            "foi"
+          ],
+          "clozeMeaning": "The winner will be announced tomorrow."
+        },
+        {
+          "id": "pas_esta_fechado",
+          "prompt": "is closed (a state)",
+          "answer": "está fechado",
+          "audio": "está fechado",
+          "meaning": "estar + participle: the result",
+          "example": "O banco está fechado hoje.",
+          "exampleMeaning": "The bank is closed today.",
+          "cloze": "O banco [está] fechado hoje.",
+          "clozeOptions": [
+            "é",
+            "foi"
+          ],
+          "clozeMeaning": "The bank is closed today."
+        }
+      ]
+    },
+    {
+      "id": "pas_se",
+      "title": "The se Passive",
+      "description": "vende-se, aluga-se. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pas_vende_se",
+          "prompt": "for sale",
+          "answer": "vende-se",
+          "audio": "vende-se",
+          "meaning": "verb + se: is sold",
+          "example": "Vende-se apartamento.",
+          "exampleMeaning": "Flat for sale.",
+          "cloze": "Vende-[se] apartamento.",
+          "clozeOptions": [
+            "me",
+            "lhe"
+          ],
+          "clozeMeaning": "Flat for sale."
+        },
+        {
+          "id": "pas_alugam_se",
+          "prompt": "for rent (plural)",
+          "answer": "alugam-se",
+          "audio": "alugam-se",
+          "meaning": "plural subject: plural verb",
+          "example": "Alugam-se quartos.",
+          "exampleMeaning": "Rooms for rent.",
+          "cloze": "[Alugam]-se quartos.",
+          "clozeOptions": [
+            "Aluga",
+            "Alugar"
+          ],
+          "clozeMeaning": "Rooms for rent."
+        },
+        {
+          "id": "pas_diz_se",
+          "prompt": "it is said",
+          "answer": "diz-se",
+          "audio": "diz-se",
+          "example": "Diz-se que ele é rico.",
+          "exampleMeaning": "It's said that he's rich.",
+          "cloze": "[Diz]-se que ele é rico.",
+          "clozeOptions": [
+            "Dizem",
+            "Dito"
+          ],
+          "clozeMeaning": "It's said that he's rich."
+        },
+        {
+          "id": "pas_come_se_bem",
+          "prompt": "the food is good",
+          "answer": "come-se bem",
+          "audio": "come-se bem",
+          "meaning": "se: one, you, people",
+          "example": "Aqui come-se muito bem.",
+          "exampleMeaning": "The food is very good here.",
+          "cloze": "Aqui come-[se] muito bem.",
+          "clozeOptions": [
+            "me",
+            "lhe"
+          ],
+          "clozeMeaning": "The food is very good here."
+        },
+        {
+          "id": "pas_precisa_se",
+          "prompt": "wanted (job ad)",
+          "answer": "precisa-se de",
+          "audio": "precisa-se de",
+          "example": "Precisa-se de garçom.",
+          "exampleMeaning": "Waiter wanted.",
+          "cloze": "Precisa-se [de] garçom.",
+          "clozeOptions": [
+            "para",
+            "com"
+          ],
+          "clozeMeaning": "Waiter wanted."
+        },
+        {
+          "id": "pas_nao_se_pode",
+          "prompt": "you can't; it's not allowed",
+          "answer": "não se pode",
+          "audio": "não se pode",
+          "meaning": "before the verb after não",
+          "example": "Aqui não se pode fumar.",
+          "exampleMeaning": "You can't smoke here.",
+          "cloze": "Aqui não [se] pode fumar.",
+          "clozeOptions": [
+            "me",
+            "lhe"
+          ],
+          "clozeMeaning": "You can't smoke here."
+        }
+      ]
+    }
+  ]
+}

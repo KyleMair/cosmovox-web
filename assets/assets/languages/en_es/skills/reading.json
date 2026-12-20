@@ -1,0 +1,311 @@
+{
+  "id": "reading",
+  "name": "Lectura",
+  "concept": "Carteles, mensajes y avisos",
+  "description": "Lee inglés real: carteles, menús, mensajes de texto y avisos cortos.",
+  "icon": "reading",
+  "color": "#7FA347",
+  "requires": {
+    "sentences": 8
+  },
+  "instructions": {
+    "choice": "¿Qué dice?",
+    "reverse_choice": "¿Qué texto dice esto?",
+    "listen_choice": "¿Qué escuchaste?",
+    "speak": "Léelo en voz alta",
+    "word_order": "Ordena las palabras"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "Primer golpe: 25 fragmentos"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 fragmentos"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Lector de carteles",
+      "label": "Título: Lector de carteles"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 fragmentos"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 fragmentos"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Devorador de páginas",
+      "label": "Título: Devorador de páginas"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 fragmentos"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Maestro de la lectura",
+      "label": "Título: Maestro de la lectura"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "rea_signs",
+      "title": "Carteles",
+      "description": "Exit, push, pull, no smoking. (A1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rea_entrance",
+          "prompt": "Entrance",
+          "answer": "Entrada"
+        },
+        {
+          "id": "rea_push",
+          "prompt": "Push",
+          "answer": "Empuje"
+        },
+        {
+          "id": "rea_pull",
+          "prompt": "Pull",
+          "answer": "Jale",
+          "meaning": "en España: tire"
+        },
+        {
+          "id": "rea_no_smoking",
+          "prompt": "No smoking",
+          "answer": "Prohibido fumar"
+        },
+        {
+          "id": "rea_open",
+          "prompt": "Open",
+          "answer": "Abierto"
+        },
+        {
+          "id": "rea_closed",
+          "prompt": "Closed",
+          "answer": "Cerrado"
+        },
+        {
+          "id": "rea_restrooms",
+          "prompt": "Restrooms",
+          "answer": "Baños"
+        },
+        {
+          "id": "rea_out_of_order",
+          "prompt": "Out of order",
+          "answer": "Fuera de servicio"
+        },
+        {
+          "id": "rea_wet_floor",
+          "prompt": "Caution: wet floor",
+          "answer": "Cuidado: piso mojado"
+        },
+        {
+          "id": "rea_sale",
+          "prompt": "Sale",
+          "answer": "Rebajas, oferta",
+          "meaning": "for sale: en venta"
+        }
+      ]
+    },
+    {
+      "id": "rea_menu",
+      "title": "El menú",
+      "description": "Appetizers, main course, dessert. (A1)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "rea_appetizers",
+          "prompt": "Appetizers",
+          "answer": "Entradas"
+        },
+        {
+          "id": "rea_main_course",
+          "prompt": "Main course",
+          "answer": "Plato fuerte"
+        },
+        {
+          "id": "rea_dessert",
+          "prompt": "Dessert",
+          "answer": "Postre",
+          "meaning": "ojo: desert (una sola s) es desierto"
+        },
+        {
+          "id": "rea_drinks",
+          "prompt": "Drinks",
+          "answer": "Bebidas"
+        },
+        {
+          "id": "rea_soup_of_the_day",
+          "prompt": "Soup of the day",
+          "answer": "Sopa del día"
+        },
+        {
+          "id": "rea_tip",
+          "prompt": "Tip not included",
+          "answer": "Propina no incluida"
+        },
+        {
+          "id": "rea_gluten_free",
+          "prompt": "Gluten-free",
+          "answer": "Sin gluten"
+        },
+        {
+          "id": "rea_refill",
+          "prompt": "Free refills",
+          "answer": "Bebida rellenable gratis"
+        }
+      ]
+    },
+    {
+      "id": "rea_messages",
+      "title": "Mensajes",
+      "description": "Mensajes cortos de amigos. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rea_running_late",
+          "prompt": "I'm running ten minutes late, sorry.",
+          "answer": "Voy diez minutos tarde, perdón.",
+          "exampleMeaning": "Voy diez minutos tarde, perdón.",
+          "order": "I'm running ten minutes late, sorry."
+        },
+        {
+          "id": "rea_where_are_you",
+          "prompt": "Where are you? I am already at the café.",
+          "answer": "¿Dónde estás? Ya estoy en el café.",
+          "exampleMeaning": "¿Dónde estás? Ya estoy en el café."
+        },
+        {
+          "id": "rea_meet_tomorrow",
+          "prompt": "Do you want to meet tomorrow at eight?",
+          "answer": "¿Quieres quedar mañana a las ocho?",
+          "exampleMeaning": "¿Quieres quedar mañana a las ocho?"
+        },
+        {
+          "id": "rea_happy_birthday",
+          "prompt": "Happy birthday! Have a great day.",
+          "answer": "¡Feliz cumpleaños! Que tengas un gran día.",
+          "exampleMeaning": "¡Feliz cumpleaños! Que tengas un gran día.",
+          "order": "Happy birthday! Have a great day."
+        },
+        {
+          "id": "rea_cant_today",
+          "prompt": "I can't today. How about Saturday?",
+          "answer": "Hoy no puedo. ¿Qué tal el sábado?",
+          "exampleMeaning": "Hoy no puedo. ¿Qué tal el sábado?",
+          "order": "I can't today. How about Saturday?"
+        },
+        {
+          "id": "rea_text_me",
+          "prompt": "Text me when you get home.",
+          "answer": "Escríbeme cuando llegues a casa.",
+          "exampleMeaning": "Escríbeme cuando llegues a casa.",
+          "order": "Text me when you get home.",
+          "meaning": "get home: llegar a casa"
+        }
+      ]
+    },
+    {
+      "id": "rea_notices",
+      "title": "Avisos",
+      "description": "Avisos en tiendas, estaciones y edificios. (A2)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rea_hours",
+          "prompt": "Open Monday to Friday, nine to six.",
+          "answer": "Abierto de lunes a viernes, de nueve a seis.",
+          "exampleMeaning": "Abierto de lunes a viernes, de nueve a seis.",
+          "order": "Open Monday to Friday, nine to six."
+        },
+        {
+          "id": "rea_delayed",
+          "prompt": "The ten o'clock train is delayed.",
+          "answer": "El tren de las diez viene con retraso.",
+          "exampleMeaning": "El tren de las diez viene con retraso.",
+          "order": "The ten o'clock train is delayed."
+        },
+        {
+          "id": "rea_pay_here",
+          "prompt": "Please pay at the register.",
+          "answer": "Por favor, pague en la caja.",
+          "exampleMeaning": "Por favor, pague en la caja.",
+          "order": "Please pay at the register."
+        },
+        {
+          "id": "rea_elevator",
+          "prompt": "The elevator is not working today.",
+          "answer": "El elevador no funciona hoy.",
+          "exampleMeaning": "El elevador no funciona hoy.",
+          "order": "The elevator is not working today.",
+          "meaning": "en Reino Unido: lift"
+        },
+        {
+          "id": "rea_quiet",
+          "prompt": "Please be quiet in the library.",
+          "answer": "Por favor, guarde silencio en la biblioteca.",
+          "exampleMeaning": "Por favor, guarde silencio en la biblioteca.",
+          "order": "Please be quiet in the library."
+        },
+        {
+          "id": "rea_half_price",
+          "prompt": "Everything is half price this week.",
+          "answer": "Todo está a mitad de precio esta semana.",
+          "exampleMeaning": "Todo está a mitad de precio esta semana.",
+          "order": "Everything is half price this week."
+        }
+      ]
+    }
+  ]
+}

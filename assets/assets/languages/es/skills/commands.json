@@ -1,0 +1,298 @@
+{
+  "id": "commands",
+  "name": "Commands",
+  "concept": "Telling people what to do",
+  "description": "Give instructions and advice: habla, come, ven. Polite usted commands borrow the subjunctive: hable, coma, venga.",
+  "icon": "speech",
+  "color": "#F28F3B",
+  "requires": {
+    "pronouns": 4
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Instructor",
+      "label": "Title: Instructor"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Commander",
+      "label": "Title: Commander"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Commands",
+      "label": "Title: Master of Commands"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "cmd_tu",
+      "title": "Tú Commands",
+      "description": "Habla, come, ven, dime. (A2)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "cmd_habla",
+          "prompt": "speak more slowly",
+          "answer": "habla más despacio",
+          "audio": "habla más despacio",
+          "meaning": "tú command = the él form",
+          "example": "Por favor, habla más despacio.",
+          "exampleMeaning": "Please speak more slowly.",
+          "cloze": "Por favor, [habla] más despacio.",
+          "clozeOptions": [
+            "hablas",
+            "hable"
+          ],
+          "clozeMeaning": "Please speak more slowly."
+        },
+        {
+          "id": "cmd_ven",
+          "prompt": "come here",
+          "answer": "ven aquí",
+          "audio": "ven aquí",
+          "meaning": "irregular: ven",
+          "example": "Ven aquí un momento.",
+          "exampleMeaning": "Come here a moment.",
+          "cloze": "[Ven] aquí un momento.",
+          "clozeOptions": [
+            "Vienes",
+            "Venga"
+          ],
+          "clozeMeaning": "Come here a moment."
+        },
+        {
+          "id": "cmd_dime",
+          "prompt": "tell me",
+          "answer": "dime",
+          "audio": "dime",
+          "meaning": "di + me: pronouns stick on the end",
+          "example": "Dime la verdad.",
+          "exampleMeaning": "Tell me the truth.",
+          "cloze": "[Dime] la verdad.",
+          "clozeOptions": [
+            "Me dices",
+            "Dígame"
+          ],
+          "clozeMeaning": "Tell me the truth."
+        },
+        {
+          "id": "cmd_ponte",
+          "prompt": "put your coat on",
+          "answer": "ponte el abrigo",
+          "audio": "ponte el abrigo",
+          "meaning": "pon + te",
+          "example": "Hace frío, ponte el abrigo.",
+          "exampleMeaning": "It's cold, put your coat on.",
+          "cloze": "Hace frío, [ponte] el abrigo.",
+          "clozeOptions": [
+            "te pones",
+            "póngase"
+          ],
+          "clozeMeaning": "It's cold, put your coat on."
+        },
+        {
+          "id": "cmd_haz",
+          "prompt": "do your homework",
+          "answer": "haz la tarea",
+          "audio": "haz la tarea",
+          "meaning": "irregular: haz",
+          "example": "Haz la tarea antes de cenar.",
+          "exampleMeaning": "Do your homework before dinner.",
+          "cloze": "[Haz] la tarea antes de cenar.",
+          "clozeOptions": [
+            "Haces",
+            "Haga"
+          ],
+          "clozeMeaning": "Do your homework before dinner."
+        },
+        {
+          "id": "cmd_no_toques",
+          "prompt": "don't touch",
+          "answer": "no toques",
+          "audio": "no toques",
+          "meaning": "negative tú commands use the subjunctive",
+          "example": "No toques eso, está caliente.",
+          "exampleMeaning": "Don't touch that, it's hot.",
+          "cloze": "No [toques] eso, está caliente.",
+          "clozeOptions": [
+            "toca",
+            "tocas"
+          ],
+          "clozeMeaning": "Don't touch that, it's hot."
+        },
+        {
+          "id": "cmd_no_digas",
+          "prompt": "don't say anything",
+          "answer": "no digas nada",
+          "audio": "no digas nada",
+          "example": "No digas nada a nadie.",
+          "exampleMeaning": "Don't say anything to anyone.",
+          "cloze": "No [digas] nada a nadie.",
+          "clozeOptions": [
+            "dices",
+            "di"
+          ],
+          "clozeMeaning": "Don't say anything to anyone."
+        }
+      ]
+    },
+    {
+      "id": "cmd_usted",
+      "title": "Polite Commands",
+      "description": "Hable, siga, tome. (A2)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "cmd_siga",
+          "prompt": "go straight on (polite)",
+          "answer": "siga recto",
+          "audio": "siga recto",
+          "example": "Siga recto dos cuadras.",
+          "exampleMeaning": "Go straight on for two blocks.",
+          "cloze": "[Siga] recto dos cuadras.",
+          "clozeOptions": [
+            "Sigue",
+            "Sigues"
+          ],
+          "clozeMeaning": "Go straight on for two blocks."
+        },
+        {
+          "id": "cmd_gire",
+          "prompt": "turn right (polite)",
+          "answer": "gire a la derecha",
+          "audio": "gire a la derecha",
+          "example": "En el semáforo, gire a la derecha.",
+          "exampleMeaning": "At the traffic light, turn right.",
+          "cloze": "En el semáforo, [gire] a la derecha.",
+          "clozeOptions": [
+            "gira",
+            "giras"
+          ],
+          "clozeMeaning": "At the traffic light, turn right."
+        },
+        {
+          "id": "cmd_tome",
+          "prompt": "take a seat (polite)",
+          "answer": "tome asiento",
+          "audio": "tome asiento",
+          "example": "Tome asiento, por favor.",
+          "exampleMeaning": "Take a seat, please.",
+          "cloze": "[Tome] asiento, por favor.",
+          "clozeOptions": [
+            "Toma",
+            "Tomas"
+          ],
+          "clozeMeaning": "Take a seat, please."
+        },
+        {
+          "id": "cmd_disculpe",
+          "prompt": "excuse me (polite)",
+          "answer": "disculpe",
+          "audio": "disculpe",
+          "example": "Disculpe, ¿dónde está el baño?",
+          "exampleMeaning": "Excuse me, where is the bathroom?",
+          "cloze": "[Disculpe], ¿dónde está el baño?",
+          "clozeOptions": [
+            "Disculpa",
+            "Disculpas"
+          ],
+          "clozeMeaning": "Excuse me, where is the bathroom?"
+        },
+        {
+          "id": "cmd_espere",
+          "prompt": "wait a moment (polite)",
+          "answer": "espere un momento",
+          "audio": "espere un momento",
+          "example": "Espere un momento, por favor.",
+          "exampleMeaning": "Wait a moment, please.",
+          "cloze": "[Espere] un momento, por favor.",
+          "clozeOptions": [
+            "Espera",
+            "Esperas"
+          ],
+          "clozeMeaning": "Wait a moment, please."
+        },
+        {
+          "id": "cmd_no_se_preocupe",
+          "prompt": "don't worry (polite)",
+          "answer": "no se preocupe",
+          "audio": "no se preocupe",
+          "example": "No se preocupe, todo está bien.",
+          "exampleMeaning": "Don't worry, everything is fine.",
+          "cloze": "No se [preocupe], todo está bien.",
+          "clozeOptions": [
+            "preocupa",
+            "preocupes"
+          ],
+          "clozeMeaning": "Don't worry, everything is fine."
+        }
+      ]
+    }
+  ]
+}

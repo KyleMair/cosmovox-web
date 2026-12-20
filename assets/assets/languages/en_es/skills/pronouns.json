@@ -1,0 +1,405 @@
+{
+  "id": "pronouns",
+  "name": "Pronombres",
+  "concept": "Quién, de quién y a quién",
+  "description": "I, me, my, mine. Y lo más difícil: his o her depende de quién es el dueño, no de la cosa.",
+  "icon": "speech",
+  "color": "#4FC1A6",
+  "requires": {
+    "past": 6
+  },
+  "instructions": {
+    "choice": "¿Qué significa?",
+    "reverse_choice": "¿Qué frase en inglés corresponde?",
+    "typed": "Escríbelo en inglés",
+    "listen_choice": "¿Qué escuchaste?",
+    "speak": "Lee el ejemplo en voz alta",
+    "gap_fill": "Elige el pronombre correcto"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "Primer golpe: 25 fragmentos"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 fragmentos"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Tejedor de nombres",
+      "label": "Título: Tejedor de nombres"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 fragmentos"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 fragmentos"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Piloto de pronombres",
+      "label": "Título: Piloto de pronombres"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 fragmentos"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Maestro de los pronombres",
+      "label": "Título: Maestro de los pronombres"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pro_his_her",
+      "title": "His o her",
+      "description": "Su, según quién es el dueño. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pro_his_car",
+          "prompt": "su carro (de él)",
+          "answer": "his car",
+          "audio": "his car",
+          "meaning": "his: el dueño es un hombre",
+          "example": "Tom loves his car.",
+          "exampleMeaning": "Tom adora su carro.",
+          "cloze": "Tom loves [his] car.",
+          "clozeOptions": [
+            "her",
+            "its"
+          ],
+          "clozeMeaning": "Tom adora su carro."
+        },
+        {
+          "id": "pro_her_car",
+          "prompt": "su carro (de ella)",
+          "answer": "her car",
+          "audio": "her car",
+          "meaning": "her: la dueña es una mujer; el carro no importa",
+          "example": "Ana loves her car.",
+          "exampleMeaning": "Ana adora su carro.",
+          "cloze": "Ana loves [her] car.",
+          "clozeOptions": [
+            "his",
+            "its"
+          ],
+          "clozeMeaning": "Ana adora su carro."
+        },
+        {
+          "id": "pro_her_brother",
+          "prompt": "su hermano (de ella)",
+          "answer": "her brother",
+          "audio": "her brother",
+          "example": "Sara and her brother live here.",
+          "exampleMeaning": "Sara y su hermano viven aquí.",
+          "cloze": "Sara and [her] brother live here.",
+          "clozeOptions": [
+            "his",
+            "their"
+          ],
+          "clozeMeaning": "Sara y su hermano viven aquí."
+        },
+        {
+          "id": "pro_his_mother",
+          "prompt": "su madre (de él)",
+          "answer": "his mother",
+          "audio": "his mother",
+          "example": "Leo calls his mother every day.",
+          "exampleMeaning": "Leo llama a su madre todos los días.",
+          "cloze": "Leo calls [his] mother every day.",
+          "clozeOptions": [
+            "her",
+            "its"
+          ],
+          "clozeMeaning": "Leo llama a su madre todos los días."
+        },
+        {
+          "id": "pro_their_house",
+          "prompt": "su casa (de ellos)",
+          "answer": "their house",
+          "audio": "their house",
+          "meaning": "their: los dueños son varios",
+          "example": "Their house is big.",
+          "exampleMeaning": "Su casa es grande.",
+          "cloze": "[Their] house is big.",
+          "clozeOptions": [
+            "There",
+            "His"
+          ],
+          "clozeMeaning": "Su casa es grande."
+        },
+        {
+          "id": "pro_its_name",
+          "prompt": "su nombre (de una cosa o un animal)",
+          "answer": "its name",
+          "audio": "its name",
+          "meaning": "its sin apóstrofo; it's es it is",
+          "example": "The dog? Its name is Max.",
+          "exampleMeaning": "¿El perro? Se llama Max.",
+          "cloze": "The dog? [Its] name is Max.",
+          "clozeOptions": [
+            "It's",
+            "His"
+          ],
+          "clozeMeaning": "¿El perro? Se llama Max."
+        },
+        {
+          "id": "pro_your_bag",
+          "prompt": "tu bolsa / su bolsa (de usted)",
+          "answer": "your bag",
+          "audio": "your bag",
+          "meaning": "your sirve para tú, usted y ustedes",
+          "example": "Is this your bag?",
+          "exampleMeaning": "¿Esta es tu bolsa?",
+          "cloze": "Is this [your] bag?",
+          "clozeOptions": [
+            "you're",
+            "you"
+          ],
+          "clozeMeaning": "¿Esta es tu bolsa?"
+        }
+      ]
+    },
+    {
+      "id": "pro_objects",
+      "title": "Me, him, her, them",
+      "description": "Después del verbo, no antes. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "pro_i_see_him",
+          "prompt": "lo veo (a él)",
+          "answer": "I see him",
+          "audio": "I see him",
+          "meaning": "el pronombre va después del verbo",
+          "example": "I see him every day.",
+          "exampleMeaning": "Lo veo todos los días.",
+          "cloze": "I see [him] every day.",
+          "clozeOptions": [
+            "he",
+            "his"
+          ],
+          "clozeMeaning": "Lo veo todos los días."
+        },
+        {
+          "id": "pro_call_her",
+          "prompt": "llámala",
+          "answer": "call her",
+          "audio": "call her",
+          "example": "Call her tomorrow.",
+          "exampleMeaning": "Llámala mañana.",
+          "cloze": "Call [her] tomorrow.",
+          "clozeOptions": [
+            "she",
+            "hers"
+          ],
+          "clozeMeaning": "Llámala mañana."
+        },
+        {
+          "id": "pro_help_me",
+          "prompt": "ayúdame",
+          "answer": "help me",
+          "audio": "help me",
+          "example": "Can you help me?",
+          "exampleMeaning": "¿Me puedes ayudar?",
+          "cloze": "Can you help [me]?",
+          "clozeOptions": [
+            "I",
+            "my"
+          ],
+          "clozeMeaning": "¿Me puedes ayudar?"
+        },
+        {
+          "id": "pro_with_us",
+          "prompt": "con nosotros",
+          "answer": "with us",
+          "audio": "with us",
+          "example": "Come with us!",
+          "exampleMeaning": "¡Ven con nosotros!",
+          "cloze": "Come with [us]!",
+          "clozeOptions": [
+            "we",
+            "our"
+          ],
+          "clozeMeaning": "¡Ven con nosotros!"
+        },
+        {
+          "id": "pro_i_like_them",
+          "prompt": "me gustan",
+          "answer": "I like them",
+          "audio": "I like them",
+          "meaning": "the shoes? I like them",
+          "example": "The shoes? I like them.",
+          "exampleMeaning": "¿Los zapatos? Me gustan.",
+          "cloze": "The shoes? I like [them].",
+          "clozeOptions": [
+            "they",
+            "their"
+          ],
+          "clozeMeaning": "¿Los zapatos? Me gustan."
+        },
+        {
+          "id": "pro_give_it_to_me",
+          "prompt": "dámelo",
+          "answer": "give it to me",
+          "audio": "give it to me",
+          "meaning": "it no se omite",
+          "example": "Give it to me, please.",
+          "exampleMeaning": "Dámelo, por favor.",
+          "cloze": "Give [it] to me, please.",
+          "clozeOptions": [
+            "its",
+            "him"
+          ],
+          "clozeMeaning": "Dámelo, por favor."
+        }
+      ]
+    },
+    {
+      "id": "pro_mine",
+      "title": "Mine, yours, hers",
+      "description": "Pronombres que van solos. (A2)",
+      "xpPerCard": 19,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pro_mine",
+          "prompt": "es mío",
+          "answer": "it's mine",
+          "audio": "it's mine",
+          "accept": [
+            "it is mine"
+          ],
+          "meaning": "sin sustantivo después",
+          "example": "This book is mine.",
+          "exampleMeaning": "Este libro es mío.",
+          "cloze": "This book is [mine].",
+          "clozeOptions": [
+            "my",
+            "me"
+          ],
+          "clozeMeaning": "Este libro es mío."
+        },
+        {
+          "id": "pro_yours",
+          "prompt": "¿es tuyo?",
+          "answer": "is it yours",
+          "audio": "is it yours",
+          "accept": [
+            "is it yours?"
+          ],
+          "example": "Is this phone yours?",
+          "exampleMeaning": "¿Este teléfono es tuyo?",
+          "cloze": "Is this phone [yours]?",
+          "clozeOptions": [
+            "your",
+            "you're"
+          ],
+          "clozeMeaning": "¿Este teléfono es tuyo?"
+        },
+        {
+          "id": "pro_hers",
+          "prompt": "suyo (de ella)",
+          "answer": "hers",
+          "audio": "hers",
+          "example": "The red bag is hers.",
+          "exampleMeaning": "La bolsa roja es de ella.",
+          "cloze": "The red bag is [hers].",
+          "clozeOptions": [
+            "her",
+            "she"
+          ],
+          "clozeMeaning": "La bolsa roja es de ella."
+        },
+        {
+          "id": "pro_ours",
+          "prompt": "nuestro",
+          "answer": "ours",
+          "audio": "ours",
+          "example": "That table is ours.",
+          "exampleMeaning": "Esa mesa es nuestra.",
+          "cloze": "That table is [ours].",
+          "clozeOptions": [
+            "our",
+            "us"
+          ],
+          "clozeMeaning": "Esa mesa es nuestra."
+        },
+        {
+          "id": "pro_myself",
+          "prompt": "yo solo, por mi cuenta",
+          "answer": "by myself",
+          "audio": "by myself",
+          "example": "I did it by myself.",
+          "exampleMeaning": "Lo hice yo solo.",
+          "cloze": "I did it by [myself].",
+          "clozeOptions": [
+            "me",
+            "mine"
+          ],
+          "clozeMeaning": "Lo hice yo solo."
+        },
+        {
+          "id": "pro_each_other",
+          "prompt": "el uno al otro, nos (mutuo)",
+          "answer": "each other",
+          "audio": "each other",
+          "example": "We love each other.",
+          "exampleMeaning": "Nos queremos.",
+          "cloze": "We love [each other].",
+          "clozeOptions": [
+            "us",
+            "ourselves"
+          ],
+          "clozeMeaning": "Nos queremos."
+        }
+      ]
+    }
+  ]
+}

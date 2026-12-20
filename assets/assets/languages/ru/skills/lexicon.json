@@ -1,0 +1,1282 @@
+{
+  "id": "lexicon",
+  "name": "Vocabulary",
+  "concept": "Themed word banks (A1 core)",
+  "description": "Build an A1 core vocabulary theme by theme: greetings, family, food, city, numbers and time.",
+  "icon": "book",
+  "color": "#6FBF73",
+  "requires": {
+    "script": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which Russian word matches?",
+    "listen_choice": "Which word did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Word Diver",
+      "label": "Title: Word Diver"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Lexicon Keeper",
+      "label": "Title: Lexicon Keeper"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2,500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Words",
+      "label": "Title: Master of Words"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lex_greetings",
+      "title": "Greetings",
+      "description": "Hello, goodbye, please and thank you. (A1)",
+      "instructions": {
+        "choice": "What does this mean?",
+        "reverse_choice": "Which Russian word matches?",
+        "listen_choice": "Which word did you hear?",
+        "speak": "Read this aloud"
+      },
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_privet",
+          "prompt": "привет",
+          "answer": "hi",
+          "meaning": "informal",
+          "example": "Привет, Анна!",
+          "exampleMeaning": "Hi, Anna!"
+        },
+        {
+          "id": "lex_zdravstvuyte",
+          "prompt": "здравствуйте",
+          "answer": "hello",
+          "meaning": "formal or to several people",
+          "example": "Здравствуйте, Иван Петрович!",
+          "exampleMeaning": "Hello, Ivan Petrovich!"
+        },
+        {
+          "id": "lex_dobroe_utro",
+          "prompt": "доброе утро",
+          "answer": "good morning",
+          "example": "Доброе утро, мама!",
+          "exampleMeaning": "Good morning, Mum!"
+        },
+        {
+          "id": "lex_dobry_den",
+          "prompt": "добрый день",
+          "answer": "good afternoon",
+          "example": "Добрый день! Как дела?",
+          "exampleMeaning": "Good afternoon! How are you?"
+        },
+        {
+          "id": "lex_dobry_vecher",
+          "prompt": "добрый вечер",
+          "answer": "good evening",
+          "example": "Добрый вечер, друзья!",
+          "exampleMeaning": "Good evening, friends!"
+        },
+        {
+          "id": "lex_poka",
+          "prompt": "пока",
+          "answer": "bye",
+          "meaning": "informal",
+          "example": "Пока, до завтра!",
+          "exampleMeaning": "Bye, see you tomorrow!"
+        },
+        {
+          "id": "lex_do_svidaniya",
+          "prompt": "до свидания",
+          "answer": "goodbye",
+          "meaning": "neutral",
+          "example": "До свидания, спасибо!",
+          "exampleMeaning": "Goodbye, thank you!"
+        },
+        {
+          "id": "lex_spasibo",
+          "prompt": "спасибо",
+          "answer": "thank you",
+          "example": "Спасибо большое!",
+          "exampleMeaning": "Thank you very much!"
+        },
+        {
+          "id": "lex_pozhaluysta",
+          "prompt": "пожалуйста",
+          "answer": "please; you're welcome",
+          "example": "Чай, пожалуйста.",
+          "exampleMeaning": "Tea, please."
+        },
+        {
+          "id": "lex_izvinite",
+          "prompt": "извините",
+          "answer": "excuse me; sorry",
+          "example": "Извините, где метро?",
+          "exampleMeaning": "Excuse me, where is the metro?"
+        }
+      ]
+    },
+    {
+      "id": "lex_basics",
+      "title": "First Phrases",
+      "description": "Yes, no, names and how are you. (A1)",
+      "instructions": {
+        "choice": "What does this mean?",
+        "reverse_choice": "Which Russian word matches?",
+        "listen_choice": "Which word did you hear?",
+        "speak": "Read this aloud"
+      },
+      "xpPerCard": 11,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "lex_da",
+          "prompt": "да",
+          "answer": "yes",
+          "example": "Да, конечно.",
+          "exampleMeaning": "Yes, of course."
+        },
+        {
+          "id": "lex_net",
+          "prompt": "нет",
+          "answer": "no",
+          "example": "Нет, спасибо.",
+          "exampleMeaning": "No, thank you."
+        },
+        {
+          "id": "lex_menya_zovut",
+          "prompt": "меня зовут",
+          "answer": "my name is",
+          "meaning": "literally: they call me",
+          "example": "Меня зовут Анна.",
+          "exampleMeaning": "My name is Anna."
+        },
+        {
+          "id": "lex_kak_vas_zovut",
+          "prompt": "как вас зовут?",
+          "answer": "what is your name?",
+          "meaning": "formal",
+          "example": "Простите, как вас зовут?",
+          "exampleMeaning": "Sorry, what is your name?"
+        },
+        {
+          "id": "lex_ochen_priyatno",
+          "prompt": "очень приятно",
+          "answer": "nice to meet you",
+          "example": "Я Иван. — Очень приятно!",
+          "exampleMeaning": "I'm Ivan. — Nice to meet you!"
+        },
+        {
+          "id": "lex_kak_dela",
+          "prompt": "как дела?",
+          "answer": "how are you?",
+          "meaning": "informal",
+          "example": "Привет! Как дела?",
+          "exampleMeaning": "Hi! How are you?"
+        },
+        {
+          "id": "lex_khorosho",
+          "prompt": "хорошо",
+          "answer": "fine, well",
+          "example": "Спасибо, хорошо.",
+          "exampleMeaning": "Fine, thanks."
+        },
+        {
+          "id": "lex_plokho",
+          "prompt": "плохо",
+          "answer": "badly, not well",
+          "example": "Я плохо понимаю.",
+          "exampleMeaning": "I don't understand well."
+        },
+        {
+          "id": "lex_ne_ponimayu",
+          "prompt": "я не понимаю",
+          "answer": "I don't understand",
+          "example": "Извините, я не понимаю.",
+          "exampleMeaning": "Sorry, I don't understand."
+        },
+        {
+          "id": "lex_povtorite",
+          "prompt": "повторите, пожалуйста",
+          "answer": "please repeat",
+          "example": "Повторите, пожалуйста, медленно.",
+          "exampleMeaning": "Please repeat slowly."
+        }
+      ]
+    },
+    {
+      "id": "lex_family",
+      "title": "Family",
+      "description": "Mum, dad and the rest of the family. (A1)",
+      "instructions": {
+        "choice": "What does this mean?",
+        "reverse_choice": "Which Russian word matches?",
+        "listen_choice": "Which word did you hear?",
+        "speak": "Read this aloud"
+      },
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_mama",
+          "prompt": "мама",
+          "answer": "mum",
+          "example": "Это моя мама.",
+          "exampleMeaning": "This is my mum."
+        },
+        {
+          "id": "lex_papa",
+          "prompt": "папа",
+          "answer": "dad",
+          "meaning": "masculine, though it ends in -а",
+          "example": "Мой папа — врач.",
+          "exampleMeaning": "My dad is a doctor."
+        },
+        {
+          "id": "lex_brat",
+          "prompt": "брат",
+          "answer": "brother",
+          "example": "У меня есть брат.",
+          "exampleMeaning": "I have a brother."
+        },
+        {
+          "id": "lex_sestra",
+          "prompt": "сестра",
+          "answer": "sister",
+          "example": "Моя сестра живёт в Москве.",
+          "exampleMeaning": "My sister lives in Moscow."
+        },
+        {
+          "id": "lex_syn",
+          "prompt": "сын",
+          "answer": "son",
+          "example": "Его сын — студент.",
+          "exampleMeaning": "His son is a student."
+        },
+        {
+          "id": "lex_doch",
+          "prompt": "дочь",
+          "answer": "daughter",
+          "meaning": "feminine soft-sign noun",
+          "example": "Это наша дочь.",
+          "exampleMeaning": "This is our daughter."
+        },
+        {
+          "id": "lex_babushka",
+          "prompt": "бабушка",
+          "answer": "grandmother",
+          "example": "Бабушка дома.",
+          "exampleMeaning": "Grandma is at home."
+        },
+        {
+          "id": "lex_dedushka",
+          "prompt": "дедушка",
+          "answer": "grandfather",
+          "meaning": "masculine, though it ends in -а",
+          "example": "Мой дедушка старый.",
+          "exampleMeaning": "My grandfather is old."
+        },
+        {
+          "id": "lex_muzh",
+          "prompt": "муж",
+          "answer": "husband",
+          "example": "Это мой муж.",
+          "exampleMeaning": "This is my husband."
+        },
+        {
+          "id": "lex_zhena",
+          "prompt": "жена",
+          "answer": "wife",
+          "example": "Его жена — учитель.",
+          "exampleMeaning": "His wife is a teacher."
+        },
+        {
+          "id": "lex_semya",
+          "prompt": "семья",
+          "answer": "family",
+          "example": "У меня большая семья.",
+          "exampleMeaning": "I have a big family."
+        },
+        {
+          "id": "lex_rebyonok",
+          "prompt": "ребёнок",
+          "answer": "child",
+          "meaning": "plural: дети",
+          "example": "Ребёнок спит.",
+          "exampleMeaning": "The child is asleep."
+        }
+      ]
+    },
+    {
+      "id": "lex_people",
+      "title": "People & Jobs",
+      "description": "Friends, men, women and work. (A1)",
+      "instructions": {
+        "choice": "What does this mean?",
+        "reverse_choice": "Which Russian word matches?",
+        "listen_choice": "Which word did you hear?",
+        "speak": "Read this aloud"
+      },
+      "xpPerCard": 13,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_chelovek",
+          "prompt": "человек",
+          "answer": "person",
+          "meaning": "plural: люди",
+          "example": "Он хороший человек.",
+          "exampleMeaning": "He is a good person."
+        },
+        {
+          "id": "lex_drug",
+          "prompt": "друг",
+          "answer": "friend (male)",
+          "example": "Это мой друг Иван.",
+          "exampleMeaning": "This is my friend Ivan."
+        },
+        {
+          "id": "lex_podruga",
+          "prompt": "подруга",
+          "answer": "friend (female)",
+          "example": "Моя подруга — студентка.",
+          "exampleMeaning": "My friend is a student."
+        },
+        {
+          "id": "lex_muzhchina",
+          "prompt": "мужчина",
+          "answer": "man",
+          "meaning": "masculine, though it ends in -а",
+          "example": "Кто этот мужчина?",
+          "exampleMeaning": "Who is that man?"
+        },
+        {
+          "id": "lex_zhenshchina",
+          "prompt": "женщина",
+          "answer": "woman",
+          "example": "Эта женщина — врач.",
+          "exampleMeaning": "That woman is a doctor."
+        },
+        {
+          "id": "lex_student",
+          "prompt": "студент",
+          "answer": "student",
+          "meaning": "female: студентка",
+          "example": "Я студент.",
+          "exampleMeaning": "I am a student."
+        },
+        {
+          "id": "lex_uchitel",
+          "prompt": "учитель",
+          "answer": "teacher",
+          "meaning": "female: учительница",
+          "example": "Наш учитель — Анна Ивановна.",
+          "exampleMeaning": "Our teacher is Anna Ivanovna."
+        },
+        {
+          "id": "lex_vrach",
+          "prompt": "врач",
+          "answer": "doctor",
+          "example": "Мой брат — врач.",
+          "exampleMeaning": "My brother is a doctor."
+        },
+        {
+          "id": "lex_inzhener",
+          "prompt": "инженер",
+          "answer": "engineer",
+          "example": "Папа работает инженером.",
+          "exampleMeaning": "Dad works as an engineer."
+        },
+        {
+          "id": "lex_rabota",
+          "prompt": "работа",
+          "answer": "work, job",
+          "example": "У меня интересная работа.",
+          "exampleMeaning": "I have an interesting job."
+        }
+      ]
+    },
+    {
+      "id": "lex_food",
+      "title": "Food & Drink",
+      "description": "Bread, water, tea and breakfast. (A1)",
+      "instructions": {
+        "choice": "What does this mean?",
+        "reverse_choice": "Which Russian word matches?",
+        "listen_choice": "Which word did you hear?",
+        "speak": "Read this aloud"
+      },
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_khleb",
+          "prompt": "хлеб",
+          "answer": "bread",
+          "example": "Хлеб очень свежий.",
+          "exampleMeaning": "The bread is very fresh."
+        },
+        {
+          "id": "lex_voda",
+          "prompt": "вода",
+          "answer": "water",
+          "example": "Вода, пожалуйста.",
+          "exampleMeaning": "Water, please."
+        },
+        {
+          "id": "lex_moloko",
+          "prompt": "молоко",
+          "answer": "milk",
+          "example": "Молоко холодное.",
+          "exampleMeaning": "The milk is cold."
+        },
+        {
+          "id": "lex_chay",
+          "prompt": "чай",
+          "answer": "tea",
+          "example": "Я люблю чай.",
+          "exampleMeaning": "I love tea."
+        },
+        {
+          "id": "lex_kofe",
+          "prompt": "кофе",
+          "answer": "coffee",
+          "meaning": "masculine; never changes form",
+          "example": "Чёрный кофе, пожалуйста.",
+          "exampleMeaning": "Black coffee, please."
+        },
+        {
+          "id": "lex_sok",
+          "prompt": "сок",
+          "answer": "juice",
+          "example": "Апельсиновый сок, пожалуйста.",
+          "exampleMeaning": "Orange juice, please."
+        },
+        {
+          "id": "lex_myaso",
+          "prompt": "мясо",
+          "answer": "meat",
+          "example": "Я не ем мясо.",
+          "exampleMeaning": "I don't eat meat."
+        },
+        {
+          "id": "lex_ryba",
+          "prompt": "рыба",
+          "answer": "fish",
+          "example": "Рыба очень вкусная.",
+          "exampleMeaning": "The fish is very tasty."
+        },
+        {
+          "id": "lex_sup",
+          "prompt": "суп",
+          "answer": "soup",
+          "example": "Суп горячий.",
+          "exampleMeaning": "The soup is hot."
+        },
+        {
+          "id": "lex_yabloko",
+          "prompt": "яблоко",
+          "answer": "apple",
+          "example": "Это красное яблоко.",
+          "exampleMeaning": "This is a red apple."
+        },
+        {
+          "id": "lex_syr",
+          "prompt": "сыр",
+          "answer": "cheese",
+          "example": "Хлеб и сыр.",
+          "exampleMeaning": "Bread and cheese."
+        },
+        {
+          "id": "lex_zavtrak",
+          "prompt": "завтрак",
+          "answer": "breakfast",
+          "meaning": "обед: lunch, ужин: dinner",
+          "example": "Завтрак в восемь.",
+          "exampleMeaning": "Breakfast is at eight."
+        }
+      ]
+    },
+    {
+      "id": "lex_city",
+      "title": "In the City",
+      "description": "Streets, shops, stations and squares. (A1)",
+      "instructions": {
+        "choice": "What does this mean?",
+        "reverse_choice": "Which Russian word matches?",
+        "listen_choice": "Which word did you hear?",
+        "speak": "Read this aloud"
+      },
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_gorod",
+          "prompt": "город",
+          "answer": "city, town",
+          "example": "Москва — большой город.",
+          "exampleMeaning": "Moscow is a big city."
+        },
+        {
+          "id": "lex_ulitsa",
+          "prompt": "улица",
+          "answer": "street",
+          "example": "Это главная улица.",
+          "exampleMeaning": "This is the main street."
+        },
+        {
+          "id": "lex_dom",
+          "prompt": "дом",
+          "answer": "house, home",
+          "example": "Вот мой дом.",
+          "exampleMeaning": "Here is my house."
+        },
+        {
+          "id": "lex_magazin",
+          "prompt": "магазин",
+          "answer": "shop",
+          "example": "Магазин закрыт.",
+          "exampleMeaning": "The shop is closed."
+        },
+        {
+          "id": "lex_shkola",
+          "prompt": "школа",
+          "answer": "school",
+          "example": "Школа рядом.",
+          "exampleMeaning": "The school is nearby."
+        },
+        {
+          "id": "lex_park",
+          "prompt": "парк",
+          "answer": "park",
+          "example": "Парк очень красивый.",
+          "exampleMeaning": "The park is very beautiful."
+        },
+        {
+          "id": "lex_vokzal",
+          "prompt": "вокзал",
+          "answer": "railway station",
+          "example": "Где вокзал?",
+          "exampleMeaning": "Where is the railway station?"
+        },
+        {
+          "id": "lex_metro",
+          "prompt": "метро",
+          "answer": "metro",
+          "meaning": "neuter; never changes form",
+          "example": "Метро там.",
+          "exampleMeaning": "The metro is over there."
+        },
+        {
+          "id": "lex_apteka",
+          "prompt": "аптека",
+          "answer": "pharmacy",
+          "example": "Аптека за углом.",
+          "exampleMeaning": "The pharmacy is around the corner."
+        },
+        {
+          "id": "lex_restoran",
+          "prompt": "ресторан",
+          "answer": "restaurant",
+          "example": "Это хороший ресторан.",
+          "exampleMeaning": "This is a good restaurant."
+        },
+        {
+          "id": "lex_muzey",
+          "prompt": "музей",
+          "answer": "museum",
+          "example": "Музей открыт.",
+          "exampleMeaning": "The museum is open."
+        },
+        {
+          "id": "lex_ploshchad",
+          "prompt": "площадь",
+          "answer": "square",
+          "meaning": "feminine soft-sign noun",
+          "example": "Красная площадь.",
+          "exampleMeaning": "Red Square."
+        }
+      ]
+    },
+    {
+      "id": "lex_numbers_1",
+      "title": "Numbers 1-10",
+      "description": "Count from one to ten. (A1)",
+      "instructions": {
+        "choice": "What does this mean?",
+        "reverse_choice": "Which Russian word matches?",
+        "listen_choice": "Which word did you hear?",
+        "speak": "Read this aloud"
+      },
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "lex_odin",
+          "prompt": "один",
+          "answer": "one",
+          "meaning": "одна (f.), одно (n.)",
+          "example": "Автобус номер один.",
+          "exampleMeaning": "Bus number one."
+        },
+        {
+          "id": "lex_dva",
+          "prompt": "два",
+          "answer": "two",
+          "meaning": "две (f.)",
+          "example": "Комната номер два.",
+          "exampleMeaning": "Room number two."
+        },
+        {
+          "id": "lex_tri",
+          "prompt": "три",
+          "answer": "three",
+          "example": "Дом номер три.",
+          "exampleMeaning": "House number three."
+        },
+        {
+          "id": "lex_chetyre",
+          "prompt": "четыре",
+          "answer": "four",
+          "example": "Квартира номер четыре.",
+          "exampleMeaning": "Flat number four."
+        },
+        {
+          "id": "lex_pyat",
+          "prompt": "пять",
+          "answer": "five",
+          "example": "Автобус номер пять.",
+          "exampleMeaning": "Bus number five."
+        },
+        {
+          "id": "lex_shest",
+          "prompt": "шесть",
+          "answer": "six",
+          "example": "Дом номер шесть.",
+          "exampleMeaning": "House number six."
+        },
+        {
+          "id": "lex_sem",
+          "prompt": "семь",
+          "answer": "seven",
+          "example": "Троллейбус номер семь.",
+          "exampleMeaning": "Trolleybus number seven."
+        },
+        {
+          "id": "lex_vosem",
+          "prompt": "восемь",
+          "answer": "eight",
+          "example": "Комната номер восемь.",
+          "exampleMeaning": "Room number eight."
+        },
+        {
+          "id": "lex_devyat",
+          "prompt": "девять",
+          "answer": "nine",
+          "example": "Квартира номер девять.",
+          "exampleMeaning": "Flat number nine."
+        },
+        {
+          "id": "lex_desyat",
+          "prompt": "десять",
+          "answer": "ten",
+          "example": "Трамвай номер десять.",
+          "exampleMeaning": "Tram number ten."
+        }
+      ]
+    },
+    {
+      "id": "lex_numbers_2",
+      "title": "Numbers to 1000",
+      "description": "Teens, tens, a hundred and a thousand. (A1)",
+      "instructions": {
+        "choice": "What does this mean?",
+        "reverse_choice": "Which Russian word matches?",
+        "listen_choice": "Which word did you hear?",
+        "speak": "Read this aloud"
+      },
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_11",
+          "prompt": "одиннадцать",
+          "answer": "eleven",
+          "example": "Автобус номер одиннадцать.",
+          "exampleMeaning": "Bus number eleven."
+        },
+        {
+          "id": "lex_12",
+          "prompt": "двенадцать",
+          "answer": "twelve",
+          "example": "Квартира номер двенадцать.",
+          "exampleMeaning": "Flat number twelve."
+        },
+        {
+          "id": "lex_15",
+          "prompt": "пятнадцать",
+          "answer": "fifteen",
+          "example": "Дом номер пятнадцать.",
+          "exampleMeaning": "House number fifteen."
+        },
+        {
+          "id": "lex_20",
+          "prompt": "двадцать",
+          "answer": "twenty",
+          "example": "Комната номер двадцать.",
+          "exampleMeaning": "Room number twenty."
+        },
+        {
+          "id": "lex_30",
+          "prompt": "тридцать",
+          "answer": "thirty",
+          "example": "Автобус номер тридцать.",
+          "exampleMeaning": "Bus number thirty."
+        },
+        {
+          "id": "lex_40",
+          "prompt": "сорок",
+          "answer": "forty",
+          "example": "Дом номер сорок.",
+          "exampleMeaning": "House number forty."
+        },
+        {
+          "id": "lex_50",
+          "prompt": "пятьдесят",
+          "answer": "fifty",
+          "example": "Квартира номер пятьдесят.",
+          "exampleMeaning": "Flat number fifty."
+        },
+        {
+          "id": "lex_100",
+          "prompt": "сто",
+          "answer": "a hundred",
+          "example": "Сто рублей.",
+          "exampleMeaning": "A hundred roubles."
+        },
+        {
+          "id": "lex_1000",
+          "prompt": "тысяча",
+          "answer": "a thousand",
+          "example": "Тысяча рублей.",
+          "exampleMeaning": "A thousand roubles."
+        },
+        {
+          "id": "lex_skolko",
+          "prompt": "сколько?",
+          "answer": "how many? how much?",
+          "example": "Сколько стоит?",
+          "exampleMeaning": "How much is it?"
+        }
+      ]
+    },
+    {
+      "id": "lex_time",
+      "title": "Time & Days",
+      "description": "Today, tomorrow, the week and its days. (A1)",
+      "instructions": {
+        "choice": "What does this mean?",
+        "reverse_choice": "Which Russian word matches?",
+        "listen_choice": "Which word did you hear?",
+        "speak": "Read this aloud"
+      },
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_segodnya",
+          "prompt": "сегодня",
+          "answer": "today",
+          "meaning": "said: si-VOD-nya",
+          "example": "Сегодня понедельник.",
+          "exampleMeaning": "Today is Monday."
+        },
+        {
+          "id": "lex_zavtra",
+          "prompt": "завтра",
+          "answer": "tomorrow",
+          "example": "До завтра!",
+          "exampleMeaning": "See you tomorrow!"
+        },
+        {
+          "id": "lex_vchera",
+          "prompt": "вчера",
+          "answer": "yesterday",
+          "example": "Вчера было холодно.",
+          "exampleMeaning": "It was cold yesterday."
+        },
+        {
+          "id": "lex_seychas",
+          "prompt": "сейчас",
+          "answer": "now",
+          "example": "Я сейчас дома.",
+          "exampleMeaning": "I'm at home now."
+        },
+        {
+          "id": "lex_utro",
+          "prompt": "утро",
+          "answer": "morning",
+          "example": "Какое хорошее утро!",
+          "exampleMeaning": "What a nice morning!"
+        },
+        {
+          "id": "lex_vecher",
+          "prompt": "вечер",
+          "answer": "evening",
+          "example": "Вечер был интересный.",
+          "exampleMeaning": "The evening was interesting."
+        },
+        {
+          "id": "lex_den",
+          "prompt": "день",
+          "answer": "day",
+          "example": "Какой сегодня день?",
+          "exampleMeaning": "What day is it today?"
+        },
+        {
+          "id": "lex_nedelya",
+          "prompt": "неделя",
+          "answer": "week",
+          "example": "Неделя прошла быстро.",
+          "exampleMeaning": "The week went quickly."
+        },
+        {
+          "id": "lex_ponedelnik",
+          "prompt": "понедельник",
+          "answer": "Monday",
+          "example": "Понедельник — трудный день.",
+          "exampleMeaning": "Monday is a hard day."
+        },
+        {
+          "id": "lex_subbota",
+          "prompt": "суббота",
+          "answer": "Saturday",
+          "example": "В субботу я отдыхаю.",
+          "exampleMeaning": "On Saturday I rest."
+        },
+        {
+          "id": "lex_voskresenye",
+          "prompt": "воскресенье",
+          "answer": "Sunday",
+          "example": "Завтра воскресенье.",
+          "exampleMeaning": "Tomorrow is Sunday."
+        },
+        {
+          "id": "lex_chas",
+          "prompt": "час",
+          "answer": "hour; one o'clock",
+          "example": "Урок идёт час.",
+          "exampleMeaning": "The lesson lasts an hour."
+        }
+      ]
+    },
+    {
+      "id": "lex_home",
+      "title": "Home & Things",
+      "description": "Rooms, furniture and everyday things. (A1)",
+      "instructions": {
+        "choice": "What does this mean?",
+        "reverse_choice": "Which Russian word matches?",
+        "listen_choice": "Which word did you hear?",
+        "speak": "Read this aloud"
+      },
+      "xpPerCard": 19,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_kvartira",
+          "prompt": "квартира",
+          "answer": "flat, apartment",
+          "example": "У нас новая квартира.",
+          "exampleMeaning": "We have a new flat."
+        },
+        {
+          "id": "lex_komnata",
+          "prompt": "комната",
+          "answer": "room",
+          "example": "Комната большая.",
+          "exampleMeaning": "The room is big."
+        },
+        {
+          "id": "lex_stol",
+          "prompt": "стол",
+          "answer": "table",
+          "example": "Книга на столе.",
+          "exampleMeaning": "The book is on the table."
+        },
+        {
+          "id": "lex_stul",
+          "prompt": "стул",
+          "answer": "chair",
+          "example": "Это мой стул.",
+          "exampleMeaning": "This is my chair."
+        },
+        {
+          "id": "lex_okno",
+          "prompt": "окно",
+          "answer": "window",
+          "example": "Окно открыто.",
+          "exampleMeaning": "The window is open."
+        },
+        {
+          "id": "lex_dver",
+          "prompt": "дверь",
+          "answer": "door",
+          "meaning": "feminine soft-sign noun",
+          "example": "Дверь закрыта.",
+          "exampleMeaning": "The door is closed."
+        },
+        {
+          "id": "lex_kniga",
+          "prompt": "книга",
+          "answer": "book",
+          "example": "Это интересная книга.",
+          "exampleMeaning": "This is an interesting book."
+        },
+        {
+          "id": "lex_klyuch",
+          "prompt": "ключ",
+          "answer": "key",
+          "example": "Где мой ключ?",
+          "exampleMeaning": "Where is my key?"
+        },
+        {
+          "id": "lex_mashina",
+          "prompt": "машина",
+          "answer": "car",
+          "example": "Это новая машина.",
+          "exampleMeaning": "This is a new car."
+        },
+        {
+          "id": "lex_dengi",
+          "prompt": "деньги",
+          "answer": "money",
+          "meaning": "always plural",
+          "example": "Деньги в сумке.",
+          "exampleMeaning": "The money is in the bag."
+        },
+        {
+          "id": "lex_sumka",
+          "prompt": "сумка",
+          "answer": "bag",
+          "example": "Моя сумка там.",
+          "exampleMeaning": "My bag is over there."
+        }
+      ]
+    },
+    {
+      "id": "lex_adjectives",
+      "title": "Describing Things",
+      "description": "Big, small, new, old, cheap and tasty. (A1)",
+      "instructions": {
+        "choice": "What does this mean?",
+        "reverse_choice": "Which Russian word matches?",
+        "listen_choice": "Which word did you hear?",
+        "speak": "Read this aloud"
+      },
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_bolshoy",
+          "prompt": "большой",
+          "answer": "big",
+          "example": "Это большой город.",
+          "exampleMeaning": "This is a big city."
+        },
+        {
+          "id": "lex_malenky",
+          "prompt": "маленький",
+          "answer": "small",
+          "example": "У меня маленькая комната.",
+          "exampleMeaning": "I have a small room."
+        },
+        {
+          "id": "lex_khoroshy",
+          "prompt": "хороший",
+          "answer": "good",
+          "example": "Это хороший фильм.",
+          "exampleMeaning": "This is a good film."
+        },
+        {
+          "id": "lex_plokhoy",
+          "prompt": "плохой",
+          "answer": "bad",
+          "example": "Сегодня плохая погода.",
+          "exampleMeaning": "The weather is bad today."
+        },
+        {
+          "id": "lex_novy",
+          "prompt": "новый",
+          "answer": "new",
+          "example": "У меня новый телефон.",
+          "exampleMeaning": "I have a new phone."
+        },
+        {
+          "id": "lex_stary",
+          "prompt": "старый",
+          "answer": "old",
+          "example": "Это старый дом.",
+          "exampleMeaning": "This is an old house."
+        },
+        {
+          "id": "lex_molodoy",
+          "prompt": "молодой",
+          "answer": "young",
+          "example": "Он молодой врач.",
+          "exampleMeaning": "He is a young doctor."
+        },
+        {
+          "id": "lex_krasivy",
+          "prompt": "красивый",
+          "answer": "beautiful",
+          "example": "Какой красивый парк!",
+          "exampleMeaning": "What a beautiful park!"
+        },
+        {
+          "id": "lex_interesny",
+          "prompt": "интересный",
+          "answer": "interesting",
+          "example": "Это интересная книга.",
+          "exampleMeaning": "This is an interesting book."
+        },
+        {
+          "id": "lex_vkusny",
+          "prompt": "вкусный",
+          "answer": "tasty",
+          "example": "Суп очень вкусный.",
+          "exampleMeaning": "The soup is very tasty."
+        },
+        {
+          "id": "lex_dorogoy",
+          "prompt": "дорогой",
+          "answer": "expensive; dear",
+          "example": "Это дорогой ресторан.",
+          "exampleMeaning": "This is an expensive restaurant."
+        },
+        {
+          "id": "lex_deshyovy",
+          "prompt": "дешёвый",
+          "answer": "cheap",
+          "example": "Билет дешёвый.",
+          "exampleMeaning": "The ticket is cheap."
+        }
+      ]
+    },
+    {
+      "id": "lex_verbs",
+      "title": "Everyday Verbs",
+      "description": "Do, speak, know, live, want and love. (A1)",
+      "instructions": {
+        "choice": "What does this mean?",
+        "reverse_choice": "Which Russian word matches?",
+        "listen_choice": "Which word did you hear?",
+        "speak": "Read this aloud"
+      },
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "arcology"
+      ],
+      "cards": [
+        {
+          "id": "lex_delat",
+          "prompt": "делать",
+          "answer": "to do, to make",
+          "example": "Что ты делаешь?",
+          "exampleMeaning": "What are you doing?"
+        },
+        {
+          "id": "lex_govorit",
+          "prompt": "говорить",
+          "answer": "to speak, to say",
+          "example": "Я говорю по-русски.",
+          "exampleMeaning": "I speak Russian."
+        },
+        {
+          "id": "lex_znat",
+          "prompt": "знать",
+          "answer": "to know",
+          "example": "Я не знаю.",
+          "exampleMeaning": "I don't know."
+        },
+        {
+          "id": "lex_zhit",
+          "prompt": "жить",
+          "answer": "to live",
+          "example": "Мы живём в Москве.",
+          "exampleMeaning": "We live in Moscow."
+        },
+        {
+          "id": "lex_rabotat",
+          "prompt": "работать",
+          "answer": "to work",
+          "example": "Он работает в банке.",
+          "exampleMeaning": "He works in a bank."
+        },
+        {
+          "id": "lex_chitat",
+          "prompt": "читать",
+          "answer": "to read",
+          "example": "Я люблю читать.",
+          "exampleMeaning": "I love reading."
+        },
+        {
+          "id": "lex_khotet",
+          "prompt": "хотеть",
+          "answer": "to want",
+          "example": "Я хочу чай.",
+          "exampleMeaning": "I want tea."
+        },
+        {
+          "id": "lex_lyubit",
+          "prompt": "любить",
+          "answer": "to love, to like",
+          "example": "Я люблю музыку.",
+          "exampleMeaning": "I love music."
+        },
+        {
+          "id": "lex_idti",
+          "prompt": "идти",
+          "answer": "to go (on foot)",
+          "example": "Я иду домой.",
+          "exampleMeaning": "I'm going home."
+        },
+        {
+          "id": "lex_est",
+          "prompt": "есть",
+          "answer": "to eat",
+          "example": "Я хочу есть.",
+          "exampleMeaning": "I'm hungry."
+        },
+        {
+          "id": "lex_pit",
+          "prompt": "пить",
+          "answer": "to drink",
+          "example": "Что вы будете пить?",
+          "exampleMeaning": "What will you drink?"
+        },
+        {
+          "id": "lex_ponimat",
+          "prompt": "понимать",
+          "answer": "to understand",
+          "example": "Вы понимаете?",
+          "exampleMeaning": "Do you understand?"
+        }
+      ]
+    }
+  ]
+}

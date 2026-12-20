@@ -1,0 +1,1339 @@
+{
+  "xpCurve": {
+    "maxLevel": 99,
+    "scale": 0.25
+  },
+  "srs": {
+    "learningStepsMinutes": [
+      1,
+      10
+    ],
+    "graduatingIntervalDays": 1,
+    "easyIntervalDays": 3,
+    "startingEase": 2.5,
+    "minEase": 1.3,
+    "easyBonus": 1.3,
+    "hardFactor": 1.2,
+    "lapseIntervalFactor": 0.5,
+    "maxIntervalDays": 365,
+    "matureIntervalDays": 3,
+    "masteredIntervalDays": 21,
+    "fastAnswerMs": 4000,
+    "slowAnswerMs": 15000
+  },
+  "rewards": {
+    "newCardMultiplier": 0.5,
+    "earlyReviewMultiplier": 0.2,
+    "maxRetentionMultiplier": 4.0,
+    "exerciseMultipliers": {
+      "choice": 1.0,
+      "reverse_choice": 1.25,
+      "typed": 1.6,
+      "listen_choice": 1.2,
+      "speak": 1.5,
+      "gap_fill": 1.4,
+      "word_order": 1.5,
+      "tiles": 1.35,
+      "listen_tiles": 1.4
+    },
+    "comboStep": 0.05,
+    "comboMax": 0.5,
+    "comboShardStep": 0.25,
+    "comboShardCap": 20,
+    "shardsPerXp": 0.5,
+    "sessionBonusAccuracy": 0.8,
+    "sessionBonusRate": 0.25,
+    "masteryStarBonus": 0.03
+  },
+  "session": {
+    "size": 12,
+    "requeueGap": 3
+  },
+  "passive": {
+    "graceHours": 24
+  },
+  "upgrades": [
+    {
+      "id": "mining_laser",
+      "name": "Mining Laser",
+      "description": "Every correct answer mines more shards.",
+      "effect": "answer_shards",
+      "perLevel": 0.08,
+      "baseCost": 43,
+      "costGrowth": 1.38,
+      "maxLevel": 20,
+      "requiresTotalLevel": 0
+    }
+  ],
+  "city": {
+    "stasis": {
+      "streakDays": 7,
+      "maxFree": 2,
+      "weeklyMember": 2,
+      "maxMember": 5
+    },
+    "buildings": [
+      {
+        "id": "extractor",
+        "name": "Extractor",
+        "description": "Each level adds thrust to activities here.",
+        "effect": "vein_yield",
+        "perLevel": 0.3,
+        "baseCost": 30,
+        "costGrowth": 1.35,
+        "maxLevel": 10,
+        "uncapped": true,
+        "memoryCeiling": 40,
+        "milestones": [20, 35, 50],
+        "milestoneMultiplier": 1.25, "overflowGrowth": 1.13, "overflowYield": 0.05
+      },
+      {
+        "id": "arcology",
+        "name": "Arcology",
+        "description": "A self-contained megacity.",
+        "effect": "vein_yield",
+        "perLevel": 0.4,
+        "baseCost": 240,
+        "costGrowth": 1.5,
+        "maxLevel": 5,
+        "uncapped": true,
+        "memoryCeiling": 25,
+        "overflowYield": 0.08,
+        "milestones": [15, 30],
+        "milestoneMultiplier": 1.25, "overflowGrowth": 1.17
+      }
+    ]
+  },
+  "voice": {
+    "listenChance": 0.25,
+    "speakChance": 0.2,
+    "matchThreshold": 0.8
+  },
+  "path": {
+    "newPerTask": 3,
+    "taskSize": 10,
+    "checkpointExtra": 4,
+    "drillPerCard": 1.25,
+    "drillMin": 8,
+    "drillMax": 14
+  },
+  "limits": {
+    "freeTasksPerDay": 5,
+    "refuelMax": 3,
+    "refuelShare": 0.33,
+    "refuelGrowth": 1.5,
+    "refuelFloor": 60
+  },
+  "league": {
+    "newCardPoints": 2,
+    "learningStepPoints": 1,
+    "dueReviewBase": 10,
+    "bracketSize": 30,
+    "showTop": 10,
+    "neighbours": 2
+  },
+  "salvage": {
+    "from": 36,
+    "batch": 10,
+    "cap": 4,
+    "taskItems": 6,
+    "thrust": 1.5
+  },
+  "away": {
+    "offlineThresholdMinutes": 10
+  },
+  "memoryTiers": {
+    "minReps": 3,
+    "share": 0.6,
+    "intervals": [21, 45, 90],
+    "yieldBonus": 0.05,
+    "ceilingBonus": 5
+  },
+  "pilotSkills": {
+    "maxLevel": 99,
+    "scale": 0.1,
+    "skills": [
+      {
+        "id": "mining",
+        "name": "Mining",
+        "description": "Cracking asteroid ore.",
+        "xpFrom": "On-time reviews. Older words give more.",
+        "xpBase": 10,
+        "unlocks": [
+          {
+            "level": 10,
+            "text": "Copper drills: +5% gathering",
+            "effect": "gather_yield",
+            "value": 0.05
+          },
+          {
+            "level": 25,
+            "text": "Bigger fuel tank: +4% double units",
+            "effect": "double_units",
+            "value": 0.04
+          },
+          {
+            "level": 50,
+            "text": "Gold drills: +10% gathering",
+            "effect": "gather_yield",
+            "value": 0.1
+          },
+          {
+            "level": 75,
+            "text": "Reserve tank: +4% double units",
+            "effect": "double_units",
+            "value": 0.04
+          },
+          {
+            "level": 99,
+            "text": "Mining Cape: +10% gathering",
+            "effect": "gather_yield",
+            "value": 0.1
+          }
+        ]
+      },
+      {
+        "id": "engineering",
+        "name": "Engineering",
+        "description": "Building and fixing the ship.",
+        "xpFrom": "Correct typed, tile, word-order and gap-fill answers.",
+        "xpBase": 8,
+        "unlocks": [
+          {
+            "level": 10,
+            "text": "Prefab rigs: +5% gathering",
+            "effect": "gather_yield",
+            "value": 0.05
+          },
+          {
+            "level": 25,
+            "text": "Reinforced tank: +2% double units",
+            "effect": "double_units",
+            "value": 0.02
+          },
+          {
+            "level": 50,
+            "text": "Automated welders: +5% gathering",
+            "effect": "gather_yield",
+            "value": 0.05
+          },
+          {
+            "level": 75,
+            "text": "Pressure hull: +2% double units",
+            "effect": "double_units",
+            "value": 0.02
+          },
+          {
+            "level": 99,
+            "text": "Engineering Cape: +5% gathering",
+            "effect": "gather_yield",
+            "value": 0.05
+          }
+        ]
+      },
+      {
+        "id": "comms",
+        "name": "Comms",
+        "description": "Reading signals from deep space.",
+        "xpFrom": "Correct listening answers.",
+        "xpBase": 8,
+        "unlocks": [
+          {
+            "level": 10,
+            "text": "Long-range relay: +250 saved thrust",
+            "effect": "saved_cap",
+            "value": 250
+          },
+          {
+            "level": 25,
+            "text": "Signal boost: voyages 2% shorter",
+            "effect": "voyage_cut",
+            "value": 0.02
+          },
+          {
+            "level": 50,
+            "text": "Deep-space relay: +500 saved thrust",
+            "effect": "saved_cap",
+            "value": 500
+          },
+          {
+            "level": 75,
+            "text": "Clear channel: voyages 2% shorter",
+            "effect": "voyage_cut",
+            "value": 0.02
+          },
+          {
+            "level": 99,
+            "text": "Comms Cape: +500 saved thrust",
+            "effect": "saved_cap",
+            "value": 500
+          }
+        ]
+      },
+      {
+        "id": "xenobotany",
+        "name": "Xenobotany",
+        "description": "Growing alien gardens.",
+        "xpFrom": "Stars gained on words (more for higher stars). Fossils.",
+        "xpBase": 20,
+        "unlocks": [
+          {
+            "level": 10,
+            "text": "Hardy seedlings: +2% double units",
+            "effect": "double_units",
+            "value": 0.02
+          },
+          {
+            "level": 25,
+            "text": "Greenhouses: +250 saved thrust",
+            "effect": "saved_cap",
+            "value": 250
+          },
+          {
+            "level": 50,
+            "text": "Living soil: +5% gathering",
+            "effect": "gather_yield",
+            "value": 0.05
+          },
+          {
+            "level": 75,
+            "text": "Seed vault: +2% double units",
+            "effect": "double_units",
+            "value": 0.02
+          },
+          {
+            "level": 99,
+            "text": "Xenobotany Cape: +500 saved thrust",
+            "effect": "saved_cap",
+            "value": 500
+          }
+        ]
+      },
+      {
+        "id": "archaeology",
+        "name": "Archaeology",
+        "description": "Digging up ancient relics.",
+        "xpFrom": "On-time reviews of words last seen 60+ days ago (×3 at 180+).",
+        "xpBase": 50,
+        "unlocks": [
+          {
+            "level": 10,
+            "text": "Brushes and picks: voyages 2% shorter",
+            "effect": "voyage_cut",
+            "value": 0.02
+          },
+          {
+            "level": 25,
+            "text": "Ground radar: +5% gathering",
+            "effect": "gather_yield",
+            "value": 0.05
+          },
+          {
+            "level": 50,
+            "text": "Excavation crew: voyages 4% shorter",
+            "effect": "voyage_cut",
+            "value": 0.04
+          },
+          {
+            "level": 75,
+            "text": "Relic lab: +5% gathering",
+            "effect": "gather_yield",
+            "value": 0.05
+          },
+          {
+            "level": 99,
+            "text": "Archaeology Cape: voyages 4% shorter",
+            "effect": "voyage_cut",
+            "value": 0.04
+          }
+        ]
+      },
+      {
+        "id": "linguistics",
+        "name": "Linguistics",
+        "description": "Decrypting alien transmissions.",
+        "xpFrom": "Lessons mastered. Checkpoint guardians (×2 if flawless).",
+        "xpBase": 400,
+        "unlocks": [
+          {
+            "level": 10,
+            "text": "Translator chips: +250 saved thrust",
+            "effect": "saved_cap",
+            "value": 250
+          },
+          {
+            "level": 25,
+            "text": "Cipher core: +250 saved thrust",
+            "effect": "saved_cap",
+            "value": 250
+          },
+          {
+            "level": 50,
+            "text": "Universal grammar: +5% gathering",
+            "effect": "gather_yield",
+            "value": 0.05
+          },
+          {
+            "level": 75,
+            "text": "Diplomatic corps: +500 saved thrust",
+            "effect": "saved_cap",
+            "value": 500
+          },
+          {
+            "level": 99,
+            "text": "Linguistics Cape: +10% gathering",
+            "effect": "gather_yield",
+            "value": 0.1
+          }
+        ]
+      },
+      {
+        "id": "navigation",
+        "name": "Navigation",
+        "description": "Plotting a steady course.",
+        "xpFrom": "Clearing every due review in a day. Half for a light day (5 on-time reviews).",
+        "xpBase": 150,
+        "unlocks": [
+          {
+            "level": 10,
+            "text": "Autopilot: voyages 2% shorter",
+            "effect": "voyage_cut",
+            "value": 0.02
+          },
+          {
+            "level": 25,
+            "text": "Fuel-efficient routes: +250 saved thrust",
+            "effect": "saved_cap",
+            "value": 250
+          },
+          {
+            "level": 50,
+            "text": "Gravity assists: voyages 2% shorter",
+            "effect": "voyage_cut",
+            "value": 0.02
+          },
+          {
+            "level": 75,
+            "text": "Night shifts: +500 saved thrust",
+            "effect": "saved_cap",
+            "value": 500
+          },
+          {
+            "level": 99,
+            "text": "Navigation Cape: voyages 4% shorter",
+            "effect": "voyage_cut",
+            "value": 0.04
+          }
+        ]
+      },
+      {
+        "id": "diplomacy",
+        "name": "Diplomacy",
+        "description": "Talking with alien envoys.",
+        "xpFrom": "Correct speaking answers. Voice challenges.",
+        "xpBase": 8,
+        "unlocks": [
+          {
+            "level": 10,
+            "text": "Envoy: +250 saved thrust",
+            "effect": "saved_cap",
+            "value": 250
+          },
+          {
+            "level": 25,
+            "text": "Embassy: voyages 2% shorter",
+            "effect": "voyage_cut",
+            "value": 0.02
+          },
+          {
+            "level": 50,
+            "text": "Trade pact: +250 saved thrust",
+            "effect": "saved_cap",
+            "value": 250
+          },
+          {
+            "level": 75,
+            "text": "Alliance: voyages 2% shorter",
+            "effect": "voyage_cut",
+            "value": 0.02
+          },
+          {
+            "level": 99,
+            "text": "Diplomacy Cape: +5% gathering",
+            "effect": "gather_yield",
+            "value": 0.05
+          }
+        ]
+      }
+    ],
+    "totalRewards": [
+      {
+        "level": 50,
+        "text": "Crew quarters: +5% gathering",
+        "effect": "gather_yield",
+        "value": 0.05
+      },
+      {
+        "level": 100,
+        "text": "Officers' mess: +5% gathering",
+        "effect": "gather_yield",
+        "value": 0.05
+      },
+      {
+        "level": 150,
+        "text": "Auxiliary tank: +2% double units",
+        "effect": "double_units",
+        "value": 0.02
+      },
+      {
+        "level": 200,
+        "text": "Long-range sensors: +250 saved thrust",
+        "effect": "saved_cap",
+        "value": 250
+      },
+      {
+        "level": 300,
+        "text": "Seed bank: +2% double units",
+        "effect": "double_units",
+        "value": 0.02
+      },
+      {
+        "level": 400,
+        "text": "Crew academy: voyages 2% shorter",
+        "effect": "voyage_cut",
+        "value": 0.02
+      },
+      {
+        "level": 500,
+        "text": "Fleet command: +10% gathering",
+        "effect": "gather_yield",
+        "value": 0.1
+      },
+      {
+        "level": 650,
+        "text": "Shield generator: voyages 4% shorter",
+        "effect": "voyage_cut",
+        "value": 0.04
+      },
+      {
+        "level": 700,
+        "text": "Dreadnought hull: +4% double units",
+        "effect": "double_units",
+        "value": 0.04
+      },
+      {
+        "level": 750,
+        "text": "Admiralty: +15% gathering",
+        "effect": "gather_yield",
+        "value": 0.15
+      },
+      {
+        "level": 792,
+        "text": "Max Cape: every skill at 99. +10% gathering",
+        "effect": "gather_yield",
+        "value": 0.1
+      }
+    ],
+    "quests": [
+      {
+        "id": "deep_core",
+        "name": "Deep Core Survey",
+        "story": "The colony's drills have hit something dense far below. Keep the old seams open while you dig.",
+        "requires": {
+          "mining": 10
+        },
+        "steps": [
+          {
+            "event": "due_review",
+            "count": 200,
+            "text": "Do 200 reviews on time"
+          },
+          {
+            "event": "star_gained",
+            "count": 50,
+            "text": "Gain 50 stars on words"
+          }
+        ],
+        "xp": {
+          "mining": 2000
+        },
+        "rewards": [
+          {
+            "text": "Core tap: +5% gathering",
+            "effect": "gather_yield",
+            "value": 0.05
+          }
+        ]
+      },
+      {
+        "id": "dry_dock",
+        "name": "Dry Dock",
+        "story": "The shipwright needs exact specifications, and only words you build yourself will do.",
+        "requires": {
+          "engineering": 10
+        },
+        "steps": [
+          {
+            "event": "production",
+            "count": 150,
+            "text": "Give 150 typed, tile, word-order or gap answers"
+          },
+          {
+            "event": "lesson_mastered",
+            "count": 2,
+            "text": "Master 2 lessons"
+          }
+        ],
+        "xp": {
+          "engineering": 2000
+        },
+        "rewards": [
+          {
+            "text": "Prefab frames: +5% gathering",
+            "effect": "gather_yield",
+            "value": 0.05
+          }
+        ]
+      },
+      {
+        "id": "first_contact",
+        "name": "First Contact",
+        "story": "A faint signal repeats from the edge of the system. Listen closely, then answer.",
+        "requires": {
+          "comms": 10
+        },
+        "steps": [
+          {
+            "event": "listening",
+            "count": 100,
+            "text": "Give 100 listening answers"
+          },
+          {
+            "event": "speaking",
+            "count": 15,
+            "text": "Give 15 speaking answers"
+          }
+        ],
+        "xp": {
+          "comms": 1500,
+          "diplomacy": 800
+        },
+        "rewards": [
+          {
+            "text": "Relay buoy: +250 saved thrust",
+            "effect": "saved_cap",
+            "value": 250
+          }
+        ]
+      },
+      {
+        "id": "buried_city",
+        "name": "The Buried City",
+        "story": "Under the jungle lies a city older than the colony. Its records open only to long memories.",
+        "requires": {
+          "archaeology": 5,
+          "xenobotany": 10
+        },
+        "steps": [
+          {
+            "event": "fossil",
+            "count": 5,
+            "text": "Turn 5 words into Fossils"
+          },
+          {
+            "event": "story",
+            "count": 3,
+            "text": "Read 3 stories"
+          }
+        ],
+        "xp": {
+          "archaeology": 2000,
+          "xenobotany": 1500
+        },
+        "rewards": [
+          {
+            "text": "Relic cache: voyages 4% shorter",
+            "effect": "voyage_cut",
+            "value": 0.04
+          }
+        ]
+      },
+      {
+        "id": "rim_charts",
+        "name": "Charting the Rim",
+        "story": "The old charts end at the rim. Fly steady and fill in the blanks.",
+        "requires": {
+          "navigation": 10
+        },
+        "steps": [
+          {
+            "event": "planet_reached",
+            "count": 1,
+            "text": "Reach a new planet"
+          },
+          {
+            "event": "day_cleared",
+            "count": 7,
+            "text": "Clear every due review on 7 days"
+          }
+        ],
+        "xp": {
+          "navigation": 2500
+        },
+        "rewards": [
+          {
+            "text": "Rim charts: +250 saved thrust",
+            "effect": "saved_cap",
+            "value": 250
+          }
+        ]
+      },
+      {
+        "id": "babel_accord",
+        "name": "The Babel Accord",
+        "story": "The envoys are waiting at the table. Speak for the colony.",
+        "requires": {
+          "linguistics": 20,
+          "diplomacy": 15,
+          "comms": 20
+        },
+        "steps": [
+          {
+            "event": "boss_beaten",
+            "count": 3,
+            "text": "Beat 3 checkpoint guardians"
+          },
+          {
+            "event": "speaking",
+            "count": 100,
+            "text": "Give 100 speaking answers"
+          },
+          {
+            "event": "lesson_mastered",
+            "count": 8,
+            "text": "Master 8 lessons"
+          }
+        ],
+        "xp": {
+          "linguistics": 5000,
+          "diplomacy": 4000
+        },
+        "rewards": [
+          {
+            "text": "Accord signed: +10% gathering",
+            "effect": "gather_yield",
+            "value": 0.1
+          }
+        ]
+      },
+      {
+        "id": "admirals_commission",
+        "name": "Admiral's Commission",
+        "story": "The fleet has noticed you. One more tour before the commission.",
+        "requires": {},
+        "steps": [
+          {
+            "event": "day_cleared",
+            "count": 30,
+            "text": "Clear every due review on 30 days"
+          },
+          {
+            "event": "due_review",
+            "count": 2000,
+            "text": "Do 2000 reviews on time"
+          }
+        ],
+        "xp": {
+          "mining": 10000,
+          "navigation": 10000
+        },
+        "rewards": [
+          {
+            "text": "Admiral's bridge: +4% double units",
+            "effect": "double_units",
+            "value": 0.04
+          },
+          {
+            "text": "Flag shields: voyages 2% shorter",
+            "effect": "voyage_cut",
+            "value": 0.02
+          }
+        ],
+        "afterQuests": [
+          "deep_core",
+          "dry_dock",
+          "first_contact",
+          "buried_city",
+          "rim_charts",
+          "babel_accord"
+        ]
+      }
+    ]
+  },
+  "crew": {
+    "intervalCap": 30,
+    "buildings": 0.6,
+    "travel": 0.25,
+    "specialists": [
+      {
+        "id": "collector",
+        "name": "Collector",
+        "at": 0.1,
+        "effect": "activity_yield",
+        "value": 0.1,
+        "description": "+10% thrust on this planet."
+      },
+      {
+        "id": "relay",
+        "name": "Relay Officer",
+        "at": 0.25,
+        "effect": "activity_yield",
+        "value": 0.15,
+        "description": "+15% thrust on this planet."
+      },
+      {
+        "id": "warden",
+        "name": "Warden",
+        "at": 0.5,
+        "effect": "activity_yield",
+        "value": 0.2,
+        "description": "+20% thrust on this planet."
+      },
+      {
+        "id": "forge",
+        "name": "Forgemaster",
+        "at": 0.95,
+        "effect": "activity_yield",
+        "value": 0.25,
+        "description": "+25% thrust on this planet."
+      }
+    ]
+  },
+  "wonder": {
+    "name": "Babel Spire",
+    "description": "Rises one stage per CEFR level you learn. Each stage adds thrust on every planet.",
+    "stages": [
+      {
+        "level": "A1",
+        "name": "Foundation",
+        "cost": 52000,
+        "share": 0.5,
+        "multiplier": 1.1
+      },
+      {
+        "level": "A2",
+        "name": "Lower Spire",
+        "cost": 370000,
+        "share": 0.5,
+        "multiplier": 1.15
+      },
+      {
+        "level": "B1",
+        "name": "Observatory",
+        "cost": 670000,
+        "share": 0.5,
+        "multiplier": 1.2
+      },
+      {
+        "level": "B2",
+        "name": "Upper Spire",
+        "cost": 1500000,
+        "share": 0.5,
+        "multiplier": 1.25
+      },
+      {
+        "level": "C1",
+        "name": "Beacon",
+        "cost": 3300000,
+        "share": 0.5,
+        "multiplier": 1.5
+      }
+    ]
+  },
+  "sectors": {
+    "milestones": [
+      { "level": "A1", "share": 0.6 },
+      { "level": "A2", "share": 0.6 },
+      { "level": "B1", "share": 0.6 },
+      { "level": "B2", "share": 0.6 },
+      { "level": "C1", "share": 0.6 }
+    ],
+    "names": ["Home Sector", "Orion Spur", "Perseus Arm", "Scutum Reach", "Norma Arm", "Galactic Core"]
+  },
+  "contracts": {
+    "pointsPerMember": 40,
+    "dueReviewPoints": 1,
+    "maturedCardPoints": 3,
+    "rewardShards": 150,
+    "maxFleet": 5,
+    "themes": [
+      "Convoy Escort",
+      "Deep Survey",
+      "Relay Builders",
+      "Nebula Mappers",
+      "Ice Haulers",
+      "Star Cartographers"
+    ]
+  },
+  "stars": {
+    "thresholds": [
+      1,
+      3,
+      7,
+      21,
+      60
+    ],
+    "fossilDays": 180,
+    "fossilStreak": 5,
+    "ores": [
+      "Raw",
+      "Copper",
+      "Iron",
+      "Gold",
+      "Crystal",
+      "Diamond"
+    ]
+  },
+  "orders": {
+    "dailyCount": 3,
+    "kinds": {
+      "recall": { "share": 1.0, "min": 3, "max": 12 },
+      "production": { "share": 0.5, "min": 2, "max": 8 },
+      "listening": { "share": 0.35, "min": 2, "max": 6 },
+      "speaking": { "share": 0.3, "min": 2, "max": 5 }
+    },
+    "dailyShards": 40,
+    "weeklyShare": 0.6,
+    "weeklyMin": 15,
+    "weeklyMax": 60,
+    "weeklyShards": 250,
+    "charterBonus": 0.03,
+    "charterCap": 10
+  },
+  "quests": {
+    "storyReward": 40
+  },
+  "bosses": {
+    "rewardPerStage": 25,
+    "flawlessMultiplier": 2,
+    "names": [
+      "Glyph Sentinel",
+      "Void Leviathan",
+      "Nebula Hydra",
+      "Static Kraken",
+      "Iron Warden",
+      "Echo Wraith",
+      "Ember Colossus",
+      "Crystal Behemoth",
+      "Rust Gorgon",
+      "Ion Basilisk"
+    ]
+  },
+  "battles": {
+    "edge": 0.15,
+    "stagesPerArena": 2,
+    "decksPerDay": 3,
+    "slots": [
+      "choice",
+      "choice",
+      "choice",
+      "reverse_choice",
+      "reverse_choice",
+      "listen_choice",
+      "listen_choice",
+      "tiles",
+      "tiles",
+      "typed"
+    ],
+    "startHull": 100,
+    "baseDamage": 10,
+    "startRating": 1000,
+    "botK": 16,
+    "winShards": 15,
+    "lossShards": 5,
+    "rewardedPerDay": 5,
+    "rewardedArenas": 3,
+    "pastSelfDays": 14
+  },
+  "gear": {
+    "costGrowth": 2.13,
+    "shardCap": 0.3,
+    "wordGates": [
+      {
+        "words": 10,
+        "stars": 2
+      },
+      {
+        "words": 25,
+        "stars": 3
+      },
+      {
+        "words": 60,
+        "stars": 3
+      },
+      {
+        "words": 120,
+        "stars": 4
+      },
+      {
+        "words": 250,
+        "stars": 4
+      },
+      {
+        "words": 400,
+        "stars": 5
+      },
+      {
+        "words": 600,
+        "stars": 5
+      },
+      {
+        "words": 900,
+        "stars": 5
+      }
+    ],
+    "pieces": [
+      {
+        "id": "drill_rig",
+        "slot": "Drill rig",
+        "name": "Drill Rig",
+        "skill": "mining",
+        "baseCost": 450,
+        "levels": [
+          1,
+          10,
+          25,
+          35,
+          50,
+          65,
+          80,
+          95
+        ],
+        "effects": [
+          {
+            "effect": "pilot_xp",
+            "skill": "mining",
+            "perTier": 0.08
+          }
+        ]
+      },
+      {
+        "id": "fab_gloves",
+        "slot": "Gloves",
+        "name": "Fabricator Gloves",
+        "skill": "engineering",
+        "baseCost": 450,
+        "levels": [
+          1,
+          10,
+          25,
+          35,
+          50,
+          65,
+          80,
+          95
+        ],
+        "effects": [
+          {
+            "effect": "pilot_xp",
+            "skill": "engineering",
+            "perTier": 0.08
+          }
+        ]
+      },
+      {
+        "id": "signal_visor",
+        "slot": "Visor",
+        "name": "Signal Visor",
+        "skill": "comms",
+        "baseCost": 540,
+        "levels": [
+          1,
+          10,
+          25,
+          35,
+          50,
+          65,
+          80,
+          95
+        ],
+        "effects": [
+          {
+            "effect": "pilot_xp",
+            "skill": "comms",
+            "perTier": 0.08
+          },
+          {
+            "effect": "listening_thrust",
+            "perTier": 0.05
+          }
+        ]
+      },
+      {
+        "id": "vox_collar",
+        "slot": "Collar",
+        "name": "Vox Collar",
+        "skill": "diplomacy",
+        "baseCost": 540,
+        "levels": [
+          1,
+          10,
+          25,
+          35,
+          50,
+          65,
+          80,
+          95
+        ],
+        "effects": [
+          {
+            "effect": "pilot_xp",
+            "skill": "diplomacy",
+            "perTier": 0.08
+          }
+        ]
+      },
+      {
+        "id": "spore_satchel",
+        "slot": "Satchel",
+        "name": "Spore Satchel",
+        "skill": "xenobotany",
+        "baseCost": 630,
+        "levels": [
+          1,
+          10,
+          25,
+          35,
+          50,
+          65,
+          80,
+          95
+        ],
+        "effects": [
+          {
+            "effect": "pilot_xp",
+            "skill": "xenobotany",
+            "perTier": 0.08
+          }
+        ]
+      },
+      {
+        "id": "lexicon_implant",
+        "slot": "Implant",
+        "name": "Lexicon Implant",
+        "skill": "linguistics",
+        "baseCost": 720,
+        "levels": [
+          1,
+          10,
+          25,
+          35,
+          50,
+          65,
+          80,
+          95
+        ],
+        "effects": [
+          {
+            "effect": "recall_shards",
+            "minInterval": 30,
+            "perTier": 0.025
+          }
+        ]
+      },
+      {
+        "id": "relic_scanner",
+        "slot": "Scanner",
+        "name": "Relic Scanner",
+        "skill": "archaeology",
+        "baseCost": 880,
+        "levels": [
+          1,
+          10,
+          25,
+          35,
+          50,
+          65,
+          80,
+          95
+        ],
+        "effects": [
+          {
+            "effect": "pilot_xp",
+            "skill": "archaeology",
+            "perTier": 0.08
+          },
+          {
+            "effect": "recall_shards",
+            "minInterval": 90,
+            "perTier": 0.015
+          }
+        ]
+      }
+    ]
+  },
+  "comets": {
+    "visibleSeconds": 12,
+    "streakEvery": 10,
+    "dueWithinHours": 24,
+    "maxPending": 3,
+    "minKnownWords": 4,
+    "boostAnswers": 10,
+    "boostMultiplier": 2,
+    "rareUnits": 3,
+    "weights": { "boost": 4, "unit": 4, "rare": 2 }
+  },
+  "levelRewards": {
+    "minShardsPerLevel": 5,
+    "bigEvery": 5,
+    "bigMinShardsPerLevel": 25,
+    "fuelEvery": 10,
+    "fuelAt": 2,
+    "fuelTasks": 1,
+    "stasisFields": 1,
+    "unlocks": [
+      {"level": 10, "kind": "insignia", "name": "Bronze bar"},
+      {"level": 20, "kind": "title", "name": "{skill} Veteran"},
+      {"level": 30, "kind": "insignia", "name": "Silver bar"},
+      {"level": 40, "kind": "title", "name": "{skill} Ace"},
+      {"level": 50, "kind": "insignia", "name": "Gold bar"},
+      {"level": 60, "kind": "title", "name": "{skill} Elite"},
+      {"level": 70, "kind": "insignia", "name": "Star bar"},
+      {"level": 80, "kind": "title", "name": "{skill} Legend"},
+      {"level": 90, "kind": "insignia", "name": "Comet bar"}
+    ]
+  },
+  "rank": {
+    "maxRank": 99,
+    "scale": 1.0,
+    "names": [
+      {"name": "Cadet", "at": 1},
+      {"name": "Ensign", "at": 10},
+      {"name": "Lieutenant", "at": 20},
+      {"name": "Lieutenant Commander", "at": 30},
+      {"name": "Commander", "at": 40},
+      {"name": "Captain", "at": 50},
+      {"name": "Commodore", "at": 60},
+      {"name": "Rear Admiral", "at": 70},
+      {"name": "Vice Admiral", "at": 80},
+      {"name": "Admiral", "at": 90},
+      {"name": "Fleet Admiral", "at": 99}
+    ]
+  },
+  "tech": {
+    "items": [
+      {"id": "iron_lattice", "name": "Iron Lattice", "effect": "stars", "target": "2", "value": 1.5, "cost": 91, "reveal": {"kind": "stars", "stars": 2, "count": 10}},
+      {"id": "iron_weave", "name": "Iron Weave", "effect": "stars", "target": "2", "value": 1.125, "cost": 630, "reveal": {"kind": "stars", "stars": 2, "count": 50}},
+      {"id": "iron_crown", "name": "Iron Crown", "effect": "stars", "target": "2", "value": 1.125, "cost": 11000, "reveal": {"kind": "stars", "stars": 2, "count": 300}},
+      {"id": "gold_leaf", "name": "Gold Leaf", "effect": "stars", "target": "3", "value": 1.125, "cost": 210, "reveal": {"kind": "stars", "stars": 3, "count": 10}},
+      {"id": "gold_seam", "name": "Gold Seam", "effect": "stars", "target": "3", "value": 1.125, "cost": 880, "reveal": {"kind": "stars", "stars": 3, "count": 50}},
+      {"id": "gold_vault", "name": "Gold Vault", "effect": "stars", "target": "3", "value": 1.1, "cost": 4300, "reveal": {"kind": "stars", "stars": 3, "count": 150}},
+      {"id": "gold_standard", "name": "Gold Standard", "effect": "stars", "target": "3", "value": 1.05, "cost": 34000, "reveal": {"kind": "skill_level", "level": 58}},
+      {"id": "crystal_lens", "name": "Crystal Lens", "effect": "stars", "target": "4", "value": 1.05, "cost": 1900, "reveal": {"kind": "stars", "stars": 4, "count": 10}},
+      {"id": "crystal_array", "name": "Crystal Array", "effect": "stars", "target": "4", "value": 1.05, "cost": 5700, "reveal": {"kind": "stars", "stars": 4, "count": 50}},
+      {"id": "crystal_spire", "name": "Crystal Spire", "effect": "stars", "target": "4", "value": 1.05, "cost": 17000, "reveal": {"kind": "cefr", "cefr": "A1", "share": 0.5}},
+      {"id": "crystal_heart", "name": "Crystal Heart", "effect": "stars", "target": "4", "value": 1.05, "cost": 85000, "reveal": {"kind": "stars", "stars": 4, "count": 400}},
+      {"id": "crystal_choir", "name": "Crystal Choir", "effect": "stars", "target": "4", "value": 1.025, "cost": 310000, "reveal": {"kind": "stars", "stars": 4, "count": 800}},
+      {"id": "diamond_edge", "name": "Diamond Edge", "effect": "stars", "target": "5", "value": 1.05, "cost": 13000, "reveal": {"kind": "stars", "stars": 5, "count": 10}},
+      {"id": "diamond_core", "name": "Diamond Core", "effect": "stars", "target": "5", "value": 1.05, "cost": 52000, "reveal": {"kind": "stars", "stars": 5, "count": 50}},
+      {"id": "diamond_halo", "name": "Diamond Halo", "effect": "stars", "target": "5", "value": 1.05, "cost": 170000, "reveal": {"kind": "cefr", "cefr": "A2", "share": 0.5}},
+      {"id": "diamond_crown", "name": "Diamond Crown", "effect": "stars", "target": "5", "value": 1.025, "cost": 310000, "reveal": {"kind": "stars", "stars": 5, "count": 300}},
+      {"id": "diamond_sun", "name": "Diamond Sun", "effect": "stars", "target": "5", "value": 1.025, "cost": 670000, "reveal": {"kind": "cefr", "cefr": "B1", "share": 0.5}},
+      {"id": "amber_cast", "name": "Amber Cast", "effect": "stars", "target": "fossil", "value": 1.1, "cost": 120000, "reveal": {"kind": "fossils", "count": 1}},
+      {"id": "amber_vault", "name": "Amber Vault", "effect": "stars", "target": "fossil", "value": 1.1, "cost": 370000, "reveal": {"kind": "fossils", "count": 10}},
+      {"id": "amber_sky", "name": "Amber Sky", "effect": "stars", "target": "fossil", "value": 1.1, "cost": 810000, "reveal": {"kind": "fossils", "count": 50}},
+      {"id": "drill_bits", "name": "Drill Bits", "effect": "building", "target": "extractor", "value": 0.001, "cost": 290, "reveal": {"kind": "skill_level", "level": 20}},
+      {"id": "deep_drills", "name": "Deep Drills", "effect": "building", "target": "extractor", "value": 0.001, "cost": 64000, "reveal": {"kind": "skill_level", "level": 60}},
+      {"id": "bunk_modules", "name": "Bunk Modules", "effect": "building", "target": "habitat", "value": 0.0005, "cost": 1200, "reveal": {"kind": "skill_level", "level": 40}},
+      {"id": "sky_gardens", "name": "Sky Gardens", "effect": "building", "target": "habitat", "value": 0.0005, "cost": 170000, "reveal": {"kind": "skill_level", "level": 65}},
+      {"id": "arcology_grid", "name": "Arcology Grid", "effect": "building", "target": "arcology", "value": 0.001, "cost": 21000, "reveal": {"kind": "skill_level", "level": 55}},
+      {"id": "arcology_mind", "name": "Arcology Mind", "effect": "building", "target": "arcology", "value": 0.001, "cost": 410000, "reveal": {"kind": "skill_level", "level": 70}},
+      {"id": "bridge_drills", "name": "Bridge Drills", "effect": "crew", "value": 1.05, "cost": 720, "reveal": {"kind": "held", "count": 60, "days": 7}},
+      {"id": "crew_quarters", "name": "Crew Quarters", "effect": "crew", "value": 1.05, "cost": 11000, "reveal": {"kind": "mastered", "count": 5}},
+      {"id": "officer_corps", "name": "Officer Corps", "effect": "crew", "value": 1.05, "cost": 120000, "reveal": {"kind": "mastered", "count": 25}},
+      {"id": "fleet_academy", "name": "Fleet Academy", "effect": "crew", "value": 1.05, "cost": 510000, "reveal": {"kind": "mastered", "count": 75}},
+      {"id": "trade_licence", "name": "Trade Licence", "effect": "orders", "value": 1.15, "cost": 290, "reveal": {"kind": "held", "count": 25, "days": 7}},
+      {"id": "freight_guild", "name": "Freight Guild", "effect": "orders", "value": 1.15, "cost": 21000, "reveal": {"kind": "held", "count": 150, "days": 21}},
+      {"id": "charter_house", "name": "Charter House", "effect": "orders", "value": 1.2, "cost": 170000, "reveal": {"kind": "held", "count": 300, "days": 60}},
+      {"id": "gyro_stabiliser", "name": "Gyro Stabiliser", "effect": "combo", "value": 0.1, "cost": 1000, "reveal": {"kind": "on_time", "count": 250}},
+      {"id": "flight_computer", "name": "Flight Computer", "effect": "combo", "value": 0.1, "cost": 85000, "reveal": {"kind": "on_time", "count": 2500}},
+      {"id": "neural_link", "name": "Neural Link", "effect": "combo", "value": 0.1, "cost": 100000, "reveal": {"kind": "held", "count": 250, "days": 21}},
+      {"id": "wide_antenna", "name": "Wide Antenna", "effect": "listening", "value": 2, "cost": 150, "reveal": {"kind": "listening", "count": 25}},
+      {"id": "deep_dish", "name": "Deep Space Dish", "effect": "listening", "value": 2, "cost": 2700, "reveal": {"kind": "listening", "count": 250}},
+      {"id": "signal_array", "name": "Signal Array", "effect": "listening", "value": 1.5, "cost": 40000, "reveal": {"kind": "listening", "count": 1000}},
+      {"id": "key_uplink", "name": "Key Uplink", "effect": "typed", "value": 2, "cost": 150, "reveal": {"kind": "typed", "count": 25}},
+      {"id": "glyph_press", "name": "Glyph Press", "effect": "typed", "value": 2, "cost": 2700, "reveal": {"kind": "typed", "count": 250}},
+      {"id": "type_foundry", "name": "Type Foundry", "effect": "typed", "value": 1.5, "cost": 40000, "reveal": {"kind": "typed", "count": 1000}},
+      {"id": "voice_relay", "name": "Voice Relay", "effect": "spoken", "value": 2, "cost": 150, "reveal": {"kind": "spoken", "count": 10}},
+      {"id": "broadcast_tower", "name": "Broadcast Tower", "effect": "spoken", "value": 2, "cost": 5000, "reveal": {"kind": "spoken", "count": 100}},
+      {"id": "long_watch", "name": "Long Watch", "effect": "saved_cap", "value": 200, "cost": 20000, "reveal": {"kind": "skills_mastered", "count": 6}},
+      {"id": "guild_rates", "name": "Guild Rates", "effect": "discount", "target": "", "value": 0.1, "cost": 40000, "reveal": {"kind": "skills_mastered", "count": 10}},
+      {"id": "grand_index", "name": "Grand Index", "effect": "all_planets", "value": 0.1, "cost": 80000, "reveal": {"kind": "skills_mastered", "count": 15}}
+    ],
+    "skillItems": [
+      {"id": "notes", "name": "{skill} Field Notes", "effect": "planet", "value": 1.05, "cost": 600, "reveal": {"kind": "skill_mastered", "count": 1}},
+      {"id": "tooling", "name": "{skill} Tooling", "effect": "discount", "value": 0.05, "cost": 1600, "reveal": {"kind": "skill_mastered", "share": 0.25}},
+      {"id": "index", "name": "{skill} Index", "effect": "planet", "value": 1.1, "cost": 6000, "reveal": {"kind": "skill_mastered", "share": 1.0}}
+    ],
+    "planetItems": [
+      {"id": "survey", "name": "{planet} Survey", "value": 1.03, "costs": [1400, 25000, 64000, 140000, 190000, 310000, 370000, 460000, 550000, 590000, 670000, 740000, 810000, 880000, 950000], "reveal": {"kind": "planet_mastered", "count": 1}},
+      {"id": "deep_core", "name": "{planet} Deep Core", "value": 1.05, "costs": [13000, 52000, 120000, 220000, 260000, 410000, 510000, 630000, 670000, 740000, 810000, 880000, 950000, 1000000, 1100000], "reveal": {"kind": "planet_mastered", "share": 0.5}}
+    ]
+  },
+  "materials": {
+    "cleanStars": 3,
+    "productionCleanStars": 2,
+    "techPerDecade": 3,
+    "techOffset": -5,
+    "techMin": 2,
+    "techCleanFrom": 100000,
+    "wonderLexiconPerStage": 25,
+    "wonderPristineFrom": 4,
+    "overflowLexiconStep": 5,
+    "overflowMaterial": {"arcology": "schematics"},
+    "orderDaily": 10,
+    "orderWeekly": 40,
+    "recycleMin": 2,
+    "broadcastSignal": 20,
+    "broadcastThrust": 600
+  },
+  "activities": {
+    "unitThrust": 150,
+    "savedBase": 1000,
+    "savedPerRank": 100,
+    "voyageBase": 1200,
+    "voyagePerPlanet": 600,
+    "launchWords": 8,
+    "launchCut": [0.1, 0.25, 0.4, 0.6],
+    "buildingLevel": 0.005,
+    "crew": 0.5,
+    "mastery": 0.01,
+    "wonderStage": 0.1
+  },
+  "integrity": {
+    "floor": 0.5,
+    "fastMs": 1200,
+    "drop": 0.15,
+    "refill": 0.05,
+    "cleanFrom": 0.75,
+    "resetMinutes": 20
+  },
+  "lightDay": {
+    "reviews": 5,
+    "share": 0.5,
+    "navigationXp": 150
+  },
+  "envoy": {
+    "steps": 5,
+    "minSentences": 3,
+    "treatyDays": 7,
+    "yields": [0.1, 0.2, 0.3],
+    "diplomacyXp": 200,
+    "speechShards": 60,
+    "speechXp": 300
+  },
+  "atlas": {
+    "perNode": 0.01,
+    "skills": ["register", "nuances"]
+  }
+}

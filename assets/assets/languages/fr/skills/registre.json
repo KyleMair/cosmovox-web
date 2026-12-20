@@ -1,0 +1,414 @@
+{
+  "id": "registre",
+  "name": "Formal Register",
+  "concept": "Writing and speaking formally",
+  "description": "The connectors and set phrases of reports, essays and formal speech: néanmoins, par conséquent, il convient de, mettre en œuvre.",
+  "icon": "reading",
+  "color": "#B5838D",
+  "requires": {
+    "discours": 6,
+    "passif": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Diplomat",
+      "label": "Title: Diplomat"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Orator",
+      "label": "Title: Orator"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Register",
+      "label": "Title: Master of Register"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "freg_connectors",
+      "title": "Formal Connectors",
+      "description": "Néanmoins, par conséquent, en outre. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "freg_neanmoins",
+          "prompt": "nevertheless",
+          "answer": "néanmoins",
+          "audio": "néanmoins",
+          "example": "Le projet est ambitieux ; néanmoins, il est réalisable.",
+          "exampleMeaning": "The project is ambitious; nevertheless, it is feasible.",
+          "cloze": "Le projet est ambitieux ; [néanmoins], il est réalisable.",
+          "clozeOptions": [
+            "par conséquent",
+            "en outre"
+          ],
+          "clozeMeaning": "The project is ambitious; nevertheless, it is feasible."
+        },
+        {
+          "id": "freg_par_consequent",
+          "prompt": "consequently",
+          "answer": "par conséquent",
+          "audio": "par conséquent",
+          "example": "Les coûts ont augmenté ; par conséquent, les prix aussi.",
+          "exampleMeaning": "Costs rose; consequently, so did prices.",
+          "cloze": "Les coûts ont augmenté ; [par conséquent], les prix aussi.",
+          "clozeOptions": [
+            "néanmoins",
+            "en revanche"
+          ],
+          "clozeMeaning": "Costs rose; consequently, so did prices."
+        },
+        {
+          "id": "freg_en_outre",
+          "prompt": "furthermore",
+          "answer": "en outre",
+          "audio": "en outre",
+          "example": "En outre, les horaires seront élargis.",
+          "exampleMeaning": "Furthermore, opening hours will be extended.",
+          "cloze": "[En outre], les horaires seront élargis.",
+          "clozeOptions": [
+            "Néanmoins",
+            "Or"
+          ],
+          "clozeMeaning": "Furthermore, opening hours will be extended."
+        },
+        {
+          "id": "freg_en_revanche",
+          "prompt": "on the other hand",
+          "answer": "en revanche",
+          "audio": "en revanche",
+          "example": "Le centre est cher ; en revanche, la banlieue est abordable.",
+          "exampleMeaning": "The centre is expensive; the suburbs, on the other hand, are affordable.",
+          "cloze": "Le centre est cher ; [en revanche], la banlieue est abordable.",
+          "clozeOptions": [
+            "en outre",
+            "ainsi"
+          ],
+          "clozeMeaning": "The centre is expensive; the suburbs, on the other hand, are affordable."
+        },
+        {
+          "id": "freg_or",
+          "prompt": "now; yet (in an argument)",
+          "answer": "or",
+          "audio": "or",
+          "meaning": "or introduces a decisive fact",
+          "example": "Il faut un accord. Or, personne ne veut céder.",
+          "exampleMeaning": "An agreement is needed. Yet nobody wants to give in.",
+          "cloze": "Il faut un accord. [Or], personne ne veut céder.",
+          "clozeOptions": [
+            "Donc",
+            "Ainsi"
+          ],
+          "clozeMeaning": "An agreement is needed. Yet nobody wants to give in."
+        },
+        {
+          "id": "freg_compte_tenu",
+          "prompt": "given; in view of",
+          "answer": "compte tenu de",
+          "audio": "compte tenu de",
+          "example": "Compte tenu de la situation, la réunion est reportée.",
+          "exampleMeaning": "Given the situation, the meeting is postponed.",
+          "cloze": "[Compte tenu de] la situation, la réunion est reportée.",
+          "clozeOptions": [
+            "Afin de",
+            "Au lieu de"
+          ],
+          "clozeMeaning": "Given the situation, the meeting is postponed."
+        },
+        {
+          "id": "freg_en_ce_qui_concerne",
+          "prompt": "as regards",
+          "answer": "en ce qui concerne",
+          "audio": "en ce qui concerne",
+          "example": "En ce qui concerne le budget, rien ne change.",
+          "exampleMeaning": "As regards the budget, nothing changes.",
+          "cloze": "[En ce qui concerne] le budget, rien ne change.",
+          "clozeOptions": [
+            "Afin de",
+            "Malgré"
+          ],
+          "clozeMeaning": "As regards the budget, nothing changes."
+        }
+      ]
+    },
+    {
+      "id": "freg_phrases",
+      "title": "Set Phrases",
+      "description": "Mettre en œuvre, avoir lieu, il convient de. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "freg_mettre_en_oeuvre",
+          "prompt": "to implement",
+          "answer": "mettre en œuvre",
+          "audio": "mettre en œuvre",
+          "example": "Le plan sera mis en œuvre dès janvier.",
+          "exampleMeaning": "The plan will be implemented from January.",
+          "cloze": "Le plan sera [mis en œuvre] dès janvier.",
+          "clozeOptions": [
+            "mis en lumière",
+            "pris en compte"
+          ],
+          "clozeMeaning": "The plan will be implemented from January."
+        },
+        {
+          "id": "freg_avoir_lieu",
+          "prompt": "to take place",
+          "answer": "avoir lieu",
+          "audio": "avoir lieu",
+          "example": "La cérémonie aura lieu vendredi.",
+          "exampleMeaning": "The ceremony will take place on Friday.",
+          "cloze": "La cérémonie [aura lieu] vendredi.",
+          "clozeOptions": [
+            "mettra en œuvre",
+            "fera part"
+          ],
+          "clozeMeaning": "The ceremony will take place on Friday."
+        },
+        {
+          "id": "freg_il_convient",
+          "prompt": "it is advisable to",
+          "answer": "il convient de",
+          "audio": "il convient de",
+          "example": "Il convient de rester prudent.",
+          "exampleMeaning": "It is advisable to remain cautious.",
+          "cloze": "Il [convient] de rester prudent.",
+          "clozeOptions": [
+            "faut",
+            "vaut"
+          ],
+          "clozeMeaning": "It is advisable to remain cautious."
+        },
+        {
+          "id": "freg_mettre_en_lumiere",
+          "prompt": "to bring to light; to highlight",
+          "answer": "mettre en lumière",
+          "audio": "mettre en lumière",
+          "example": "Le rapport met en lumière les inégalités.",
+          "exampleMeaning": "The report highlights the inequalities.",
+          "cloze": "Le rapport [met en lumière] les inégalités.",
+          "clozeOptions": [
+            "a lieu",
+            "met en œuvre"
+          ],
+          "clozeMeaning": "The report highlights the inequalities."
+        },
+        {
+          "id": "freg_prendre_en_compte",
+          "prompt": "to take into account",
+          "answer": "prendre en compte",
+          "audio": "prendre en compte",
+          "example": "Il faut prendre en compte le contexte.",
+          "exampleMeaning": "The context must be taken into account.",
+          "cloze": "Il faut [prendre en compte] le contexte.",
+          "clozeOptions": [
+            "mettre en œuvre",
+            "avoir lieu"
+          ],
+          "clozeMeaning": "The context must be taken into account."
+        },
+        {
+          "id": "freg_faire_part",
+          "prompt": "to inform of",
+          "answer": "faire part de",
+          "audio": "faire part de",
+          "example": "Il nous a fait part de sa décision.",
+          "exampleMeaning": "He informed us of his decision.",
+          "cloze": "Il nous a [fait part] de sa décision.",
+          "clozeOptions": [
+            "mis en œuvre",
+            "pris en compte"
+          ],
+          "clozeMeaning": "He informed us of his decision."
+        },
+        {
+          "id": "freg_veuillez",
+          "prompt": "please (formal)",
+          "answer": "veuillez",
+          "audio": "veuillez",
+          "meaning": "the imperative of vouloir",
+          "example": "Veuillez patienter.",
+          "exampleMeaning": "Please wait.",
+          "cloze": "[Veuillez] patienter.",
+          "clozeOptions": [
+            "Voulez",
+            "Vouliez"
+          ],
+          "clozeMeaning": "Please wait."
+        }
+      ]
+    },
+    {
+      "id": "freg_inversion",
+      "title": "Formal Word Order",
+      "description": "Inversion and the ne explétif. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "freg_peut_etre_inv",
+          "prompt": "perhaps he will come",
+          "answer": "peut-être viendra-t-il",
+          "audio": "peut-être viendra-t-il",
+          "meaning": "peut-être at the start → inversion",
+          "example": "Peut-être viendra-t-il demain.",
+          "exampleMeaning": "Perhaps he will come tomorrow.",
+          "cloze": "Peut-être [viendra-t-il] demain.",
+          "clozeOptions": [
+            "il viendra",
+            "viendra il"
+          ],
+          "clozeMeaning": "Perhaps he will come tomorrow."
+        },
+        {
+          "id": "freg_a_peine",
+          "prompt": "no sooner had he arrived",
+          "answer": "à peine était-il arrivé",
+          "audio": "à peine était-il arrivé",
+          "example": "À peine était-il arrivé qu'il est reparti.",
+          "exampleMeaning": "No sooner had he arrived than he left again.",
+          "cloze": "À peine [était-il] arrivé qu'il est reparti.",
+          "clozeOptions": [
+            "il était",
+            "était il"
+          ],
+          "clozeMeaning": "No sooner had he arrived than he left again."
+        },
+        {
+          "id": "freg_sans_doute",
+          "prompt": "she is probably right",
+          "answer": "sans doute a-t-elle raison",
+          "audio": "sans doute a-t-elle raison",
+          "example": "Sans doute a-t-elle raison.",
+          "exampleMeaning": "She is probably right.",
+          "cloze": "Sans doute [a-t-elle] raison.",
+          "clozeOptions": [
+            "elle a",
+            "a elle"
+          ],
+          "clozeMeaning": "She is probably right."
+        },
+        {
+          "id": "freg_ne_expletif",
+          "prompt": "before he leaves",
+          "answer": "avant qu'il ne parte",
+          "audio": "avant qu'il ne parte",
+          "meaning": "ne explétif: formal, not a negative",
+          "example": "Parle-lui avant qu'il ne parte.",
+          "exampleMeaning": "Talk to him before he leaves.",
+          "cloze": "Parle-lui avant qu'il [ne] parte.",
+          "clozeOptions": [
+            "pas",
+            "ne pas"
+          ],
+          "clozeMeaning": "Talk to him before he leaves."
+        },
+        {
+          "id": "freg_crains_que",
+          "prompt": "I fear it may be too late",
+          "answer": "je crains qu'il ne soit trop tard",
+          "audio": "je crains qu'il ne soit trop tard",
+          "example": "Je crains qu'il ne soit trop tard.",
+          "exampleMeaning": "I fear it may be too late.",
+          "cloze": "Je crains qu'il ne [soit] trop tard.",
+          "clozeOptions": [
+            "est",
+            "sera"
+          ],
+          "clozeMeaning": "I fear it may be too late."
+        },
+        {
+          "id": "freg_ainsi_soit",
+          "prompt": "thus",
+          "answer": "ainsi",
+          "audio": "ainsi",
+          "meaning": "ainsi at the start may invert",
+          "example": "Ainsi a-t-on pu éviter le pire.",
+          "exampleMeaning": "Thus the worst could be avoided.",
+          "cloze": "[Ainsi] a-t-on pu éviter le pire.",
+          "clozeOptions": [
+            "Donc",
+            "Alors"
+          ],
+          "clozeMeaning": "Thus the worst could be avoided."
+        }
+      ]
+    }
+  ]
+}

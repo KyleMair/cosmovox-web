@@ -1,0 +1,399 @@
+{
+  "id": "comparatives",
+  "name": "Comparar",
+  "concept": "Más grande, el mejor",
+  "description": "Adjetivos cortos añaden -er y -est (bigger, the biggest); los largos usan more y most. Y los irregulares: better, worse.",
+  "icon": "alphabet",
+  "color": "#8FB84F",
+  "requires": {
+    "modals": 6
+  },
+  "instructions": {
+    "choice": "¿Qué significa?",
+    "reverse_choice": "¿Qué frase en inglés corresponde?",
+    "typed": "Escríbelo en inglés",
+    "listen_choice": "¿Qué escuchaste?",
+    "speak": "Lee el ejemplo en voz alta",
+    "gap_fill": "Elige la comparación correcta"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "Primer golpe: 25 fragmentos"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 fragmentos"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Medidor",
+      "label": "Título: Medidor"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 fragmentos"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 fragmentos"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Juez de cumbres",
+      "label": "Título: Juez de cumbres"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 fragmentos"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Maestro de las comparaciones",
+      "label": "Título: Maestro de las comparaciones"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "cmp_er",
+      "title": "Bigger, faster",
+      "description": "Adjetivos cortos: -er than. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "cmp_bigger",
+          "prompt": "más grande que",
+          "answer": "bigger than",
+          "audio": "bigger than",
+          "meaning": "se dobla la g; than: que",
+          "example": "Mexico is bigger than Peru.",
+          "exampleMeaning": "México es más grande que Perú.",
+          "cloze": "Mexico is [bigger] than Peru.",
+          "clozeOptions": [
+            "more big",
+            "biger"
+          ],
+          "clozeMeaning": "México es más grande que Perú."
+        },
+        {
+          "id": "cmp_taller",
+          "prompt": "más alto",
+          "answer": "taller",
+          "audio": "taller",
+          "example": "My brother is taller than me.",
+          "exampleMeaning": "Mi hermano es más alto que yo.",
+          "cloze": "My brother is [taller] than me.",
+          "clozeOptions": [
+            "more tall",
+            "tallest"
+          ],
+          "clozeMeaning": "Mi hermano es más alto que yo."
+        },
+        {
+          "id": "cmp_cheaper",
+          "prompt": "más barato",
+          "answer": "cheaper",
+          "audio": "cheaper",
+          "example": "The bus is cheaper than the train.",
+          "exampleMeaning": "El autobús es más barato que el tren.",
+          "cloze": "The bus is [cheaper] than the train.",
+          "clozeOptions": [
+            "more cheap",
+            "cheapest"
+          ],
+          "clozeMeaning": "El autobús es más barato que el tren."
+        },
+        {
+          "id": "cmp_easier",
+          "prompt": "más fácil",
+          "answer": "easier",
+          "audio": "easier",
+          "meaning": "-y cambia a -ier",
+          "example": "English is easier than you think.",
+          "exampleMeaning": "El inglés es más fácil de lo que crees.",
+          "cloze": "English is [easier] than you think.",
+          "clozeOptions": [
+            "more easy",
+            "easyer"
+          ],
+          "clozeMeaning": "El inglés es más fácil de lo que crees."
+        },
+        {
+          "id": "cmp_than",
+          "prompt": "que (al comparar)",
+          "answer": "than",
+          "audio": "than",
+          "meaning": "no confundir con then (entonces)",
+          "example": "She's older than me.",
+          "exampleMeaning": "Es mayor que yo.",
+          "cloze": "She's older [than] me.",
+          "clozeOptions": [
+            "then",
+            "that"
+          ],
+          "clozeMeaning": "Es mayor que yo."
+        },
+        {
+          "id": "cmp_hotter",
+          "prompt": "más caliente, más calor",
+          "answer": "hotter",
+          "audio": "hotter",
+          "example": "Today is hotter than yesterday.",
+          "exampleMeaning": "Hoy hace más calor que ayer.",
+          "cloze": "Today is [hotter] than yesterday.",
+          "clozeOptions": [
+            "more hot",
+            "hoter"
+          ],
+          "clozeMeaning": "Hoy hace más calor que ayer."
+        }
+      ]
+    },
+    {
+      "id": "cmp_more",
+      "title": "More expensive",
+      "description": "Adjetivos largos: more y most. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "cmp_more_expensive",
+          "prompt": "más caro",
+          "answer": "more expensive",
+          "audio": "more expensive",
+          "meaning": "dos sílabas o más: more",
+          "example": "London is more expensive than Madrid.",
+          "exampleMeaning": "Londres es más caro que Madrid.",
+          "cloze": "London is [more expensive] than Madrid.",
+          "clozeOptions": [
+            "expensiver",
+            "most expensive"
+          ],
+          "clozeMeaning": "Londres es más caro que Madrid."
+        },
+        {
+          "id": "cmp_more_interesting",
+          "prompt": "más interesante",
+          "answer": "more interesting",
+          "audio": "more interesting",
+          "example": "This book is more interesting.",
+          "exampleMeaning": "Este libro es más interesante.",
+          "cloze": "This book is [more interesting].",
+          "clozeOptions": [
+            "interestinger",
+            "most interesting"
+          ],
+          "clozeMeaning": "Este libro es más interesante."
+        },
+        {
+          "id": "cmp_less",
+          "prompt": "menos",
+          "answer": "less",
+          "audio": "less",
+          "example": "I want to spend less money.",
+          "exampleMeaning": "Quiero gastar menos dinero.",
+          "cloze": "I want to spend [less] money.",
+          "clozeOptions": [
+            "fewer",
+            "more"
+          ],
+          "clozeMeaning": "Quiero gastar menos dinero."
+        },
+        {
+          "id": "cmp_as_as",
+          "prompt": "tan alto como",
+          "answer": "as tall as",
+          "audio": "as tall as",
+          "meaning": "as + adjetivo + as",
+          "example": "He's as tall as his father.",
+          "exampleMeaning": "Es tan alto como su padre.",
+          "cloze": "He's [as] tall as his father.",
+          "clozeOptions": [
+            "so",
+            "more"
+          ],
+          "clozeMeaning": "Es tan alto como su padre."
+        },
+        {
+          "id": "cmp_not_as",
+          "prompt": "no tan bueno como",
+          "answer": "not as good as",
+          "audio": "not as good as",
+          "example": "The sequel isn't as good as the first movie.",
+          "exampleMeaning": "La segunda parte no es tan buena como la primera.",
+          "cloze": "It isn't [as] good as the first movie.",
+          "clozeOptions": [
+            "so",
+            "more"
+          ],
+          "clozeMeaning": "La segunda parte no es tan buena como la primera."
+        },
+        {
+          "id": "cmp_much_more",
+          "prompt": "mucho más",
+          "answer": "much more",
+          "audio": "much more",
+          "meaning": "much + comparativo",
+          "example": "It's much more comfortable.",
+          "exampleMeaning": "Es mucho más cómodo.",
+          "cloze": "It's [much] more comfortable.",
+          "clozeOptions": [
+            "very",
+            "many"
+          ],
+          "clozeMeaning": "Es mucho más cómodo."
+        }
+      ]
+    },
+    {
+      "id": "cmp_est",
+      "title": "The best, the worst",
+      "description": "Superlativos e irregulares. (A2)",
+      "xpPerCard": 19,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "cmp_better",
+          "prompt": "mejor",
+          "answer": "better",
+          "audio": "better",
+          "meaning": "good, better, the best",
+          "example": "This coffee is better.",
+          "exampleMeaning": "Este café es mejor.",
+          "cloze": "This coffee is [better].",
+          "clozeOptions": [
+            "gooder",
+            "more good"
+          ],
+          "clozeMeaning": "Este café es mejor."
+        },
+        {
+          "id": "cmp_the_best",
+          "prompt": "el mejor",
+          "answer": "the best",
+          "audio": "the best",
+          "example": "She's the best player on the team.",
+          "exampleMeaning": "Es la mejor jugadora del equipo.",
+          "cloze": "She's [the best] player on the team.",
+          "clozeOptions": [
+            "the better",
+            "the goodest"
+          ],
+          "clozeMeaning": "Es la mejor jugadora del equipo."
+        },
+        {
+          "id": "cmp_worse",
+          "prompt": "peor",
+          "answer": "worse",
+          "audio": "worse",
+          "meaning": "bad, worse, the worst",
+          "example": "The traffic is worse today.",
+          "exampleMeaning": "El tráfico está peor hoy.",
+          "cloze": "The traffic is [worse] today.",
+          "clozeOptions": [
+            "badder",
+            "worst"
+          ],
+          "clozeMeaning": "El tráfico está peor hoy."
+        },
+        {
+          "id": "cmp_the_worst",
+          "prompt": "el peor",
+          "answer": "the worst",
+          "audio": "the worst",
+          "example": "It was the worst day of my life.",
+          "exampleMeaning": "Fue el peor día de mi vida.",
+          "cloze": "It was [the worst] day of my life.",
+          "clozeOptions": [
+            "the worse",
+            "the baddest"
+          ],
+          "clozeMeaning": "Fue el peor día de mi vida."
+        },
+        {
+          "id": "cmp_the_biggest",
+          "prompt": "el más grande",
+          "answer": "the biggest",
+          "audio": "the biggest",
+          "example": "It's the biggest city in the country.",
+          "exampleMeaning": "Es la ciudad más grande del país.",
+          "cloze": "It's [the biggest] city in the country.",
+          "clozeOptions": [
+            "the bigger",
+            "the most big"
+          ],
+          "clozeMeaning": "Es la ciudad más grande del país."
+        },
+        {
+          "id": "cmp_the_most",
+          "prompt": "el más bonito",
+          "answer": "the most beautiful",
+          "audio": "the most beautiful",
+          "example": "It's the most beautiful beach.",
+          "exampleMeaning": "Es la playa más bonita.",
+          "cloze": "It's [the most] beautiful beach.",
+          "clozeOptions": [
+            "the more",
+            "most"
+          ],
+          "clozeMeaning": "Es la playa más bonita."
+        },
+        {
+          "id": "cmp_farther",
+          "prompt": "más lejos",
+          "answer": "farther",
+          "audio": "farther",
+          "meaning": "far, farther, the farthest",
+          "example": "The airport is farther than I thought.",
+          "exampleMeaning": "El aeropuerto está más lejos de lo que pensaba.",
+          "cloze": "The airport is [farther] than I thought.",
+          "clozeOptions": [
+            "more far",
+            "farer"
+          ],
+          "clozeMeaning": "El aeropuerto está más lejos de lo que pensaba."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,512 @@
+{
+  "id": "pronouns",
+  "name": "Pronouns",
+  "concept": "Who, whose and to whom",
+  "description": "Subject pronouns and usted, possessives, object pronouns (lo, la, le) and reflexive verbs.",
+  "icon": "speech",
+  "color": "#4FC1A6",
+  "requires": {
+    "past": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which Spanish matches?",
+    "typed": "Type it in Spanish",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Pick the right pronoun"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Name Weaver",
+      "label": "Title: Name Weaver"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Pronoun Pilot",
+      "label": "Title: Pronoun Pilot"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2,500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Pronouns",
+      "label": "Title: Master of Pronouns"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pro_subject",
+      "title": "Yo, Tú, Usted",
+      "description": "Who does it, and the polite \"you\". (A1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pro_yo",
+          "prompt": "I",
+          "answer": "yo",
+          "meaning": "often dropped: the verb already shows who",
+          "example": "Yo soy Lucía.",
+          "exampleMeaning": "I'm Lucía.",
+          "audio": "yo",
+          "cloze": "[Yo] soy Lucía.",
+          "clozeOptions": [
+            "Tú",
+            "Él"
+          ],
+          "clozeMeaning": "I'm Lucía."
+        },
+        {
+          "id": "pro_tu",
+          "prompt": "you (informal)",
+          "answer": "tú",
+          "meaning": "friends, family, children",
+          "example": "¿Tú vienes?",
+          "exampleMeaning": "Are you coming?",
+          "audio": "tú",
+          "cloze": "¿[Tú] vienes?",
+          "clozeOptions": [
+            "Usted",
+            "Yo"
+          ],
+          "clozeMeaning": "Are you coming?"
+        },
+        {
+          "id": "pro_usted",
+          "prompt": "you (polite)",
+          "answer": "usted",
+          "meaning": "takes the él / ella verb form",
+          "example": "¿Usted es el doctor?",
+          "exampleMeaning": "Are you the doctor?",
+          "audio": "usted",
+          "cloze": "¿[Usted] es el doctor?",
+          "clozeOptions": [
+            "Tú",
+            "Ustedes"
+          ],
+          "clozeMeaning": "Are you the doctor?"
+        },
+        {
+          "id": "pro_nosotros",
+          "prompt": "we",
+          "answer": "nosotros",
+          "meaning": "nosotras: a group of women",
+          "example": "Nosotros vamos mañana.",
+          "exampleMeaning": "We're going tomorrow.",
+          "audio": "nosotros",
+          "cloze": "[Nosotros] vamos mañana.",
+          "clozeOptions": [
+            "Ellos",
+            "Ustedes"
+          ],
+          "clozeMeaning": "We're going tomorrow."
+        },
+        {
+          "id": "pro_ustedes",
+          "prompt": "you all",
+          "answer": "ustedes",
+          "meaning": "in Latin America: for friends and strangers alike",
+          "example": "¿Ustedes son hermanos?",
+          "exampleMeaning": "Are you brothers?",
+          "audio": "ustedes",
+          "cloze": "¿[Ustedes] son hermanos?",
+          "clozeOptions": [
+            "Nosotros",
+            "Usted"
+          ],
+          "clozeMeaning": "Are you brothers?"
+        },
+        {
+          "id": "pro_ellos",
+          "prompt": "they",
+          "answer": "ellos",
+          "meaning": "ellas: a group of women",
+          "example": "Ellos viven aquí.",
+          "exampleMeaning": "They live here.",
+          "audio": "ellos",
+          "cloze": "[Ellos] viven aquí.",
+          "clozeOptions": [
+            "Nosotros",
+            "Él"
+          ],
+          "clozeMeaning": "They live here."
+        }
+      ]
+    },
+    {
+      "id": "pro_possessive",
+      "title": "Mi, Tu, Su",
+      "description": "My, your, his, our. (A1)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "pro_mi",
+          "prompt": "my house",
+          "answer": "mi casa",
+          "meaning": "mis for more than one: mis casas",
+          "example": "Mi casa es tu casa.",
+          "exampleMeaning": "My house is your house.",
+          "audio": "mi casa",
+          "cloze": "[Mi] casa es tu casa.",
+          "clozeOptions": [
+            "Mis",
+            "Me"
+          ],
+          "clozeMeaning": "My house is your house."
+        },
+        {
+          "id": "pro_tu_poss",
+          "prompt": "your book",
+          "answer": "tu libro",
+          "meaning": "no accent: tu is \"your\", tú is \"you\"",
+          "example": "¿Dónde está tu libro?",
+          "exampleMeaning": "Where is your book?",
+          "audio": "tu libro",
+          "cloze": "¿Dónde está [tu] libro?",
+          "clozeOptions": [
+            "tú",
+            "tus"
+          ],
+          "clozeMeaning": "Where is your book?"
+        },
+        {
+          "id": "pro_su",
+          "prompt": "his car",
+          "answer": "su carro",
+          "meaning": "su: his, her, its, their, or your (usted)",
+          "example": "Su carro es nuevo.",
+          "exampleMeaning": "His car is new.",
+          "audio": "su carro",
+          "cloze": "[Su] carro es nuevo.",
+          "clozeOptions": [
+            "Sus",
+            "Se"
+          ],
+          "clozeMeaning": "His car is new."
+        },
+        {
+          "id": "pro_sus",
+          "prompt": "their children",
+          "answer": "sus hijos",
+          "example": "Sus hijos son muy simpáticos.",
+          "exampleMeaning": "Their children are very nice.",
+          "audio": "sus hijos",
+          "cloze": "[Sus] hijos son muy simpáticos.",
+          "clozeOptions": [
+            "Su",
+            "Se"
+          ],
+          "clozeMeaning": "Their children are very nice."
+        },
+        {
+          "id": "pro_nuestra",
+          "prompt": "our city",
+          "answer": "nuestra ciudad",
+          "meaning": "nuestro / nuestra match the noun",
+          "example": "Nuestra ciudad es pequeña.",
+          "exampleMeaning": "Our city is small.",
+          "audio": "nuestra ciudad",
+          "cloze": "[Nuestra] ciudad es pequeña.",
+          "clozeOptions": [
+            "Nuestro",
+            "Nuestros"
+          ],
+          "clozeMeaning": "Our city is small."
+        },
+        {
+          "id": "pro_mis",
+          "prompt": "my friends",
+          "answer": "mis amigos",
+          "example": "Mis amigos llegan hoy.",
+          "exampleMeaning": "My friends arrive today.",
+          "audio": "mis amigos",
+          "cloze": "[Mis] amigos llegan hoy.",
+          "clozeOptions": [
+            "Mi",
+            "Me"
+          ],
+          "clozeMeaning": "My friends arrive today."
+        }
+      ]
+    },
+    {
+      "id": "pro_objects",
+      "title": "Lo, La, Le",
+      "description": "It, him, her, to him: object pronouns go before the verb. (A2)",
+      "xpPerCard": 19,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pro_lo_veo",
+          "prompt": "I see it (the book)",
+          "answer": "lo veo",
+          "meaning": "lo: him or it (masculine)",
+          "example": "¿El libro? Lo veo.",
+          "exampleMeaning": "The book? I see it.",
+          "audio": "lo veo",
+          "cloze": "¿El libro? [Lo] veo.",
+          "clozeOptions": [
+            "La",
+            "Le"
+          ],
+          "clozeMeaning": "The book? I see it."
+        },
+        {
+          "id": "pro_la_compro",
+          "prompt": "I'm buying it (the house)",
+          "answer": "la compro",
+          "meaning": "la: her or it (feminine)",
+          "example": "¿La casa? La compro.",
+          "exampleMeaning": "The house? I'm buying it.",
+          "audio": "la compro",
+          "cloze": "¿La casa? [La] compro.",
+          "clozeOptions": [
+            "Lo",
+            "Le"
+          ],
+          "clozeMeaning": "The house? I'm buying it."
+        },
+        {
+          "id": "pro_las_tengo",
+          "prompt": "I don't have them (the keys)",
+          "answer": "no las tengo",
+          "meaning": "los / las for more than one",
+          "example": "¿Las llaves? No las tengo.",
+          "exampleMeaning": "The keys? I don't have them.",
+          "audio": "no las tengo",
+          "cloze": "¿Las llaves? No [las] tengo.",
+          "clozeOptions": [
+            "los",
+            "les"
+          ],
+          "clozeMeaning": "The keys? I don't have them."
+        },
+        {
+          "id": "pro_le_doy",
+          "prompt": "I give him a present",
+          "answer": "le doy un regalo",
+          "meaning": "le: to him or to her",
+          "example": "Le doy un regalo.",
+          "exampleMeaning": "I give him a present.",
+          "audio": "le doy un regalo",
+          "cloze": "[Le] doy un regalo.",
+          "clozeOptions": [
+            "Lo",
+            "La"
+          ],
+          "clozeMeaning": "I give him a present."
+        },
+        {
+          "id": "pro_me_das",
+          "prompt": "will you give me",
+          "answer": "me das",
+          "meaning": "me: me or to me",
+          "example": "¿Me das agua?",
+          "exampleMeaning": "Will you give me some water?",
+          "audio": "me das",
+          "cloze": "¿[Me] das agua?",
+          "clozeOptions": [
+            "Mi",
+            "Te"
+          ],
+          "clozeMeaning": "Will you give me some water?"
+        },
+        {
+          "id": "pro_te_quiero",
+          "prompt": "I love you",
+          "answer": "te quiero",
+          "meaning": "te: you or to you",
+          "example": "Te quiero mucho.",
+          "exampleMeaning": "I love you very much.",
+          "audio": "te quiero",
+          "cloze": "[Te] quiero mucho.",
+          "clozeOptions": [
+            "Tu",
+            "Me"
+          ],
+          "clozeMeaning": "I love you very much."
+        },
+        {
+          "id": "pro_se_lo",
+          "prompt": "I give it to him",
+          "answer": "se lo doy",
+          "meaning": "le + lo becomes se lo",
+          "example": "El libro, se lo doy mañana.",
+          "exampleMeaning": "The book, I'll give it to him tomorrow.",
+          "audio": "se lo doy",
+          "cloze": "El libro, [se] lo doy mañana.",
+          "clozeOptions": [
+            "le",
+            "lo"
+          ],
+          "clozeMeaning": "The book, I'll give it to him tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "pro_reflexive",
+      "title": "Reflexive Verbs",
+      "description": "Me levanto, te duchas, se acuesta: doing it to yourself. (A2)",
+      "xpPerCard": 19,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pro_me_llamo",
+          "prompt": "my name is",
+          "answer": "me llamo",
+          "meaning": "literally \"I call myself\"",
+          "example": "Me llamo Diego.",
+          "exampleMeaning": "My name is Diego.",
+          "audio": "me llamo",
+          "cloze": "[Me] llamo Diego.",
+          "clozeOptions": [
+            "Mi",
+            "Se"
+          ],
+          "clozeMeaning": "My name is Diego."
+        },
+        {
+          "id": "pro_me_levanto",
+          "prompt": "I get up",
+          "answer": "me levanto",
+          "example": "Me levanto a las siete.",
+          "exampleMeaning": "I get up at seven.",
+          "audio": "me levanto",
+          "cloze": "[Me] levanto a las siete.",
+          "clozeOptions": [
+            "Te",
+            "Se"
+          ],
+          "clozeMeaning": "I get up at seven."
+        },
+        {
+          "id": "pro_te_duchas",
+          "prompt": "you shower",
+          "answer": "te duchas",
+          "example": "¿Te duchas por la mañana?",
+          "exampleMeaning": "Do you shower in the morning?",
+          "audio": "te duchas",
+          "cloze": "¿[Te] duchas por la mañana?",
+          "clozeOptions": [
+            "Me",
+            "Se"
+          ],
+          "clozeMeaning": "Do you shower in the morning?"
+        },
+        {
+          "id": "pro_se_acuesta",
+          "prompt": "she goes to bed",
+          "answer": "se acuesta",
+          "meaning": "acostarse: o becomes ue",
+          "example": "Se acuesta tarde.",
+          "exampleMeaning": "She goes to bed late.",
+          "audio": "se acuesta",
+          "cloze": "[Se] acuesta tarde.",
+          "clozeOptions": [
+            "Me",
+            "Le"
+          ],
+          "clozeMeaning": "She goes to bed late."
+        },
+        {
+          "id": "pro_nos_vemos",
+          "prompt": "see you!",
+          "answer": "nos vemos",
+          "meaning": "literally \"we see each other\"",
+          "example": "¡Nos vemos mañana!",
+          "exampleMeaning": "See you tomorrow!",
+          "audio": "nos vemos",
+          "cloze": "¡[Nos] vemos mañana!",
+          "clozeOptions": [
+            "Se",
+            "Los"
+          ],
+          "clozeMeaning": "See you tomorrow!"
+        },
+        {
+          "id": "pro_se_siente",
+          "prompt": "he feels",
+          "answer": "se siente",
+          "meaning": "sentirse: e becomes ie",
+          "example": "Se siente mejor.",
+          "exampleMeaning": "He feels better.",
+          "audio": "se siente",
+          "cloze": "[Se] siente mejor.",
+          "clozeOptions": [
+            "Le",
+            "Lo"
+          ],
+          "clozeMeaning": "He feels better."
+        }
+      ]
+    }
+  ]
+}

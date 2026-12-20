@@ -1,0 +1,300 @@
+{
+  "id": "future",
+  "name": "Future & Conditional",
+  "concept": "Je parlerai, je voudrais",
+  "description": "The simple future for plans and promises (je parlerai) and the conditional for polite wishes and hypotheses (je voudrais, ce serait).",
+  "icon": "motion",
+  "color": "#C9A13B",
+  "requires": {
+    "irregular": 6
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Planner",
+      "label": "Title: Planner"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Forecaster",
+      "label": "Title: Forecaster"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Future",
+      "label": "Title: Master of the Future"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fut_simple",
+      "title": "The Simple Future",
+      "description": "Je parlerai, je serai, j'irai. (A2)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "fut_je_parlerai",
+          "prompt": "I will speak",
+          "answer": "je parlerai",
+          "audio": "je parlerai",
+          "meaning": "infinitive + -ai",
+          "example": "Je lui parlerai demain.",
+          "exampleMeaning": "I'll speak to him tomorrow.",
+          "cloze": "Je lui [parlerai] demain.",
+          "clozeOptions": [
+            "parle",
+            "ai parlé"
+          ],
+          "clozeMeaning": "I'll speak to him tomorrow."
+        },
+        {
+          "id": "fut_tu_seras",
+          "prompt": "you will be",
+          "answer": "tu seras",
+          "audio": "tu seras",
+          "meaning": "être → ser-",
+          "example": "Tu seras là ce soir ?",
+          "exampleMeaning": "Will you be there tonight?",
+          "cloze": "Tu [seras] là ce soir ?",
+          "clozeOptions": [
+            "es",
+            "étais"
+          ],
+          "clozeMeaning": "Will you be there tonight?"
+        },
+        {
+          "id": "fut_j_irai",
+          "prompt": "I will go",
+          "answer": "j'irai",
+          "audio": "j'irai",
+          "meaning": "aller → ir-",
+          "example": "J'irai en Italie cet été.",
+          "exampleMeaning": "I'll go to Italy this summer.",
+          "cloze": "[J'irai] en Italie cet été.",
+          "clozeOptions": [
+            "Je vais",
+            "J'allais"
+          ],
+          "clozeMeaning": "I'll go to Italy this summer."
+        },
+        {
+          "id": "fut_nous_aurons",
+          "prompt": "we will have",
+          "answer": "nous aurons",
+          "audio": "nous aurons",
+          "meaning": "avoir → aur-",
+          "example": "Nous aurons le temps.",
+          "exampleMeaning": "We'll have time.",
+          "cloze": "Nous [aurons] le temps.",
+          "clozeOptions": [
+            "avons",
+            "avions"
+          ],
+          "clozeMeaning": "We'll have time."
+        },
+        {
+          "id": "fut_il_fera",
+          "prompt": "it will be (weather); he will do",
+          "answer": "il fera",
+          "audio": "il fera",
+          "meaning": "faire → fer-",
+          "example": "Demain, il fera chaud.",
+          "exampleMeaning": "Tomorrow it'll be hot.",
+          "cloze": "Demain, il [fera] chaud.",
+          "clozeOptions": [
+            "fait",
+            "faisait"
+          ],
+          "clozeMeaning": "Tomorrow it'll be hot."
+        },
+        {
+          "id": "fut_vous_pourrez",
+          "prompt": "you will be able to",
+          "answer": "vous pourrez",
+          "audio": "vous pourrez",
+          "meaning": "pouvoir → pourr-",
+          "example": "Vous pourrez entrer à midi.",
+          "exampleMeaning": "You'll be able to go in at noon.",
+          "cloze": "Vous [pourrez] entrer à midi.",
+          "clozeOptions": [
+            "pouvez",
+            "pouviez"
+          ],
+          "clozeMeaning": "You'll be able to go in at noon."
+        },
+        {
+          "id": "fut_ils_viendront",
+          "prompt": "they will come",
+          "answer": "ils viendront",
+          "audio": "ils viendront",
+          "meaning": "venir → viendr-",
+          "example": "Ils viendront avec leurs enfants.",
+          "exampleMeaning": "They'll come with their children.",
+          "cloze": "Ils [viendront] avec leurs enfants.",
+          "clozeOptions": [
+            "viennent",
+            "venaient"
+          ],
+          "clozeMeaning": "They'll come with their children."
+        }
+      ]
+    },
+    {
+      "id": "fut_conditional",
+      "title": "The Conditional",
+      "description": "Je voudrais, ce serait, tu devrais. (A2)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "fut_j_aimerais",
+          "prompt": "I would like",
+          "answer": "j'aimerais",
+          "audio": "j'aimerais",
+          "example": "J'aimerais visiter le Japon.",
+          "exampleMeaning": "I'd like to visit Japan.",
+          "cloze": "[J'aimerais] visiter le Japon.",
+          "clozeOptions": [
+            "J'aime",
+            "J'aimerai"
+          ],
+          "clozeMeaning": "I'd like to visit Japan."
+        },
+        {
+          "id": "fut_pourriez_vous",
+          "prompt": "could you (polite)",
+          "answer": "pourriez-vous",
+          "audio": "pourriez-vous",
+          "example": "Pourriez-vous répéter, s'il vous plaît ?",
+          "exampleMeaning": "Could you repeat that, please?",
+          "cloze": "[Pourriez-vous] répéter, s'il vous plaît ?",
+          "clozeOptions": [
+            "Pouvez-vous",
+            "Pourrez-vous"
+          ],
+          "clozeMeaning": "Could you repeat that, please?"
+        },
+        {
+          "id": "fut_tu_devrais",
+          "prompt": "you should",
+          "answer": "tu devrais",
+          "audio": "tu devrais",
+          "example": "Tu devrais te reposer.",
+          "exampleMeaning": "You should rest.",
+          "cloze": "Tu [devrais] te reposer.",
+          "clozeOptions": [
+            "dois",
+            "devras"
+          ],
+          "clozeMeaning": "You should rest."
+        },
+        {
+          "id": "fut_ce_serait",
+          "prompt": "it would be",
+          "answer": "ce serait",
+          "audio": "ce serait",
+          "example": "Ce serait super !",
+          "exampleMeaning": "That would be great!",
+          "cloze": "Ce [serait] super !",
+          "clozeOptions": [
+            "sera",
+            "est"
+          ],
+          "clozeMeaning": "That would be great!"
+        },
+        {
+          "id": "fut_si_j_avais",
+          "prompt": "if I had time, I'd travel",
+          "answer": "si j'avais le temps, je voyagerais",
+          "audio": "si j'avais le temps, je voyagerais",
+          "meaning": "si + imparfait, conditional",
+          "example": "Si j'avais le temps, je voyagerais.",
+          "exampleMeaning": "If I had time, I'd travel.",
+          "cloze": "Si j'avais le temps, je [voyagerais].",
+          "clozeOptions": [
+            "voyagerai",
+            "voyage"
+          ],
+          "clozeMeaning": "If I had time, I'd travel."
+        },
+        {
+          "id": "fut_on_pourrait",
+          "prompt": "we could",
+          "answer": "on pourrait",
+          "audio": "on pourrait",
+          "example": "On pourrait aller au cinéma.",
+          "exampleMeaning": "We could go to the cinema.",
+          "cloze": "On [pourrait] aller au cinéma.",
+          "clozeOptions": [
+            "peut",
+            "pourra"
+          ],
+          "clozeMeaning": "We could go to the cinema."
+        }
+      ]
+    }
+  ]
+}

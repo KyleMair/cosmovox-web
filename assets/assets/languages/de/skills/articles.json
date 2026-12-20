@@ -1,0 +1,489 @@
+{
+  "id": "articles",
+  "name": "Articles",
+  "concept": "der, die, das, ein, eine and plurals",
+  "description": "German has three genders. The article changes with the gender, and plurals all take die.",
+  "icon": "cube",
+  "color": "#E07A5F",
+  "requires": {
+    "lexicon": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Sorter",
+      "label": "Title: Sorter"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Gender Guesser",
+      "label": "Title: Gender Guesser"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Articles",
+      "label": "Title: Master of Articles"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "art_der_die_das",
+      "title": "der, die, das",
+      "description": "The three genders. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "art_der_hund",
+          "prompt": "the dog",
+          "answer": "der Hund",
+          "audio": "der Hund",
+          "meaning": "masculine: der",
+          "example": "Der Hund ist groß.",
+          "exampleMeaning": "The dog is big.",
+          "cloze": "[Der] Hund ist groß.",
+          "clozeOptions": [
+            "Die",
+            "Das"
+          ],
+          "clozeMeaning": "The dog is big."
+        },
+        {
+          "id": "art_die_katze",
+          "prompt": "the cat",
+          "answer": "die Katze",
+          "audio": "die Katze",
+          "meaning": "feminine: die",
+          "example": "Die Katze schläft.",
+          "exampleMeaning": "The cat is sleeping.",
+          "cloze": "[Die] Katze schläft.",
+          "clozeOptions": [
+            "Der",
+            "Das"
+          ],
+          "clozeMeaning": "The cat is sleeping."
+        },
+        {
+          "id": "art_das_maedchen",
+          "prompt": "the girl",
+          "answer": "das Mädchen",
+          "audio": "das Mädchen",
+          "meaning": "-chen words are always das",
+          "example": "Das Mädchen singt.",
+          "exampleMeaning": "The girl is singing.",
+          "cloze": "[Das] Mädchen singt.",
+          "clozeOptions": [
+            "Die",
+            "Der"
+          ],
+          "clozeMeaning": "The girl is singing."
+        },
+        {
+          "id": "art_die_zeitung",
+          "prompt": "the newspaper",
+          "answer": "die Zeitung",
+          "audio": "die Zeitung",
+          "meaning": "-ung words are always die",
+          "example": "Die Zeitung ist neu.",
+          "exampleMeaning": "The newspaper is new.",
+          "cloze": "[Die] Zeitung ist neu.",
+          "clozeOptions": [
+            "Der",
+            "Das"
+          ],
+          "clozeMeaning": "The newspaper is new."
+        },
+        {
+          "id": "art_der_lehrer",
+          "prompt": "the (male) teacher",
+          "answer": "der Lehrer",
+          "audio": "der Lehrer",
+          "meaning": "-er for people: der",
+          "example": "Der Lehrer ist nett.",
+          "exampleMeaning": "The teacher is nice.",
+          "cloze": "[Der] Lehrer ist nett.",
+          "clozeOptions": [
+            "Die",
+            "Das"
+          ],
+          "clozeMeaning": "The teacher is nice."
+        },
+        {
+          "id": "art_die_lehrerin",
+          "prompt": "the (female) teacher",
+          "answer": "die Lehrerin",
+          "audio": "die Lehrerin",
+          "meaning": "-in: a woman, always die",
+          "example": "Die Lehrerin ist hier.",
+          "exampleMeaning": "The teacher is here.",
+          "cloze": "[Die] Lehrerin ist hier.",
+          "clozeOptions": [
+            "Der",
+            "Das"
+          ],
+          "clozeMeaning": "The teacher is here."
+        }
+      ]
+    },
+    {
+      "id": "art_ein_eine",
+      "title": "ein, eine",
+      "description": "A and an. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "art_ein_hund",
+          "prompt": "a dog",
+          "answer": "ein Hund",
+          "audio": "ein Hund",
+          "meaning": "der → ein",
+          "example": "Das ist ein Hund.",
+          "exampleMeaning": "That is a dog.",
+          "cloze": "Das ist [ein] Hund.",
+          "clozeOptions": [
+            "eine",
+            "einen"
+          ],
+          "clozeMeaning": "That is a dog."
+        },
+        {
+          "id": "art_eine_katze",
+          "prompt": "a cat",
+          "answer": "eine Katze",
+          "audio": "eine Katze",
+          "meaning": "die → eine",
+          "example": "Das ist eine Katze.",
+          "exampleMeaning": "That is a cat.",
+          "cloze": "Das ist [eine] Katze.",
+          "clozeOptions": [
+            "ein",
+            "einer"
+          ],
+          "clozeMeaning": "That is a cat."
+        },
+        {
+          "id": "art_ein_buch",
+          "prompt": "a book",
+          "answer": "ein Buch",
+          "audio": "ein Buch",
+          "meaning": "das → ein",
+          "example": "Ich lese ein Buch.",
+          "exampleMeaning": "I'm reading a book.",
+          "cloze": "Ich lese [ein] Buch.",
+          "clozeOptions": [
+            "eine",
+            "einer"
+          ],
+          "clozeMeaning": "I'm reading a book."
+        },
+        {
+          "id": "art_eine_frage",
+          "prompt": "a question",
+          "answer": "eine Frage",
+          "audio": "eine Frage",
+          "example": "Ich habe eine Frage.",
+          "exampleMeaning": "I have a question.",
+          "cloze": "Ich habe [eine] Frage.",
+          "clozeOptions": [
+            "ein",
+            "einer"
+          ],
+          "clozeMeaning": "I have a question."
+        },
+        {
+          "id": "art_kein",
+          "prompt": "no car",
+          "answer": "kein Auto",
+          "audio": "kein Auto",
+          "meaning": "kein: not a, no",
+          "example": "Ich habe kein Auto.",
+          "exampleMeaning": "I don't have a car.",
+          "cloze": "Ich habe [kein] Auto.",
+          "clozeOptions": [
+            "nicht",
+            "keine"
+          ],
+          "clozeMeaning": "I don't have a car."
+        },
+        {
+          "id": "art_keine_zeit",
+          "prompt": "no time",
+          "answer": "keine Zeit",
+          "audio": "keine Zeit",
+          "meaning": "keine with die words",
+          "example": "Ich habe keine Zeit.",
+          "exampleMeaning": "I don't have time.",
+          "cloze": "Ich habe [keine] Zeit.",
+          "clozeOptions": [
+            "nicht",
+            "kein"
+          ],
+          "clozeMeaning": "I don't have time."
+        }
+      ]
+    },
+    {
+      "id": "art_plural",
+      "title": "Plurals",
+      "description": "die for all plurals. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "art_die_kinder",
+          "prompt": "the children",
+          "answer": "die Kinder",
+          "audio": "die Kinder",
+          "meaning": "das Kind → die Kinder",
+          "example": "Die Kinder spielen.",
+          "exampleMeaning": "The children are playing.",
+          "cloze": "Die [Kinder] spielen.",
+          "clozeOptions": [
+            "Kind",
+            "Kinds"
+          ],
+          "clozeMeaning": "The children are playing."
+        },
+        {
+          "id": "art_die_haeuser",
+          "prompt": "the houses",
+          "answer": "die Häuser",
+          "audio": "die Häuser",
+          "meaning": "das Haus → die Häuser",
+          "example": "Die Häuser sind alt.",
+          "exampleMeaning": "The houses are old.",
+          "cloze": "Die [Häuser] sind alt.",
+          "clozeOptions": [
+            "Haus",
+            "Hause"
+          ],
+          "clozeMeaning": "The houses are old."
+        },
+        {
+          "id": "art_die_frauen",
+          "prompt": "the women",
+          "answer": "die Frauen",
+          "audio": "die Frauen",
+          "meaning": "die Frau → die Frauen",
+          "example": "Die Frauen arbeiten.",
+          "exampleMeaning": "The women are working.",
+          "cloze": "Die [Frauen] arbeiten.",
+          "clozeOptions": [
+            "Frau",
+            "Fraue"
+          ],
+          "clozeMeaning": "The women are working."
+        },
+        {
+          "id": "art_die_aepfel",
+          "prompt": "the apples",
+          "answer": "die Äpfel",
+          "audio": "die Äpfel",
+          "meaning": "der Apfel → die Äpfel",
+          "example": "Die Äpfel sind rot.",
+          "exampleMeaning": "The apples are red.",
+          "cloze": "Die [Äpfel] sind rot.",
+          "clozeOptions": [
+            "Apfel",
+            "Apfels"
+          ],
+          "clozeMeaning": "The apples are red."
+        },
+        {
+          "id": "art_die_autos",
+          "prompt": "the cars",
+          "answer": "die Autos",
+          "audio": "die Autos",
+          "meaning": "foreign words: -s",
+          "example": "Die Autos sind schnell.",
+          "exampleMeaning": "The cars are fast.",
+          "cloze": "Die [Autos] sind schnell.",
+          "clozeOptions": [
+            "Auto",
+            "Auten"
+          ],
+          "clozeMeaning": "The cars are fast."
+        },
+        {
+          "id": "art_die_tage",
+          "prompt": "the days",
+          "answer": "die Tage",
+          "audio": "die Tage",
+          "meaning": "der Tag → die Tage",
+          "example": "Die Tage sind lang.",
+          "exampleMeaning": "The days are long.",
+          "cloze": "Die [Tage] sind lang.",
+          "clozeOptions": [
+            "Tag",
+            "Tagen"
+          ],
+          "clozeMeaning": "The days are long."
+        }
+      ]
+    },
+    {
+      "id": "art_den",
+      "title": "den and einen",
+      "description": "The accusative: only der changes. (A1)",
+      "xpPerCard": 13,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "art_den_hund",
+          "prompt": "the dog (object)",
+          "answer": "den Hund",
+          "audio": "den Hund",
+          "meaning": "der → den when it is the object",
+          "example": "Ich sehe den Hund.",
+          "exampleMeaning": "I see the dog.",
+          "cloze": "Ich sehe [den] Hund.",
+          "clozeOptions": [
+            "der",
+            "dem"
+          ],
+          "clozeMeaning": "I see the dog."
+        },
+        {
+          "id": "art_einen_kaffee",
+          "prompt": "a coffee (object)",
+          "answer": "einen Kaffee",
+          "audio": "einen Kaffee",
+          "meaning": "ein → einen for der words",
+          "example": "Ich möchte einen Kaffee.",
+          "exampleMeaning": "I'd like a coffee.",
+          "cloze": "Ich möchte [einen] Kaffee.",
+          "clozeOptions": [
+            "ein",
+            "eine"
+          ],
+          "clozeMeaning": "I'd like a coffee."
+        },
+        {
+          "id": "art_die_tasche",
+          "prompt": "the bag (object)",
+          "answer": "die Tasche",
+          "audio": "die Tasche",
+          "meaning": "die and das never change here",
+          "example": "Ich nehme die Tasche.",
+          "exampleMeaning": "I'll take the bag.",
+          "cloze": "Ich nehme [die] Tasche.",
+          "clozeOptions": [
+            "den",
+            "der"
+          ],
+          "clozeMeaning": "I'll take the bag."
+        },
+        {
+          "id": "art_keinen_hunger",
+          "prompt": "not hungry (no hunger)",
+          "answer": "keinen Hunger",
+          "audio": "keinen Hunger",
+          "meaning": "kein → keinen for der words",
+          "example": "Ich habe keinen Hunger.",
+          "exampleMeaning": "I'm not hungry.",
+          "cloze": "Ich habe [keinen] Hunger.",
+          "clozeOptions": [
+            "kein",
+            "keine"
+          ],
+          "clozeMeaning": "I'm not hungry."
+        },
+        {
+          "id": "art_einen_bruder",
+          "prompt": "a brother (object)",
+          "answer": "einen Bruder",
+          "audio": "einen Bruder",
+          "example": "Ich habe einen Bruder.",
+          "exampleMeaning": "I have a brother.",
+          "cloze": "Ich habe [einen] Bruder.",
+          "clozeOptions": [
+            "ein",
+            "eine"
+          ],
+          "clozeMeaning": "I have a brother."
+        }
+      ]
+    }
+  ]
+}

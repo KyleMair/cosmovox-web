@@ -1,0 +1,489 @@
+{
+  "id": "listening",
+  "name": "Listening",
+  "concept": "Everyday phrases by ear",
+  "description": "Understand what you will hear in shops, on the street and when meeting people.",
+  "icon": "ear",
+  "color": "#4FB3E0",
+  "requires": {
+    "katakana": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which phrase means this?",
+    "listen_choice": "What did you hear?",
+    "speak": "Say it aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Sharp Ear",
+      "label": "Title: Sharp Ear"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Echo Hunter",
+      "label": "Title: Echo Hunter"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Listening",
+      "label": "Title: Master of Listening"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lis_shop",
+      "title": "In a Shop",
+      "description": "Welcome, how much, a bag? (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_irasshaimase",
+          "prompt": "いらっしゃいませ",
+          "answer": "Welcome! (shop greeting)",
+          "meaning": "staff say it; you don't answer it"
+        },
+        {
+          "id": "lis_kore_kudasai",
+          "prompt": "これをください",
+          "answer": "I'll take this, please"
+        },
+        {
+          "id": "lis_ikura",
+          "prompt": "いくらですか",
+          "answer": "How much is it?"
+        },
+        {
+          "id": "lis_fukuro",
+          "prompt": "ふくろはいりますか",
+          "answer": "Do you need a bag?"
+        },
+        {
+          "id": "lis_kaado",
+          "prompt": "カードでおねがいします",
+          "answer": "By card, please"
+        },
+        {
+          "id": "lis_daijoubu",
+          "prompt": "だいじょうぶです",
+          "answer": "I'm fine; no, thank you",
+          "meaning": "a polite way to say no"
+        },
+        {
+          "id": "lis_arigatou_mashita",
+          "prompt": "ありがとうございました",
+          "answer": "Thank you very much (for your purchase)"
+        },
+        {
+          "id": "lis_onegai",
+          "prompt": "おねがいします",
+          "answer": "Please (when asking for something)"
+        }
+      ]
+    },
+    {
+      "id": "lis_street",
+      "title": "On the Street",
+      "description": "Asking the way. (A1)",
+      "xpPerCard": 13,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "lis_eki_doko",
+          "prompt": "えきはどこですか",
+          "answer": "Where is the station?"
+        },
+        {
+          "id": "lis_massugu",
+          "prompt": "まっすぐいってください",
+          "answer": "Go straight ahead."
+        },
+        {
+          "id": "lis_migi",
+          "prompt": "みぎにまがってください",
+          "answer": "Turn right."
+        },
+        {
+          "id": "lis_hidari",
+          "prompt": "ひだりです",
+          "answer": "It's on the left."
+        },
+        {
+          "id": "lis_chikai",
+          "prompt": "ちかいです",
+          "answer": "It's close."
+        },
+        {
+          "id": "lis_tooi",
+          "prompt": "とおいです",
+          "answer": "It's far."
+        },
+        {
+          "id": "lis_wakarimasen",
+          "prompt": "わかりません",
+          "answer": "I don't understand."
+        },
+        {
+          "id": "lis_mou_ichido",
+          "prompt": "もういちどおねがいします",
+          "answer": "Once more, please."
+        }
+      ]
+    },
+    {
+      "id": "lis_intro",
+      "title": "Meeting People",
+      "description": "はじめまして, よろしく. (A1)",
+      "xpPerCard": 13,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_hajimemashite",
+          "prompt": "はじめまして",
+          "answer": "Nice to meet you (first meeting)"
+        },
+        {
+          "id": "lis_yoroshiku",
+          "prompt": "よろしくおねがいします",
+          "answer": "I look forward to knowing you",
+          "meaning": "said after introducing yourself"
+        },
+        {
+          "id": "lis_onamae",
+          "prompt": "おなまえはなんですか",
+          "answer": "What's your name?"
+        },
+        {
+          "id": "lis_doko_kara",
+          "prompt": "どこからきましたか",
+          "answer": "Where are you from?"
+        },
+        {
+          "id": "lis_amerika_kara",
+          "prompt": "アメリカからきました",
+          "answer": "I'm from America."
+        },
+        {
+          "id": "lis_benkyou",
+          "prompt": "にほんごをべんきょうしています",
+          "answer": "I'm studying Japanese."
+        }
+      ]
+    },
+    {
+      "id": "lis_a2",
+      "title": "Everyday Phrases",
+      "description": "Phone, work, meals, trains. (A2)",
+      "xpPerCard": 13,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_moshimoshi",
+          "prompt": "もしもし。",
+          "answer": "Hello? (on the phone)"
+        },
+        {
+          "id": "lis_shoushou",
+          "prompt": "しょうしょうおまちください。",
+          "answer": "Please wait a moment. (formal)"
+        },
+        {
+          "id": "lis_osaki",
+          "prompt": "おさきにしつれいします。",
+          "answer": "Excuse me for leaving first."
+        },
+        {
+          "id": "lis_otsukare",
+          "prompt": "おつかれさまでした。",
+          "answer": "Thanks for your hard work."
+        },
+        {
+          "id": "lis_itadakimasu",
+          "prompt": "いただきます。",
+          "answer": "(said before eating)"
+        },
+        {
+          "id": "lis_gochisousama",
+          "prompt": "ごちそうさまでした。",
+          "answer": "Thank you for the meal."
+        },
+        {
+          "id": "lis_odaijini",
+          "prompt": "おだいじに。",
+          "answer": "Get well soon."
+        },
+        {
+          "id": "lis_dono_kurai",
+          "prompt": "えきまでどのくらいかかりますか。",
+          "answer": "How long does it take to the station?"
+        },
+        {
+          "id": "lis_tsugi_wa",
+          "prompt": "つぎはしぶやです。",
+          "answer": "The next stop is Shibuya."
+        },
+        {
+          "id": "lis_okaikei",
+          "prompt": "すみません、おかいけいおねがいします。",
+          "answer": "Excuse me, the bill please."
+        }
+      ]
+    },
+    {
+      "id": "lis_b1",
+      "title": "Set Phrases",
+      "description": "Home, work and politeness. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_osewa",
+          "prompt": "おせわになっております。",
+          "answer": "Thank you for your continued support. (business)"
+        },
+        {
+          "id": "lis_kashikomari",
+          "prompt": "かしこまりました。",
+          "answer": "Certainly. (formal)"
+        },
+        {
+          "id": "lis_moushiwake",
+          "prompt": "もうしわけございません。",
+          "answer": "I'm terribly sorry."
+        },
+        {
+          "id": "lis_enryo",
+          "prompt": "えんりょなくどうぞ。",
+          "answer": "Please, don't hesitate."
+        },
+        {
+          "id": "lis_ittekimasu",
+          "prompt": "いってきます。",
+          "answer": "I'm off! (leaving home)"
+        },
+        {
+          "id": "lis_itterasshai",
+          "prompt": "いってらっしゃい。",
+          "answer": "See you later! (to someone leaving)"
+        },
+        {
+          "id": "lis_tadaima",
+          "prompt": "ただいま。",
+          "answer": "I'm home!"
+        },
+        {
+          "id": "lis_okaeri",
+          "prompt": "おかえりなさい。",
+          "answer": "Welcome home!"
+        },
+        {
+          "id": "lis_ki_wo_tsukete",
+          "prompt": "きをつけて。",
+          "answer": "Take care."
+        },
+        {
+          "id": "lis_maamaa",
+          "prompt": "まあまあです。",
+          "answer": "So-so."
+        }
+      ]
+    },
+    {
+      "id": "lis_b2",
+      "title": "Casual Speech",
+      "description": "じゃん, っけ, なきゃ. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_ii_jan",
+          "prompt": "いいじゃん。",
+          "answer": "That's great, isn't it! (casual)"
+        },
+        {
+          "id": "lis_dakke",
+          "prompt": "なんだっけ？",
+          "answer": "What was it again?"
+        },
+        {
+          "id": "lis_ikanakya",
+          "prompt": "いかなきゃ。",
+          "answer": "I've got to go."
+        },
+        {
+          "id": "lis_maji",
+          "prompt": "まじで？",
+          "answer": "Seriously?"
+        },
+        {
+          "id": "lis_yabai",
+          "prompt": "やばい！",
+          "answer": "Oh no! or: Awesome! (slang)"
+        },
+        {
+          "id": "lis_shouganai",
+          "prompt": "しょうがないね。",
+          "answer": "It can't be helped."
+        },
+        {
+          "id": "lis_betsuni",
+          "prompt": "べつに。",
+          "answer": "Not really. Whatever."
+        },
+        {
+          "id": "lis_naruhodo",
+          "prompt": "なるほど。",
+          "answer": "I see."
+        },
+        {
+          "id": "lis_tashikani",
+          "prompt": "たしかに。",
+          "answer": "True. Good point."
+        },
+        {
+          "id": "lis_uso",
+          "prompt": "うそでしょう？",
+          "answer": "No way! You're kidding."
+        }
+      ]
+    },
+    {
+      "id": "lis_c1",
+      "title": "Kansai Dialect",
+      "description": "おおきに, あかん, ほんま. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_ookini",
+          "prompt": "おおきに。",
+          "answer": "Thanks. (Kansai)"
+        },
+        {
+          "id": "lis_akan",
+          "prompt": "あかん。",
+          "answer": "No good. Don't. (Kansai)"
+        },
+        {
+          "id": "lis_honma",
+          "prompt": "ほんまに？",
+          "answer": "Really? (Kansai)"
+        },
+        {
+          "id": "lis_nandeyanen",
+          "prompt": "なんでやねん！",
+          "answer": "Why on earth?! (Kansai)"
+        },
+        {
+          "id": "lis_meccha",
+          "prompt": "めっちゃおいしい。",
+          "answer": "Super tasty. (Kansai, now everywhere)"
+        },
+        {
+          "id": "lis_wakarahen",
+          "prompt": "わからへん。",
+          "answer": "I don't know. (Kansai)"
+        },
+        {
+          "id": "lis_shindoi",
+          "prompt": "しんどいわ。",
+          "answer": "I'm exhausted. (Kansai)"
+        },
+        {
+          "id": "lis_kamahen",
+          "prompt": "かまへんよ。",
+          "answer": "It's fine, no problem. (Kansai)"
+        },
+        {
+          "id": "lis_chau",
+          "prompt": "ちゃうちゃう。",
+          "answer": "No, no, that's wrong. (Kansai)"
+        },
+        {
+          "id": "lis_eeyan",
+          "prompt": "ええやん。",
+          "answer": "That's nice! (Kansai)"
+        }
+      ]
+    }
+  ]
+}

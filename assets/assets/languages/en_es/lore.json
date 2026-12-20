@@ -1,0 +1,526 @@
+{
+  "stories": [
+    {
+      "id": "lore_echo",
+      "planet": "echo",
+      "title": "Hello, Echo",
+      "titleMeaning": "Hola, Echo",
+      "sentences": [
+        [
+          "Hello. My name is Radar.",
+          "Hola. Me llamo Radar."
+        ],
+        [
+          "I am a pilot.",
+          "Soy piloto."
+        ],
+        [
+          "My ship is small, but it is fast.",
+          "Mi nave es pequeña, pero es rápida."
+        ],
+        [
+          "Echo is a quiet planet.",
+          "Echo es un planeta tranquilo."
+        ],
+        [
+          "When I speak, the mountains answer.",
+          "Cuando hablo, las montañas responden."
+        ],
+        [
+          "\"Hello!\" \"Hello… hello… hello…\"",
+          "\"¡Hola!\" \"Hola… hola… hola…\""
+        ]
+      ],
+      "questions": [
+        {
+          "q": "¿Cómo es la nave de la piloto?",
+          "options": [
+            "Pequeña pero rápida",
+            "Grande y lenta",
+            "Vieja",
+            "Nueva y cara"
+          ],
+          "answer": "Pequeña pero rápida"
+        },
+        {
+          "q": "¿Qué hacen las montañas?",
+          "options": [
+            "Responden",
+            "Cantan",
+            "Duermen",
+            "Brillan"
+          ],
+          "answer": "Responden"
+        }
+      ],
+      "requires": {
+        "skill": "lexicon",
+        "stages": 3
+      }
+    },
+    {
+      "id": "lore_wordhaven",
+      "planet": "wordhaven",
+      "title": "The Market",
+      "titleMeaning": "El mercado",
+      "sentences": [
+        [
+          "There is a big market on Wordhaven.",
+          "Hay un mercado grande en Wordhaven."
+        ],
+        [
+          "A woman sells bread and fruit.",
+          "Una mujer vende pan y fruta."
+        ],
+        [
+          "\"How much is the bread?\"",
+          "\"¿Cuánto cuesta el pan?\""
+        ],
+        [
+          "\"Two coins, pilot.\"",
+          "\"Dos monedas, piloto.\""
+        ],
+        [
+          "I buy bread, cheese and an apple.",
+          "Compro pan, queso y una manzana."
+        ],
+        [
+          "\"Thank you! Have a good trip!\"",
+          "\"¡Gracias! ¡Buen viaje!\""
+        ]
+      ],
+      "questions": [
+        {
+          "q": "¿Qué vende la mujer?",
+          "options": [
+            "Pan y fruta",
+            "Pescado",
+            "Naves",
+            "Libros"
+          ],
+          "answer": "Pan y fruta"
+        },
+        {
+          "q": "¿Cuánto cuesta el pan?",
+          "options": [
+            "Dos monedas",
+            "Diez monedas",
+            "Una moneda",
+            "Es gratis"
+          ],
+          "answer": "Dos monedas"
+        }
+      ],
+      "requires": {
+        "skill": "lexicon",
+        "stages": 6
+      }
+    },
+    {
+      "id": "lore_mirage",
+      "planet": "mirage",
+      "title": "Nothing Is What It Seems",
+      "titleMeaning": "Nada es lo que parece",
+      "sentences": [
+        [
+          "On Mirage, nothing is what it seems.",
+          "En Mirage, nada es lo que parece."
+        ],
+        [
+          "I see a library, but it is a bookstore.",
+          "Veo una biblioteca, pero es una librería."
+        ],
+        [
+          "I see an exit, but it is not a success.",
+          "Veo una salida, pero no es un éxito."
+        ],
+        [
+          "My friend Sol is embarrassed, not pregnant.",
+          "Mi amiga Sol está avergonzada, no embarazada."
+        ],
+        [
+          "Actually, the planet is very friendly.",
+          "En realidad, el planeta es muy amable."
+        ],
+        [
+          "We laugh and fly away.",
+          "Nos reímos y nos vamos volando."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "¿Qué significa \"actually\"?",
+          "options": [
+            "En realidad",
+            "Actualmente",
+            "Ahora",
+            "Nunca"
+          ],
+          "answer": "En realidad"
+        },
+        {
+          "q": "¿Cómo está Sol?",
+          "options": [
+            "Avergonzada",
+            "Embarazada",
+            "Enferma",
+            "Contenta"
+          ],
+          "answer": "Avergonzada"
+        }
+      ],
+      "requires": {
+        "skill": "false_friends",
+        "stages": 3
+      }
+    },
+    {
+      "id": "lore_beacon",
+      "planet": "beacon",
+      "title": "The Lighthouse",
+      "titleMeaning": "El faro",
+      "sentences": [
+        [
+          "Beacon is a planet of lighthouses.",
+          "Beacon es un planeta de faros."
+        ],
+        [
+          "It is cold and it is late.",
+          "Hace frío y es tarde."
+        ],
+        [
+          "I am hungry and Sol is tired.",
+          "Tengo hambre y Sol está cansada."
+        ],
+        [
+          "There is a small house near the lighthouse.",
+          "Hay una casa pequeña cerca del faro."
+        ],
+        [
+          "An old man lives there. He is ninety years old.",
+          "Ahí vive un anciano. Tiene noventa años."
+        ],
+        [
+          "\"Are you hungry? There is soup!\"",
+          "\"¿Tienen hambre? ¡Hay sopa!\""
+        ]
+      ],
+      "questions": [
+        {
+          "q": "¿Cuántos años tiene el anciano?",
+          "options": [
+            "Noventa",
+            "Diecinueve",
+            "Nueve",
+            "Cincuenta"
+          ],
+          "answer": "Noventa"
+        },
+        {
+          "q": "¿Qué hay para comer?",
+          "options": [
+            "Sopa",
+            "Pan",
+            "Pollo",
+            "Nada"
+          ],
+          "answer": "Sopa"
+        }
+      ],
+      "requires": {
+        "skill": "to_be",
+        "stages": 4
+      }
+    },
+    {
+      "id": "lore_routine",
+      "planet": "routine",
+      "title": "A Day on Routine",
+      "titleMeaning": "Un día en Routine",
+      "sentences": [
+        [
+          "On Routine, everyone works every day.",
+          "En Routine, todos trabajan todos los días."
+        ],
+        [
+          "Sol fixes engines. She works at night.",
+          "Sol arregla motores. Trabaja de noche."
+        ],
+        [
+          "I don't work at night. I sleep!",
+          "¡Yo no trabajo de noche! Duermo."
+        ],
+        [
+          "But right now I am not sleeping.",
+          "Pero ahora mismo no estoy durmiendo."
+        ],
+        [
+          "I am studying a map of the galaxy.",
+          "Estoy estudiando un mapa de la galaxia."
+        ],
+        [
+          "\"Do you want coffee?\" Sol asks.",
+          "\"¿Quieres café?\", pregunta Sol."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "¿Cuándo trabaja Sol?",
+          "options": [
+            "De noche",
+            "Por la mañana",
+            "Los domingos",
+            "Nunca"
+          ],
+          "answer": "De noche"
+        },
+        {
+          "q": "¿Qué está haciendo la piloto ahora?",
+          "options": [
+            "Estudiando un mapa",
+            "Durmiendo",
+            "Arreglando un motor",
+            "Tomando café"
+          ],
+          "answer": "Estudiando un mapa"
+        }
+      ],
+      "requires": {
+        "skill": "present",
+        "stages": 4
+      }
+    },
+    {
+      "id": "lore_yesterday",
+      "planet": "yesterday",
+      "title": "The Ruins",
+      "titleMeaning": "Las ruinas",
+      "sentences": [
+        [
+          "Yesterday we landed on a very old planet.",
+          "Ayer aterrizamos en un planeta muy antiguo."
+        ],
+        [
+          "There were ruins everywhere.",
+          "Había ruinas por todas partes."
+        ],
+        [
+          "Sol found a door and opened it.",
+          "Sol encontró una puerta y la abrió."
+        ],
+        [
+          "We didn't see anyone, but we heard a voice.",
+          "No vimos a nadie, pero oímos una voz."
+        ],
+        [
+          "\"Welcome, travelers,\" it said.",
+          "\"Bienvenidas, viajeras\", dijo."
+        ],
+        [
+          "I was scared, but Sol laughed.",
+          "Yo tenía miedo, pero Sol se rio."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "¿Qué había en el planeta?",
+          "options": [
+            "Ruinas",
+            "Árboles",
+            "Mares",
+            "Fábricas"
+          ],
+          "answer": "Ruinas"
+        },
+        {
+          "q": "¿Qué hizo Sol cuando oyeron la voz?",
+          "options": [
+            "Se rio",
+            "Lloró",
+            "Corrió",
+            "Gritó"
+          ],
+          "answer": "Se rio"
+        }
+      ],
+      "requires": {
+        "skill": "past",
+        "stages": 3
+      }
+    },
+    {
+      "id": "lore_mirror",
+      "planet": "mirror",
+      "title": "Two Pilots",
+      "titleMeaning": "Dos pilotas",
+      "sentences": [
+        [
+          "On Mirror, everyone has a twin.",
+          "En Mirror, todo el mundo tiene un gemelo."
+        ],
+        [
+          "I met my twin. Her name is Radar too.",
+          "Conocí a mi gemela. Ella también se llama Radar."
+        ],
+        [
+          "Her ship is like mine, but its color is green.",
+          "Su nave es como la mía, pero su color es verde."
+        ],
+        [
+          "Sol met his twin, a tall man with a big smile.",
+          "Sol conoció a su gemelo, un hombre alto con una gran sonrisa."
+        ],
+        [
+          "\"Is this ship yours or ours?\" I asked.",
+          "\"¿Esta nave es tuya o nuestra?\", pregunté."
+        ],
+        [
+          "\"It's ours,\" they said, and we all laughed.",
+          "\"Es nuestra\", dijeron, y todos nos reímos."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "¿De qué color es la nave de la gemela?",
+          "options": [
+            "Verde",
+            "Roja",
+            "Azul",
+            "Blanca"
+          ],
+          "answer": "Verde"
+        },
+        {
+          "q": "¿Cómo es el gemelo de Sol?",
+          "options": [
+            "Alto y sonriente",
+            "Bajo y serio",
+            "Viejo",
+            "Triste"
+          ],
+          "answer": "Alto y sonriente"
+        }
+      ],
+      "requires": {
+        "skill": "pronouns",
+        "stages": 3
+      }
+    },
+    {
+      "id": "lore_tomorrow",
+      "planet": "tomorrow",
+      "title": "Plans",
+      "titleMeaning": "Planes",
+      "sentences": [
+        [
+          "Tomorrow is a big day.",
+          "Mañana es un gran día."
+        ],
+        [
+          "We're going to fly to the summit at six in the morning.",
+          "Vamos a volar a la cumbre a las seis de la mañana."
+        ],
+        [
+          "Sol is meeting an engineer on Monday.",
+          "Sol va a ver a una ingeniera el lunes."
+        ],
+        [
+          "I think the trip will be long.",
+          "Creo que el viaje va a ser largo."
+        ],
+        [
+          "\"Don't worry,\" Sol says. \"I'll bring coffee.\"",
+          "\"No te preocupes\", dice Sol. \"Yo traigo café.\""
+        ],
+        [
+          "You should always fly with a good friend.",
+          "Siempre deberías volar con una buena amiga."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "¿A qué hora van a volar?",
+          "options": [
+            "A las seis de la mañana",
+            "A medianoche",
+            "A las tres",
+            "Por la tarde"
+          ],
+          "answer": "A las seis de la mañana"
+        },
+        {
+          "q": "¿Qué va a traer Sol?",
+          "options": [
+            "Café",
+            "Un mapa",
+            "Pan",
+            "Una ingeniera"
+          ],
+          "answer": "Café"
+        }
+      ],
+      "requires": {
+        "skill": "future",
+        "stages": 3
+      }
+    },
+    {
+      "id": "lore_summit",
+      "planet": "summit",
+      "title": "The Highest Mountain",
+      "titleMeaning": "La montaña más alta",
+      "sentences": [
+        [
+          "Summit has the highest mountains in the galaxy.",
+          "Summit tiene las montañas más altas de la galaxia."
+        ],
+        [
+          "The air is colder and thinner than on Echo.",
+          "El aire es más frío y más fino que en Echo."
+        ],
+        [
+          "We must wear our helmets.",
+          "Tenemos que llevar el casco."
+        ],
+        [
+          "From the top, the view is better than any picture.",
+          "Desde la cima, la vista es mejor que cualquier foto."
+        ],
+        [
+          "\"This is the most beautiful place I know,\" says Sol.",
+          "\"Es el lugar más bonito que conozco\", dice Sol."
+        ],
+        [
+          "I agree. It's the best day of the trip.",
+          "Estoy de acuerdo. Es el mejor día del viaje."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "¿Qué tienen que llevar?",
+          "options": [
+            "El casco",
+            "Comida",
+            "Abrigo",
+            "Nada"
+          ],
+          "answer": "El casco"
+        },
+        {
+          "q": "¿Cómo es la vista desde la cima?",
+          "options": [
+            "Mejor que cualquier foto",
+            "Peor que en Echo",
+            "Oscura",
+            "Aburrida"
+          ],
+          "answer": "Mejor que cualquier foto"
+        }
+      ],
+      "requires": {
+        "skill": "comparatives",
+        "stages": 3
+      }
+    }
+  ]
+}

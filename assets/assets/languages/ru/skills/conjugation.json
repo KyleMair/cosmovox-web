@@ -1,0 +1,1431 @@
+{
+  "id": "conjugation",
+  "name": "Conjugation",
+  "concept": "Verb endings and tenses (A1)",
+  "description": "Conjugate verbs in the present, past and future, give commands and say what you can and must do.",
+  "icon": "verb",
+  "color": "#E0C84F",
+  "requires": {
+    "script": 15,
+    "lexicon": 5
+  },
+  "instructions": {
+    "choice": "Pick the right Russian form",
+    "reverse_choice": "What does this mean?",
+    "typed": "Type it in Russian",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Verb Forger",
+      "label": "Title: Verb Forger"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Tense Smith",
+      "label": "Title: Tense Smith"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2,500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Verbs",
+      "label": "Title: Master of Verbs"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "conj_pronouns",
+      "title": "Pronouns & 'to be'",
+      "description": "No 'am/is/are' in the present: я студент. (A1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "conj_ya_student",
+          "prompt": "I am a student",
+          "answer": "я студент",
+          "meaning": "no verb 'to be' in the present",
+          "example": "Я студент, а он врач.",
+          "exampleMeaning": "I'm a student and he's a doctor.",
+          "audio": "я студент"
+        },
+        {
+          "id": "conj_ty_vrach",
+          "prompt": "you are a doctor (informal)",
+          "answer": "ты врач",
+          "meaning": "ты: one person you know well",
+          "example": "Ты врач? Как интересно!",
+          "exampleMeaning": "You're a doctor? How interesting!",
+          "audio": "ты врач"
+        },
+        {
+          "id": "conj_on_doma",
+          "prompt": "he is at home",
+          "answer": "он дома",
+          "meaning": "дома: at home",
+          "example": "Он дома, а она на работе.",
+          "exampleMeaning": "He's at home and she's at work.",
+          "audio": "он дома"
+        },
+        {
+          "id": "conj_ona_uchitel",
+          "prompt": "she is a teacher",
+          "answer": "она учитель",
+          "accept": [
+            "она учительница"
+          ],
+          "meaning": "also: она учительница",
+          "example": "Она учитель в школе.",
+          "exampleMeaning": "She's a teacher at a school.",
+          "audio": "она учитель"
+        },
+        {
+          "id": "conj_my_zdes",
+          "prompt": "we are here",
+          "answer": "мы здесь",
+          "meaning": "здесь: here",
+          "example": "Мы здесь, в парке.",
+          "exampleMeaning": "We're here, in the park.",
+          "audio": "мы здесь"
+        },
+        {
+          "id": "conj_vy_gde",
+          "prompt": "where are you? (formal)",
+          "answer": "где вы",
+          "meaning": "вы: polite or plural",
+          "example": "Алло, где вы?",
+          "exampleMeaning": "Hello, where are you?",
+          "audio": "где вы"
+        },
+        {
+          "id": "conj_oni_druzya",
+          "prompt": "they are friends",
+          "answer": "они друзья",
+          "meaning": "они: they",
+          "example": "Они друзья с детства.",
+          "exampleMeaning": "They've been friends since childhood.",
+          "audio": "они друзья"
+        },
+        {
+          "id": "conj_gde_anna",
+          "prompt": "where is Anna?",
+          "answer": "где Анна",
+          "meaning": "где: where",
+          "example": "Где Анна? — Она дома.",
+          "exampleMeaning": "Where is Anna? — She's at home.",
+          "audio": "где Анна"
+        },
+        {
+          "id": "conj_kto_eto",
+          "prompt": "who is this?",
+          "answer": "кто это",
+          "meaning": "кто: who",
+          "example": "Кто это? — Это мой брат.",
+          "exampleMeaning": "Who is this? — This is my brother.",
+          "audio": "кто это"
+        },
+        {
+          "id": "conj_chto_eto",
+          "prompt": "what is this?",
+          "answer": "что это",
+          "meaning": "что: what (said shto)",
+          "example": "Что это? — Это словарь.",
+          "exampleMeaning": "What is this? — It's a dictionary.",
+          "audio": "что это"
+        }
+      ]
+    },
+    {
+      "id": "conj_first",
+      "title": "First Conjugation",
+      "description": "читать: -ю, -ешь, -ет, -ем, -ете, -ют. (A1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "conj_chitayu",
+          "prompt": "I read",
+          "answer": "я читаю",
+          "meaning": "я: -ю",
+          "example": "Я читаю газету.",
+          "exampleMeaning": "I'm reading the newspaper.",
+          "audio": "я читаю"
+        },
+        {
+          "id": "conj_chitaesh",
+          "prompt": "you read (informal)",
+          "answer": "ты читаешь",
+          "meaning": "ты: -ешь",
+          "example": "Что ты читаешь?",
+          "exampleMeaning": "What are you reading?",
+          "audio": "ты читаешь"
+        },
+        {
+          "id": "conj_chitaet",
+          "prompt": "he reads",
+          "answer": "он читает",
+          "meaning": "он/она: -ет",
+          "example": "Он читает книгу.",
+          "exampleMeaning": "He's reading a book.",
+          "audio": "он читает"
+        },
+        {
+          "id": "conj_chitaem",
+          "prompt": "we read",
+          "answer": "мы читаем",
+          "meaning": "мы: -ем",
+          "example": "Мы читаем текст.",
+          "exampleMeaning": "We're reading the text.",
+          "audio": "мы читаем"
+        },
+        {
+          "id": "conj_chitaete",
+          "prompt": "you read (formal)",
+          "answer": "вы читаете",
+          "meaning": "вы: -ете",
+          "example": "Вы читаете по-русски?",
+          "exampleMeaning": "Do you read Russian?",
+          "audio": "вы читаете"
+        },
+        {
+          "id": "conj_chitayut",
+          "prompt": "they read",
+          "answer": "они читают",
+          "meaning": "они: -ют",
+          "example": "Дети читают сказку.",
+          "exampleMeaning": "The children are reading a fairy tale.",
+          "audio": "они читают"
+        },
+        {
+          "id": "conj_znayu",
+          "prompt": "I know",
+          "answer": "я знаю",
+          "meaning": "знать: like читать",
+          "example": "Я знаю этот город.",
+          "exampleMeaning": "I know this city.",
+          "audio": "я знаю"
+        },
+        {
+          "id": "conj_rabotaet",
+          "prompt": "she works",
+          "answer": "она работает",
+          "meaning": "работать: like читать",
+          "example": "Она работает в банке.",
+          "exampleMeaning": "She works in a bank.",
+          "audio": "она работает"
+        },
+        {
+          "id": "conj_delaem",
+          "prompt": "we are doing",
+          "answer": "мы делаем",
+          "meaning": "делать: like читать",
+          "example": "Мы делаем домашнее задание.",
+          "exampleMeaning": "We're doing our homework.",
+          "audio": "мы делаем"
+        },
+        {
+          "id": "conj_ponimayut",
+          "prompt": "they understand",
+          "answer": "они понимают",
+          "meaning": "понимать: like читать",
+          "example": "Они понимают по-русски.",
+          "exampleMeaning": "They understand Russian.",
+          "audio": "они понимают"
+        },
+        {
+          "id": "conj_gulyaesh",
+          "prompt": "you go for a walk (informal)",
+          "answer": "ты гуляешь",
+          "meaning": "гулять: -ять verbs are the same",
+          "example": "Ты часто гуляешь в парке?",
+          "exampleMeaning": "Do you often walk in the park?",
+          "audio": "ты гуляешь"
+        }
+      ]
+    },
+    {
+      "id": "conj_second",
+      "title": "Second Conjugation",
+      "description": "говорить: -ю, -ишь, -ит, -им, -ите, -ят. (A1)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "conj_govoryu",
+          "prompt": "I speak",
+          "answer": "я говорю",
+          "meaning": "я: -ю",
+          "example": "Я говорю по-русски.",
+          "exampleMeaning": "I speak Russian.",
+          "audio": "я говорю"
+        },
+        {
+          "id": "conj_govorish",
+          "prompt": "you speak (informal)",
+          "answer": "ты говоришь",
+          "meaning": "ты: -ишь",
+          "example": "Ты говоришь по-английски?",
+          "exampleMeaning": "Do you speak English?",
+          "audio": "ты говоришь"
+        },
+        {
+          "id": "conj_govorit",
+          "prompt": "he speaks",
+          "answer": "он говорит",
+          "meaning": "он/она: -ит",
+          "example": "Он говорит очень быстро.",
+          "exampleMeaning": "He speaks very fast.",
+          "audio": "он говорит"
+        },
+        {
+          "id": "conj_govorim",
+          "prompt": "we speak",
+          "answer": "мы говорим",
+          "meaning": "мы: -им",
+          "example": "Мы говорим о работе.",
+          "exampleMeaning": "We're talking about work.",
+          "audio": "мы говорим"
+        },
+        {
+          "id": "conj_govorite",
+          "prompt": "you speak (formal)",
+          "answer": "вы говорите",
+          "meaning": "вы: -ите",
+          "example": "Вы хорошо говорите по-русски!",
+          "exampleMeaning": "You speak Russian well!",
+          "audio": "вы говорите"
+        },
+        {
+          "id": "conj_govoryat",
+          "prompt": "they speak",
+          "answer": "они говорят",
+          "meaning": "они: -ят",
+          "example": "Они говорят по телефону.",
+          "exampleMeaning": "They're talking on the phone.",
+          "audio": "они говорят"
+        },
+        {
+          "id": "conj_lyublyu",
+          "prompt": "I love",
+          "answer": "я люблю",
+          "meaning": "б → бл only in the я form",
+          "example": "Я люблю тебя.",
+          "exampleMeaning": "I love you.",
+          "audio": "я люблю"
+        },
+        {
+          "id": "conj_lyubit",
+          "prompt": "she loves",
+          "answer": "она любит",
+          "meaning": "back to б: любишь, любит",
+          "example": "Она любит музыку.",
+          "exampleMeaning": "She loves music.",
+          "audio": "она любит"
+        },
+        {
+          "id": "conj_smotryu",
+          "prompt": "I watch",
+          "answer": "я смотрю",
+          "meaning": "смотреть: second conjugation",
+          "example": "Я смотрю телевизор.",
+          "exampleMeaning": "I'm watching TV.",
+          "audio": "я смотрю"
+        },
+        {
+          "id": "conj_smotryat",
+          "prompt": "they watch",
+          "answer": "они смотрят",
+          "meaning": "они: -ят",
+          "example": "Они смотрят фильм.",
+          "exampleMeaning": "They're watching a film.",
+          "audio": "они смотрят"
+        },
+        {
+          "id": "conj_zvonish",
+          "prompt": "you call (informal)",
+          "answer": "ты звонишь",
+          "meaning": "звонить: second conjugation",
+          "example": "Кому ты звонишь?",
+          "exampleMeaning": "Who are you calling?",
+          "audio": "ты звонишь"
+        },
+        {
+          "id": "conj_sizhu",
+          "prompt": "I'm sitting",
+          "answer": "я сижу",
+          "meaning": "д → ж only in the я form",
+          "example": "Я сижу дома.",
+          "exampleMeaning": "I'm sitting at home.",
+          "audio": "я сижу"
+        }
+      ]
+    },
+    {
+      "id": "conj_irregular",
+      "title": "Irregular Verbs",
+      "description": "хотеть, мочь, жить, писать, есть, пить. (A1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "conj_khochu",
+          "prompt": "I want",
+          "answer": "я хочу",
+          "meaning": "хотеть: хочу, хочешь, хочет",
+          "example": "Я хочу кофе.",
+          "exampleMeaning": "I want coffee.",
+          "audio": "я хочу"
+        },
+        {
+          "id": "conj_khochesh",
+          "prompt": "you want (informal)",
+          "answer": "ты хочешь",
+          "meaning": "singular: like first conjugation",
+          "example": "Что ты хочешь?",
+          "exampleMeaning": "What do you want?",
+          "audio": "ты хочешь"
+        },
+        {
+          "id": "conj_khotim",
+          "prompt": "we want",
+          "answer": "мы хотим",
+          "meaning": "plural: like second conjugation",
+          "example": "Мы хотим в кино.",
+          "exampleMeaning": "We want to go to the cinema.",
+          "audio": "мы хотим"
+        },
+        {
+          "id": "conj_khotyat",
+          "prompt": "they want",
+          "answer": "они хотят",
+          "meaning": "they: хотят",
+          "example": "Они хотят есть.",
+          "exampleMeaning": "They're hungry.",
+          "audio": "они хотят"
+        },
+        {
+          "id": "conj_mogu",
+          "prompt": "I can",
+          "answer": "я могу",
+          "meaning": "мочь: могу, можешь, может",
+          "example": "Я могу помочь.",
+          "exampleMeaning": "I can help.",
+          "audio": "я могу"
+        },
+        {
+          "id": "conj_mozhet",
+          "prompt": "he can",
+          "answer": "он может",
+          "meaning": "г → ж: можешь, может",
+          "example": "Он может прийти завтра.",
+          "exampleMeaning": "He can come tomorrow.",
+          "audio": "он может"
+        },
+        {
+          "id": "conj_zhivu",
+          "prompt": "I live",
+          "answer": "я живу",
+          "meaning": "жить: живу, живёшь, живут",
+          "example": "Я живу в Москве.",
+          "exampleMeaning": "I live in Moscow.",
+          "audio": "я живу"
+        },
+        {
+          "id": "conj_pishu",
+          "prompt": "I write",
+          "answer": "я пишу",
+          "meaning": "писать: с → ш everywhere",
+          "example": "Я пишу письмо.",
+          "exampleMeaning": "I'm writing a letter.",
+          "audio": "я пишу"
+        },
+        {
+          "id": "conj_pishet",
+          "prompt": "she writes",
+          "answer": "она пишет",
+          "meaning": "пишешь, пишет",
+          "example": "Она пишет быстро.",
+          "exampleMeaning": "She writes fast.",
+          "audio": "она пишет"
+        },
+        {
+          "id": "conj_em",
+          "prompt": "I eat",
+          "answer": "я ем",
+          "meaning": "есть: ем, ешь, ест, едим, едите, едят",
+          "example": "Я ем суп.",
+          "exampleMeaning": "I'm eating soup.",
+          "audio": "я ем"
+        },
+        {
+          "id": "conj_edyat",
+          "prompt": "they eat",
+          "answer": "они едят",
+          "meaning": "есть: они едят",
+          "example": "Они едят в ресторане.",
+          "exampleMeaning": "They eat at a restaurant.",
+          "audio": "они едят"
+        },
+        {
+          "id": "conj_pyom",
+          "prompt": "we drink",
+          "answer": "мы пьём",
+          "accept": [
+            "мы пьем"
+          ],
+          "meaning": "пить: пью, пьёшь, пьём",
+          "example": "Мы пьём чай.",
+          "exampleMeaning": "We're drinking tea.",
+          "audio": "мы пьём"
+        }
+      ]
+    },
+    {
+      "id": "conj_reflexive",
+      "title": "Reflexive -ся Verbs",
+      "description": "учиться, заниматься, начинаться: -сь after vowels. (A1)",
+      "xpPerCard": 24,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "conj_uchus",
+          "prompt": "I study (at school or university)",
+          "answer": "я учусь",
+          "meaning": "-ся → -сь after a vowel",
+          "example": "Я учусь в университете.",
+          "exampleMeaning": "I study at university.",
+          "audio": "я учусь"
+        },
+        {
+          "id": "conj_uchishsya",
+          "prompt": "you study (informal)",
+          "answer": "ты учишься",
+          "meaning": "-ся after a consonant",
+          "example": "Где ты учишься?",
+          "exampleMeaning": "Where do you study?",
+          "audio": "ты учишься"
+        },
+        {
+          "id": "conj_zanimaemsya",
+          "prompt": "we study (do homework)",
+          "answer": "мы занимаемся",
+          "meaning": "заниматься: to study, to do",
+          "example": "Мы занимаемся в библиотеке.",
+          "exampleMeaning": "We study in the library.",
+          "audio": "мы занимаемся"
+        },
+        {
+          "id": "conj_zanimaetsya_sportom",
+          "prompt": "he does sport",
+          "answer": "он занимается спортом",
+          "meaning": "заниматься + instrumental",
+          "example": "Он занимается спортом.",
+          "exampleMeaning": "He does sport.",
+          "audio": "он занимается спортом"
+        },
+        {
+          "id": "conj_nachinaetsya",
+          "prompt": "it begins",
+          "answer": "начинается",
+          "accept": [
+            "он начинается",
+            "она начинается"
+          ],
+          "meaning": "начинаться: something begins",
+          "example": "Урок начинается в девять.",
+          "exampleMeaning": "The lesson begins at nine.",
+          "audio": "начинается"
+        },
+        {
+          "id": "conj_otkryvaetsya",
+          "prompt": "the shop opens",
+          "answer": "магазин открывается",
+          "meaning": "открываться: opens (by itself)",
+          "example": "Магазин открывается в восемь.",
+          "exampleMeaning": "The shop opens at eight.",
+          "audio": "магазин открывается"
+        },
+        {
+          "id": "conj_umyvayus",
+          "prompt": "I wash (my face)",
+          "answer": "я умываюсь",
+          "meaning": "-ся: oneself",
+          "example": "Утром я умываюсь.",
+          "exampleMeaning": "In the morning I wash my face.",
+          "audio": "я умываюсь"
+        },
+        {
+          "id": "conj_vstrechayutsya",
+          "prompt": "they meet",
+          "answer": "они встречаются",
+          "meaning": "-ся: each other",
+          "example": "Они встречаются в кафе.",
+          "exampleMeaning": "They meet at a café.",
+          "audio": "они встречаются"
+        },
+        {
+          "id": "conj_kak_nazyvaetsya",
+          "prompt": "what is this called?",
+          "answer": "как это называется",
+          "meaning": "называться: to be called (things)",
+          "example": "Как это называется по-русски?",
+          "exampleMeaning": "What is this called in Russian?",
+          "audio": "как это называется"
+        },
+        {
+          "id": "conj_vozvrashchayus",
+          "prompt": "I return",
+          "answer": "я возвращаюсь",
+          "meaning": "возвращаться",
+          "example": "Я возвращаюсь домой в шесть.",
+          "exampleMeaning": "I come home at six.",
+          "audio": "я возвращаюсь"
+        }
+      ]
+    },
+    {
+      "id": "conj_past",
+      "title": "Past Tense",
+      "description": "Stem + -л, -ла, -ло, -ли: agrees with gender and number. (A1)",
+      "xpPerCard": 26,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "conj_ya_chital",
+          "prompt": "I was reading (man)",
+          "answer": "я читал",
+          "meaning": "masculine: -л",
+          "example": "Вчера я читал книгу.",
+          "exampleMeaning": "Yesterday I was reading a book.",
+          "audio": "я читал"
+        },
+        {
+          "id": "conj_ya_chitala",
+          "prompt": "I was reading (woman)",
+          "answer": "я читала",
+          "meaning": "feminine: -ла",
+          "example": "Я читала весь вечер.",
+          "exampleMeaning": "I was reading all evening.",
+          "audio": "я читала"
+        },
+        {
+          "id": "conj_on_byl_doma",
+          "prompt": "he was at home",
+          "answer": "он был дома",
+          "meaning": "быть: был",
+          "example": "Вчера он был дома.",
+          "exampleMeaning": "Yesterday he was at home.",
+          "audio": "он был дома"
+        },
+        {
+          "id": "conj_ona_byla_doma",
+          "prompt": "she was at home",
+          "answer": "она была дома",
+          "meaning": "быть: была",
+          "example": "Она была дома весь день.",
+          "exampleMeaning": "She was at home all day.",
+          "audio": "она была дома"
+        },
+        {
+          "id": "conj_oni_byli_na_rabote",
+          "prompt": "they were at work",
+          "answer": "они были на работе",
+          "meaning": "plural: -ли",
+          "example": "Они были на работе.",
+          "exampleMeaning": "They were at work.",
+          "audio": "они были на работе"
+        },
+        {
+          "id": "conj_bylo_interesno",
+          "prompt": "it was interesting",
+          "answer": "было интересно",
+          "meaning": "neuter: -ло",
+          "example": "Было очень интересно!",
+          "exampleMeaning": "It was very interesting!",
+          "audio": "было интересно"
+        },
+        {
+          "id": "conj_my_zhili",
+          "prompt": "we lived in Moscow",
+          "answer": "мы жили в Москве",
+          "meaning": "plural: -ли",
+          "example": "Раньше мы жили в Москве.",
+          "exampleMeaning": "We used to live in Moscow.",
+          "audio": "мы жили в Москве"
+        },
+        {
+          "id": "conj_on_mog",
+          "prompt": "he could",
+          "answer": "он мог",
+          "meaning": "мочь: мог, могла, могли",
+          "example": "Он не мог прийти.",
+          "exampleMeaning": "He couldn't come.",
+          "audio": "он мог"
+        },
+        {
+          "id": "conj_ona_khotela",
+          "prompt": "she wanted",
+          "answer": "она хотела",
+          "meaning": "хотеть: хотела",
+          "example": "Она хотела спать.",
+          "exampleMeaning": "She wanted to sleep.",
+          "audio": "она хотела"
+        },
+        {
+          "id": "conj_ona_ela",
+          "prompt": "she ate",
+          "answer": "она ела",
+          "meaning": "есть: ел, ела, ели",
+          "example": "Она ела суп.",
+          "exampleMeaning": "She was eating soup.",
+          "audio": "она ела"
+        },
+        {
+          "id": "conj_vy_govorili",
+          "prompt": "you said (formal)",
+          "answer": "вы говорили",
+          "meaning": "вы: always -ли",
+          "example": "Вы говорили с врачом?",
+          "exampleMeaning": "Did you talk to the doctor?",
+          "audio": "вы говорили"
+        }
+      ]
+    },
+    {
+      "id": "conj_future",
+      "title": "Future Tense",
+      "description": "буду, будешь, будет + imperfective infinitive. (A1)",
+      "xpPerCard": 28,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "conj_budu_chitat",
+          "prompt": "I will read",
+          "answer": "я буду читать",
+          "accept": [
+            "буду читать"
+          ],
+          "meaning": "буду + infinitive",
+          "example": "Вечером я буду читать.",
+          "exampleMeaning": "In the evening I will read.",
+          "audio": "я буду читать"
+        },
+        {
+          "id": "conj_budesh_rabotat",
+          "prompt": "you will work (informal)",
+          "answer": "ты будешь работать",
+          "meaning": "будешь + infinitive",
+          "example": "Завтра ты будешь работать?",
+          "exampleMeaning": "Will you work tomorrow?",
+          "audio": "ты будешь работать"
+        },
+        {
+          "id": "conj_budet_doma",
+          "prompt": "he will be at home",
+          "answer": "он будет дома",
+          "meaning": "будет alone = will be",
+          "example": "Завтра он будет дома.",
+          "exampleMeaning": "Tomorrow he will be at home.",
+          "audio": "он будет дома"
+        },
+        {
+          "id": "conj_budem_govorit",
+          "prompt": "we will speak",
+          "answer": "мы будем говорить",
+          "meaning": "будем + infinitive",
+          "example": "Мы будем говорить только по-русски.",
+          "exampleMeaning": "We will speak only Russian.",
+          "audio": "мы будем говорить"
+        },
+        {
+          "id": "conj_budut_zhit",
+          "prompt": "they will live",
+          "answer": "они будут жить",
+          "meaning": "будут + infinitive",
+          "example": "Они будут жить в Казани.",
+          "exampleMeaning": "They will live in Kazan.",
+          "audio": "они будут жить"
+        },
+        {
+          "id": "conj_zavtra_v_moskve",
+          "prompt": "tomorrow I'll be in Moscow",
+          "answer": "завтра я буду в Москве",
+          "accept": [
+            "я буду в москве завтра",
+            "буду в москве завтра"
+          ],
+          "meaning": "буду + place",
+          "example": "Завтра я буду в Москве весь день.",
+          "exampleMeaning": "Tomorrow I'll be in Moscow all day.",
+          "audio": "завтра я буду в Москве"
+        },
+        {
+          "id": "conj_budet_kholodno",
+          "prompt": "it will be cold",
+          "answer": "будет холодно",
+          "meaning": "impersonal: будет",
+          "example": "Завтра будет холодно.",
+          "exampleMeaning": "It will be cold tomorrow.",
+          "audio": "будет холодно"
+        },
+        {
+          "id": "conj_chto_budete_delat",
+          "prompt": "what will you do? (formal)",
+          "answer": "что вы будете делать",
+          "meaning": "будете + infinitive",
+          "example": "Что вы будете делать в субботу?",
+          "exampleMeaning": "What will you do on Saturday?",
+          "audio": "что вы будете делать"
+        },
+        {
+          "id": "conj_ne_budu",
+          "prompt": "I won't (do it)",
+          "answer": "я не буду",
+          "accept": [
+            "не буду"
+          ],
+          "meaning": "не before буду",
+          "example": "Спасибо, я не буду.",
+          "exampleMeaning": "Thanks, I won't (have any).",
+          "audio": "я не буду"
+        },
+        {
+          "id": "conj_budet_urok",
+          "prompt": "there will be a lesson",
+          "answer": "будет урок",
+          "meaning": "будет: there will be",
+          "example": "Завтра будет урок?",
+          "exampleMeaning": "Will there be a lesson tomorrow?",
+          "audio": "будет урок"
+        }
+      ]
+    },
+    {
+      "id": "conj_imperative",
+      "title": "Imperative",
+      "description": "Commands and requests: -й(те), -и(те). (A1)",
+      "xpPerCard": 30,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "conj_chitayte",
+          "prompt": "read! (formal)",
+          "answer": "читайте",
+          "meaning": "vowel stem: -йте",
+          "example": "Читайте текст вслух.",
+          "exampleMeaning": "Read the text aloud.",
+          "audio": "читайте"
+        },
+        {
+          "id": "conj_skazhite",
+          "prompt": "tell me, please (formal)",
+          "answer": "скажите, пожалуйста",
+          "accept": [
+            "скажите пожалуйста"
+          ],
+          "meaning": "the most useful polite opener",
+          "example": "Скажите, пожалуйста, где метро?",
+          "exampleMeaning": "Excuse me, where is the metro?",
+          "audio": "скажите, пожалуйста"
+        },
+        {
+          "id": "conj_vkhodite",
+          "prompt": "come in! (formal)",
+          "answer": "входите",
+          "meaning": "consonant stem: -ите",
+          "example": "Входите, пожалуйста!",
+          "exampleMeaning": "Come in, please!",
+          "audio": "входите"
+        },
+        {
+          "id": "conj_sadites",
+          "prompt": "sit down (formal)",
+          "answer": "садитесь",
+          "meaning": "-ся → -сь",
+          "example": "Садитесь, пожалуйста.",
+          "exampleMeaning": "Please sit down.",
+          "audio": "садитесь"
+        },
+        {
+          "id": "conj_pishi",
+          "prompt": "write! (informal)",
+          "answer": "пиши",
+          "meaning": "informal: no -те",
+          "example": "Пиши мне чаще!",
+          "exampleMeaning": "Write to me more often!",
+          "audio": "пиши"
+        },
+        {
+          "id": "conj_dayte",
+          "prompt": "give me, please (formal)",
+          "answer": "дайте, пожалуйста",
+          "accept": [
+            "дайте пожалуйста"
+          ],
+          "meaning": "дать → дайте",
+          "example": "Дайте, пожалуйста, воду.",
+          "exampleMeaning": "Give me some water, please.",
+          "audio": "дайте, пожалуйста"
+        },
+        {
+          "id": "conj_podozhdi",
+          "prompt": "wait! (informal)",
+          "answer": "подожди",
+          "meaning": "подождать → подожди",
+          "example": "Подожди минуту!",
+          "exampleMeaning": "Wait a minute!",
+          "audio": "подожди"
+        },
+        {
+          "id": "conj_ne_volnuysya",
+          "prompt": "don't worry (informal)",
+          "answer": "не волнуйся",
+          "meaning": "не + imperative",
+          "example": "Не волнуйся, всё будет хорошо.",
+          "exampleMeaning": "Don't worry, everything will be fine.",
+          "audio": "не волнуйся"
+        },
+        {
+          "id": "conj_pomogite",
+          "prompt": "help! (formal)",
+          "answer": "помогите",
+          "meaning": "помочь → помогите",
+          "example": "Помогите, пожалуйста!",
+          "exampleMeaning": "Help, please!",
+          "audio": "помогите"
+        },
+        {
+          "id": "conj_pozvoni_mne",
+          "prompt": "call me (informal)",
+          "answer": "позвони мне",
+          "meaning": "позвонить → позвони",
+          "example": "Позвони мне вечером.",
+          "exampleMeaning": "Call me in the evening.",
+          "audio": "позвони мне"
+        }
+      ]
+    },
+    {
+      "id": "conj_modal",
+      "title": "Can, Must, Allowed",
+      "description": "можно, нельзя, нужно, должен, уметь. (A1)",
+      "xpPerCard": 32,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "arcology"
+      ],
+      "cards": [
+        {
+          "id": "conj_mozhno",
+          "prompt": "it's allowed; may I?",
+          "answer": "можно",
+          "meaning": "можно: permission",
+          "example": "Можно? — Да, конечно.",
+          "exampleMeaning": "May I? — Yes, of course.",
+          "audio": "можно"
+        },
+        {
+          "id": "conj_mozhno_voyti",
+          "prompt": "may I come in?",
+          "answer": "можно войти",
+          "meaning": "можно + infinitive",
+          "example": "Можно войти?",
+          "exampleMeaning": "May I come in?",
+          "audio": "можно войти"
+        },
+        {
+          "id": "conj_nelzya_kurit",
+          "prompt": "you can't smoke here",
+          "answer": "здесь нельзя курить",
+          "accept": [
+            "нельзя курить здесь"
+          ],
+          "meaning": "нельзя: not allowed",
+          "example": "Здесь нельзя курить.",
+          "exampleMeaning": "No smoking here.",
+          "audio": "здесь нельзя курить"
+        },
+        {
+          "id": "conj_mne_nuzhno_idti",
+          "prompt": "I need to go",
+          "answer": "мне нужно идти",
+          "accept": [
+            "мне надо идти"
+          ],
+          "meaning": "dative + нужно + infinitive",
+          "example": "Извините, мне нужно идти.",
+          "exampleMeaning": "Sorry, I need to go.",
+          "audio": "мне нужно идти"
+        },
+        {
+          "id": "conj_vy_dolzhny",
+          "prompt": "you must work (formal)",
+          "answer": "вы должны работать",
+          "meaning": "должен, должна, должны",
+          "example": "Вы должны работать завтра.",
+          "exampleMeaning": "You must work tomorrow.",
+          "audio": "вы должны работать"
+        },
+        {
+          "id": "conj_ona_dolzhna",
+          "prompt": "she has to",
+          "answer": "она должна",
+          "meaning": "feminine: должна",
+          "example": "Она должна позвонить маме.",
+          "exampleMeaning": "She has to call her mum.",
+          "audio": "она должна"
+        },
+        {
+          "id": "conj_umeyu_plavat",
+          "prompt": "I can swim",
+          "answer": "я умею плавать",
+          "accept": [
+            "умею плавать"
+          ],
+          "meaning": "уметь: know how to",
+          "example": "Я умею плавать.",
+          "exampleMeaning": "I can swim.",
+          "audio": "я умею плавать"
+        },
+        {
+          "id": "conj_ne_mogu_priyti",
+          "prompt": "I can't come",
+          "answer": "я не могу прийти",
+          "accept": [
+            "не могу прийти"
+          ],
+          "meaning": "мочь: be able to (now)",
+          "example": "Извините, я не могу прийти.",
+          "exampleMeaning": "Sorry, I can't come.",
+          "audio": "я не могу прийти"
+        },
+        {
+          "id": "conj_mozhno_vas_sprosit",
+          "prompt": "may I ask you? (formal)",
+          "answer": "можно вас спросить",
+          "meaning": "можно + infinitive",
+          "example": "Можно вас спросить?",
+          "exampleMeaning": "May I ask you something?",
+          "audio": "можно вас спросить"
+        }
+      ]
+    },
+    {
+      "id": "rb1_reflexive",
+      "title": "Verbs in -ся",
+      "description": "Учиться, заниматься, нравиться. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rb1_uchimsya",
+          "prompt": "we study (at a school)",
+          "answer": "мы учимся",
+          "audio": "мы учимся",
+          "meaning": "-ся after a consonant, -сь after a vowel",
+          "example": "Мы учимся в одном университете.",
+          "exampleMeaning": "We study at the same university.",
+          "cloze": "Мы [учимся] в одном университете.",
+          "clozeOptions": [
+            "учим",
+            "учатся"
+          ],
+          "clozeMeaning": "We study at the same university."
+        },
+        {
+          "id": "rb1_zanimaetsya",
+          "prompt": "she does music",
+          "answer": "она занимается музыкой",
+          "audio": "она занимается музыкой",
+          "meaning": "заниматься + instrumental",
+          "example": "Она занимается музыкой каждый день.",
+          "exampleMeaning": "She practises music every day.",
+          "cloze": "Она [занимается] музыкой каждый день.",
+          "clozeOptions": [
+            "занимает",
+            "занимаюсь"
+          ],
+          "clozeMeaning": "She practises music every day."
+        },
+        {
+          "id": "rb1_nravitsya",
+          "prompt": "I like",
+          "answer": "мне нравится",
+          "audio": "мне нравится",
+          "meaning": "the thing liked is the subject",
+          "example": "Мне нравится эта песня.",
+          "exampleMeaning": "I like this song.",
+          "cloze": "Мне [нравится] эта песня.",
+          "clozeOptions": [
+            "нравятся",
+            "нравлюсь"
+          ],
+          "clozeMeaning": "I like this song."
+        },
+        {
+          "id": "rb1_nravyatsya",
+          "prompt": "I like (plural things)",
+          "answer": "мне нравятся",
+          "audio": "мне нравятся",
+          "example": "Мне нравятся эти цветы.",
+          "exampleMeaning": "I like these flowers.",
+          "cloze": "Мне [нравятся] эти цветы.",
+          "clozeOptions": [
+            "нравится",
+            "нравлюсь"
+          ],
+          "clozeMeaning": "I like these flowers."
+        },
+        {
+          "id": "rb1_vstrechaemsya",
+          "prompt": "we meet; we are dating",
+          "answer": "мы встречаемся",
+          "audio": "мы встречаемся",
+          "example": "Мы встречаемся в шесть.",
+          "exampleMeaning": "We are meeting at six.",
+          "cloze": "Мы [встречаемся] в шесть.",
+          "clozeOptions": [
+            "встречаем",
+            "встречается"
+          ],
+          "clozeMeaning": "We are meeting at six."
+        },
+        {
+          "id": "rb1_boyus",
+          "prompt": "I'm afraid",
+          "answer": "я боюсь",
+          "audio": "я боюсь",
+          "meaning": "бояться + genitive",
+          "example": "Я боюсь собак.",
+          "exampleMeaning": "I'm afraid of dogs.",
+          "cloze": "Я [боюсь] собак.",
+          "clozeOptions": [
+            "боится",
+            "бою"
+          ],
+          "clozeMeaning": "I'm afraid of dogs."
+        }
+      ]
+    },
+    {
+      "id": "rb1_position",
+      "title": "Stand, Lie, Put",
+      "description": "Стоять, лежать, ставить, класть. (B1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "rb1_stoit",
+          "prompt": "stands (upright)",
+          "answer": "стоит",
+          "audio": "стоит",
+          "meaning": "стоять: upright things — bottles, furniture",
+          "example": "Ваза стоит на столе.",
+          "exampleMeaning": "The vase is on the table.",
+          "cloze": "Ваза [стоит] на столе.",
+          "clozeOptions": [
+            "лежит",
+            "висит"
+          ],
+          "clozeMeaning": "The vase is on the table."
+        },
+        {
+          "id": "rb1_lezhit",
+          "prompt": "lies (flat)",
+          "answer": "лежит",
+          "audio": "лежит",
+          "meaning": "лежать: flat things — books, phones",
+          "example": "Книга лежит на полке.",
+          "exampleMeaning": "The book is on the shelf.",
+          "cloze": "Книга [лежит] на полке.",
+          "clozeOptions": [
+            "стоит",
+            "висит"
+          ],
+          "clozeMeaning": "The book is on the shelf."
+        },
+        {
+          "id": "rb1_visit",
+          "prompt": "hangs",
+          "answer": "висит",
+          "audio": "висит",
+          "example": "Картина висит на стене.",
+          "exampleMeaning": "The picture is on the wall.",
+          "cloze": "Картина [висит] на стене.",
+          "clozeOptions": [
+            "стоит",
+            "лежит"
+          ],
+          "clozeMeaning": "The picture is on the wall."
+        },
+        {
+          "id": "rb1_postav",
+          "prompt": "put (upright)",
+          "answer": "поставь",
+          "audio": "поставь",
+          "meaning": "ставить/поставить + куда (accusative)",
+          "example": "Поставь бутылку в холодильник.",
+          "exampleMeaning": "Put the bottle in the fridge.",
+          "cloze": "[Поставь] бутылку в холодильник.",
+          "clozeOptions": [
+            "Положи",
+            "Повесь"
+          ],
+          "clozeMeaning": "Put the bottle in the fridge."
+        },
+        {
+          "id": "rb1_polozhi",
+          "prompt": "put (flat)",
+          "answer": "положи",
+          "audio": "положи",
+          "meaning": "класть/положить",
+          "example": "Положи ключи на стол.",
+          "exampleMeaning": "Put the keys on the table.",
+          "cloze": "[Положи] ключи на стол.",
+          "clozeOptions": [
+            "Поставь",
+            "Повесь"
+          ],
+          "clozeMeaning": "Put the keys on the table."
+        },
+        {
+          "id": "rb1_poves",
+          "prompt": "hang (it)",
+          "answer": "повесь",
+          "audio": "повесь",
+          "meaning": "вешать/повесить",
+          "example": "Повесь куртку в шкаф.",
+          "exampleMeaning": "Hang your jacket in the wardrobe.",
+          "cloze": "[Повесь] куртку в шкаф.",
+          "clozeOptions": [
+            "Положи",
+            "Поставь"
+          ],
+          "clozeMeaning": "Hang your jacket in the wardrobe."
+        }
+      ]
+    },
+    {
+      "id": "rb2_prefixes",
+      "title": "Prefixes Change Meaning",
+      "description": "Писать: записать, переписать, подписать. (B2)",
+      "xpPerCard": 19,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rb2_zapisat",
+          "prompt": "to write down; to record",
+          "answer": "записать",
+          "audio": "записать",
+          "example": "Запиши мой номер.",
+          "exampleMeaning": "Write down my number.",
+          "cloze": "[Запиши] мой номер.",
+          "clozeOptions": [
+            "Перепиши",
+            "Подпиши"
+          ],
+          "clozeMeaning": "Write down my number."
+        },
+        {
+          "id": "rb2_perepisat",
+          "prompt": "to rewrite; to copy out",
+          "answer": "переписать",
+          "audio": "переписать",
+          "example": "Мне пришлось переписать всё сочинение.",
+          "exampleMeaning": "I had to rewrite the whole essay.",
+          "cloze": "Мне пришлось [переписать] всё сочинение.",
+          "clozeOptions": [
+            "записать",
+            "подписать"
+          ],
+          "clozeMeaning": "I had to rewrite the whole essay."
+        },
+        {
+          "id": "rb2_podpisat",
+          "prompt": "to sign",
+          "answer": "подписать",
+          "audio": "подписать",
+          "example": "Подпишите здесь, пожалуйста.",
+          "exampleMeaning": "Sign here, please.",
+          "cloze": "[Подпишите] здесь, пожалуйста.",
+          "clozeOptions": [
+            "Запишите",
+            "Выпишите"
+          ],
+          "clozeMeaning": "Sign here, please."
+        },
+        {
+          "id": "rb2_vypisat",
+          "prompt": "to write out; to prescribe; to discharge",
+          "answer": "выписать",
+          "audio": "выписать",
+          "example": "Врач выписал лекарство.",
+          "exampleMeaning": "The doctor prescribed a medicine.",
+          "cloze": "Врач [выписал] лекарство.",
+          "clozeOptions": [
+            "подписал",
+            "дописал"
+          ],
+          "clozeMeaning": "The doctor prescribed a medicine."
+        },
+        {
+          "id": "rb2_dopisat",
+          "prompt": "to finish writing",
+          "answer": "дописать",
+          "audio": "дописать",
+          "example": "Я ещё не дописал письмо.",
+          "exampleMeaning": "I haven't finished writing the letter yet.",
+          "cloze": "Я ещё не [дописал] письмо.",
+          "clozeOptions": [
+            "записал",
+            "выписал"
+          ],
+          "clozeMeaning": "I haven't finished writing the letter yet."
+        },
+        {
+          "id": "rb2_spisat",
+          "prompt": "to copy (to cheat); to write off",
+          "answer": "списать",
+          "audio": "списать",
+          "example": "Он списал ответы у соседа.",
+          "exampleMeaning": "He copied the answers from his neighbour.",
+          "cloze": "Он [списал] ответы у соседа.",
+          "clozeOptions": [
+            "записал",
+            "подписал"
+          ],
+          "clozeMeaning": "He copied the answers from his neighbour."
+        }
+      ]
+    }
+  ]
+}

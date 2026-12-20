@@ -1,0 +1,416 @@
+{
+  "id": "lexicon",
+  "name": "Vocabulary",
+  "concept": "Core words (A1)",
+  "description": "A core vocabulary: people, food, places, things and time. Every noun is learned with le or la, because its gender changes the words around it.",
+  "icon": "book",
+  "color": "#6FBF73",
+  "requires": {
+    "basics": 4
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which French word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Word Diver",
+      "label": "Title: Word Diver"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Lexicon Keeper",
+      "label": "Title: Lexicon Keeper"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Words",
+      "label": "Title: Master of Words"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lex_people",
+      "title": "People",
+      "description": "Man, woman, friend, family. (A1)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_homme",
+          "prompt": "l'homme",
+          "answer": "the man",
+          "meaning": "the h is silent"
+        },
+        {
+          "id": "lex_femme",
+          "prompt": "la femme",
+          "answer": "the woman; the wife",
+          "meaning": "said \"fam\""
+        },
+        {
+          "id": "lex_enfant",
+          "prompt": "l'enfant",
+          "answer": "the child"
+        },
+        {
+          "id": "lex_ami",
+          "prompt": "l'ami",
+          "answer": "the friend (male)",
+          "meaning": "a female friend is l'amie: it sounds the same"
+        },
+        {
+          "id": "lex_famille",
+          "prompt": "la famille",
+          "answer": "the family"
+        },
+        {
+          "id": "lex_mere",
+          "prompt": "la mère",
+          "answer": "the mother"
+        },
+        {
+          "id": "lex_pere",
+          "prompt": "le père",
+          "answer": "the father"
+        },
+        {
+          "id": "lex_frere",
+          "prompt": "le frère",
+          "answer": "the brother"
+        },
+        {
+          "id": "lex_soeur",
+          "prompt": "la sœur",
+          "answer": "the sister"
+        },
+        {
+          "id": "lex_garcon",
+          "prompt": "le garçon",
+          "answer": "the boy; the waiter"
+        },
+        {
+          "id": "lex_fille",
+          "prompt": "la fille",
+          "answer": "the girl; the daughter",
+          "meaning": "the ll sounds like y: \"fee-y\""
+        }
+      ]
+    },
+    {
+      "id": "lex_food",
+      "title": "Food and Drink",
+      "description": "Bread, cheese, water, coffee. (A1)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "lex_pain",
+          "prompt": "le pain",
+          "answer": "the bread",
+          "meaning": "a nasal vowel: don't say the n"
+        },
+        {
+          "id": "lex_fromage",
+          "prompt": "le fromage",
+          "answer": "the cheese"
+        },
+        {
+          "id": "lex_eau",
+          "prompt": "l'eau",
+          "answer": "the water",
+          "meaning": "said \"lo\""
+        },
+        {
+          "id": "lex_cafe",
+          "prompt": "le café",
+          "answer": "the coffee; the café"
+        },
+        {
+          "id": "lex_the",
+          "prompt": "le thé",
+          "answer": "the tea"
+        },
+        {
+          "id": "lex_vin",
+          "prompt": "le vin",
+          "answer": "the wine"
+        },
+        {
+          "id": "lex_lait",
+          "prompt": "le lait",
+          "answer": "the milk"
+        },
+        {
+          "id": "lex_pomme",
+          "prompt": "la pomme",
+          "answer": "the apple"
+        },
+        {
+          "id": "lex_viande",
+          "prompt": "la viande",
+          "answer": "the meat"
+        },
+        {
+          "id": "lex_poisson",
+          "prompt": "le poisson",
+          "answer": "the fish",
+          "meaning": "careful: le poison is poison"
+        },
+        {
+          "id": "lex_legumes",
+          "prompt": "les légumes",
+          "answer": "the vegetables"
+        }
+      ]
+    },
+    {
+      "id": "lex_places",
+      "title": "Places",
+      "description": "House, school, station, city. (A1)",
+      "xpPerCard": 11,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_maison",
+          "prompt": "la maison",
+          "answer": "the house"
+        },
+        {
+          "id": "lex_ecole",
+          "prompt": "l'école",
+          "answer": "the school"
+        },
+        {
+          "id": "lex_gare",
+          "prompt": "la gare",
+          "answer": "the train station"
+        },
+        {
+          "id": "lex_ville",
+          "prompt": "la ville",
+          "answer": "the city; the town"
+        },
+        {
+          "id": "lex_rue",
+          "prompt": "la rue",
+          "answer": "the street"
+        },
+        {
+          "id": "lex_magasin",
+          "prompt": "le magasin",
+          "answer": "the shop"
+        },
+        {
+          "id": "lex_boulangerie",
+          "prompt": "la boulangerie",
+          "answer": "the bakery"
+        },
+        {
+          "id": "lex_restaurant",
+          "prompt": "le restaurant",
+          "answer": "the restaurant"
+        },
+        {
+          "id": "lex_hopital",
+          "prompt": "l'hôpital",
+          "answer": "the hospital"
+        },
+        {
+          "id": "lex_plage",
+          "prompt": "la plage",
+          "answer": "the beach"
+        }
+      ]
+    },
+    {
+      "id": "lex_things",
+      "title": "Things",
+      "description": "Book, phone, car, key. (A1)",
+      "xpPerCard": 11,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_livre",
+          "prompt": "le livre",
+          "answer": "the book"
+        },
+        {
+          "id": "lex_telephone",
+          "prompt": "le téléphone",
+          "answer": "the phone",
+          "meaning": "often just le portable: the mobile"
+        },
+        {
+          "id": "lex_voiture",
+          "prompt": "la voiture",
+          "answer": "the car"
+        },
+        {
+          "id": "lex_cle",
+          "prompt": "la clé",
+          "answer": "the key"
+        },
+        {
+          "id": "lex_sac",
+          "prompt": "le sac",
+          "answer": "the bag"
+        },
+        {
+          "id": "lex_table",
+          "prompt": "la table",
+          "answer": "the table"
+        },
+        {
+          "id": "lex_chaise",
+          "prompt": "la chaise",
+          "answer": "the chair"
+        },
+        {
+          "id": "lex_porte",
+          "prompt": "la porte",
+          "answer": "the door"
+        },
+        {
+          "id": "lex_argent",
+          "prompt": "l'argent",
+          "answer": "the money",
+          "meaning": "also means silver"
+        },
+        {
+          "id": "lex_billet",
+          "prompt": "le billet",
+          "answer": "the ticket; the banknote"
+        }
+      ]
+    },
+    {
+      "id": "lex_time",
+      "title": "Time",
+      "description": "Day, week, today, tomorrow. (A1)",
+      "xpPerCard": 11,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_jour",
+          "prompt": "le jour",
+          "answer": "the day"
+        },
+        {
+          "id": "lex_semaine",
+          "prompt": "la semaine",
+          "answer": "the week"
+        },
+        {
+          "id": "lex_mois",
+          "prompt": "le mois",
+          "answer": "the month"
+        },
+        {
+          "id": "lex_an",
+          "prompt": "l'an",
+          "answer": "the year",
+          "meaning": "also l'année"
+        },
+        {
+          "id": "lex_aujourdhui",
+          "prompt": "aujourd'hui",
+          "answer": "today"
+        },
+        {
+          "id": "lex_demain",
+          "prompt": "demain",
+          "answer": "tomorrow"
+        },
+        {
+          "id": "lex_hier",
+          "prompt": "hier",
+          "answer": "yesterday"
+        },
+        {
+          "id": "lex_matin",
+          "prompt": "le matin",
+          "answer": "the morning"
+        },
+        {
+          "id": "lex_soir",
+          "prompt": "le soir",
+          "answer": "the evening"
+        },
+        {
+          "id": "lex_maintenant",
+          "prompt": "maintenant",
+          "answer": "now"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "id": "vocab_b1",
+  "name": "Ideas & Opinions",
+  "concept": "Opinions, work and society (B1)",
+  "description": "Words for saying what you think, for work and study, and for the news and society.",
+  "icon": "book",
+  "color": "#3B86C4",
+  "requires": {
+    "aspect": 10,
+    "plurals": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Commentator",
+      "label": "Title: Commentator"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Columnist",
+      "label": "Title: Columnist"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Ideas",
+      "label": "Title: Master of Ideas"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "rb1_opinion",
+      "title": "Giving Opinions",
+      "description": "По-моему, я считаю. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rb1_po_moemu",
+          "prompt": "по-моему",
+          "answer": "in my opinion"
+        },
+        {
+          "id": "rb1_ya_schitayu",
+          "prompt": "я считаю, что",
+          "answer": "I believe that"
+        },
+        {
+          "id": "rb1_soglasen",
+          "prompt": "я согласен",
+          "answer": "I agree"
+        },
+        {
+          "id": "rb1_ne_uveren",
+          "prompt": "я не уверен",
+          "answer": "I'm not sure"
+        },
+        {
+          "id": "rb1_zavisit",
+          "prompt": "это зависит от",
+          "answer": "it depends on"
+        },
+        {
+          "id": "rb1_s_odnoy",
+          "prompt": "с одной стороны",
+          "answer": "on the one hand"
+        },
+        {
+          "id": "rb1_s_drugoy",
+          "prompt": "с другой стороны",
+          "answer": "on the other hand"
+        },
+        {
+          "id": "rb1_ty_prav",
+          "prompt": "ты прав",
+          "answer": "you're right"
+        },
+        {
+          "id": "rb1_ne_prav",
+          "prompt": "ты не прав",
+          "answer": "you're wrong"
+        },
+        {
+          "id": "rb1_na_samom_dele",
+          "prompt": "на самом деле",
+          "answer": "actually; in fact"
+        }
+      ]
+    },
+    {
+      "id": "rb1_work",
+      "title": "Work and Study",
+      "description": "Работа, учёба, карьера. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "rb1_zarplata",
+          "prompt": "зарплата",
+          "answer": "salary"
+        },
+        {
+          "id": "rb1_nachalnik",
+          "prompt": "начальник",
+          "answer": "boss"
+        },
+        {
+          "id": "rb1_sobesedovanie",
+          "prompt": "собеседование",
+          "answer": "job interview"
+        },
+        {
+          "id": "rb1_rezyume",
+          "prompt": "резюме",
+          "answer": "CV; résumé"
+        },
+        {
+          "id": "rb1_opyt",
+          "prompt": "опыт работы",
+          "answer": "work experience"
+        },
+        {
+          "id": "rb1_uvolit",
+          "prompt": "уволить",
+          "answer": "to fire"
+        },
+        {
+          "id": "rb1_diplom",
+          "prompt": "диплом",
+          "answer": "degree; diploma"
+        },
+        {
+          "id": "rb1_stipendiya",
+          "prompt": "стипендия",
+          "answer": "scholarship; student grant"
+        },
+        {
+          "id": "rb1_ekzamen",
+          "prompt": "сдать экзамен",
+          "answer": "to pass an exam"
+        },
+        {
+          "id": "rb1_srok",
+          "prompt": "срок",
+          "answer": "deadline; term"
+        }
+      ]
+    },
+    {
+      "id": "rb1_society",
+      "title": "News and Society",
+      "description": "Новости, правительство, закон. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rb1_novosti",
+          "prompt": "новости",
+          "answer": "the news"
+        },
+        {
+          "id": "rb1_pravitelstvo",
+          "prompt": "правительство",
+          "answer": "government"
+        },
+        {
+          "id": "rb1_zakon",
+          "prompt": "закон",
+          "answer": "law"
+        },
+        {
+          "id": "rb1_vybory",
+          "prompt": "выборы",
+          "answer": "elections"
+        },
+        {
+          "id": "rb1_grazhdanin",
+          "prompt": "гражданин",
+          "answer": "citizen"
+        },
+        {
+          "id": "rb1_bezrabotitsa",
+          "prompt": "безработица",
+          "answer": "unemployment"
+        },
+        {
+          "id": "rb1_okruzhayushchaya",
+          "prompt": "окружающая среда",
+          "answer": "the environment"
+        },
+        {
+          "id": "rb1_zagryaznenie",
+          "prompt": "загрязнение",
+          "answer": "pollution"
+        },
+        {
+          "id": "rb1_nalogi",
+          "prompt": "налоги",
+          "answer": "taxes"
+        },
+        {
+          "id": "rb1_sotsseti",
+          "prompt": "соцсети",
+          "answer": "social media"
+        }
+      ]
+    }
+  ]
+}

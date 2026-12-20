@@ -1,0 +1,756 @@
+{
+  "id": "phonetics",
+  "name": "Stress & Sound",
+  "concept": "Stress, vowel reduction, soft and hard consonants, intonation",
+  "description": "Hear and place stress, reduce unstressed vowels, devoice final consonants and soften consonants.",
+  "icon": "speech",
+  "color": "#B48CE0",
+  "requires": {
+    "script": 12
+  },
+  "instructions": {
+    "choice": "How is this said? (CAPS = stress)",
+    "reverse_choice": "Which word sounds like this?",
+    "listen_choice": "Which word did you hear?",
+    "speak": "Say it aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Sound Seeker",
+      "label": "Title: Sound Seeker"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Stress Tamer",
+      "label": "Title: Stress Tamer"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2,500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Sound",
+      "label": "Title: Master of Sound"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pho_akanye",
+      "title": "Stress & Akanye",
+      "description": "Unstressed о sounds like а. Capitals mark the stressed syllable. (A1)",
+      "instructions": {
+        "choice": "How is this said? (CAPS = stress)",
+        "reverse_choice": "Which word sounds like this?",
+        "listen_choice": "Which word did you hear?",
+        "speak": "Say it aloud"
+      },
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pho_moloko",
+          "prompt": "молоко",
+          "answer": "ma-la-KO",
+          "meaning": "milk: only the last о is a real o",
+          "example": "Молоко холодное.",
+          "exampleMeaning": "The milk is cold."
+        },
+        {
+          "id": "pho_khorosho",
+          "prompt": "хорошо",
+          "answer": "kha-ra-SHO",
+          "meaning": "good: o, o → a, a",
+          "example": "Всё хорошо.",
+          "exampleMeaning": "Everything is fine."
+        },
+        {
+          "id": "pho_voda",
+          "prompt": "вода",
+          "answer": "va-DA",
+          "meaning": "water",
+          "example": "Вода холодная.",
+          "exampleMeaning": "The water is cold."
+        },
+        {
+          "id": "pho_okno",
+          "prompt": "окно",
+          "answer": "ak-NO",
+          "meaning": "window",
+          "example": "Окно открыто.",
+          "exampleMeaning": "The window is open."
+        },
+        {
+          "id": "pho_spasibo",
+          "prompt": "спасибо",
+          "answer": "spa-SI-ba",
+          "meaning": "thank you: final о reduces",
+          "example": "Спасибо, всё хорошо.",
+          "exampleMeaning": "Thanks, everything is fine."
+        },
+        {
+          "id": "pho_moskva",
+          "prompt": "Москва",
+          "answer": "mask-VA",
+          "meaning": "Moscow",
+          "example": "Я люблю Москву.",
+          "exampleMeaning": "I love Moscow."
+        },
+        {
+          "id": "pho_sobaka",
+          "prompt": "собака",
+          "answer": "sa-BA-ka",
+          "meaning": "dog",
+          "example": "Это моя собака.",
+          "exampleMeaning": "This is my dog."
+        },
+        {
+          "id": "pho_potom",
+          "prompt": "потом",
+          "answer": "pa-TOM",
+          "meaning": "later, then",
+          "example": "Я позвоню потом.",
+          "exampleMeaning": "I'll call later."
+        },
+        {
+          "id": "pho_golova",
+          "prompt": "голова",
+          "answer": "ga-la-VA",
+          "meaning": "head",
+          "example": "У меня болит голова.",
+          "exampleMeaning": "I have a headache."
+        }
+      ]
+    },
+    {
+      "id": "pho_ikanye",
+      "title": "Ikanye",
+      "description": "Unstressed е and я sound close to и. (A1)",
+      "instructions": {
+        "choice": "How is this said? (CAPS = stress)",
+        "reverse_choice": "Which word sounds like this?",
+        "listen_choice": "Which word did you hear?",
+        "speak": "Say it aloud"
+      },
+      "xpPerCard": 13,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "pho_sestra",
+          "prompt": "сестра",
+          "answer": "si-STRA",
+          "meaning": "sister",
+          "example": "Моя сестра дома.",
+          "exampleMeaning": "My sister is at home."
+        },
+        {
+          "id": "pho_yazyk",
+          "prompt": "язык",
+          "answer": "yi-ZYK",
+          "meaning": "language; tongue",
+          "example": "Русский язык красивый.",
+          "exampleMeaning": "Russian is beautiful."
+        },
+        {
+          "id": "pho_seychas",
+          "prompt": "сейчас",
+          "answer": "si-CHAS",
+          "meaning": "now",
+          "example": "Я сейчас приду.",
+          "exampleMeaning": "I'm coming right now."
+        },
+        {
+          "id": "pho_telefon",
+          "prompt": "телефон",
+          "answer": "ti-li-FON",
+          "meaning": "telephone",
+          "example": "Где мой телефон?",
+          "exampleMeaning": "Where's my phone?"
+        },
+        {
+          "id": "pho_desyat",
+          "prompt": "десять",
+          "answer": "DYE-sit'",
+          "meaning": "ten: ' marks a soft consonant",
+          "example": "Сейчас десять часов.",
+          "exampleMeaning": "It's ten o'clock."
+        },
+        {
+          "id": "pho_vesna",
+          "prompt": "весна",
+          "answer": "vis-NA",
+          "meaning": "spring",
+          "example": "Весна пришла.",
+          "exampleMeaning": "Spring has come."
+        },
+        {
+          "id": "pho_restoran",
+          "prompt": "ресторан",
+          "answer": "ri-sta-RAN",
+          "meaning": "restaurant",
+          "example": "Ресторан закрыт.",
+          "exampleMeaning": "The restaurant is closed."
+        },
+        {
+          "id": "pho_teper",
+          "prompt": "теперь",
+          "answer": "ti-PYER'",
+          "meaning": "now (from now on)",
+          "example": "Теперь я понимаю.",
+          "exampleMeaning": "Now I understand."
+        }
+      ]
+    },
+    {
+      "id": "pho_devoicing",
+      "title": "Final Devoicing",
+      "description": "б, в, г, д, ж, з sound like п, ф, к, т, ш, с at the end of a word. (A1)",
+      "instructions": {
+        "choice": "How is this said? (CAPS = stress)",
+        "reverse_choice": "Which word sounds like this?",
+        "listen_choice": "Which word did you hear?",
+        "speak": "Say it aloud"
+      },
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pho_khleb",
+          "prompt": "хлеб",
+          "answer": "khlyep",
+          "meaning": "bread: б → п",
+          "example": "Хлеб свежий.",
+          "exampleMeaning": "The bread is fresh."
+        },
+        {
+          "id": "pho_drug",
+          "prompt": "друг",
+          "answer": "druk",
+          "meaning": "friend: г → к",
+          "example": "Он мой друг.",
+          "exampleMeaning": "He's my friend."
+        },
+        {
+          "id": "pho_god",
+          "prompt": "год",
+          "answer": "got",
+          "meaning": "year: д → т",
+          "example": "С Новым годом!",
+          "exampleMeaning": "Happy New Year!"
+        },
+        {
+          "id": "pho_gorod",
+          "prompt": "город",
+          "answer": "GO-rat",
+          "meaning": "city: о → а and д → т",
+          "example": "Это мой город.",
+          "exampleMeaning": "This is my city."
+        },
+        {
+          "id": "pho_sneg",
+          "prompt": "снег",
+          "answer": "snyek",
+          "meaning": "snow: г → к",
+          "example": "Идёт снег.",
+          "exampleMeaning": "It's snowing."
+        },
+        {
+          "id": "pho_muzh",
+          "prompt": "муж",
+          "answer": "moosh",
+          "meaning": "husband: ж → ш",
+          "example": "Мой муж дома.",
+          "exampleMeaning": "My husband is at home."
+        },
+        {
+          "id": "pho_garazh",
+          "prompt": "гараж",
+          "answer": "ga-RASH",
+          "meaning": "garage: ж → ш",
+          "example": "Машина в гараже.",
+          "exampleMeaning": "The car is in the garage."
+        },
+        {
+          "id": "pho_glaz",
+          "prompt": "глаз",
+          "answer": "glas",
+          "meaning": "eye: з → с",
+          "example": "У неё голубые глаза.",
+          "exampleMeaning": "She has blue eyes."
+        }
+      ]
+    },
+    {
+      "id": "pho_surprises",
+      "title": "Spelling Surprises",
+      "description": "Clusters and words not said as spelled. (A1)",
+      "instructions": {
+        "choice": "How is this said? (CAPS = stress)",
+        "reverse_choice": "Which word sounds like this?",
+        "listen_choice": "Which word did you hear?",
+        "speak": "Say it aloud"
+      },
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pho_chto",
+          "prompt": "что",
+          "answer": "shto",
+          "meaning": "what: чт → шт",
+          "example": "Что это?",
+          "exampleMeaning": "What is this?"
+        },
+        {
+          "id": "pho_konechno",
+          "prompt": "конечно",
+          "answer": "ka-NYESH-na",
+          "meaning": "of course: чн → шн",
+          "example": "Да, конечно!",
+          "exampleMeaning": "Yes, of course!"
+        },
+        {
+          "id": "pho_segodnya",
+          "prompt": "сегодня",
+          "answer": "si-VOD-nya",
+          "meaning": "today: г → в",
+          "example": "Сегодня суббота.",
+          "exampleMeaning": "Today is Saturday."
+        },
+        {
+          "id": "pho_ego",
+          "prompt": "его",
+          "answer": "yi-VO",
+          "meaning": "him, his: г → в",
+          "example": "Я его знаю.",
+          "exampleMeaning": "I know him."
+        },
+        {
+          "id": "pho_vtornik",
+          "prompt": "вторник",
+          "answer": "FTOR-nik",
+          "meaning": "Tuesday: в → ф before т",
+          "example": "Во вторник я работаю.",
+          "exampleMeaning": "On Tuesday I work."
+        },
+        {
+          "id": "pho_vchera",
+          "prompt": "вчера",
+          "answer": "fchi-RA",
+          "meaning": "yesterday: в → ф before ч",
+          "example": "Вчера был дождь.",
+          "exampleMeaning": "It rained yesterday."
+        },
+        {
+          "id": "pho_vokzal",
+          "prompt": "вокзал",
+          "answer": "vag-ZAL",
+          "meaning": "station: к → г before з",
+          "example": "Где вокзал?",
+          "exampleMeaning": "Where is the station?"
+        },
+        {
+          "id": "pho_lodka",
+          "prompt": "лодка",
+          "answer": "LOT-ka",
+          "meaning": "boat: д → т before к",
+          "example": "Это наша лодка.",
+          "exampleMeaning": "This is our boat."
+        },
+        {
+          "id": "pho_zdravstvuyte",
+          "prompt": "здравствуйте",
+          "answer": "ZDRAST-vuy-tye",
+          "meaning": "hello: the first в is silent",
+          "example": "Здравствуйте, доктор!",
+          "exampleMeaning": "Hello, doctor!"
+        }
+      ]
+    },
+    {
+      "id": "pho_soft_hard",
+      "title": "Hard & Soft",
+      "description": "Soft consonants and ы versus и change the word. (A1)",
+      "instructions": {
+        "choice": "How is this said? (CAPS = stress)",
+        "reverse_choice": "Which word sounds like this?",
+        "listen_choice": "Which word did you hear?",
+        "speak": "Say it aloud"
+      },
+      "xpPerCard": 16,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pho_brat",
+          "prompt": "брат",
+          "answer": "brat (brother)",
+          "meaning": "hard т",
+          "confusables": [
+            "pho_brat_soft"
+          ],
+          "example": "Мой брат дома.",
+          "exampleMeaning": "My brother is at home."
+        },
+        {
+          "id": "pho_brat_soft",
+          "prompt": "брать",
+          "answer": "brat' (to take)",
+          "meaning": "soft ть",
+          "confusables": [
+            "pho_brat"
+          ],
+          "example": "Можно брать?",
+          "exampleMeaning": "May I take it?"
+        },
+        {
+          "id": "pho_mat",
+          "prompt": "мат",
+          "answer": "mat (checkmate)",
+          "meaning": "hard т",
+          "confusables": [
+            "pho_mat_soft"
+          ],
+          "example": "Шах и мат!",
+          "exampleMeaning": "Check and mate!"
+        },
+        {
+          "id": "pho_mat_soft",
+          "prompt": "мать",
+          "answer": "mat' (mother)",
+          "meaning": "soft ть",
+          "confusables": [
+            "pho_mat"
+          ],
+          "example": "Его мать — врач.",
+          "exampleMeaning": "His mother is a doctor."
+        },
+        {
+          "id": "pho_byl",
+          "prompt": "был",
+          "answer": "byl (was)",
+          "meaning": "ы: the tongue pulled back",
+          "confusables": [
+            "pho_bil"
+          ],
+          "example": "Я был дома.",
+          "exampleMeaning": "I was at home."
+        },
+        {
+          "id": "pho_bil",
+          "prompt": "бил",
+          "answer": "bil (hit)",
+          "meaning": "и: soft б",
+          "confusables": [
+            "pho_byl"
+          ],
+          "example": "Он бил по мячу.",
+          "exampleMeaning": "He was kicking the ball."
+        },
+        {
+          "id": "pho_ugol",
+          "prompt": "угол",
+          "answer": "U-gal (corner)",
+          "meaning": "hard л",
+          "confusables": [
+            "pho_ugol_soft"
+          ],
+          "example": "Аптека за углом.",
+          "exampleMeaning": "The pharmacy is round the corner."
+        },
+        {
+          "id": "pho_ugol_soft",
+          "prompt": "уголь",
+          "answer": "U-gal' (coal)",
+          "meaning": "soft ль",
+          "confusables": [
+            "pho_ugol"
+          ],
+          "example": "Это чёрный уголь.",
+          "exampleMeaning": "This is black coal."
+        },
+        {
+          "id": "pho_luk",
+          "prompt": "лук",
+          "answer": "luk (onion)",
+          "meaning": "hard л before у",
+          "confusables": [
+            "pho_lyuk"
+          ],
+          "example": "Я не люблю лук.",
+          "exampleMeaning": "I don't like onions."
+        },
+        {
+          "id": "pho_lyuk",
+          "prompt": "люк",
+          "answer": "lyuk (hatch)",
+          "meaning": "soft л before ю",
+          "confusables": [
+            "pho_luk"
+          ],
+          "example": "Осторожно, люк!",
+          "exampleMeaning": "Careful, a manhole!"
+        }
+      ]
+    },
+    {
+      "id": "pho_stress_meaning",
+      "title": "Stress Changes Meaning",
+      "description": "Same letters, different stress, different word. Accent marks show stress here. (A1)",
+      "instructions": {
+        "choice": "How is this said? (CAPS = stress)",
+        "reverse_choice": "Which word sounds like this?",
+        "listen_choice": "Which word did you hear?",
+        "speak": "Say it aloud"
+      },
+      "xpPerCard": 18,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pho_zamok_castle",
+          "prompt": "за́мок",
+          "answer": "ZA-mak (castle)",
+          "confusables": [
+            "pho_zamok_lock"
+          ],
+          "example": "Это старый замок.",
+          "exampleMeaning": "This is an old castle.",
+          "audio": "за́мок"
+        },
+        {
+          "id": "pho_zamok_lock",
+          "prompt": "замо́к",
+          "answer": "za-MOK (lock)",
+          "confusables": [
+            "pho_zamok_castle"
+          ],
+          "example": "Замок на двери сломан.",
+          "exampleMeaning": "The lock on the door is broken.",
+          "audio": "замо́к"
+        },
+        {
+          "id": "pho_muka_pain",
+          "prompt": "му́ка",
+          "answer": "MU-ka (torment)",
+          "confusables": [
+            "pho_muka_flour"
+          ],
+          "example": "Это не работа, а мука!",
+          "exampleMeaning": "This isn't work, it's torture!",
+          "audio": "му́ка"
+        },
+        {
+          "id": "pho_muka_flour",
+          "prompt": "мука́",
+          "answer": "mu-KA (flour)",
+          "confusables": [
+            "pho_muka_pain"
+          ],
+          "example": "Купи муку и сахар.",
+          "exampleMeaning": "Buy flour and sugar.",
+          "audio": "мука́"
+        },
+        {
+          "id": "pho_doma_home",
+          "prompt": "до́ма",
+          "answer": "DO-ma (at home)",
+          "confusables": [
+            "pho_doma_houses"
+          ],
+          "example": "Мама дома.",
+          "exampleMeaning": "Mum is at home.",
+          "audio": "до́ма"
+        },
+        {
+          "id": "pho_doma_houses",
+          "prompt": "дома́",
+          "answer": "da-MA (houses)",
+          "confusables": [
+            "pho_doma_home"
+          ],
+          "example": "Здесь новые дома.",
+          "exampleMeaning": "There are new houses here.",
+          "audio": "дома́"
+        },
+        {
+          "id": "pho_organ_body",
+          "prompt": "о́рган",
+          "answer": "OR-gan (body organ)",
+          "confusables": [
+            "pho_organ_music"
+          ],
+          "example": "Сердце — важный орган.",
+          "exampleMeaning": "The heart is an important organ.",
+          "audio": "о́рган"
+        },
+        {
+          "id": "pho_organ_music",
+          "prompt": "орга́н",
+          "answer": "ar-GAN (pipe organ)",
+          "confusables": [
+            "pho_organ_body"
+          ],
+          "example": "В зале играет орган.",
+          "exampleMeaning": "An organ is playing in the hall.",
+          "audio": "орга́н"
+        }
+      ]
+    },
+    {
+      "id": "pho_intonation",
+      "title": "Intonation",
+      "description": "The same words as a statement or a question: the voice rises on the key word. (A1)",
+      "instructions": {
+        "choice": "How is this said? (CAPS = stress)",
+        "reverse_choice": "Which word sounds like this?",
+        "listen_choice": "Which word did you hear?",
+        "speak": "Say it aloud"
+      },
+      "xpPerCard": 20,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [
+        "arcology"
+      ],
+      "cards": [
+        {
+          "id": "pho_ik_anna_st",
+          "prompt": "Это Анна.",
+          "answer": "This is Anna. (statement)",
+          "meaning": "falling tone",
+          "confusables": [
+            "pho_ik_anna_q"
+          ]
+        },
+        {
+          "id": "pho_ik_anna_q",
+          "prompt": "Это Анна?",
+          "answer": "Is this Anna? (question)",
+          "meaning": "sharp rise on Анна",
+          "confusables": [
+            "pho_ik_anna_st"
+          ]
+        },
+        {
+          "id": "pho_ik_doma_st",
+          "prompt": "Анна дома.",
+          "answer": "Anna is at home. (statement)",
+          "meaning": "falling tone",
+          "confusables": [
+            "pho_ik_doma_q"
+          ]
+        },
+        {
+          "id": "pho_ik_doma_q",
+          "prompt": "Анна дома?",
+          "answer": "Is Anna at home? (question)",
+          "meaning": "rise on дома",
+          "confusables": [
+            "pho_ik_doma_st"
+          ]
+        },
+        {
+          "id": "pho_ik_student_st",
+          "prompt": "Вы студент.",
+          "answer": "You are a student. (statement)",
+          "meaning": "falling tone",
+          "confusables": [
+            "pho_ik_student_q"
+          ]
+        },
+        {
+          "id": "pho_ik_student_q",
+          "prompt": "Вы студент?",
+          "answer": "Are you a student? (question)",
+          "meaning": "rise on студент",
+          "confusables": [
+            "pho_ik_student_st"
+          ]
+        },
+        {
+          "id": "pho_ik_kto",
+          "prompt": "Кто это?",
+          "answer": "Who is this? (question word)",
+          "meaning": "stress on кто, falling tone"
+        },
+        {
+          "id": "pho_ik_a_vy",
+          "prompt": "А вы?",
+          "answer": "And you?",
+          "meaning": "rising tone on вы"
+        }
+      ]
+    }
+  ]
+}

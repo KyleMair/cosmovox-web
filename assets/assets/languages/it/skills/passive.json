@@ -1,0 +1,282 @@
+{
+  "id": "passive",
+  "name": "Passive",
+  "concept": "è stato costruito, viene fatto, si vende",
+  "description": "The passive with essere or venire, the si passivante of shop signs, and andare + participle for \"must be done\".",
+  "icon": "gear",
+  "color": "#6C757D",
+  "requires": {
+    "passato": 15
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Observer",
+      "label": "Title: Observer"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Reporter",
+      "label": "Title: Reporter"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Passive",
+      "label": "Title: Master of the Passive"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pas_forms",
+      "title": "essere and venire",
+      "description": "The passive. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pas_e_stato_costruito",
+          "prompt": "was built",
+          "answer": "è stato costruito",
+          "audio": "è stato costruito",
+          "meaning": "essere + participle, which agrees",
+          "example": "Il ponte è stato costruito nel 1500.",
+          "exampleMeaning": "The bridge was built in 1500.",
+          "cloze": "Il ponte è stato [costruito] nel 1500.",
+          "clozeOptions": [
+            "costruita",
+            "costruire"
+          ],
+          "clozeMeaning": "The bridge was built in 1500."
+        },
+        {
+          "id": "pas_viene_servito",
+          "prompt": "is served",
+          "answer": "viene servito",
+          "audio": "viene servito",
+          "meaning": "venire: in simple tenses",
+          "example": "Il pranzo viene servito alle uno.",
+          "exampleMeaning": "Lunch is served at one.",
+          "cloze": "Il pranzo [viene] servito alle uno.",
+          "clozeOptions": [
+            "va",
+            "ha"
+          ],
+          "clozeMeaning": "Lunch is served at one."
+        },
+        {
+          "id": "pas_da",
+          "prompt": "by (an agent)",
+          "answer": "da",
+          "audio": "da",
+          "example": "Il libro è stato scritto da Calvino.",
+          "exampleMeaning": "The book was written by Calvino.",
+          "cloze": "Il libro è stato scritto [da] Calvino.",
+          "clozeOptions": [
+            "di",
+            "per"
+          ],
+          "clozeMeaning": "The book was written by Calvino."
+        },
+        {
+          "id": "pas_furono",
+          "prompt": "were invited",
+          "answer": "furono invitati",
+          "audio": "furono invitati",
+          "example": "Tutti furono invitati alla festa.",
+          "exampleMeaning": "Everyone was invited to the party.",
+          "cloze": "Tutti [furono] invitati alla festa.",
+          "clozeOptions": [
+            "erano",
+            "vennero"
+          ],
+          "clozeMeaning": "Everyone was invited to the party."
+        },
+        {
+          "id": "pas_va_fatto",
+          "prompt": "must be done",
+          "answer": "va fatto",
+          "audio": "va fatto",
+          "meaning": "andare + participle: obligation",
+          "example": "Il lavoro va fatto entro lunedì.",
+          "exampleMeaning": "The work must be done by Monday.",
+          "cloze": "Il lavoro [va] fatto entro lunedì.",
+          "clozeOptions": [
+            "viene",
+            "è"
+          ],
+          "clozeMeaning": "The work must be done by Monday."
+        },
+        {
+          "id": "pas_verra",
+          "prompt": "will be awarded",
+          "answer": "verrà premiato",
+          "audio": "verrà premiato",
+          "example": "Il vincitore verrà premiato domani.",
+          "exampleMeaning": "The winner will be awarded tomorrow.",
+          "cloze": "Il vincitore [verrà] premiato domani.",
+          "clozeOptions": [
+            "sarebbe",
+            "viene"
+          ],
+          "clozeMeaning": "The winner will be awarded tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "pas_si",
+      "title": "The si Passive",
+      "description": "si vende, si affitta. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pas_si_vende",
+          "prompt": "for sale",
+          "answer": "si vende",
+          "audio": "si vende",
+          "meaning": "si + verb: is sold",
+          "example": "Si vende appartamento.",
+          "exampleMeaning": "Flat for sale.",
+          "cloze": "[Si] vende appartamento.",
+          "clozeOptions": [
+            "Ci",
+            "Ne"
+          ],
+          "clozeMeaning": "Flat for sale."
+        },
+        {
+          "id": "pas_si_affittano",
+          "prompt": "for rent (plural)",
+          "answer": "si affittano",
+          "audio": "si affittano",
+          "meaning": "plural subject: plural verb",
+          "example": "Si affittano camere.",
+          "exampleMeaning": "Rooms for rent.",
+          "cloze": "Si [affittano] camere.",
+          "clozeOptions": [
+            "affitta",
+            "affittare"
+          ],
+          "clozeMeaning": "Rooms for rent."
+        },
+        {
+          "id": "pas_si_dice",
+          "prompt": "people say; it is said",
+          "answer": "si dice",
+          "audio": "si dice",
+          "example": "Si dice che sia ricco.",
+          "exampleMeaning": "It's said that he's rich.",
+          "cloze": "Si [dice] che sia ricco.",
+          "clozeOptions": [
+            "dicono",
+            "detto"
+          ],
+          "clozeMeaning": "It's said that he's rich."
+        },
+        {
+          "id": "pas_si_mangia",
+          "prompt": "the food is good",
+          "answer": "si mangia bene",
+          "audio": "si mangia bene",
+          "meaning": "si: one, you, people",
+          "example": "In questo ristorante si mangia bene.",
+          "exampleMeaning": "The food is good in this restaurant.",
+          "cloze": "In questo ristorante [si] mangia bene.",
+          "clozeOptions": [
+            "ci",
+            "ne"
+          ],
+          "clozeMeaning": "The food is good in this restaurant."
+        },
+        {
+          "id": "pas_si_e_parlato",
+          "prompt": "it's been talked about",
+          "answer": "se ne è parlato",
+          "audio": "se ne è parlato",
+          "example": "Se ne è parlato molto.",
+          "exampleMeaning": "It's been talked about a lot.",
+          "cloze": "Se ne è [parlato] molto.",
+          "clozeOptions": [
+            "parlata",
+            "parlare"
+          ],
+          "clozeMeaning": "It's been talked about a lot."
+        },
+        {
+          "id": "pas_non_si_puo",
+          "prompt": "you can't; it's not allowed",
+          "answer": "non si può",
+          "audio": "non si può",
+          "example": "Qui non si può fumare.",
+          "exampleMeaning": "You can't smoke here.",
+          "cloze": "Qui non si [può] fumare.",
+          "clozeOptions": [
+            "possono",
+            "potere"
+          ],
+          "clozeMeaning": "You can't smoke here."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,414 @@
+{
+  "id": "reading",
+  "name": "Reading",
+  "concept": "Short texts, read and rebuilt",
+  "description": "Real kinds of text: messages, notices, stories and articles. Read each sentence, then put it back together.",
+  "icon": "scroll",
+  "color": "#264653",
+  "requires": {
+    "sentences": 12
+  },
+  "instructions": {
+    "choice": "What does this sentence mean?",
+    "reverse_choice": "Which sentence says this?",
+    "listen_choice": "Which sentence did you hear?",
+    "speak": "Read the sentence aloud",
+    "word_order": "Put the words in order"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Reader",
+      "label": "Title: Reader"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Bookworm",
+      "label": "Title: Bookworm"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Texts",
+      "label": "Title: Master of Texts"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "read_b1_mail",
+      "title": "An Email",
+      "description": "A message to a friend. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rd_cara_anna",
+          "prompt": "Cara Anna, come stai?",
+          "answer": "Dear Anna, how are you?",
+          "exampleMeaning": "Dear Anna, how are you?",
+          "order": "Cara Anna, come stai?"
+        },
+        {
+          "id": "rd_trasloco",
+          "prompt": "La settimana scorsa abbiamo traslocato.",
+          "answer": "Last week we moved house.",
+          "exampleMeaning": "Last week we moved house.",
+          "order": "La settimana scorsa abbiamo traslocato."
+        },
+        {
+          "id": "rd_casa_grande",
+          "prompt": "La nuova casa è molto più grande.",
+          "answer": "The new house is much bigger.",
+          "exampleMeaning": "The new house is much bigger.",
+          "order": "La nuova casa è molto più grande."
+        },
+        {
+          "id": "rd_vieni",
+          "prompt": "Perché non vieni a trovarci?",
+          "answer": "Why don't you come and visit us?",
+          "exampleMeaning": "Why don't you come and visit us?",
+          "order": "Perché non vieni a trovarci?"
+        },
+        {
+          "id": "rd_contenti",
+          "prompt": "Saremmo molto contenti.",
+          "answer": "We would be very happy.",
+          "exampleMeaning": "We would be very happy.",
+          "order": "Saremmo molto contenti."
+        },
+        {
+          "id": "rd_baci",
+          "prompt": "Un abbraccio, la tua Lucia",
+          "answer": "Hugs, Lucia",
+          "exampleMeaning": "Hugs, Lucia",
+          "order": "Un abbraccio, la tua Lucia"
+        }
+      ]
+    },
+    {
+      "id": "read_b1_story",
+      "title": "A Short Story",
+      "description": "Imperfetto and passato in a story. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "rd_era_sera",
+          "prompt": "Era una sera fredda di gennaio.",
+          "answer": "It was a cold January evening.",
+          "exampleMeaning": "It was a cold January evening.",
+          "order": "Era una sera fredda di gennaio."
+        },
+        {
+          "id": "rd_tornava",
+          "prompt": "Paolo tornava a casa da solo.",
+          "answer": "Paolo was walking home alone.",
+          "exampleMeaning": "Paolo was walking home alone.",
+          "order": "Paolo tornava a casa da solo."
+        },
+        {
+          "id": "rd_rumore",
+          "prompt": "A un tratto ha sentito un rumore.",
+          "answer": "Suddenly he heard a noise.",
+          "exampleMeaning": "Suddenly he heard a noise.",
+          "order": "A un tratto ha sentito un rumore."
+        },
+        {
+          "id": "rd_gattino",
+          "prompt": "Un gattino era seduto davanti alla porta.",
+          "answer": "A kitten was sitting in front of the door.",
+          "exampleMeaning": "A kitten was sitting in front of the door.",
+          "order": "Un gattino era seduto davanti alla porta."
+        },
+        {
+          "id": "rd_portato",
+          "prompt": "Paolo lo ha portato a casa.",
+          "answer": "Paolo took it home.",
+          "exampleMeaning": "Paolo took it home.",
+          "order": "Paolo lo ha portato a casa."
+        },
+        {
+          "id": "rd_amici",
+          "prompt": "Da allora sono migliori amici.",
+          "answer": "Since then they have been best friends.",
+          "exampleMeaning": "Since then they have been best friends.",
+          "order": "Da allora sono migliori amici."
+        }
+      ]
+    },
+    {
+      "id": "read_b2_news",
+      "title": "A News Report",
+      "description": "Le notizie. (B2)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rd_governo",
+          "prompt": "Il governo ha approvato una nuova legge.",
+          "answer": "The government has approved a new law.",
+          "exampleMeaning": "The government has approved a new law.",
+          "order": "Il governo ha approvato una nuova legge."
+        },
+        {
+          "id": "rd_entrera",
+          "prompt": "Entrerà in vigore a gennaio.",
+          "answer": "It will come into force in January.",
+          "exampleMeaning": "It will come into force in January.",
+          "order": "Entrerà in vigore a gennaio."
+        },
+        {
+          "id": "rd_critici",
+          "prompt": "Secondo i critici, la misura è insufficiente.",
+          "answer": "According to critics, the measure is inadequate.",
+          "exampleMeaning": "According to critics, the measure is inadequate.",
+          "order": "Secondo i critici, la misura è insufficiente."
+        },
+        {
+          "id": "rd_ministro",
+          "prompt": "Il ministro ha detto che bisognava agire.",
+          "answer": "The minister said that action was needed.",
+          "exampleMeaning": "The minister said that action was needed.",
+          "order": "Il ministro ha detto che bisognava agire."
+        },
+        {
+          "id": "rd_sondaggio",
+          "prompt": "Secondo un sondaggio, molti sono insoddisfatti.",
+          "answer": "According to a poll, many are dissatisfied.",
+          "exampleMeaning": "According to a poll, many are dissatisfied.",
+          "order": "Secondo un sondaggio, molti sono insoddisfatti."
+        },
+        {
+          "id": "rd_resta",
+          "prompt": "Resta da vedere cosa succederà.",
+          "answer": "It remains to be seen what will happen.",
+          "exampleMeaning": "It remains to be seen what will happen.",
+          "order": "Resta da vedere cosa succederà."
+        }
+      ]
+    },
+    {
+      "id": "read_b2_opinion",
+      "title": "An Opinion Piece",
+      "description": "Un commento. (B2)",
+      "xpPerCard": 20,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rd_smart_working",
+          "prompt": "Sempre più persone lavorano da casa.",
+          "answer": "More and more people work from home.",
+          "exampleMeaning": "More and more people work from home.",
+          "order": "Sempre più persone lavorano da casa."
+        },
+        {
+          "id": "rd_da_un_lato",
+          "prompt": "Da un lato si risparmia tempo.",
+          "answer": "On the one hand you save time.",
+          "exampleMeaning": "On the one hand you save time.",
+          "order": "Da un lato si risparmia tempo."
+        },
+        {
+          "id": "rd_dall_altro",
+          "prompt": "Dall'altro mancano i colleghi.",
+          "answer": "On the other hand you miss your colleagues.",
+          "exampleMeaning": "On the other hand you miss your colleagues.",
+          "order": "Dall'altro mancano i colleghi."
+        },
+        {
+          "id": "rd_secondo_me",
+          "prompt": "Secondo me, la soluzione ideale è mista.",
+          "answer": "In my opinion, the ideal solution is a mix.",
+          "exampleMeaning": "In my opinion, the ideal solution is a mix.",
+          "order": "Secondo me, la soluzione ideale è mista."
+        },
+        {
+          "id": "rd_purche",
+          "prompt": "Funziona, purché ci sia fiducia.",
+          "answer": "It works, as long as there is trust.",
+          "exampleMeaning": "It works, as long as there is trust.",
+          "order": "Funziona, purché ci sia fiducia."
+        },
+        {
+          "id": "rd_decidere",
+          "prompt": "Alla fine ognuno deve decidere da sé.",
+          "answer": "In the end everyone has to decide for themselves.",
+          "exampleMeaning": "In the end everyone has to decide for themselves.",
+          "order": "Alla fine ognuno deve decidere da sé."
+        }
+      ]
+    },
+    {
+      "id": "read_c1_essay",
+      "title": "An Essay",
+      "description": "Argument. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rd_digitale",
+          "prompt": "La digitalizzazione sta cambiando profondamente la società.",
+          "answer": "Digitalisation is profoundly changing society.",
+          "exampleMeaning": "Digitalisation is profoundly changing society.",
+          "order": "La digitalizzazione sta cambiando profondamente la società."
+        },
+        {
+          "id": "rd_opportunita",
+          "prompt": "Offre senza dubbio enormi opportunità.",
+          "answer": "It undoubtedly offers enormous opportunities.",
+          "exampleMeaning": "It undoubtedly offers enormous opportunities.",
+          "order": "Offre senza dubbio enormi opportunità."
+        },
+        {
+          "id": "rd_rischi",
+          "prompt": "Tuttavia, i rischi non vanno sottovalutati.",
+          "answer": "However, the risks must not be underestimated.",
+          "exampleMeaning": "However, the risks must not be underestimated.",
+          "order": "Tuttavia, i rischi non vanno sottovalutati."
+        },
+        {
+          "id": "rd_decisivo",
+          "prompt": "Ciò che conta è come la usiamo.",
+          "answer": "What matters is how we use it.",
+          "exampleMeaning": "What matters is how we use it.",
+          "order": "Ciò che conta è come la usiamo."
+        },
+        {
+          "id": "rd_istruzione",
+          "prompt": "L'istruzione svolge un ruolo fondamentale.",
+          "answer": "Education plays a fundamental role.",
+          "exampleMeaning": "Education plays a fundamental role.",
+          "order": "L'istruzione svolge un ruolo fondamentale."
+        },
+        {
+          "id": "rd_responsabilita",
+          "prompt": "La responsabilità, dunque, è di tutti.",
+          "answer": "The responsibility, therefore, belongs to everyone.",
+          "exampleMeaning": "The responsibility, therefore, belongs to everyone.",
+          "order": "La responsabilità, dunque, è di tutti."
+        }
+      ]
+    },
+    {
+      "id": "read_c1_literary",
+      "title": "A Literary Passage",
+      "description": "Racconto. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rd_nebbia",
+          "prompt": "La nebbia avvolgeva lentamente la valle.",
+          "answer": "The fog slowly wrapped the valley.",
+          "exampleMeaning": "The fog slowly wrapped the valley.",
+          "order": "La nebbia avvolgeva lentamente la valle."
+        },
+        {
+          "id": "rd_passi",
+          "prompt": "Da qualche parte risuonavano dei passi.",
+          "answer": "Somewhere footsteps echoed.",
+          "exampleMeaning": "Somewhere footsteps echoed.",
+          "order": "Da qualche parte risuonavano dei passi."
+        },
+        {
+          "id": "rd_vecchia",
+          "prompt": "La vecchia alzò piano la testa.",
+          "answer": "The old woman slowly raised her head.",
+          "exampleMeaning": "The old woman slowly raised her head.",
+          "order": "La vecchia alzò piano la testa."
+        },
+        {
+          "id": "rd_sapeva",
+          "prompt": "Sapeva che lui sarebbe tornato.",
+          "answer": "She knew he would come back.",
+          "exampleMeaning": "She knew he would come back.",
+          "order": "Sapeva che lui sarebbe tornato."
+        },
+        {
+          "id": "rd_per_anni",
+          "prompt": "Per anni aveva atteso quel momento.",
+          "answer": "For years she had awaited that moment.",
+          "exampleMeaning": "For years she had awaited that moment.",
+          "order": "Per anni aveva atteso quel momento."
+        },
+        {
+          "id": "rd_eppure_c1",
+          "prompt": "Eppure non sorrise.",
+          "answer": "And yet she did not smile.",
+          "exampleMeaning": "And yet she did not smile.",
+          "order": "Eppure non sorrise."
+        }
+      ]
+    }
+  ]
+}

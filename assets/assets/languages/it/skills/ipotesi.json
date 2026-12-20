@@ -1,0 +1,390 @@
+{
+  "id": "ipotesi",
+  "name": "If Clauses",
+  "concept": "se avessi, farei; se avessi saputo, avrei…",
+  "description": "The imperfect and past subjunctive, and the three kinds of if: real, possible and impossible.",
+  "icon": "star",
+  "color": "#B5838D",
+  "requires": {
+    "congiuntivo": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Supposer",
+      "label": "Title: Supposer"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Theorist",
+      "label": "Title: Theorist"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of If",
+      "label": "Title: Master of If"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "ipo_imperfetto",
+      "title": "Imperfect Subjunctive",
+      "description": "se fossi, se avessi. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "ipo_fossi",
+          "prompt": "if I were",
+          "answer": "se fossi",
+          "audio": "se fossi",
+          "meaning": "essere → fossi",
+          "example": "Se fossi ricco, comprerei una barca.",
+          "exampleMeaning": "If I were rich, I'd buy a boat.",
+          "cloze": "Se [fossi] ricco, comprerei una barca.",
+          "clozeOptions": [
+            "sono",
+            "sarei"
+          ],
+          "clozeMeaning": "If I were rich, I'd buy a boat."
+        },
+        {
+          "id": "ipo_avessi",
+          "prompt": "if I had",
+          "answer": "se avessi",
+          "audio": "se avessi",
+          "meaning": "avere → avessi",
+          "example": "Se avessi tempo, verrei.",
+          "exampleMeaning": "If I had time, I'd come.",
+          "cloze": "Se [avessi] tempo, verrei.",
+          "clozeOptions": [
+            "ho",
+            "avrei"
+          ],
+          "clozeMeaning": "If I had time, I'd come."
+        },
+        {
+          "id": "ipo_potessi",
+          "prompt": "if I could",
+          "answer": "se potessi",
+          "audio": "se potessi",
+          "example": "Se potessi, vivrei a Venezia.",
+          "exampleMeaning": "If I could, I'd live in Venice.",
+          "cloze": "Se [potessi], vivrei a Venezia.",
+          "clozeOptions": [
+            "posso",
+            "potrei"
+          ],
+          "clozeMeaning": "If I could, I'd live in Venice."
+        },
+        {
+          "id": "ipo_facesse",
+          "prompt": "if it were (weather)",
+          "answer": "se facesse",
+          "audio": "se facesse",
+          "meaning": "fare → facessi",
+          "example": "Se facesse caldo, andremmo al mare.",
+          "exampleMeaning": "If it were hot, we'd go to the seaside.",
+          "cloze": "Se [facesse] caldo, andremmo al mare.",
+          "clozeOptions": [
+            "fa",
+            "farebbe"
+          ],
+          "clozeMeaning": "If it were hot, we'd go to the seaside."
+        },
+        {
+          "id": "ipo_magari",
+          "prompt": "if only",
+          "answer": "magari",
+          "audio": "magari",
+          "meaning": "magari + imperfect subjunctive",
+          "example": "Magari fosse vero!",
+          "exampleMeaning": "If only it were true!",
+          "cloze": "[Magari] fosse vero!",
+          "clozeOptions": [
+            "Forse",
+            "Mica"
+          ],
+          "clozeMeaning": "If only it were true!"
+        },
+        {
+          "id": "ipo_come_se",
+          "prompt": "as if",
+          "answer": "come se",
+          "audio": "come se",
+          "example": "Parla come se sapesse tutto.",
+          "exampleMeaning": "He talks as if he knew everything.",
+          "cloze": "Parla [come se] sapesse tutto.",
+          "clozeOptions": [
+            "anche se",
+            "perché"
+          ],
+          "clozeMeaning": "He talks as if he knew everything."
+        }
+      ]
+    },
+    {
+      "id": "ipo_passato",
+      "title": "Past Subjunctive",
+      "description": "abbia fatto, avessi fatto. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "ipo_abbia_capito",
+          "prompt": "has understood (subjunctive)",
+          "answer": "abbia capito",
+          "audio": "abbia capito",
+          "meaning": "abbia + participle",
+          "example": "Spero che abbia capito.",
+          "exampleMeaning": "I hope he has understood.",
+          "cloze": "Spero che [abbia] capito.",
+          "clozeOptions": [
+            "ha",
+            "avesse"
+          ],
+          "clozeMeaning": "I hope he has understood."
+        },
+        {
+          "id": "ipo_sia_partita",
+          "prompt": "has left (subjunctive)",
+          "answer": "sia partita",
+          "audio": "sia partita",
+          "example": "Credo che sia già partita.",
+          "exampleMeaning": "I think she has already left.",
+          "cloze": "Credo che [sia] già partita.",
+          "clozeOptions": [
+            "è",
+            "fosse"
+          ],
+          "clozeMeaning": "I think she has already left."
+        },
+        {
+          "id": "ipo_avessi_saputo",
+          "prompt": "if I had known",
+          "answer": "se avessi saputo",
+          "audio": "se avessi saputo",
+          "meaning": "avessi + participle",
+          "example": "Se l'avessi saputo, sarei venuto.",
+          "exampleMeaning": "If I had known, I would have come.",
+          "cloze": "Se l'avessi [saputo], sarei venuto.",
+          "clozeOptions": [
+            "sapevo",
+            "sapessi"
+          ],
+          "clozeMeaning": "If I had known, I would have come."
+        },
+        {
+          "id": "ipo_avrei_fatto",
+          "prompt": "I would have done",
+          "answer": "avrei fatto",
+          "audio": "avrei fatto",
+          "meaning": "conditional past",
+          "example": "Al tuo posto avrei fatto lo stesso.",
+          "exampleMeaning": "In your place I would have done the same.",
+          "cloze": "Al tuo posto [avrei] fatto lo stesso.",
+          "clozeOptions": [
+            "ho",
+            "avessi"
+          ],
+          "clozeMeaning": "In your place I would have done the same."
+        },
+        {
+          "id": "ipo_sarei_venuto",
+          "prompt": "I would have come",
+          "answer": "sarei venuto",
+          "audio": "sarei venuto",
+          "example": "Sarei venuto volentieri.",
+          "exampleMeaning": "I would gladly have come.",
+          "cloze": "[Sarei] venuto volentieri.",
+          "clozeOptions": [
+            "Sono",
+            "Fossi"
+          ],
+          "clozeMeaning": "I would gladly have come."
+        },
+        {
+          "id": "ipo_fosse_stato",
+          "prompt": "had been (subjunctive)",
+          "answer": "fosse stato",
+          "audio": "fosse stato",
+          "example": "Se fosse stato più attento, non sarebbe caduto.",
+          "exampleMeaning": "If he'd been more careful, he wouldn't have fallen.",
+          "cloze": "Se [fosse] stato più attento, non sarebbe caduto.",
+          "clozeOptions": [
+            "era",
+            "sia"
+          ],
+          "clozeMeaning": "If he'd been more careful, he wouldn't have fallen."
+        }
+      ]
+    },
+    {
+      "id": "ipo_concord",
+      "title": "Sequence of Tenses",
+      "description": "pensavo che fosse. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "ipo_pensavo",
+          "prompt": "I thought it was",
+          "answer": "pensavo che fosse",
+          "audio": "pensavo che fosse",
+          "meaning": "past main verb → imperfect subjunctive",
+          "example": "Pensavo che fosse più facile.",
+          "exampleMeaning": "I thought it was easier.",
+          "cloze": "Pensavo che [fosse] più facile.",
+          "clozeOptions": [
+            "sia",
+            "era"
+          ],
+          "clozeMeaning": "I thought it was easier."
+        },
+        {
+          "id": "ipo_volevo_che",
+          "prompt": "I wanted you to come",
+          "answer": "volevo che tu venissi",
+          "audio": "volevo che tu venissi",
+          "example": "Volevo che tu venissi.",
+          "exampleMeaning": "I wanted you to come.",
+          "cloze": "Volevo che tu [venissi].",
+          "clozeOptions": [
+            "venga",
+            "vieni"
+          ],
+          "clozeMeaning": "I wanted you to come."
+        },
+        {
+          "id": "ipo_vorrei_che",
+          "prompt": "I'd like (someone) to",
+          "answer": "vorrei che",
+          "audio": "vorrei che",
+          "meaning": "conditional → imperfect subjunctive",
+          "example": "Vorrei che mi chiamassi.",
+          "exampleMeaning": "I'd like you to call me.",
+          "cloze": "Vorrei che mi [chiamassi].",
+          "clozeOptions": [
+            "chiami",
+            "chiamerai"
+          ],
+          "clozeMeaning": "I'd like you to call me."
+        },
+        {
+          "id": "ipo_sembrava",
+          "prompt": "it seemed that",
+          "answer": "sembrava che",
+          "audio": "sembrava che",
+          "example": "Sembrava che tutto andasse bene.",
+          "exampleMeaning": "It seemed that everything was going well.",
+          "cloze": "Sembrava che tutto [andasse] bene.",
+          "clozeOptions": [
+            "vada",
+            "andava"
+          ],
+          "clozeMeaning": "It seemed that everything was going well."
+        },
+        {
+          "id": "ipo_bisognava",
+          "prompt": "it was necessary that",
+          "answer": "bisognava che",
+          "audio": "bisognava che",
+          "example": "Bisognava che qualcuno parlasse.",
+          "exampleMeaning": "Someone needed to speak.",
+          "cloze": "Bisognava che qualcuno [parlasse].",
+          "clozeOptions": [
+            "parli",
+            "parlava"
+          ],
+          "clozeMeaning": "Someone needed to speak."
+        },
+        {
+          "id": "ipo_nonostante",
+          "prompt": "despite; even though",
+          "answer": "nonostante",
+          "audio": "nonostante",
+          "meaning": "nonostante + subjunctive",
+          "example": "Nonostante piovesse, siamo usciti.",
+          "exampleMeaning": "Even though it was raining, we went out.",
+          "cloze": "[Nonostante] piovesse, siamo usciti.",
+          "clozeOptions": [
+            "Perché",
+            "Quindi"
+          ],
+          "clozeMeaning": "Even though it was raining, we went out."
+        }
+      ]
+    }
+  ]
+}

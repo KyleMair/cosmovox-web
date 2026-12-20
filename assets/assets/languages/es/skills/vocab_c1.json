@@ -1,0 +1,528 @@
+{
+  "id": "vocab_c1",
+  "name": "Advanced Vocabulary",
+  "concept": "Abstract and expressive words (C1)",
+  "description": "The words of essays, debates and sharp conversation: el matiz, conllevar, ineludible, dar en el clavo.",
+  "icon": "book",
+  "color": "#355070",
+  "requires": {
+    "vocab_b2": 15
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Erudite",
+      "label": "Title: Erudite"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Polyglot",
+      "label": "Title: Polyglot"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Lexicon",
+      "label": "Title: Master of the Lexicon"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c1v_nouns",
+      "title": "Abstract Nouns",
+      "description": "El ámbito, el matiz, el auge. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "c1v_ambito",
+          "prompt": "el ámbito",
+          "answer": "the field; the sphere"
+        },
+        {
+          "id": "c1v_matiz",
+          "prompt": "el matiz",
+          "answer": "the nuance"
+        },
+        {
+          "id": "c1v_auge",
+          "prompt": "el auge",
+          "answer": "the boom; the rise"
+        },
+        {
+          "id": "c1v_desafio",
+          "prompt": "el desafío",
+          "answer": "the challenge"
+        },
+        {
+          "id": "c1v_brecha",
+          "prompt": "la brecha",
+          "answer": "the gap (e.g. wage gap)"
+        },
+        {
+          "id": "c1v_rendimiento",
+          "prompt": "el rendimiento",
+          "answer": "performance; output"
+        },
+        {
+          "id": "c1v_trayectoria",
+          "prompt": "la trayectoria",
+          "answer": "the career path; the track record"
+        },
+        {
+          "id": "c1v_alcance",
+          "prompt": "el alcance",
+          "answer": "the scope; the reach"
+        },
+        {
+          "id": "c1v_planteamiento",
+          "prompt": "el planteamiento",
+          "answer": "the approach"
+        },
+        {
+          "id": "c1v_indole",
+          "prompt": "la índole",
+          "answer": "the nature; the kind"
+        }
+      ]
+    },
+    {
+      "id": "c1v_verbs",
+      "title": "Precise Verbs",
+      "description": "Conllevar, fomentar, paliar. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "c1v_conllevar",
+          "prompt": "conllevar",
+          "answer": "to entail"
+        },
+        {
+          "id": "c1v_fomentar",
+          "prompt": "fomentar",
+          "answer": "to encourage; to promote"
+        },
+        {
+          "id": "c1v_paliar",
+          "prompt": "paliar",
+          "answer": "to alleviate"
+        },
+        {
+          "id": "c1v_abarcar",
+          "prompt": "abarcar",
+          "answer": "to cover; to span"
+        },
+        {
+          "id": "c1v_desempenar",
+          "prompt": "desempeñar",
+          "answer": "to perform (a role)"
+        },
+        {
+          "id": "c1v_agravar",
+          "prompt": "agravar",
+          "answer": "to worsen"
+        },
+        {
+          "id": "c1v_suponer",
+          "prompt": "suponer",
+          "answer": "to mean; to involve",
+          "meaning": "also to suppose"
+        },
+        {
+          "id": "c1v_sobrellevar",
+          "prompt": "sobrellevar",
+          "answer": "to bear; to cope with"
+        },
+        {
+          "id": "c1v_atenuar",
+          "prompt": "atenuar",
+          "answer": "to soften; to lessen"
+        },
+        {
+          "id": "c1v_vislumbrar",
+          "prompt": "vislumbrar",
+          "answer": "to glimpse"
+        }
+      ]
+    },
+    {
+      "id": "c1v_adjectives",
+      "title": "Sharp Adjectives",
+      "description": "Ineludible, contundente, efímero. (C1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "c1v_ineludible",
+          "prompt": "ineludible",
+          "answer": "unavoidable"
+        },
+        {
+          "id": "c1v_imprescindible",
+          "prompt": "imprescindible",
+          "answer": "essential"
+        },
+        {
+          "id": "c1v_contundente",
+          "prompt": "contundente",
+          "answer": "forceful; convincing"
+        },
+        {
+          "id": "c1v_polemico",
+          "prompt": "polémico",
+          "answer": "controversial"
+        },
+        {
+          "id": "c1v_sesgado",
+          "prompt": "sesgado",
+          "answer": "biased"
+        },
+        {
+          "id": "c1v_verosimil",
+          "prompt": "verosímil",
+          "answer": "plausible"
+        },
+        {
+          "id": "c1v_efimero",
+          "prompt": "efímero",
+          "answer": "fleeting"
+        },
+        {
+          "id": "c1v_idoneo",
+          "prompt": "idóneo",
+          "answer": "ideal; suitable"
+        },
+        {
+          "id": "c1v_minucioso",
+          "prompt": "minucioso",
+          "answer": "meticulous"
+        },
+        {
+          "id": "c1v_escueto",
+          "prompt": "escueto",
+          "answer": "brief; to the point"
+        }
+      ]
+    },
+    {
+      "id": "c1v_idioms",
+      "title": "Expressive Idioms",
+      "description": "Dar en el clavo, ir al grano. (C1)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "c1v_clavo",
+          "prompt": "dar en el clavo",
+          "answer": "to hit the nail on the head"
+        },
+        {
+          "id": "c1v_grano",
+          "prompt": "ir al grano",
+          "answer": "to get to the point"
+        },
+        {
+          "id": "c1v_pelos",
+          "prompt": "no tener pelos en la lengua",
+          "answer": "to speak your mind"
+        },
+        {
+          "id": "c1v_duras_penas",
+          "prompt": "a duras penas",
+          "answer": "barely; with great difficulty"
+        },
+        {
+          "id": "c1v_regañadientes",
+          "prompt": "a regañadientes",
+          "answer": "reluctantly"
+        },
+        {
+          "id": "c1v_tres_pies",
+          "prompt": "buscarle tres pies al gato",
+          "answer": "to overcomplicate things"
+        },
+        {
+          "id": "c1v_salirse",
+          "prompt": "salirse con la suya",
+          "answer": "to get your own way"
+        },
+        {
+          "id": "c1v_narices",
+          "prompt": "estar hasta las narices",
+          "answer": "to be fed up"
+        },
+        {
+          "id": "c1v_ton_son",
+          "prompt": "sin ton ni son",
+          "answer": "for no reason at all"
+        },
+        {
+          "id": "c1v_buenas_primeras",
+          "prompt": "de buenas a primeras",
+          "answer": "all of a sudden"
+        }
+      ]
+    },
+    {
+      "id": "c1v_society",
+      "title": "Law and Politics",
+      "description": "La ley, la reforma, el escaño. (C1)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "c1v_reforma",
+          "prompt": "la reforma",
+          "answer": "the reform"
+        },
+        {
+          "id": "c1v_escano",
+          "prompt": "el escaño",
+          "answer": "the seat (in parliament)"
+        },
+        {
+          "id": "c1v_juicio",
+          "prompt": "el juicio",
+          "answer": "the trial"
+        },
+        {
+          "id": "c1v_fiscal",
+          "prompt": "el fiscal",
+          "answer": "the prosecutor"
+        },
+        {
+          "id": "c1v_sentencia",
+          "prompt": "la sentencia",
+          "answer": "the ruling; the sentence"
+        },
+        {
+          "id": "c1v_derogar",
+          "prompt": "derogar",
+          "answer": "to repeal"
+        },
+        {
+          "id": "c1v_promulgar",
+          "prompt": "promulgar",
+          "answer": "to enact"
+        },
+        {
+          "id": "c1v_coalicion",
+          "prompt": "la coalición",
+          "answer": "the coalition"
+        },
+        {
+          "id": "c1v_comicios",
+          "prompt": "los comicios",
+          "answer": "the elections (formal)"
+        },
+        {
+          "id": "c1v_soberania",
+          "prompt": "la soberanía",
+          "answer": "sovereignty"
+        }
+      ]
+    },
+    {
+      "id": "c1v_feelings",
+      "title": "Shades of Feeling",
+      "description": "Añoranza, desasosiego, alivio. (C1)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "c1v_anoranza",
+          "prompt": "la añoranza",
+          "answer": "longing; nostalgia"
+        },
+        {
+          "id": "c1v_desasosiego",
+          "prompt": "el desasosiego",
+          "answer": "unease"
+        },
+        {
+          "id": "c1v_alivio",
+          "prompt": "el alivio",
+          "answer": "relief"
+        },
+        {
+          "id": "c1v_rencor",
+          "prompt": "el rencor",
+          "answer": "resentment"
+        },
+        {
+          "id": "c1v_desengano",
+          "prompt": "el desengaño",
+          "answer": "disillusionment"
+        },
+        {
+          "id": "c1v_entusiasmo",
+          "prompt": "el entusiasmo",
+          "answer": "enthusiasm"
+        },
+        {
+          "id": "c1v_verguenza_ajena",
+          "prompt": "la vergüenza ajena",
+          "answer": "second-hand embarrassment"
+        },
+        {
+          "id": "c1v_ilusion",
+          "prompt": "la ilusión",
+          "answer": "excitement; hope",
+          "meaning": "rarely an illusion"
+        },
+        {
+          "id": "c1v_agobio",
+          "prompt": "el agobio",
+          "answer": "the feeling of being overwhelmed"
+        },
+        {
+          "id": "c1v_desidia",
+          "prompt": "la desidia",
+          "answer": "apathy; neglect"
+        }
+      ]
+    },
+    {
+      "id": "c1v_collocations",
+      "title": "Collocations",
+      "description": "Cobrar fuerza, sacar a relucir. (C1)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "c1v_cobrar_fuerza",
+          "prompt": "cobrar fuerza",
+          "answer": "to gain momentum"
+        },
+        {
+          "id": "c1v_sacar_relucir",
+          "prompt": "sacar a relucir",
+          "answer": "to bring up (a topic)"
+        },
+        {
+          "id": "c1v_dar_conocer",
+          "prompt": "dar a conocer",
+          "answer": "to make known"
+        },
+        {
+          "id": "c1v_poner_duda",
+          "prompt": "poner en duda",
+          "answer": "to call into question"
+        },
+        {
+          "id": "c1v_salir_paso",
+          "prompt": "salir del paso",
+          "answer": "to get by; to muddle through"
+        },
+        {
+          "id": "c1v_quedar_claro",
+          "prompt": "dejar claro",
+          "answer": "to make clear"
+        },
+        {
+          "id": "c1v_echar_culpa",
+          "prompt": "echar la culpa",
+          "answer": "to blame"
+        },
+        {
+          "id": "c1v_hacer_frente",
+          "prompt": "hacer frente a",
+          "answer": "to face up to"
+        },
+        {
+          "id": "c1v_sacar_provecho",
+          "prompt": "sacar provecho de",
+          "answer": "to benefit from"
+        },
+        {
+          "id": "c1v_tomar_medidas",
+          "prompt": "tomar medidas",
+          "answer": "to take measures"
+        }
+      ]
+    }
+  ]
+}

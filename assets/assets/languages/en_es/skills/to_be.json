@@ -1,0 +1,541 @@
+{
+  "id": "to_be",
+  "name": "To be",
+  "concept": "Ser y estar en un solo verbo",
+  "description": "Am, is, are: un verbo para ser y estar. Y algunas cosas que en español se dicen con tener.",
+  "icon": "verb",
+  "color": "#5BC0EB",
+  "requires": {
+    "lexicon": 10
+  },
+  "instructions": {
+    "choice": "¿Qué significa?",
+    "reverse_choice": "¿Qué frase en inglés corresponde?",
+    "typed": "Escríbelo en inglés",
+    "listen_choice": "¿Qué escuchaste?",
+    "speak": "Lee el ejemplo en voz alta",
+    "gap_fill": "Elige la forma correcta"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "Primer golpe: 25 fragmentos"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 fragmentos"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Ser o estar",
+      "label": "Título: Ser o estar"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 fragmentos"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 fragmentos"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Guardián del ser",
+      "label": "Título: Guardián del ser"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 fragmentos"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Maestro de to be",
+      "label": "Título: Maestro de to be"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "be_forms",
+      "title": "I am, you are, she is",
+      "description": "Las formas de to be. (A1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "be_i_am",
+          "prompt": "yo soy / estoy",
+          "answer": "I am",
+          "audio": "I am",
+          "accept": [
+            "I'm",
+            "im"
+          ],
+          "meaning": "contracción: I'm",
+          "example": "I'm a student.",
+          "exampleMeaning": "Soy estudiante.",
+          "cloze": "[I'm] a student.",
+          "clozeOptions": [
+            "I is",
+            "I are"
+          ],
+          "clozeMeaning": "Soy estudiante."
+        },
+        {
+          "id": "be_you_are",
+          "prompt": "tú eres / estás",
+          "answer": "you are",
+          "audio": "you are",
+          "accept": [
+            "you're",
+            "youre"
+          ],
+          "meaning": "contracción: you're",
+          "example": "You're very kind.",
+          "exampleMeaning": "Eres muy amable.",
+          "cloze": "[You're] very kind.",
+          "clozeOptions": [
+            "You's",
+            "You'm"
+          ],
+          "clozeMeaning": "Eres muy amable."
+        },
+        {
+          "id": "be_she_is",
+          "prompt": "ella es / está",
+          "answer": "she is",
+          "audio": "she is",
+          "accept": [
+            "she's",
+            "shes"
+          ],
+          "meaning": "contracción: she's",
+          "example": "She's from Peru.",
+          "exampleMeaning": "Es de Perú.",
+          "cloze": "[She's] from Peru.",
+          "clozeOptions": [
+            "She're",
+            "She'm"
+          ],
+          "clozeMeaning": "Es de Perú."
+        },
+        {
+          "id": "be_it_is",
+          "prompt": "es / está (una cosa)",
+          "answer": "it is",
+          "audio": "it is",
+          "accept": [
+            "it's",
+            "its"
+          ],
+          "meaning": "it para cosas y animales; nunca se omite",
+          "example": "It's cold today.",
+          "exampleMeaning": "Hace frío hoy.",
+          "cloze": "[It's] cold today.",
+          "clozeOptions": [
+            "Is",
+            "It're"
+          ],
+          "clozeMeaning": "Hace frío hoy."
+        },
+        {
+          "id": "be_we_are",
+          "prompt": "nosotros somos / estamos",
+          "answer": "we are",
+          "audio": "we are",
+          "accept": [
+            "we're",
+            "were"
+          ],
+          "meaning": "contracción: we're",
+          "example": "We're at home.",
+          "exampleMeaning": "Estamos en casa.",
+          "cloze": "[We're] at home.",
+          "clozeOptions": [
+            "We's",
+            "We'm"
+          ],
+          "clozeMeaning": "Estamos en casa."
+        },
+        {
+          "id": "be_they_are",
+          "prompt": "ellos son / están",
+          "answer": "they are",
+          "audio": "they are",
+          "accept": [
+            "they're",
+            "theyre"
+          ],
+          "meaning": "contracción: they're",
+          "example": "They're tired.",
+          "exampleMeaning": "Están cansados.",
+          "cloze": "[They're] tired.",
+          "clozeOptions": [
+            "They's",
+            "They'm"
+          ],
+          "clozeMeaning": "Están cansados."
+        }
+      ]
+    },
+    {
+      "id": "be_negative",
+      "title": "No y preguntas",
+      "description": "I'm not, isn't, aren't, Are you...? (A1)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "be_im_not",
+          "prompt": "no soy / no estoy",
+          "answer": "I'm not",
+          "audio": "I'm not",
+          "accept": [
+            "i am not",
+            "im not"
+          ],
+          "meaning": "nunca \"I amn't\"",
+          "example": "I'm not hungry.",
+          "exampleMeaning": "No tengo hambre.",
+          "cloze": "[I'm not] hungry.",
+          "clozeOptions": [
+            "I amn't",
+            "I no"
+          ],
+          "clozeMeaning": "No tengo hambre."
+        },
+        {
+          "id": "be_isnt",
+          "prompt": "no es / no está",
+          "answer": "isn't",
+          "audio": "isn't",
+          "accept": [
+            "is not",
+            "isnt"
+          ],
+          "meaning": "is not",
+          "example": "It isn't far.",
+          "exampleMeaning": "No está lejos.",
+          "cloze": "It [isn't] far.",
+          "clozeOptions": [
+            "aren't",
+            "no is"
+          ],
+          "clozeMeaning": "No está lejos."
+        },
+        {
+          "id": "be_arent",
+          "prompt": "no son / no están",
+          "answer": "aren't",
+          "audio": "aren't",
+          "accept": [
+            "are not",
+            "arent"
+          ],
+          "meaning": "are not",
+          "example": "They aren't here.",
+          "exampleMeaning": "No están aquí.",
+          "cloze": "They [aren't] here.",
+          "clozeOptions": [
+            "isn't",
+            "no are"
+          ],
+          "clozeMeaning": "No están aquí."
+        },
+        {
+          "id": "be_are_you",
+          "prompt": "¿estás...? / ¿eres...?",
+          "answer": "are you",
+          "audio": "are you",
+          "meaning": "la pregunta invierte el orden: Are you...?",
+          "example": "Are you OK?",
+          "exampleMeaning": "¿Estás bien?",
+          "cloze": "[Are] you OK?",
+          "clozeOptions": [
+            "Is",
+            "Do"
+          ],
+          "clozeMeaning": "¿Estás bien?"
+        },
+        {
+          "id": "be_is_it",
+          "prompt": "¿es...? / ¿está...?",
+          "answer": "is it",
+          "audio": "is it",
+          "example": "Is it expensive?",
+          "exampleMeaning": "¿Es caro?",
+          "cloze": "[Is] it expensive?",
+          "clozeOptions": [
+            "Are",
+            "Does"
+          ],
+          "clozeMeaning": "¿Es caro?"
+        },
+        {
+          "id": "be_where_is",
+          "prompt": "¿dónde está...?",
+          "answer": "where is",
+          "audio": "where is",
+          "meaning": "contracción: where's",
+          "example": "Where is the station?",
+          "exampleMeaning": "¿Dónde está la estación?",
+          "cloze": "Where [is] the station?",
+          "clozeOptions": [
+            "are",
+            "does"
+          ],
+          "clozeMeaning": "¿Dónde está la estación?"
+        }
+      ]
+    },
+    {
+      "id": "be_tener",
+      "title": "Lo que en español es tener",
+      "description": "I'm hungry, I'm 20, I'm cold. (A1)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "be_hungry",
+          "prompt": "tengo hambre",
+          "answer": "I'm hungry",
+          "audio": "I'm hungry",
+          "accept": [
+            "i am hungry",
+            "im hungry"
+          ],
+          "meaning": "hambre, sed, frío y calor van con to be",
+          "example": "I'm hungry. Let's eat!",
+          "exampleMeaning": "Tengo hambre. ¡Comamos!",
+          "cloze": "I'm [hungry]. Let's eat!",
+          "clozeOptions": [
+            "hunger",
+            "have hungry"
+          ],
+          "clozeMeaning": "Tengo hambre. ¡Comamos!"
+        },
+        {
+          "id": "be_thirsty",
+          "prompt": "tengo sed",
+          "answer": "I'm thirsty",
+          "audio": "I'm thirsty",
+          "accept": [
+            "i am thirsty",
+            "im thirsty"
+          ],
+          "example": "I'm thirsty. Is there water?",
+          "exampleMeaning": "Tengo sed. ¿Hay agua?",
+          "cloze": "[I'm] thirsty.",
+          "clozeOptions": [
+            "I have",
+            "I"
+          ],
+          "clozeMeaning": "Tengo sed. ¿Hay agua?"
+        },
+        {
+          "id": "be_cold",
+          "prompt": "tengo frío",
+          "answer": "I'm cold",
+          "audio": "I'm cold",
+          "accept": [
+            "i am cold",
+            "im cold"
+          ],
+          "example": "I'm cold. Close the window.",
+          "exampleMeaning": "Tengo frío. Cierra la ventana.",
+          "cloze": "[I'm] cold.",
+          "clozeOptions": [
+            "I have",
+            "I"
+          ],
+          "clozeMeaning": "Tengo frío. Cierra la ventana."
+        },
+        {
+          "id": "be_age",
+          "prompt": "tengo veinte años",
+          "answer": "I'm twenty",
+          "audio": "I'm twenty",
+          "accept": [
+            "i am twenty",
+            "im twenty",
+            "I'm 20",
+            "i am 20",
+            "i'm twenty years old",
+            "i am twenty years old"
+          ],
+          "meaning": "la edad va con to be: I am twenty (years old)",
+          "example": "I'm twenty years old.",
+          "exampleMeaning": "Tengo veinte años.",
+          "cloze": "I [am] twenty years old.",
+          "clozeOptions": [
+            "have",
+            "has"
+          ],
+          "clozeMeaning": "Tengo veinte años."
+        },
+        {
+          "id": "be_right",
+          "prompt": "tienes razón",
+          "answer": "you're right",
+          "audio": "you're right",
+          "accept": [
+            "you are right",
+            "youre right"
+          ],
+          "example": "You're right, sorry.",
+          "exampleMeaning": "Tienes razón, perdón.",
+          "cloze": "You [are] right.",
+          "clozeOptions": [
+            "have",
+            "has"
+          ],
+          "clozeMeaning": "Tienes razón, perdón."
+        },
+        {
+          "id": "be_afraid",
+          "prompt": "tengo miedo",
+          "answer": "I'm afraid",
+          "audio": "I'm afraid",
+          "accept": [
+            "i am afraid",
+            "im afraid"
+          ],
+          "example": "I'm afraid of dogs.",
+          "exampleMeaning": "Tengo miedo de los perros.",
+          "cloze": "I'm [afraid] of dogs.",
+          "clozeOptions": [
+            "fear",
+            "scare"
+          ],
+          "clozeMeaning": "Tengo miedo de los perros."
+        }
+      ]
+    },
+    {
+      "id": "be_there",
+      "title": "There is, there are",
+      "description": "Hay, en singular y en plural. (A1)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "be_there_is",
+          "prompt": "hay (uno)",
+          "answer": "there is",
+          "audio": "there is",
+          "meaning": "contracción: there's",
+          "example": "There is a bank near here.",
+          "exampleMeaning": "Hay un banco cerca.",
+          "cloze": "There [is] a bank near here.",
+          "clozeOptions": [
+            "are",
+            "have"
+          ],
+          "clozeMeaning": "Hay un banco cerca."
+        },
+        {
+          "id": "be_there_are",
+          "prompt": "hay (varios)",
+          "answer": "there are",
+          "audio": "there are",
+          "example": "There are two cafés.",
+          "exampleMeaning": "Hay dos cafés.",
+          "cloze": "There [are] two cafés.",
+          "clozeOptions": [
+            "is",
+            "have"
+          ],
+          "clozeMeaning": "Hay dos cafés."
+        },
+        {
+          "id": "be_is_there",
+          "prompt": "¿hay...?",
+          "answer": "is there",
+          "audio": "is there",
+          "example": "Is there a pharmacy?",
+          "exampleMeaning": "¿Hay una farmacia?",
+          "cloze": "[Is] there a pharmacy?",
+          "clozeOptions": [
+            "Are",
+            "Have"
+          ],
+          "clozeMeaning": "¿Hay una farmacia?"
+        },
+        {
+          "id": "be_there_isnt",
+          "prompt": "no hay",
+          "answer": "there isn't",
+          "audio": "there isn't",
+          "example": "There isn't any milk.",
+          "exampleMeaning": "No hay leche.",
+          "cloze": "There [isn't] any milk.",
+          "clozeOptions": [
+            "aren't",
+            "no"
+          ],
+          "clozeMeaning": "No hay leche."
+        },
+        {
+          "id": "be_there_was",
+          "prompt": "había (uno)",
+          "answer": "there was",
+          "audio": "there was",
+          "example": "There was a problem.",
+          "exampleMeaning": "Hubo un problema.",
+          "cloze": "There [was] a problem.",
+          "clozeOptions": [
+            "were",
+            "is"
+          ],
+          "clozeMeaning": "Hubo un problema."
+        }
+      ]
+    }
+  ]
+}

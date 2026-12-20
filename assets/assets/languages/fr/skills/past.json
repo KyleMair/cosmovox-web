@@ -1,0 +1,323 @@
+{
+  "id": "past",
+  "name": "Passé Composé",
+  "concept": "Talking about the past",
+  "description": "The everyday past: avoir or être plus a past participle. J'ai mangé, I ate. Verbs of movement like aller use être: je suis allé.",
+  "icon": "verb",
+  "color": "#C9628A",
+  "requires": {
+    "irregular": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which French matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it in French",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Time Traveler",
+      "label": "Title: Time Traveler"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Chronicler",
+      "label": "Title: Chronicler"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Past",
+      "label": "Title: Master of the Past"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "past_avoir",
+      "title": "With Avoir",
+      "description": "j'ai mangé, j'ai fait, j'ai vu. (A2)",
+      "xpPerCard": 17,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "past_j_ai_mange",
+          "prompt": "I ate; I have eaten",
+          "answer": "j'ai mangé",
+          "audio": "j'ai mangé",
+          "meaning": "-er verbs: -é",
+          "example": "J'ai mangé une crêpe.",
+          "exampleMeaning": "I ate a crêpe.",
+          "cloze": "J'ai [mangé] une crêpe.",
+          "clozeOptions": [
+            "mange",
+            "manger"
+          ],
+          "clozeMeaning": "I ate a crêpe."
+        },
+        {
+          "id": "past_tu_as_parle",
+          "prompt": "you spoke",
+          "answer": "tu as parlé",
+          "audio": "tu as parlé",
+          "example": "Tu as parlé au prof ?",
+          "exampleMeaning": "Did you talk to the teacher?",
+          "cloze": "Tu as [parlé] au prof ?",
+          "clozeOptions": [
+            "parles",
+            "parler"
+          ],
+          "clozeMeaning": "Did you talk to the teacher?"
+        },
+        {
+          "id": "past_j_ai_fait",
+          "prompt": "I did; I made",
+          "answer": "j'ai fait",
+          "audio": "j'ai fait",
+          "meaning": "irregular: fait",
+          "example": "J'ai fait un gâteau.",
+          "exampleMeaning": "I made a cake.",
+          "cloze": "J'ai [fait] un gâteau.",
+          "clozeOptions": [
+            "fais",
+            "faire"
+          ],
+          "clozeMeaning": "I made a cake."
+        },
+        {
+          "id": "past_j_ai_vu",
+          "prompt": "I saw",
+          "answer": "j'ai vu",
+          "audio": "j'ai vu",
+          "meaning": "voir → vu",
+          "example": "J'ai vu un bon film.",
+          "exampleMeaning": "I saw a good film.",
+          "cloze": "J'ai [vu] un bon film.",
+          "clozeOptions": [
+            "vois",
+            "voir"
+          ],
+          "clozeMeaning": "I saw a good film."
+        },
+        {
+          "id": "past_j_ai_pris",
+          "prompt": "I took",
+          "answer": "j'ai pris",
+          "audio": "j'ai pris",
+          "meaning": "prendre → pris",
+          "example": "J'ai pris le train.",
+          "exampleMeaning": "I took the train.",
+          "cloze": "J'ai [pris] le train.",
+          "clozeOptions": [
+            "prends",
+            "prendre"
+          ],
+          "clozeMeaning": "I took the train."
+        },
+        {
+          "id": "past_j_ai_eu",
+          "prompt": "I had",
+          "answer": "j'ai eu",
+          "audio": "j'ai eu",
+          "meaning": "avoir → eu, said like \"u\"",
+          "example": "J'ai eu de la chance.",
+          "exampleMeaning": "I was lucky.",
+          "cloze": "J'ai [eu] de la chance.",
+          "clozeOptions": [
+            "ai",
+            "avoir"
+          ],
+          "clozeMeaning": "I was lucky."
+        },
+        {
+          "id": "past_je_n_ai_pas",
+          "prompt": "I haven't finished",
+          "answer": "je n'ai pas fini",
+          "audio": "je n'ai pas fini",
+          "meaning": "ne… pas wraps avoir",
+          "example": "Je n'ai pas fini mon livre.",
+          "exampleMeaning": "I haven't finished my book.",
+          "cloze": "Je n'ai pas [fini] mon livre.",
+          "clozeOptions": [
+            "finis",
+            "finir"
+          ],
+          "clozeMeaning": "I haven't finished my book."
+        }
+      ]
+    },
+    {
+      "id": "past_etre",
+      "title": "With Être",
+      "description": "je suis allé, elle est partie. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "past_je_suis_alle",
+          "prompt": "I went",
+          "answer": "je suis allé",
+          "audio": "je suis allé",
+          "accept": [
+            "je suis allée"
+          ],
+          "meaning": "aller uses être; add -e if you are a woman: allée",
+          "example": "Je suis allé à Paris.",
+          "exampleMeaning": "I went to Paris.",
+          "cloze": "Je suis [allé] à Paris.",
+          "clozeOptions": [
+            "aller",
+            "va"
+          ],
+          "clozeMeaning": "I went to Paris."
+        },
+        {
+          "id": "past_elle_est_partie",
+          "prompt": "she left",
+          "answer": "elle est partie",
+          "audio": "elle est partie",
+          "meaning": "with être the participle agrees: partie",
+          "example": "Elle est partie hier.",
+          "exampleMeaning": "She left yesterday.",
+          "cloze": "Elle est [partie] hier.",
+          "clozeOptions": [
+            "parti",
+            "partir"
+          ],
+          "clozeMeaning": "She left yesterday."
+        },
+        {
+          "id": "past_il_est_venu",
+          "prompt": "he came",
+          "answer": "il est venu",
+          "audio": "il est venu",
+          "meaning": "venir → venu",
+          "example": "Il est venu avec sa sœur.",
+          "exampleMeaning": "He came with his sister.",
+          "cloze": "Il est [venu] avec sa sœur.",
+          "clozeOptions": [
+            "vient",
+            "venue"
+          ],
+          "clozeMeaning": "He came with his sister."
+        },
+        {
+          "id": "past_nous_sommes_arrives",
+          "prompt": "we arrived",
+          "answer": "nous sommes arrivés",
+          "audio": "nous sommes arrivés",
+          "example": "Nous sommes arrivés à midi.",
+          "exampleMeaning": "We arrived at noon.",
+          "cloze": "Nous sommes [arrivés] à midi.",
+          "clozeOptions": [
+            "arrivé",
+            "arrivons"
+          ],
+          "clozeMeaning": "We arrived at noon."
+        },
+        {
+          "id": "past_ils_sont_restes",
+          "prompt": "they stayed",
+          "answer": "ils sont restés",
+          "audio": "ils sont restés",
+          "meaning": "rester: to stay, not to rest",
+          "example": "Ils sont restés à la maison.",
+          "exampleMeaning": "They stayed home.",
+          "cloze": "Ils sont [restés] à la maison.",
+          "clozeOptions": [
+            "resté",
+            "restent"
+          ],
+          "clozeMeaning": "They stayed home."
+        },
+        {
+          "id": "past_je_suis_ne",
+          "prompt": "I was born",
+          "answer": "je suis né",
+          "audio": "je suis né",
+          "accept": [
+            "je suis née"
+          ],
+          "meaning": "née for a woman",
+          "example": "Je suis né en 2001.",
+          "exampleMeaning": "I was born in 2001.",
+          "cloze": "Je suis [né] en 2001.",
+          "clozeOptions": [
+            "nais",
+            "naître"
+          ],
+          "clozeMeaning": "I was born in 2001."
+        },
+        {
+          "id": "past_tu_es_tombe",
+          "prompt": "you fell",
+          "answer": "tu es tombé",
+          "audio": "tu es tombé",
+          "example": "Tu es tombé dans la rue ?",
+          "exampleMeaning": "Did you fall in the street?",
+          "cloze": "Tu es [tombé] dans la rue ?",
+          "clozeOptions": [
+            "tombes",
+            "tomber"
+          ],
+          "clozeMeaning": "Did you fall in the street?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "id": "remoto",
+  "name": "Literary Past and Reports",
+  "concept": "passato remoto, discorso indiretto",
+  "description": "Books and history use the passato remoto: nacque, fu, ebbe. And reported speech shifts the tenses back.",
+  "icon": "scroll",
+  "color": "#BC6C25",
+  "requires": {
+    "imperfetto": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Narrator",
+      "label": "Title: Narrator"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Historian",
+      "label": "Title: Historian"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Stories",
+      "label": "Title: Master of Stories"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "rem_forms",
+      "title": "Passato Remoto",
+      "description": "fu, ebbe, nacque. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "rem_fu",
+          "prompt": "was (literary)",
+          "answer": "fu",
+          "audio": "fu",
+          "meaning": "essere → fu",
+          "example": "Fu un periodo difficile.",
+          "exampleMeaning": "It was a difficult period.",
+          "cloze": "[Fu] un periodo difficile.",
+          "clozeOptions": [
+            "È stato",
+            "Era"
+          ],
+          "clozeMeaning": "It was a difficult period."
+        },
+        {
+          "id": "rem_ebbe",
+          "prompt": "had (literary)",
+          "answer": "ebbe",
+          "audio": "ebbe",
+          "meaning": "avere → ebbe",
+          "example": "Ebbe tre figli.",
+          "exampleMeaning": "He had three children.",
+          "cloze": "[Ebbe] tre figli.",
+          "clozeOptions": [
+            "Ha avuto",
+            "Aveva"
+          ],
+          "clozeMeaning": "He had three children."
+        },
+        {
+          "id": "rem_nacque",
+          "prompt": "was born (literary)",
+          "answer": "nacque",
+          "audio": "nacque",
+          "meaning": "nascere → nacque",
+          "example": "Dante nacque a Firenze nel 1265.",
+          "exampleMeaning": "Dante was born in Florence in 1265.",
+          "cloze": "Dante [nacque] a Firenze nel 1265.",
+          "clozeOptions": [
+            "nasceva",
+            "è nato"
+          ],
+          "clozeMeaning": "Dante was born in Florence in 1265."
+        },
+        {
+          "id": "rem_parlo",
+          "prompt": "spoke (literary)",
+          "answer": "parlò",
+          "audio": "parlò",
+          "meaning": "-are → -ò",
+          "example": "Il re parlò al popolo.",
+          "exampleMeaning": "The king spoke to the people.",
+          "cloze": "Il re [parlò] al popolo.",
+          "clozeOptions": [
+            "parlava",
+            "parla"
+          ],
+          "clozeMeaning": "The king spoke to the people."
+        },
+        {
+          "id": "rem_disse",
+          "prompt": "said (literary)",
+          "answer": "disse",
+          "audio": "disse",
+          "meaning": "dire → disse",
+          "example": "«Basta!», disse.",
+          "exampleMeaning": "\"Enough!\" he said.",
+          "cloze": "«Basta!», [disse].",
+          "clozeOptions": [
+            "diceva",
+            "dice"
+          ],
+          "clozeMeaning": "\"Enough!\" he said."
+        },
+        {
+          "id": "rem_vennero",
+          "prompt": "came (literary, they)",
+          "answer": "vennero",
+          "audio": "vennero",
+          "meaning": "venire → vennero",
+          "example": "Vennero da lontano.",
+          "exampleMeaning": "They came from far away.",
+          "cloze": "[Vennero] da lontano.",
+          "clozeOptions": [
+            "Venivano",
+            "Vengono"
+          ],
+          "clozeMeaning": "They came from far away."
+        }
+      ]
+    },
+    {
+      "id": "rem_indiretto",
+      "title": "Reported Speech",
+      "description": "Ha detto che… (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "rem_ha_detto_che",
+          "prompt": "he said he was",
+          "answer": "ha detto che era",
+          "audio": "ha detto che era",
+          "meaning": "è → era",
+          "example": "Ha detto che era stanco.",
+          "exampleMeaning": "He said he was tired.",
+          "cloze": "Ha detto che [era] stanco.",
+          "clozeOptions": [
+            "è",
+            "fosse"
+          ],
+          "clozeMeaning": "He said he was tired."
+        },
+        {
+          "id": "rem_sarebbe_venuto",
+          "prompt": "he would come (reported future)",
+          "answer": "sarebbe venuto",
+          "audio": "sarebbe venuto",
+          "meaning": "future → past conditional",
+          "example": "Ha detto che sarebbe venuto.",
+          "exampleMeaning": "He said he would come.",
+          "cloze": "Ha detto che [sarebbe] venuto.",
+          "clozeOptions": [
+            "verrà",
+            "veniva"
+          ],
+          "clozeMeaning": "He said he would come."
+        },
+        {
+          "id": "rem_aveva_finito",
+          "prompt": "had finished (reported)",
+          "answer": "aveva finito",
+          "audio": "aveva finito",
+          "meaning": "passato prossimo → trapassato",
+          "example": "Ha detto che aveva finito.",
+          "exampleMeaning": "He said he had finished.",
+          "cloze": "Ha detto che [aveva] finito.",
+          "clozeOptions": [
+            "ha",
+            "avrà"
+          ],
+          "clozeMeaning": "He said he had finished."
+        },
+        {
+          "id": "rem_mi_ha_chiesto",
+          "prompt": "he asked me whether",
+          "answer": "mi ha chiesto se",
+          "audio": "mi ha chiesto se",
+          "example": "Mi ha chiesto se avevo fame.",
+          "exampleMeaning": "He asked me whether I was hungry.",
+          "cloze": "Mi ha chiesto [se] avevo fame.",
+          "clozeOptions": [
+            "che",
+            "cosa"
+          ],
+          "clozeMeaning": "He asked me whether I was hungry."
+        },
+        {
+          "id": "rem_di_aspettare",
+          "prompt": "to wait (reported command)",
+          "answer": "di aspettare",
+          "audio": "di aspettare",
+          "meaning": "commands: di + infinitive",
+          "example": "Mi ha detto di aspettare.",
+          "exampleMeaning": "He told me to wait.",
+          "cloze": "Mi ha detto [di] aspettare.",
+          "clozeOptions": [
+            "a",
+            "che"
+          ],
+          "clozeMeaning": "He told me to wait."
+        },
+        {
+          "id": "rem_quel_giorno",
+          "prompt": "that day",
+          "answer": "quel giorno",
+          "audio": "quel giorno",
+          "meaning": "oggi → quel giorno",
+          "example": "Disse che quel giorno era occupato.",
+          "exampleMeaning": "He said he was busy that day.",
+          "cloze": "Disse che [quel] giorno era occupato.",
+          "clozeOptions": [
+            "questo",
+            "oggi"
+          ],
+          "clozeMeaning": "He said he was busy that day."
+        }
+      ]
+    }
+  ]
+}

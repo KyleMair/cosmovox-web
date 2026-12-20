@@ -1,0 +1,347 @@
+{
+  "id": "lexicon",
+  "name": "Lexicon",
+  "concept": "Everyday nouns, always with their article",
+  "description": "Every German noun is der, die or das, and every noun starts with a capital letter. Learn them together.",
+  "icon": "book",
+  "color": "#4FB286",
+  "requires": {
+    "basics": 6
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Collector",
+      "label": "Title: Collector"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Word Hoarder",
+      "label": "Title: Word Hoarder"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Words",
+      "label": "Title: Master of Words"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lex_home",
+      "title": "At Home",
+      "description": "Rooms and things. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_das_haus",
+          "prompt": "das Haus",
+          "answer": "the house"
+        },
+        {
+          "id": "lex_die_wohnung",
+          "prompt": "die Wohnung",
+          "answer": "the flat"
+        },
+        {
+          "id": "lex_das_zimmer",
+          "prompt": "das Zimmer",
+          "answer": "the room"
+        },
+        {
+          "id": "lex_die_kueche",
+          "prompt": "die Küche",
+          "answer": "the kitchen"
+        },
+        {
+          "id": "lex_der_tisch",
+          "prompt": "der Tisch",
+          "answer": "the table"
+        },
+        {
+          "id": "lex_der_stuhl",
+          "prompt": "der Stuhl",
+          "answer": "the chair"
+        },
+        {
+          "id": "lex_das_bett",
+          "prompt": "das Bett",
+          "answer": "the bed"
+        },
+        {
+          "id": "lex_das_fenster",
+          "prompt": "das Fenster",
+          "answer": "the window"
+        }
+      ]
+    },
+    {
+      "id": "lex_food",
+      "title": "Food and Drink",
+      "description": "At the table. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "lex_das_brot",
+          "prompt": "das Brot",
+          "answer": "the bread"
+        },
+        {
+          "id": "lex_der_kaffee",
+          "prompt": "der Kaffee",
+          "answer": "the coffee"
+        },
+        {
+          "id": "lex_der_tee",
+          "prompt": "der Tee",
+          "answer": "the tea"
+        },
+        {
+          "id": "lex_die_milch",
+          "prompt": "die Milch",
+          "answer": "the milk"
+        },
+        {
+          "id": "lex_das_ei",
+          "prompt": "das Ei",
+          "answer": "the egg"
+        },
+        {
+          "id": "lex_der_apfel",
+          "prompt": "der Apfel",
+          "answer": "the apple"
+        },
+        {
+          "id": "lex_das_fleisch",
+          "prompt": "das Fleisch",
+          "answer": "the meat"
+        },
+        {
+          "id": "lex_die_suppe",
+          "prompt": "die Suppe",
+          "answer": "the soup"
+        }
+      ]
+    },
+    {
+      "id": "lex_people",
+      "title": "People",
+      "description": "Family and friends. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_der_mann",
+          "prompt": "der Mann",
+          "answer": "the man; the husband"
+        },
+        {
+          "id": "lex_die_frau",
+          "prompt": "die Frau",
+          "answer": "the woman; the wife"
+        },
+        {
+          "id": "lex_das_kind",
+          "prompt": "das Kind",
+          "answer": "the child"
+        },
+        {
+          "id": "lex_die_mutter",
+          "prompt": "die Mutter",
+          "answer": "the mother"
+        },
+        {
+          "id": "lex_der_bruder",
+          "prompt": "der Bruder",
+          "answer": "the brother"
+        },
+        {
+          "id": "lex_die_schwester",
+          "prompt": "die Schwester",
+          "answer": "the sister"
+        },
+        {
+          "id": "lex_der_freund",
+          "prompt": "der Freund",
+          "answer": "the friend; the boyfriend"
+        },
+        {
+          "id": "lex_die_freundin",
+          "prompt": "die Freundin",
+          "answer": "the (female) friend; the girlfriend"
+        }
+      ]
+    },
+    {
+      "id": "lex_town",
+      "title": "In Town",
+      "description": "Places. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_der_bahnhof",
+          "prompt": "der Bahnhof",
+          "answer": "the station"
+        },
+        {
+          "id": "lex_die_schule",
+          "prompt": "die Schule",
+          "answer": "the school"
+        },
+        {
+          "id": "lex_das_geschaeft",
+          "prompt": "das Geschäft",
+          "answer": "the shop"
+        },
+        {
+          "id": "lex_die_bank",
+          "prompt": "die Bank",
+          "answer": "the bank; the bench"
+        },
+        {
+          "id": "lex_der_park",
+          "prompt": "der Park",
+          "answer": "the park"
+        },
+        {
+          "id": "lex_das_krankenhaus",
+          "prompt": "das Krankenhaus",
+          "answer": "the hospital"
+        },
+        {
+          "id": "lex_die_kirche",
+          "prompt": "die Kirche",
+          "answer": "the church"
+        },
+        {
+          "id": "lex_das_auto",
+          "prompt": "das Auto",
+          "answer": "the car"
+        }
+      ]
+    },
+    {
+      "id": "lex_things",
+      "title": "Things and Time",
+      "description": "Everyday words. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_das_buch",
+          "prompt": "das Buch",
+          "answer": "the book"
+        },
+        {
+          "id": "lex_das_handy",
+          "prompt": "das Handy",
+          "answer": "the mobile phone",
+          "meaning": "not a \"handy\" thing: a phone"
+        },
+        {
+          "id": "lex_der_tag",
+          "prompt": "der Tag",
+          "answer": "the day"
+        },
+        {
+          "id": "lex_die_woche",
+          "prompt": "die Woche",
+          "answer": "the week"
+        },
+        {
+          "id": "lex_das_jahr",
+          "prompt": "das Jahr",
+          "answer": "the year"
+        },
+        {
+          "id": "lex_die_arbeit",
+          "prompt": "die Arbeit",
+          "answer": "the work; the job"
+        },
+        {
+          "id": "lex_das_geld",
+          "prompt": "das Geld",
+          "answer": "the money"
+        },
+        {
+          "id": "lex_die_stadt",
+          "prompt": "die Stadt",
+          "answer": "the town; the city"
+        }
+      ]
+    }
+  ]
+}

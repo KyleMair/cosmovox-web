@@ -1,0 +1,533 @@
+{
+  "id": "vocab_b2",
+  "name": "Precise Words",
+  "concept": "Work, science and feelings (B2)",
+  "description": "Vocabulary for nuance: the economy, science and health, and the exact word for how people feel and act.",
+  "icon": "book",
+  "color": "#7E64C9",
+  "requires": {
+    "vocab_b1": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Wordsmith",
+      "label": "Title: Wordsmith"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Lexicographer",
+      "label": "Title: Lexicographer"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Nuance",
+      "label": "Title: Master of Nuance"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2v_economy",
+      "title": "The Economy",
+      "description": "La inversión, el crecimiento. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "b2v_inversion",
+          "prompt": "la inversión",
+          "answer": "the investment"
+        },
+        {
+          "id": "b2v_crecimiento",
+          "prompt": "el crecimiento",
+          "answer": "growth"
+        },
+        {
+          "id": "b2v_deuda",
+          "prompt": "la deuda",
+          "answer": "the debt"
+        },
+        {
+          "id": "b2v_presupuesto",
+          "prompt": "el presupuesto",
+          "answer": "the budget"
+        },
+        {
+          "id": "b2v_ganancias",
+          "prompt": "las ganancias",
+          "answer": "profits; earnings"
+        },
+        {
+          "id": "b2v_perdidas",
+          "prompt": "las pérdidas",
+          "answer": "losses"
+        },
+        {
+          "id": "b2v_mercado",
+          "prompt": "el mercado laboral",
+          "answer": "the job market"
+        },
+        {
+          "id": "b2v_crisis",
+          "prompt": "la crisis económica",
+          "answer": "the economic crisis"
+        },
+        {
+          "id": "b2v_consumidor",
+          "prompt": "el consumidor",
+          "answer": "the consumer"
+        },
+        {
+          "id": "b2v_competencia",
+          "prompt": "la competencia",
+          "answer": "competition"
+        }
+      ]
+    },
+    {
+      "id": "b2v_science",
+      "title": "Science and Health",
+      "description": "La investigación, el tratamiento. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "b2v_investigacion",
+          "prompt": "la investigación",
+          "answer": "research"
+        },
+        {
+          "id": "b2v_hallazgo",
+          "prompt": "el hallazgo",
+          "answer": "the finding; the discovery"
+        },
+        {
+          "id": "b2v_tratamiento",
+          "prompt": "el tratamiento",
+          "answer": "the treatment"
+        },
+        {
+          "id": "b2v_vacuna",
+          "prompt": "la vacuna",
+          "answer": "the vaccine"
+        },
+        {
+          "id": "b2v_sintomas",
+          "prompt": "los síntomas",
+          "answer": "the symptoms"
+        },
+        {
+          "id": "b2v_ensayo",
+          "prompt": "el ensayo clínico",
+          "answer": "the clinical trial"
+        },
+        {
+          "id": "b2v_prueba",
+          "prompt": "la prueba",
+          "answer": "the test; the proof"
+        },
+        {
+          "id": "b2v_muestra",
+          "prompt": "la muestra",
+          "answer": "the sample"
+        },
+        {
+          "id": "b2v_avance",
+          "prompt": "el avance",
+          "answer": "the breakthrough; the advance"
+        },
+        {
+          "id": "b2v_dato",
+          "prompt": "los datos",
+          "answer": "the data"
+        }
+      ]
+    },
+    {
+      "id": "b2v_character",
+      "title": "Character and Behaviour",
+      "description": "Terco, amable, ingenuo. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "b2v_terco",
+          "prompt": "terco",
+          "answer": "stubborn"
+        },
+        {
+          "id": "b2v_ingenuo",
+          "prompt": "ingenuo",
+          "answer": "naive"
+        },
+        {
+          "id": "b2v_amable",
+          "prompt": "amable",
+          "answer": "kind"
+        },
+        {
+          "id": "b2v_tacano",
+          "prompt": "tacaño",
+          "answer": "stingy"
+        },
+        {
+          "id": "b2v_valiente",
+          "prompt": "valiente",
+          "answer": "brave"
+        },
+        {
+          "id": "b2v_celoso",
+          "prompt": "celoso",
+          "answer": "jealous"
+        },
+        {
+          "id": "b2v_agradecido",
+          "prompt": "agradecido",
+          "answer": "grateful"
+        },
+        {
+          "id": "b2v_exigente",
+          "prompt": "exigente",
+          "answer": "demanding"
+        },
+        {
+          "id": "b2v_despistado",
+          "prompt": "despistado",
+          "answer": "absent-minded"
+        },
+        {
+          "id": "b2v_sensato",
+          "prompt": "sensato",
+          "answer": "sensible",
+          "meaning": "sensible means sensitive"
+        }
+      ]
+    },
+    {
+      "id": "b2v_idioms",
+      "title": "Everyday Idioms",
+      "description": "Estar en las nubes, costar un ojo. (B2)",
+      "xpPerCard": 16,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "b2v_nubes",
+          "prompt": "estar en las nubes",
+          "answer": "to be daydreaming"
+        },
+        {
+          "id": "b2v_ojo_cara",
+          "prompt": "costar un ojo de la cara",
+          "answer": "to cost an arm and a leg"
+        },
+        {
+          "id": "b2v_tomar_pelo",
+          "prompt": "tomar el pelo",
+          "answer": "to pull someone's leg"
+        },
+        {
+          "id": "b2v_mal_pie",
+          "prompt": "levantarse con el pie izquierdo",
+          "answer": "to get up on the wrong side of the bed"
+        },
+        {
+          "id": "b2v_pan_comido",
+          "prompt": "es pan comido",
+          "answer": "it's a piece of cake"
+        },
+        {
+          "id": "b2v_meter_pata",
+          "prompt": "meter la pata",
+          "answer": "to put your foot in it"
+        },
+        {
+          "id": "b2v_ponerse_pilas",
+          "prompt": "ponerse las pilas",
+          "answer": "to get your act together"
+        },
+        {
+          "id": "b2v_no_pegar_ojo",
+          "prompt": "no pegar ojo",
+          "answer": "not to sleep a wink"
+        },
+        {
+          "id": "b2v_echar_mano",
+          "prompt": "echar una mano",
+          "answer": "to lend a hand"
+        },
+        {
+          "id": "b2v_hablar_codos",
+          "prompt": "hablar por los codos",
+          "answer": "to talk nonstop"
+        }
+      ]
+    },
+    {
+      "id": "b2v_debate",
+      "title": "Arguing a Point",
+      "description": "Señalar, destacar, rechazar. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "b2v_senalar",
+          "prompt": "señalar",
+          "answer": "to point out"
+        },
+        {
+          "id": "b2v_destacar",
+          "prompt": "destacar",
+          "answer": "to highlight; to stand out"
+        },
+        {
+          "id": "b2v_rechazar",
+          "prompt": "rechazar",
+          "answer": "to reject"
+        },
+        {
+          "id": "b2v_reconocer",
+          "prompt": "reconocer",
+          "answer": "to admit; to recognize"
+        },
+        {
+          "id": "b2v_cuestionar",
+          "prompt": "cuestionar",
+          "answer": "to question"
+        },
+        {
+          "id": "b2v_defender",
+          "prompt": "defender",
+          "answer": "to defend; to argue for"
+        },
+        {
+          "id": "b2v_afirmar",
+          "prompt": "afirmar",
+          "answer": "to state; to claim"
+        },
+        {
+          "id": "b2v_negar",
+          "prompt": "negar",
+          "answer": "to deny"
+        },
+        {
+          "id": "b2v_subrayar",
+          "prompt": "subrayar",
+          "answer": "to underline; to stress"
+        },
+        {
+          "id": "b2v_abordar",
+          "prompt": "abordar",
+          "answer": "to tackle (an issue)"
+        }
+      ]
+    },
+    {
+      "id": "b2v_change",
+      "title": "Becoming",
+      "description": "Ponerse, volverse, hacerse, quedarse. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "b2v_ponerse_rojo",
+          "prompt": "se puso rojo",
+          "answer": "he went red",
+          "meaning": "ponerse: a quick change of mood or look"
+        },
+        {
+          "id": "b2v_volverse_loco",
+          "prompt": "se volvió loco",
+          "answer": "he went mad",
+          "meaning": "volverse: a deep change"
+        },
+        {
+          "id": "b2v_hacerse_rico",
+          "prompt": "se hizo rico",
+          "answer": "he became rich",
+          "meaning": "hacerse: change by effort"
+        },
+        {
+          "id": "b2v_quedarse_sordo",
+          "prompt": "se quedó sordo",
+          "answer": "he went deaf",
+          "meaning": "quedarse: the result of something"
+        },
+        {
+          "id": "b2v_convertirse",
+          "prompt": "se convirtió en",
+          "answer": "it turned into"
+        },
+        {
+          "id": "b2v_llegar_a_ser",
+          "prompt": "llegó a ser",
+          "answer": "she eventually became"
+        },
+        {
+          "id": "b2v_ponerse_nervioso",
+          "prompt": "me pongo nervioso",
+          "answer": "I get nervous"
+        },
+        {
+          "id": "b2v_quedarse_dormido",
+          "prompt": "me quedé dormido",
+          "answer": "I fell asleep; I overslept"
+        },
+        {
+          "id": "b2v_hacerse_tarde",
+          "prompt": "se hace tarde",
+          "answer": "it's getting late"
+        },
+        {
+          "id": "b2v_volverse_famoso",
+          "prompt": "se volvió famosa",
+          "answer": "she became famous"
+        }
+      ]
+    },
+    {
+      "id": "b2v_problems",
+      "title": "When Things Go Wrong",
+      "description": "Complaints and mishaps. (B2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "b2v_queja",
+          "prompt": "la queja",
+          "answer": "the complaint"
+        },
+        {
+          "id": "b2v_reclamar",
+          "prompt": "reclamar",
+          "answer": "to claim; to complain formally"
+        },
+        {
+          "id": "b2v_averia",
+          "prompt": "la avería",
+          "answer": "the breakdown (machine)"
+        },
+        {
+          "id": "b2v_retraso",
+          "prompt": "el retraso",
+          "answer": "the delay"
+        },
+        {
+          "id": "b2v_reembolso",
+          "prompt": "el reembolso",
+          "answer": "the refund"
+        },
+        {
+          "id": "b2v_estropeado",
+          "prompt": "estropeado",
+          "answer": "broken; damaged"
+        },
+        {
+          "id": "b2v_atasco",
+          "prompt": "el atasco",
+          "answer": "the traffic jam"
+        },
+        {
+          "id": "b2v_malentendido",
+          "prompt": "el malentendido",
+          "answer": "the misunderstanding"
+        },
+        {
+          "id": "b2v_hoja_reclamaciones",
+          "prompt": "la hoja de reclamaciones",
+          "answer": "the complaints form"
+        },
+        {
+          "id": "b2v_indemnizacion",
+          "prompt": "la indemnización",
+          "answer": "the compensation"
+        }
+      ]
+    }
+  ]
+}

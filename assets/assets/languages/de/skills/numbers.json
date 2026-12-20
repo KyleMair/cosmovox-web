@@ -1,0 +1,303 @@
+{
+  "id": "numbers",
+  "name": "Numbers and Time",
+  "concept": "Counting, prices, days and clock times",
+  "description": "German says the units first: einundzwanzig is \"one-and-twenty\". And halb drei means half past two.",
+  "icon": "star",
+  "color": "#F4A261",
+  "requires": {
+    "basics": 8
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Counter",
+      "label": "Title: Counter"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Timekeeper",
+      "label": "Title: Timekeeper"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Numbers",
+      "label": "Title: Master of Numbers"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "num_1_10",
+      "title": "One to Ten",
+      "description": "Counting. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "num_eins",
+          "prompt": "eins",
+          "answer": "one"
+        },
+        {
+          "id": "num_zwei",
+          "prompt": "zwei",
+          "answer": "two"
+        },
+        {
+          "id": "num_fuenf",
+          "prompt": "fünf",
+          "answer": "five"
+        },
+        {
+          "id": "num_sechs",
+          "prompt": "sechs",
+          "answer": "six"
+        },
+        {
+          "id": "num_sieben",
+          "prompt": "sieben",
+          "answer": "seven"
+        },
+        {
+          "id": "num_acht",
+          "prompt": "acht",
+          "answer": "eight"
+        },
+        {
+          "id": "num_neun",
+          "prompt": "neun",
+          "answer": "nine"
+        },
+        {
+          "id": "num_zehn",
+          "prompt": "zehn",
+          "answer": "ten"
+        }
+      ]
+    },
+    {
+      "id": "num_big",
+      "title": "Bigger Numbers",
+      "description": "Units before tens. (A1)",
+      "xpPerCard": 9,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "num_elf",
+          "prompt": "elf",
+          "answer": "eleven"
+        },
+        {
+          "id": "num_zwoelf",
+          "prompt": "zwölf",
+          "answer": "twelve"
+        },
+        {
+          "id": "num_zwanzig",
+          "prompt": "zwanzig",
+          "answer": "twenty"
+        },
+        {
+          "id": "num_21",
+          "prompt": "einundzwanzig",
+          "answer": "twenty-one",
+          "meaning": "\"one-and-twenty\""
+        },
+        {
+          "id": "num_dreissig",
+          "prompt": "dreißig",
+          "answer": "thirty"
+        },
+        {
+          "id": "num_45",
+          "prompt": "fünfundvierzig",
+          "answer": "forty-five"
+        },
+        {
+          "id": "num_hundert",
+          "prompt": "hundert",
+          "answer": "a hundred"
+        },
+        {
+          "id": "num_tausend",
+          "prompt": "tausend",
+          "answer": "a thousand"
+        }
+      ]
+    },
+    {
+      "id": "num_days",
+      "title": "Days of the Week",
+      "description": "Montag to Sonntag. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "num_montag",
+          "prompt": "Montag",
+          "answer": "Monday"
+        },
+        {
+          "id": "num_dienstag",
+          "prompt": "Dienstag",
+          "answer": "Tuesday"
+        },
+        {
+          "id": "num_mittwoch",
+          "prompt": "Mittwoch",
+          "answer": "Wednesday"
+        },
+        {
+          "id": "num_donnerstag",
+          "prompt": "Donnerstag",
+          "answer": "Thursday"
+        },
+        {
+          "id": "num_freitag",
+          "prompt": "Freitag",
+          "answer": "Friday"
+        },
+        {
+          "id": "num_samstag",
+          "prompt": "Samstag",
+          "answer": "Saturday"
+        },
+        {
+          "id": "num_sonntag",
+          "prompt": "Sonntag",
+          "answer": "Sunday"
+        },
+        {
+          "id": "num_wochenende",
+          "prompt": "das Wochenende",
+          "answer": "the weekend"
+        }
+      ]
+    },
+    {
+      "id": "num_time",
+      "title": "Telling the Time",
+      "description": "Wie spät ist es? (A1)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "num_wie_spaet",
+          "prompt": "What time is it?",
+          "answer": "Wie spät ist es",
+          "audio": "Wie spät ist es"
+        },
+        {
+          "id": "num_drei_uhr",
+          "prompt": "It's three o'clock",
+          "answer": "Es ist drei Uhr",
+          "audio": "Es ist drei Uhr"
+        },
+        {
+          "id": "num_halb_drei",
+          "prompt": "half past two",
+          "answer": "halb drei",
+          "audio": "halb drei",
+          "meaning": "\"half three\": half way to three"
+        },
+        {
+          "id": "num_viertel_nach",
+          "prompt": "quarter past four",
+          "answer": "Viertel nach vier",
+          "audio": "Viertel nach vier"
+        },
+        {
+          "id": "num_viertel_vor",
+          "prompt": "quarter to five",
+          "answer": "Viertel vor fünf",
+          "audio": "Viertel vor fünf"
+        },
+        {
+          "id": "num_um_acht",
+          "prompt": "at eight o'clock",
+          "answer": "um acht Uhr",
+          "audio": "um acht Uhr"
+        },
+        {
+          "id": "num_was_kostet",
+          "prompt": "How much is it?",
+          "answer": "Was kostet das",
+          "audio": "Was kostet das"
+        },
+        {
+          "id": "num_zehn_euro",
+          "prompt": "ten euros",
+          "answer": "zehn Euro",
+          "audio": "zehn Euro"
+        }
+      ]
+    }
+  ]
+}

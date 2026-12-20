@@ -1,0 +1,529 @@
+{
+  "id": "perfekt",
+  "name": "Perfekt",
+  "concept": "The spoken past: haben or sein + participle",
+  "description": "Germans talk about the past with haben or sein and a participle at the end: ich habe gespielt, ich bin gefahren.",
+  "icon": "clock",
+  "color": "#E76F51",
+  "requires": {
+    "irregular": 10
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Storyteller",
+      "label": "Title: Storyteller"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Chronicler",
+      "label": "Title: Chronicler"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of the Past",
+      "label": "Title: Master of the Past"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "pf_haben",
+      "title": "With haben",
+      "description": "ge-…-t participles. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pf_gespielt",
+          "prompt": "I played; I have played",
+          "answer": "ich habe gespielt",
+          "audio": "ich habe gespielt",
+          "meaning": "regular: ge- + stem + -t",
+          "example": "Ich habe Tennis gespielt.",
+          "exampleMeaning": "I played tennis.",
+          "cloze": "Ich habe Tennis [gespielt].",
+          "clozeOptions": [
+            "gespielen",
+            "spielte"
+          ],
+          "clozeMeaning": "I played tennis."
+        },
+        {
+          "id": "pf_gemacht",
+          "prompt": "did you do (du)",
+          "answer": "hast du gemacht",
+          "audio": "hast du gemacht",
+          "example": "Was hast du gestern gemacht?",
+          "exampleMeaning": "What did you do yesterday?",
+          "cloze": "Was hast du gestern [gemacht]?",
+          "clozeOptions": [
+            "machen",
+            "gemachen"
+          ],
+          "clozeMeaning": "What did you do yesterday?"
+        },
+        {
+          "id": "pf_gekauft",
+          "prompt": "she bought",
+          "answer": "sie hat gekauft",
+          "audio": "sie hat gekauft",
+          "example": "Sie hat ein Kleid gekauft.",
+          "exampleMeaning": "She bought a dress.",
+          "cloze": "Sie hat ein Kleid [gekauft].",
+          "clozeOptions": [
+            "kaufte",
+            "gekaufen"
+          ],
+          "clozeMeaning": "She bought a dress."
+        },
+        {
+          "id": "pf_gearbeitet",
+          "prompt": "we worked",
+          "answer": "wir haben gearbeitet",
+          "audio": "wir haben gearbeitet",
+          "meaning": "stem in -t: -et",
+          "example": "Wir haben lange gearbeitet.",
+          "exampleMeaning": "We worked for a long time.",
+          "cloze": "Wir haben lange [gearbeitet].",
+          "clozeOptions": [
+            "gearbeitt",
+            "arbeiten"
+          ],
+          "clozeMeaning": "We worked for a long time."
+        },
+        {
+          "id": "pf_gelernt",
+          "prompt": "I learned",
+          "answer": "ich habe gelernt",
+          "audio": "ich habe gelernt",
+          "example": "Ich habe viel gelernt.",
+          "exampleMeaning": "I learned a lot.",
+          "cloze": "Ich habe viel [gelernt].",
+          "clozeOptions": [
+            "gelernen",
+            "lernte"
+          ],
+          "clozeMeaning": "I learned a lot."
+        },
+        {
+          "id": "pf_gehoert",
+          "prompt": "did you hear (you all)",
+          "answer": "habt ihr gehört",
+          "audio": "habt ihr gehört",
+          "example": "Habt ihr das gehört?",
+          "exampleMeaning": "Did you hear that?",
+          "cloze": "Habt ihr das [gehört]?",
+          "clozeOptions": [
+            "gehören",
+            "hört"
+          ],
+          "clozeMeaning": "Did you hear that?"
+        }
+      ]
+    },
+    {
+      "id": "pf_strong",
+      "title": "Strong Participles",
+      "description": "ge-…-en, often with a new vowel. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "pf_gegessen",
+          "prompt": "I ate",
+          "answer": "ich habe gegessen",
+          "audio": "ich habe gegessen",
+          "meaning": "essen → gegessen",
+          "example": "Ich habe schon gegessen.",
+          "exampleMeaning": "I've already eaten.",
+          "cloze": "Ich habe schon [gegessen].",
+          "clozeOptions": [
+            "geesst",
+            "gegesst"
+          ],
+          "clozeMeaning": "I've already eaten."
+        },
+        {
+          "id": "pf_getrunken",
+          "prompt": "he drank",
+          "answer": "er hat getrunken",
+          "audio": "er hat getrunken",
+          "meaning": "trinken → getrunken",
+          "example": "Er hat zu viel getrunken.",
+          "exampleMeaning": "He drank too much.",
+          "cloze": "Er hat zu viel [getrunken].",
+          "clozeOptions": [
+            "getrinkt",
+            "getrankt"
+          ],
+          "clozeMeaning": "He drank too much."
+        },
+        {
+          "id": "pf_gesehen",
+          "prompt": "we saw",
+          "answer": "wir haben gesehen",
+          "audio": "wir haben gesehen",
+          "meaning": "sehen → gesehen",
+          "example": "Wir haben einen Film gesehen.",
+          "exampleMeaning": "We saw a film.",
+          "cloze": "Wir haben einen Film [gesehen].",
+          "clozeOptions": [
+            "gesieht",
+            "gesahen"
+          ],
+          "clozeMeaning": "We saw a film."
+        },
+        {
+          "id": "pf_gelesen",
+          "prompt": "have you read (du)",
+          "answer": "hast du gelesen",
+          "audio": "hast du gelesen",
+          "meaning": "lesen → gelesen",
+          "example": "Hast du das Buch gelesen?",
+          "exampleMeaning": "Have you read the book?",
+          "cloze": "Hast du das Buch [gelesen]?",
+          "clozeOptions": [
+            "gelest",
+            "gelasen"
+          ],
+          "clozeMeaning": "Have you read the book?"
+        },
+        {
+          "id": "pf_geschrieben",
+          "prompt": "she wrote",
+          "answer": "sie hat geschrieben",
+          "audio": "sie hat geschrieben",
+          "meaning": "schreiben → geschrieben",
+          "example": "Sie hat mir eine E-Mail geschrieben.",
+          "exampleMeaning": "She wrote me an email.",
+          "cloze": "Sie hat mir eine E-Mail [geschrieben].",
+          "clozeOptions": [
+            "geschreibt",
+            "geschriebt"
+          ],
+          "clozeMeaning": "She wrote me an email."
+        },
+        {
+          "id": "pf_genommen",
+          "prompt": "I took",
+          "answer": "ich habe genommen",
+          "audio": "ich habe genommen",
+          "meaning": "nehmen → genommen",
+          "example": "Ich habe den Zug genommen.",
+          "exampleMeaning": "I took the train.",
+          "cloze": "Ich habe den Zug [genommen].",
+          "clozeOptions": [
+            "genehmt",
+            "genimmt"
+          ],
+          "clozeMeaning": "I took the train."
+        },
+        {
+          "id": "pf_gefunden",
+          "prompt": "did you find (du)",
+          "answer": "hast du gefunden",
+          "audio": "hast du gefunden",
+          "meaning": "finden → gefunden",
+          "example": "Hast du deinen Schlüssel gefunden?",
+          "exampleMeaning": "Did you find your key?",
+          "cloze": "Hast du deinen Schlüssel [gefunden]?",
+          "clozeOptions": [
+            "gefindet",
+            "gefanden"
+          ],
+          "clozeMeaning": "Did you find your key?"
+        }
+      ]
+    },
+    {
+      "id": "pf_sein",
+      "title": "With sein",
+      "description": "Movement and change take sein. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pf_gefahren",
+          "prompt": "I went (by vehicle)",
+          "answer": "ich bin gefahren",
+          "audio": "ich bin gefahren",
+          "meaning": "movement: sein",
+          "example": "Ich bin nach Wien gefahren.",
+          "exampleMeaning": "I went to Vienna.",
+          "cloze": "Ich [bin] nach Wien gefahren.",
+          "clozeOptions": [
+            "habe",
+            "hat"
+          ],
+          "clozeMeaning": "I went to Vienna."
+        },
+        {
+          "id": "pf_gegangen",
+          "prompt": "she went; she has left",
+          "answer": "sie ist gegangen",
+          "audio": "sie ist gegangen",
+          "meaning": "gehen → gegangen",
+          "example": "Sie ist nach Hause gegangen.",
+          "exampleMeaning": "She went home.",
+          "cloze": "Sie ist nach Hause [gegangen].",
+          "clozeOptions": [
+            "gegeht",
+            "gingen"
+          ],
+          "clozeMeaning": "She went home."
+        },
+        {
+          "id": "pf_gekommen",
+          "prompt": "we came",
+          "answer": "wir sind gekommen",
+          "audio": "wir sind gekommen",
+          "meaning": "kommen → gekommen",
+          "example": "Wir sind zu spät gekommen.",
+          "exampleMeaning": "We came too late.",
+          "cloze": "Wir sind zu spät [gekommen].",
+          "clozeOptions": [
+            "gekommt",
+            "kamen"
+          ],
+          "clozeMeaning": "We came too late."
+        },
+        {
+          "id": "pf_geflogen",
+          "prompt": "did you fly (du)",
+          "answer": "bist du geflogen",
+          "audio": "bist du geflogen",
+          "meaning": "fliegen → geflogen",
+          "example": "Bist du nach Rom geflogen?",
+          "exampleMeaning": "Did you fly to Rome?",
+          "cloze": "[Bist] du nach Rom geflogen?",
+          "clozeOptions": [
+            "Hast",
+            "Hat"
+          ],
+          "clozeMeaning": "Did you fly to Rome?"
+        },
+        {
+          "id": "pf_geblieben",
+          "prompt": "he stayed",
+          "answer": "er ist geblieben",
+          "audio": "er ist geblieben",
+          "meaning": "bleiben: sein, though nothing moves",
+          "example": "Er ist zu Hause geblieben.",
+          "exampleMeaning": "He stayed at home.",
+          "cloze": "Er [ist] zu Hause geblieben.",
+          "clozeOptions": [
+            "hat",
+            "habe"
+          ],
+          "clozeMeaning": "He stayed at home."
+        },
+        {
+          "id": "pf_aufgestanden",
+          "prompt": "I got up",
+          "answer": "ich bin aufgestanden",
+          "audio": "ich bin aufgestanden",
+          "meaning": "separable: auf-ge-standen",
+          "example": "Ich bin früh aufgestanden.",
+          "exampleMeaning": "I got up early.",
+          "cloze": "Ich bin früh [aufgestanden].",
+          "clozeOptions": [
+            "geaufstanden",
+            "aufgesteht"
+          ],
+          "clozeMeaning": "I got up early."
+        },
+        {
+          "id": "pf_passiert",
+          "prompt": "happened",
+          "answer": "ist passiert",
+          "audio": "ist passiert",
+          "meaning": "-ieren verbs: no ge-",
+          "example": "Was ist passiert?",
+          "exampleMeaning": "What happened?",
+          "cloze": "Was ist [passiert]?",
+          "clozeOptions": [
+            "gepassiert",
+            "passieren"
+          ],
+          "clozeMeaning": "What happened?"
+        }
+      ]
+    },
+    {
+      "id": "pf_war",
+      "title": "war and hatte",
+      "description": "The past of sein and haben. (A2)",
+      "xpPerCard": 15,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "pf_ich_war",
+          "prompt": "I was",
+          "answer": "ich war",
+          "audio": "ich war",
+          "meaning": "sein in the past: war",
+          "example": "Ich war gestern krank.",
+          "exampleMeaning": "I was ill yesterday.",
+          "cloze": "Ich [war] gestern krank.",
+          "clozeOptions": [
+            "bin",
+            "hatte"
+          ],
+          "clozeMeaning": "I was ill yesterday."
+        },
+        {
+          "id": "pf_du_warst",
+          "prompt": "you were (du)",
+          "answer": "du warst",
+          "audio": "du warst",
+          "example": "Wo warst du?",
+          "exampleMeaning": "Where were you?",
+          "cloze": "Wo [warst] du?",
+          "clozeOptions": [
+            "war",
+            "wart"
+          ],
+          "clozeMeaning": "Where were you?"
+        },
+        {
+          "id": "pf_wir_waren",
+          "prompt": "we were",
+          "answer": "wir waren",
+          "audio": "wir waren",
+          "example": "Wir waren im Urlaub.",
+          "exampleMeaning": "We were on holiday.",
+          "cloze": "Wir [waren] im Urlaub.",
+          "clozeOptions": [
+            "war",
+            "sind"
+          ],
+          "clozeMeaning": "We were on holiday."
+        },
+        {
+          "id": "pf_ich_hatte",
+          "prompt": "I had",
+          "answer": "ich hatte",
+          "audio": "ich hatte",
+          "meaning": "haben in the past: hatte",
+          "example": "Ich hatte keine Zeit.",
+          "exampleMeaning": "I didn't have time.",
+          "cloze": "Ich [hatte] keine Zeit.",
+          "clozeOptions": [
+            "habe",
+            "war"
+          ],
+          "clozeMeaning": "I didn't have time."
+        },
+        {
+          "id": "pf_er_hatte",
+          "prompt": "he had",
+          "answer": "er hatte",
+          "audio": "er hatte",
+          "example": "Er hatte Glück.",
+          "exampleMeaning": "He was lucky.",
+          "cloze": "Er [hatte] Glück.",
+          "clozeOptions": [
+            "hattet",
+            "hat"
+          ],
+          "clozeMeaning": "He was lucky."
+        },
+        {
+          "id": "pf_es_gab",
+          "prompt": "there was; there were",
+          "answer": "es gab",
+          "audio": "es gab",
+          "meaning": "es gibt → es gab",
+          "example": "Es gab ein Problem.",
+          "exampleMeaning": "There was a problem.",
+          "cloze": "Es [gab] ein Problem.",
+          "clozeOptions": [
+            "gibt",
+            "war"
+          ],
+          "clozeMeaning": "There was a problem."
+        }
+      ]
+    }
+  ]
+}

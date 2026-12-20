@@ -1,0 +1,461 @@
+{
+  "id": "vocab_b1",
+  "name": "Wider Words",
+  "concept": "Media, environment, feelings, society (B1)",
+  "description": "Words to give opinions and talk about the world: news, nature, relationships and paperwork.",
+  "icon": "book",
+  "color": "#588157",
+  "requires": {
+    "vocab_a2": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Reader",
+      "label": "Title: Reader"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Commentator",
+      "label": "Title: Commentator"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Topics",
+      "label": "Title: Master of Topics"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "iv3_media",
+      "title": "Media",
+      "description": "I media. (B1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "iv3_notizie",
+          "prompt": "le notizie",
+          "answer": "the news"
+        },
+        {
+          "id": "iv3_telegiornale",
+          "prompt": "il telegiornale",
+          "answer": "the TV news"
+        },
+        {
+          "id": "iv3_articolo",
+          "prompt": "l'articolo",
+          "answer": "the article"
+        },
+        {
+          "id": "iv3_pubblicita",
+          "prompt": "la pubblicità",
+          "answer": "the advertising"
+        },
+        {
+          "id": "iv3_giornalista",
+          "prompt": "il giornalista",
+          "answer": "the journalist"
+        },
+        {
+          "id": "iv3_rivista",
+          "prompt": "la rivista",
+          "answer": "the magazine"
+        },
+        {
+          "id": "iv3_opinione",
+          "prompt": "l'opinione",
+          "answer": "the opinion"
+        },
+        {
+          "id": "iv3_titolo",
+          "prompt": "il titolo",
+          "answer": "the headline; the title"
+        },
+        {
+          "id": "iv3_pubblicare",
+          "prompt": "pubblicare",
+          "answer": "to publish"
+        },
+        {
+          "id": "iv3_scaricare",
+          "prompt": "scaricare",
+          "answer": "to download"
+        }
+      ]
+    },
+    {
+      "id": "iv3_nature",
+      "title": "Environment",
+      "description": "L'ambiente. (B1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "iv3_ambiente",
+          "prompt": "l'ambiente",
+          "answer": "the environment"
+        },
+        {
+          "id": "iv3_clima",
+          "prompt": "il clima",
+          "answer": "the climate"
+        },
+        {
+          "id": "iv3_rifiuti",
+          "prompt": "i rifiuti",
+          "answer": "the rubbish"
+        },
+        {
+          "id": "iv3_energia",
+          "prompt": "l'energia",
+          "answer": "the energy"
+        },
+        {
+          "id": "iv3_bosco",
+          "prompt": "il bosco",
+          "answer": "the wood; the forest"
+        },
+        {
+          "id": "iv3_fiume",
+          "prompt": "il fiume",
+          "answer": "the river"
+        },
+        {
+          "id": "iv3_animale",
+          "prompt": "l'animale",
+          "answer": "the animal"
+        },
+        {
+          "id": "iv3_riciclare",
+          "prompt": "riciclare",
+          "answer": "to recycle"
+        },
+        {
+          "id": "iv3_proteggere",
+          "prompt": "proteggere",
+          "answer": "to protect"
+        },
+        {
+          "id": "iv3_inquinamento",
+          "prompt": "l'inquinamento",
+          "answer": "the pollution"
+        }
+      ]
+    },
+    {
+      "id": "iv3_feelings",
+      "title": "Feelings and Relationships",
+      "description": "I sentimenti. (B1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "iv3_sentimento",
+          "prompt": "il sentimento",
+          "answer": "the feeling"
+        },
+        {
+          "id": "iv3_paura",
+          "prompt": "la paura",
+          "answer": "the fear"
+        },
+        {
+          "id": "iv3_preoccupato",
+          "prompt": "preoccupato",
+          "answer": "worried"
+        },
+        {
+          "id": "iv3_orgoglioso",
+          "prompt": "orgoglioso",
+          "answer": "proud"
+        },
+        {
+          "id": "iv3_geloso",
+          "prompt": "geloso",
+          "answer": "jealous"
+        },
+        {
+          "id": "iv3_deluso",
+          "prompt": "deluso",
+          "answer": "disappointed"
+        },
+        {
+          "id": "iv3_innamorato",
+          "prompt": "innamorato",
+          "answer": "in love"
+        },
+        {
+          "id": "iv3_litigare",
+          "prompt": "litigare",
+          "answer": "to argue"
+        },
+        {
+          "id": "iv3_fidarsi",
+          "prompt": "fidarsi",
+          "answer": "to trust"
+        },
+        {
+          "id": "iv3_sposarsi",
+          "prompt": "sposarsi",
+          "answer": "to get married"
+        }
+      ]
+    },
+    {
+      "id": "iv3_society",
+      "title": "Paperwork",
+      "description": "La burocrazia. (B1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "iv3_ufficio_comunale",
+          "prompt": "l'ufficio comunale",
+          "answer": "the town hall office"
+        },
+        {
+          "id": "iv3_modulo",
+          "prompt": "il modulo",
+          "answer": "the form"
+        },
+        {
+          "id": "iv3_domanda",
+          "prompt": "la domanda",
+          "answer": "the application; the question"
+        },
+        {
+          "id": "iv3_carta_identita",
+          "prompt": "la carta d'identità",
+          "answer": "the ID card"
+        },
+        {
+          "id": "iv3_appuntamento",
+          "prompt": "l'appuntamento",
+          "answer": "the appointment"
+        },
+        {
+          "id": "iv3_iscriversi",
+          "prompt": "iscriversi",
+          "answer": "to enrol; to sign up"
+        },
+        {
+          "id": "iv3_firmare",
+          "prompt": "firmare",
+          "answer": "to sign"
+        },
+        {
+          "id": "iv3_assicurazione",
+          "prompt": "l'assicurazione",
+          "answer": "the insurance"
+        },
+        {
+          "id": "iv3_tasse",
+          "prompt": "le tasse",
+          "answer": "the taxes"
+        },
+        {
+          "id": "iv3_cittadino",
+          "prompt": "il cittadino",
+          "answer": "the citizen"
+        }
+      ]
+    },
+    {
+      "id": "iv3_opinion",
+      "title": "Giving Opinions",
+      "description": "Le opinioni. (B1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "iv3_secondo_me",
+          "prompt": "secondo me",
+          "answer": "in my opinion"
+        },
+        {
+          "id": "iv3_sono_daccordo",
+          "prompt": "sono d'accordo",
+          "answer": "I agree"
+        },
+        {
+          "id": "iv3_vantaggio",
+          "prompt": "il vantaggio",
+          "answer": "the advantage"
+        },
+        {
+          "id": "iv3_svantaggio",
+          "prompt": "lo svantaggio",
+          "answer": "the disadvantage"
+        },
+        {
+          "id": "iv3_da_un_lato",
+          "prompt": "da un lato … dall'altro",
+          "answer": "on the one hand … on the other"
+        },
+        {
+          "id": "iv3_dipende",
+          "prompt": "dipende",
+          "answer": "it depends"
+        },
+        {
+          "id": "iv3_convinto",
+          "prompt": "convinto",
+          "answer": "convinced"
+        },
+        {
+          "id": "iv3_infatti",
+          "prompt": "infatti",
+          "answer": "indeed; in fact"
+        },
+        {
+          "id": "iv3_comunque",
+          "prompt": "comunque",
+          "answer": "anyway; however"
+        },
+        {
+          "id": "iv3_invece",
+          "prompt": "invece",
+          "answer": "instead; whereas"
+        }
+      ]
+    },
+    {
+      "id": "iv3_food",
+      "title": "Cooking and Eating Out",
+      "description": "In cucina. (B1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "iv3_ricetta",
+          "prompt": "la ricetta",
+          "answer": "the recipe"
+        },
+        {
+          "id": "iv3_ingredienti",
+          "prompt": "gli ingredienti",
+          "answer": "the ingredients"
+        },
+        {
+          "id": "iv3_cuocere",
+          "prompt": "cuocere",
+          "answer": "to cook"
+        },
+        {
+          "id": "iv3_tagliare",
+          "prompt": "tagliare",
+          "answer": "to cut"
+        },
+        {
+          "id": "iv3_al_dente",
+          "prompt": "al dente",
+          "answer": "firm to the bite"
+        },
+        {
+          "id": "iv3_antipasto",
+          "prompt": "l'antipasto",
+          "answer": "the starter"
+        },
+        {
+          "id": "iv3_contorno",
+          "prompt": "il contorno",
+          "answer": "the side dish"
+        },
+        {
+          "id": "iv3_conto",
+          "prompt": "il conto",
+          "answer": "the bill"
+        },
+        {
+          "id": "iv3_mancia",
+          "prompt": "la mancia",
+          "answer": "the tip"
+        },
+        {
+          "id": "iv3_prenotare",
+          "prompt": "prenotare",
+          "answer": "to book"
+        }
+      ]
+    }
+  ]
+}

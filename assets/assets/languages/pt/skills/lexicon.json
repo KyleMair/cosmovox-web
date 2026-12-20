@@ -1,0 +1,348 @@
+{
+  "id": "lexicon",
+  "name": "Lexicon",
+  "concept": "Everyday nouns with o and a",
+  "description": "Portuguese nouns are masculine (o) or feminine (a). Learn every noun with its article.",
+  "icon": "book",
+  "color": "#4FB286",
+  "requires": {
+    "basics": 6
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Collector",
+      "label": "Title: Collector"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Word Hoarder",
+      "label": "Title: Word Hoarder"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Words",
+      "label": "Title: Master of Words"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lex_home",
+      "title": "At Home",
+      "description": "Rooms and things. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_a_casa",
+          "prompt": "a casa",
+          "answer": "the house; home"
+        },
+        {
+          "id": "lex_o_apartamento",
+          "prompt": "o apartamento",
+          "answer": "the flat"
+        },
+        {
+          "id": "lex_o_quarto",
+          "prompt": "o quarto",
+          "answer": "the bedroom"
+        },
+        {
+          "id": "lex_a_cozinha",
+          "prompt": "a cozinha",
+          "answer": "the kitchen"
+        },
+        {
+          "id": "lex_a_mesa",
+          "prompt": "a mesa",
+          "answer": "the table"
+        },
+        {
+          "id": "lex_a_cadeira",
+          "prompt": "a cadeira",
+          "answer": "the chair"
+        },
+        {
+          "id": "lex_a_cama",
+          "prompt": "a cama",
+          "answer": "the bed"
+        },
+        {
+          "id": "lex_a_janela",
+          "prompt": "a janela",
+          "answer": "the window"
+        }
+      ]
+    },
+    {
+      "id": "lex_food",
+      "title": "Food and Drink",
+      "description": "At the table. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "lex_o_cafe",
+          "prompt": "o café",
+          "answer": "the coffee; breakfast"
+        },
+        {
+          "id": "lex_a_agua",
+          "prompt": "a água",
+          "answer": "the water"
+        },
+        {
+          "id": "lex_o_suco",
+          "prompt": "o suco",
+          "answer": "the juice"
+        },
+        {
+          "id": "lex_o_queijo",
+          "prompt": "o queijo",
+          "answer": "the cheese"
+        },
+        {
+          "id": "lex_o_arroz",
+          "prompt": "o arroz",
+          "answer": "the rice"
+        },
+        {
+          "id": "lex_o_feijao",
+          "prompt": "o feijão",
+          "answer": "the beans"
+        },
+        {
+          "id": "lex_a_carne",
+          "prompt": "a carne",
+          "answer": "the meat"
+        },
+        {
+          "id": "lex_o_ovo",
+          "prompt": "o ovo",
+          "answer": "the egg"
+        }
+      ]
+    },
+    {
+      "id": "lex_people",
+      "title": "People",
+      "description": "Family and friends. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_o_homem",
+          "prompt": "o homem",
+          "answer": "the man"
+        },
+        {
+          "id": "lex_a_mulher",
+          "prompt": "a mulher",
+          "answer": "the woman; the wife"
+        },
+        {
+          "id": "lex_a_crianca",
+          "prompt": "a criança",
+          "answer": "the child"
+        },
+        {
+          "id": "lex_a_mae",
+          "prompt": "a mãe",
+          "answer": "the mother"
+        },
+        {
+          "id": "lex_o_pai",
+          "prompt": "o pai",
+          "answer": "the father"
+        },
+        {
+          "id": "lex_o_irmao",
+          "prompt": "o irmão",
+          "answer": "the brother"
+        },
+        {
+          "id": "lex_o_amigo",
+          "prompt": "o amigo",
+          "answer": "the (male) friend"
+        },
+        {
+          "id": "lex_a_amiga",
+          "prompt": "a amiga",
+          "answer": "the (female) friend"
+        }
+      ]
+    },
+    {
+      "id": "lex_town",
+      "title": "In Town",
+      "description": "Places. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_a_rodoviaria",
+          "prompt": "a rodoviária",
+          "answer": "the bus station"
+        },
+        {
+          "id": "lex_a_escola",
+          "prompt": "a escola",
+          "answer": "the school"
+        },
+        {
+          "id": "lex_a_loja",
+          "prompt": "a loja",
+          "answer": "the shop"
+        },
+        {
+          "id": "lex_o_banco",
+          "prompt": "o banco",
+          "answer": "the bank; the bench"
+        },
+        {
+          "id": "lex_a_praia",
+          "prompt": "a praia",
+          "answer": "the beach"
+        },
+        {
+          "id": "lex_o_hospital",
+          "prompt": "o hospital",
+          "answer": "the hospital"
+        },
+        {
+          "id": "lex_a_igreja",
+          "prompt": "a igreja",
+          "answer": "the church"
+        },
+        {
+          "id": "lex_a_rua",
+          "prompt": "a rua",
+          "answer": "the street"
+        }
+      ]
+    },
+    {
+      "id": "lex_things",
+      "title": "Things and Time",
+      "description": "Everyday words. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lex_o_livro",
+          "prompt": "o livro",
+          "answer": "the book"
+        },
+        {
+          "id": "lex_o_celular",
+          "prompt": "o celular",
+          "answer": "the mobile phone",
+          "meaning": "Portugal: o telemóvel"
+        },
+        {
+          "id": "lex_o_dia",
+          "prompt": "o dia",
+          "answer": "the day"
+        },
+        {
+          "id": "lex_a_semana",
+          "prompt": "a semana",
+          "answer": "the week"
+        },
+        {
+          "id": "lex_o_ano",
+          "prompt": "o ano",
+          "answer": "the year"
+        },
+        {
+          "id": "lex_o_trabalho",
+          "prompt": "o trabalho",
+          "answer": "the work; the job"
+        },
+        {
+          "id": "lex_o_dinheiro",
+          "prompt": "o dinheiro",
+          "answer": "the money"
+        },
+        {
+          "id": "lex_o_onibus",
+          "prompt": "o ônibus",
+          "answer": "the bus",
+          "meaning": "Portugal: o autocarro"
+        }
+      ]
+    }
+  ]
+}

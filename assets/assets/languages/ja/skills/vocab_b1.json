@@ -1,0 +1,723 @@
+{
+  "id": "vocab_b1",
+  "name": "Ideas & People",
+  "concept": "Opinions, society, work and nature (B1)",
+  "description": "Words for opinions and feelings, the news, careers, relationships, nature and the people around you.",
+  "icon": "book",
+  "color": "#3B86C4",
+  "requires": {
+    "vocab_a2": 12
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Commentator",
+      "label": "Title: Commentator"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Columnist",
+      "label": "Title: Columnist"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Ideas",
+      "label": "Title: Master of Ideas"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "jv3_opinion",
+      "title": "Opinions and Feelings",
+      "description": "いけん, さんせい, しんぱい. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jv3_iken",
+          "prompt": "いけん",
+          "answer": "opinion",
+          "written": [
+            "意見"
+          ]
+        },
+        {
+          "id": "jv3_sansei",
+          "prompt": "さんせい",
+          "answer": "agreement; in favour",
+          "written": [
+            "賛成"
+          ]
+        },
+        {
+          "id": "jv3_hantai",
+          "prompt": "はんたい",
+          "answer": "opposition; against",
+          "written": [
+            "反対"
+          ]
+        },
+        {
+          "id": "jv3_kimochi",
+          "prompt": "きもち",
+          "answer": "feeling",
+          "written": [
+            "気持ち"
+          ]
+        },
+        {
+          "id": "jv3_shinpai",
+          "prompt": "しんぱい",
+          "answer": "worry",
+          "written": [
+            "心配"
+          ]
+        },
+        {
+          "id": "jv3_anshin",
+          "prompt": "あんしん",
+          "answer": "relief; peace of mind",
+          "written": [
+            "安心"
+          ]
+        },
+        {
+          "id": "jv3_bikkuri",
+          "prompt": "びっくり",
+          "answer": "surprise; startled"
+        },
+        {
+          "id": "jv3_zannen",
+          "prompt": "ざんねん",
+          "answer": "a pity; disappointing",
+          "written": [
+            "残念"
+          ]
+        },
+        {
+          "id": "jv3_tanoshimi",
+          "prompt": "たのしみ",
+          "answer": "something to look forward to",
+          "written": [
+            "楽しみ"
+          ]
+        },
+        {
+          "id": "jv3_hazukashii",
+          "prompt": "はずかしい",
+          "answer": "embarrassed",
+          "written": [
+            "恥ずかしい"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv3_society",
+      "title": "News and Society",
+      "description": "せいじ, けいざい, じしん. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "jv3_nyuusu",
+          "prompt": "ニュース",
+          "answer": "the news"
+        },
+        {
+          "id": "jv3_seiji",
+          "prompt": "せいじ",
+          "answer": "politics",
+          "written": [
+            "政治"
+          ]
+        },
+        {
+          "id": "jv3_keizai",
+          "prompt": "けいざい",
+          "answer": "economy",
+          "written": [
+            "経済"
+          ]
+        },
+        {
+          "id": "jv3_kankyou",
+          "prompt": "かんきょう",
+          "answer": "environment",
+          "written": [
+            "環境"
+          ]
+        },
+        {
+          "id": "jv3_senkyo",
+          "prompt": "せんきょ",
+          "answer": "election",
+          "written": [
+            "選挙"
+          ]
+        },
+        {
+          "id": "jv3_houritsu",
+          "prompt": "ほうりつ",
+          "answer": "law",
+          "written": [
+            "法律"
+          ]
+        },
+        {
+          "id": "jv3_shakai",
+          "prompt": "しゃかい",
+          "answer": "society",
+          "written": [
+            "社会"
+          ]
+        },
+        {
+          "id": "jv3_jishin",
+          "prompt": "じしん",
+          "answer": "earthquake",
+          "written": [
+            "地震"
+          ]
+        },
+        {
+          "id": "jv3_jiko",
+          "prompt": "じこ",
+          "answer": "accident",
+          "written": [
+            "事故"
+          ]
+        },
+        {
+          "id": "jv3_zeikin",
+          "prompt": "ぜいきん",
+          "answer": "tax",
+          "written": [
+            "税金"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv3_work",
+      "title": "Work and Careers",
+      "description": "めんせつ, ざんぎょう, しめきり. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jv3_shuushoku",
+          "prompt": "しゅうしょく",
+          "answer": "getting a job",
+          "written": [
+            "就職"
+          ]
+        },
+        {
+          "id": "jv3_mensetsu",
+          "prompt": "めんせつ",
+          "answer": "interview",
+          "written": [
+            "面接"
+          ]
+        },
+        {
+          "id": "jv3_keiken",
+          "prompt": "けいけん",
+          "answer": "experience",
+          "written": [
+            "経験"
+          ]
+        },
+        {
+          "id": "jv3_zangyou",
+          "prompt": "ざんぎょう",
+          "answer": "overtime",
+          "written": [
+            "残業"
+          ]
+        },
+        {
+          "id": "jv3_shucchou",
+          "prompt": "しゅっちょう",
+          "answer": "business trip",
+          "written": [
+            "出張"
+          ]
+        },
+        {
+          "id": "jv3_tenkin",
+          "prompt": "てんきん",
+          "answer": "job transfer",
+          "written": [
+            "転勤"
+          ]
+        },
+        {
+          "id": "jv3_taishoku",
+          "prompt": "たいしょく",
+          "answer": "leaving a job; retirement",
+          "written": [
+            "退職"
+          ]
+        },
+        {
+          "id": "jv3_buchou",
+          "prompt": "ぶちょう",
+          "answer": "department head",
+          "written": [
+            "部長"
+          ]
+        },
+        {
+          "id": "jv3_shimekiri",
+          "prompt": "しめきり",
+          "answer": "deadline",
+          "written": [
+            "締め切り"
+          ]
+        },
+        {
+          "id": "jv3_keiyaku",
+          "prompt": "けいやく",
+          "answer": "contract",
+          "written": [
+            "契約"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv3_people",
+      "title": "People and Relationships",
+      "description": "こいびと, せんぱい, やくそく. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jv3_koibito",
+          "prompt": "こいびと",
+          "answer": "partner (romantic)",
+          "written": [
+            "恋人"
+          ]
+        },
+        {
+          "id": "jv3_kareshi",
+          "prompt": "かれし",
+          "answer": "boyfriend",
+          "written": [
+            "彼氏"
+          ]
+        },
+        {
+          "id": "jv3_kanojo",
+          "prompt": "かのじょ",
+          "answer": "girlfriend; she",
+          "written": [
+            "彼女"
+          ]
+        },
+        {
+          "id": "jv3_fuufu",
+          "prompt": "ふうふ",
+          "answer": "married couple",
+          "written": [
+            "夫婦"
+          ]
+        },
+        {
+          "id": "jv3_shinyuu",
+          "prompt": "しんゆう",
+          "answer": "best friend",
+          "written": [
+            "親友"
+          ]
+        },
+        {
+          "id": "jv3_senpai",
+          "prompt": "せんぱい",
+          "answer": "senior (at school or work)",
+          "written": [
+            "先輩"
+          ]
+        },
+        {
+          "id": "jv3_kouhai",
+          "prompt": "こうはい",
+          "answer": "junior (at school or work)",
+          "written": [
+            "後輩"
+          ]
+        },
+        {
+          "id": "jv3_kenka",
+          "prompt": "けんか",
+          "answer": "quarrel; fight",
+          "written": [
+            "喧嘩"
+          ]
+        },
+        {
+          "id": "jv3_nakanaori",
+          "prompt": "なかなおり",
+          "answer": "making up",
+          "written": [
+            "仲直り"
+          ]
+        },
+        {
+          "id": "jv3_yakusoku",
+          "prompt": "やくそく",
+          "answer": "promise",
+          "written": [
+            "約束"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv3_nature",
+      "title": "Nature",
+      "description": "しぜん, もり, けしき. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jv3_shizen",
+          "prompt": "しぜん",
+          "answer": "nature",
+          "written": [
+            "自然"
+          ]
+        },
+        {
+          "id": "jv3_umi",
+          "prompt": "うみ",
+          "answer": "sea",
+          "written": [
+            "海"
+          ]
+        },
+        {
+          "id": "jv3_kawa",
+          "prompt": "かわ",
+          "answer": "river",
+          "written": [
+            "川"
+          ]
+        },
+        {
+          "id": "jv3_mori",
+          "prompt": "もり",
+          "answer": "forest",
+          "written": [
+            "森"
+          ]
+        },
+        {
+          "id": "jv3_shima",
+          "prompt": "しま",
+          "answer": "island",
+          "written": [
+            "島"
+          ]
+        },
+        {
+          "id": "jv3_sora",
+          "prompt": "そら",
+          "answer": "sky",
+          "written": [
+            "空"
+          ]
+        },
+        {
+          "id": "jv3_hoshi",
+          "prompt": "ほし",
+          "answer": "star; planet",
+          "written": [
+            "星"
+          ]
+        },
+        {
+          "id": "jv3_tsuki",
+          "prompt": "つき",
+          "answer": "moon",
+          "written": [
+            "月"
+          ]
+        },
+        {
+          "id": "jv3_taiyou",
+          "prompt": "たいよう",
+          "answer": "the sun",
+          "written": [
+            "太陽"
+          ]
+        },
+        {
+          "id": "jv3_keshiki",
+          "prompt": "けしき",
+          "answer": "scenery; view",
+          "written": [
+            "景色"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv3_verbs",
+      "title": "Useful Verbs",
+      "description": "きめる, しらべる, まにあう. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jv3_kimeru",
+          "prompt": "きめる",
+          "answer": "to decide",
+          "written": [
+            "決める"
+          ]
+        },
+        {
+          "id": "jv3_erabu",
+          "prompt": "えらぶ",
+          "answer": "to choose",
+          "written": [
+            "選ぶ"
+          ]
+        },
+        {
+          "id": "jv3_kuraberu",
+          "prompt": "くらべる",
+          "answer": "to compare",
+          "written": [
+            "比べる"
+          ]
+        },
+        {
+          "id": "jv3_shiraberu",
+          "prompt": "しらべる",
+          "answer": "to look up; to investigate",
+          "written": [
+            "調べる"
+          ]
+        },
+        {
+          "id": "jv3_tsutaeru",
+          "prompt": "つたえる",
+          "answer": "to pass on (a message)",
+          "written": [
+            "伝える"
+          ]
+        },
+        {
+          "id": "jv3_sagasu",
+          "prompt": "さがす",
+          "answer": "to look for",
+          "written": [
+            "探す"
+          ]
+        },
+        {
+          "id": "jv3_nareru",
+          "prompt": "なれる",
+          "answer": "to get used to",
+          "written": [
+            "慣れる"
+          ]
+        },
+        {
+          "id": "jv3_maniau",
+          "prompt": "まにあう",
+          "answer": "to be in time",
+          "written": [
+            "間に合う"
+          ]
+        },
+        {
+          "id": "jv3_okureru",
+          "prompt": "おくれる",
+          "answer": "to be late",
+          "written": [
+            "遅れる"
+          ]
+        },
+        {
+          "id": "jv3_tasukeru",
+          "prompt": "たすける",
+          "answer": "to help; to rescue",
+          "written": [
+            "助ける"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jv3_character",
+      "title": "Describing People",
+      "description": "やさしい, きびしい, まじめ. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "jv3_yasashii",
+          "prompt": "やさしい",
+          "answer": "kind; gentle",
+          "written": [
+            "優しい"
+          ]
+        },
+        {
+          "id": "jv3_kibishii",
+          "prompt": "きびしい",
+          "answer": "strict",
+          "written": [
+            "厳しい"
+          ]
+        },
+        {
+          "id": "jv3_majime",
+          "prompt": "まじめ",
+          "answer": "serious; hard-working",
+          "written": [
+            "真面目"
+          ]
+        },
+        {
+          "id": "jv3_otonashii",
+          "prompt": "おとなしい",
+          "answer": "quiet; well-behaved",
+          "written": [
+            "大人しい"
+          ]
+        },
+        {
+          "id": "jv3_wagamama",
+          "prompt": "わがまま",
+          "answer": "selfish"
+        },
+        {
+          "id": "jv3_akarui",
+          "prompt": "あかるい",
+          "answer": "cheerful; bright",
+          "written": [
+            "明るい"
+          ]
+        },
+        {
+          "id": "jv3_kurai",
+          "prompt": "くらい",
+          "answer": "gloomy; dark",
+          "written": [
+            "暗い"
+          ]
+        },
+        {
+          "id": "jv3_sekkachi",
+          "prompt": "せっかち",
+          "answer": "impatient"
+        },
+        {
+          "id": "jv3_nonbiri",
+          "prompt": "のんびり",
+          "answer": "easygoing; relaxed"
+        },
+        {
+          "id": "jv3_ganko",
+          "prompt": "がんこ",
+          "answer": "stubborn",
+          "written": [
+            "頑固"
+          ]
+        }
+      ]
+    }
+  ]
+}

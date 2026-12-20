@@ -1,0 +1,429 @@
+{
+  "id": "numbers",
+  "name": "Números y hora",
+  "concept": "Contar, la hora, días y meses",
+  "description": "Cuenta hasta cien, di la hora y nombra los días y los meses: en inglés llevan mayúscula.",
+  "icon": "alphabet",
+  "color": "#F28F3B",
+  "requires": {
+    "lexicon": 8
+  },
+  "instructions": {
+    "choice": "¿Qué significa?",
+    "reverse_choice": "¿Qué corresponde en inglés?",
+    "typed": "Escríbelo en inglés",
+    "listen_choice": "¿Qué escuchaste?",
+    "speak": "Dilo en voz alta"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "Primer golpe: 25 fragmentos"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 fragmentos"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Contador",
+      "label": "Título: Contador"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 fragmentos"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 fragmentos"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Guardián del tiempo",
+      "label": "Título: Guardián del tiempo"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 fragmentos"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Maestro de los números",
+      "label": "Título: Maestro de los números"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "num_1_12",
+      "title": "Del uno al doce",
+      "description": "One to twelve. (A1)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "num_1",
+          "prompt": "1",
+          "answer": "one",
+          "audio": "one"
+        },
+        {
+          "id": "num_2",
+          "prompt": "2",
+          "answer": "two",
+          "audio": "two",
+          "meaning": "la w no suena: \"tu\""
+        },
+        {
+          "id": "num_3",
+          "prompt": "3",
+          "answer": "three",
+          "audio": "three",
+          "meaning": "th sin voz"
+        },
+        {
+          "id": "num_4",
+          "prompt": "4",
+          "answer": "four",
+          "audio": "four"
+        },
+        {
+          "id": "num_5",
+          "prompt": "5",
+          "answer": "five",
+          "audio": "five"
+        },
+        {
+          "id": "num_6",
+          "prompt": "6",
+          "answer": "six",
+          "audio": "six"
+        },
+        {
+          "id": "num_7",
+          "prompt": "7",
+          "answer": "seven",
+          "audio": "seven"
+        },
+        {
+          "id": "num_8",
+          "prompt": "8",
+          "answer": "eight",
+          "audio": "eight",
+          "meaning": "se dice \"eit\""
+        },
+        {
+          "id": "num_9",
+          "prompt": "9",
+          "answer": "nine",
+          "audio": "nine"
+        },
+        {
+          "id": "num_10",
+          "prompt": "10",
+          "answer": "ten",
+          "audio": "ten"
+        },
+        {
+          "id": "num_11",
+          "prompt": "11",
+          "answer": "eleven",
+          "audio": "eleven"
+        },
+        {
+          "id": "num_12",
+          "prompt": "12",
+          "answer": "twelve",
+          "audio": "twelve"
+        }
+      ]
+    },
+    {
+      "id": "num_13_100",
+      "title": "Del trece al cien",
+      "description": "Thirteen o thirty: cuidado con el acento. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "num_13",
+          "prompt": "13",
+          "answer": "thirteen",
+          "audio": "thirteen",
+          "meaning": "acento al final: thir-TEEN"
+        },
+        {
+          "id": "num_30",
+          "prompt": "30",
+          "answer": "thirty",
+          "audio": "thirty",
+          "meaning": "acento al principio: THIR-ty"
+        },
+        {
+          "id": "num_15",
+          "prompt": "15",
+          "answer": "fifteen",
+          "audio": "fifteen",
+          "meaning": "fif-TEEN"
+        },
+        {
+          "id": "num_50",
+          "prompt": "50",
+          "answer": "fifty",
+          "audio": "fifty",
+          "meaning": "FIF-ty"
+        },
+        {
+          "id": "num_20",
+          "prompt": "20",
+          "answer": "twenty",
+          "audio": "twenty"
+        },
+        {
+          "id": "num_21",
+          "prompt": "21",
+          "answer": "twenty-one",
+          "audio": "twenty-one",
+          "accept": [
+            "twenty one"
+          ],
+          "meaning": "con guion"
+        },
+        {
+          "id": "num_40",
+          "prompt": "40",
+          "answer": "forty",
+          "audio": "forty",
+          "meaning": "sin u: forty, no \"fourty\""
+        },
+        {
+          "id": "num_99",
+          "prompt": "99",
+          "answer": "ninety-nine",
+          "audio": "ninety-nine",
+          "accept": [
+            "ninety nine"
+          ]
+        },
+        {
+          "id": "num_100",
+          "prompt": "100",
+          "answer": "one hundred",
+          "audio": "one hundred",
+          "accept": [
+            "a hundred",
+            "hundred"
+          ],
+          "meaning": "también a hundred"
+        }
+      ]
+    },
+    {
+      "id": "num_time",
+      "title": "La hora",
+      "description": "What time is it? It's three o'clock. (A1)",
+      "xpPerCard": 13,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "num_what_time",
+          "prompt": "¿qué hora es?",
+          "answer": "what time is it",
+          "audio": "what time is it",
+          "accept": [
+            "what time is it?"
+          ]
+        },
+        {
+          "id": "num_oclock",
+          "prompt": "son las tres",
+          "answer": "it's three o'clock",
+          "audio": "it's three o'clock",
+          "accept": [
+            "it is three o'clock",
+            "it's three",
+            "it is three",
+            "its three oclock"
+          ],
+          "meaning": "o'clock solo en punto"
+        },
+        {
+          "id": "num_half_past",
+          "prompt": "son las cuatro y media",
+          "answer": "it's half past four",
+          "audio": "it's half past four",
+          "accept": [
+            "it's four thirty",
+            "it is half past four",
+            "its four thirty",
+            "it is four thirty"
+          ],
+          "meaning": "también: four thirty"
+        },
+        {
+          "id": "num_quarter_past",
+          "prompt": "son las cinco y cuarto",
+          "answer": "it's a quarter past five",
+          "audio": "it's a quarter past five",
+          "accept": [
+            "it's quarter past five",
+            "it's five fifteen",
+            "it is a quarter past five",
+            "it is five fifteen"
+          ],
+          "meaning": "también: five fifteen"
+        },
+        {
+          "id": "num_quarter_to",
+          "prompt": "son las siete menos cuarto",
+          "answer": "it's a quarter to seven",
+          "audio": "it's a quarter to seven",
+          "accept": [
+            "it's quarter to seven",
+            "it's six forty-five",
+            "it is a quarter to seven"
+          ],
+          "meaning": "también: six forty-five"
+        },
+        {
+          "id": "num_at_eight",
+          "prompt": "a las ocho",
+          "answer": "at eight",
+          "audio": "at eight",
+          "meaning": "at para la hora"
+        },
+        {
+          "id": "num_am",
+          "prompt": "de la mañana",
+          "answer": "a.m.",
+          "audio": "a.m.",
+          "accept": [
+            "am"
+          ],
+          "meaning": "a.m. hasta el mediodía, p.m. después"
+        },
+        {
+          "id": "num_noon",
+          "prompt": "mediodía",
+          "answer": "noon",
+          "audio": "noon",
+          "meaning": "medianoche: midnight"
+        }
+      ]
+    },
+    {
+      "id": "num_days",
+      "title": "Días y meses",
+      "description": "Monday, January: siempre con mayúscula. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "num_monday",
+          "prompt": "lunes",
+          "answer": "Monday",
+          "audio": "Monday",
+          "meaning": "con mayúscula; on Monday: el lunes"
+        },
+        {
+          "id": "num_tuesday",
+          "prompt": "martes",
+          "answer": "Tuesday",
+          "audio": "Tuesday"
+        },
+        {
+          "id": "num_wednesday",
+          "prompt": "miércoles",
+          "answer": "Wednesday",
+          "audio": "Wednesday",
+          "meaning": "se dice \"wenzdei\""
+        },
+        {
+          "id": "num_thursday",
+          "prompt": "jueves",
+          "answer": "Thursday",
+          "audio": "Thursday",
+          "meaning": "th sin voz"
+        },
+        {
+          "id": "num_friday",
+          "prompt": "viernes",
+          "answer": "Friday",
+          "audio": "Friday"
+        },
+        {
+          "id": "num_saturday",
+          "prompt": "sábado",
+          "answer": "Saturday",
+          "audio": "Saturday"
+        },
+        {
+          "id": "num_sunday",
+          "prompt": "domingo",
+          "answer": "Sunday",
+          "audio": "Sunday"
+        },
+        {
+          "id": "num_january",
+          "prompt": "enero",
+          "answer": "January",
+          "audio": "January"
+        },
+        {
+          "id": "num_july",
+          "prompt": "julio",
+          "answer": "July",
+          "audio": "July"
+        },
+        {
+          "id": "num_december",
+          "prompt": "diciembre",
+          "answer": "December",
+          "audio": "December"
+        }
+      ]
+    }
+  ]
+}

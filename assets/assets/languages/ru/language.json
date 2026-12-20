@@ -1,0 +1,379 @@
+{
+  "id": "ru",
+  "name": "Russian",
+  "nativeName": "Русский",
+  "from": "en",
+  "skills": [
+    "skills/script.json",
+    "skills/lexicon.json",
+    "skills/phonetics.json",
+    "skills/listening.json",
+    "skills/cases.json",
+    "skills/conjugation.json",
+    "skills/aspect.json",
+    "skills/reading.json",
+    "skills/syntax.json",
+    "skills/plurals.json",
+    "skills/numerals.json",
+    "skills/motion.json",
+    "skills/participles.json",
+    "skills/vocab_b1.json",
+    "skills/vocab_b2.json",
+    "skills/register.json",
+    "skills/nuances.json",
+    "skills/vocab_c1.json"
+  ],
+  "speech": {
+    "locale": "ru-RU"
+  },
+  "planets": [
+    {
+      "id": "azbuka",
+      "name": "Azbuka",
+      "skills": [
+        "script"
+      ],
+      "palette": {
+        "base": "#D9A441",
+        "shade": "#8C5A2B",
+        "highlight": "#F4D58D",
+        "accent": "#E0A84F"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {},
+      "subtitle": "Amber desert of letters"
+    },
+    {
+      "id": "lexis",
+      "name": "Lexis Prime",
+      "skills": [
+        "lexicon"
+      ],
+      "palette": {
+        "base": "#2F7FB5",
+        "shade": "#18406B",
+        "highlight": "#7CC6E8",
+        "accent": "#6FBF73"
+      },
+      "features": {
+        "rings": false,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "script": 15
+        }
+      },
+      "subtitle": "Ocean world of words"
+    },
+    {
+      "id": "fonema",
+      "name": "Fonema",
+      "skills": [
+        "phonetics",
+        "listening"
+      ],
+      "palette": {
+        "base": "#8E6CC4",
+        "shade": "#4B3375",
+        "highlight": "#C9B2F0",
+        "accent": "#B48CE0"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "lexicon": 15
+        }
+      },
+      "subtitle": "Ringed storm giant of sound"
+    },
+    {
+      "id": "padezh",
+      "name": "Padezh",
+      "skills": [
+        "cases"
+      ],
+      "palette": {
+        "base": "#C2566B",
+        "shade": "#6E2635",
+        "highlight": "#F0A3B1",
+        "accent": "#E0705F"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "phonetics": 15,
+          "listening": 15
+        }
+      },
+      "subtitle": "Crystal world of cases"
+    },
+    {
+      "id": "glagol",
+      "name": "Glagol",
+      "skills": [
+        "conjugation"
+      ],
+      "palette": {
+        "base": "#C9732E",
+        "shade": "#5C2A12",
+        "highlight": "#F2B262",
+        "accent": "#E0C84F"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "cases": 20
+        }
+      },
+      "subtitle": "Volcanic forge of verbs"
+    },
+    {
+      "id": "vid",
+      "name": "Vid",
+      "skills": [
+        "aspect"
+      ],
+      "palette": {
+        "base": "#3E9C6B",
+        "shade": "#1C4D34",
+        "highlight": "#8ED9A8",
+        "accent": "#5FE0B4"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "conjugation": 20
+        }
+      },
+      "subtitle": "Jungle of aspect"
+    },
+    {
+      "id": "biblioteka",
+      "name": "Biblioteka",
+      "skills": [
+        "reading"
+      ],
+      "palette": {
+        "base": "#B8A27A",
+        "shade": "#5E4E33",
+        "highlight": "#E8DCC0",
+        "accent": "#E08FB4"
+      },
+      "features": {
+        "rings": true,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "aspect": 20
+        }
+      },
+      "subtitle": "Archive world of stories"
+    },
+    {
+      "id": "svyaz",
+      "name": "Svyaz",
+      "skills": [
+        "syntax"
+      ],
+      "palette": {
+        "base": "#2FA39A",
+        "shade": "#145650",
+        "highlight": "#8EE3D8",
+        "accent": "#5BC0EB"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "reading": 20
+        }
+      },
+      "subtitle": "Bridge world of sentences"
+    },
+    {
+      "id": "mnozhestvo",
+      "name": "Mnozhestvo",
+      "skills": [
+        "plurals"
+      ],
+      "palette": {
+        "base": "#6C8CD5",
+        "shade": "#2F3F73",
+        "highlight": "#B6C8F2",
+        "accent": "#7ED9C3"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "syntax": 20
+        }
+      },
+      "subtitle": "Swarming moon of plurals"
+    },
+    {
+      "id": "chislo",
+      "name": "Chislo",
+      "skills": [
+        "numerals"
+      ],
+      "palette": {
+        "base": "#D4B13F",
+        "shade": "#6B5418",
+        "highlight": "#F5E08E",
+        "accent": "#F2C14E"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "plurals": 20
+        }
+      },
+      "subtitle": "Clockwork world of numbers"
+    },
+    {
+      "id": "dvizhenie",
+      "name": "Dvizhenie",
+      "skills": [
+        "motion"
+      ],
+      "palette": {
+        "base": "#D9663F",
+        "shade": "#6E2A15",
+        "highlight": "#F5A98A",
+        "accent": "#FF8A5B"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "numerals": 22
+        }
+      },
+      "subtitle": "Windswept world of motion"
+    },
+    {
+      "id": "prichastie",
+      "name": "Prichastie",
+      "skills": [
+        "participles"
+      ],
+      "palette": {
+        "base": "#5E4B8B",
+        "shade": "#2A1F45",
+        "highlight": "#A99AD6",
+        "accent": "#C792EA"
+      },
+      "features": {
+        "rings": true,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "motion": 25
+        }
+      },
+      "subtitle": "Twilight world of forms"
+    },
+    {
+      "id": "obshchestvo",
+      "name": "Obshchestvo",
+      "skills": [
+        "vocab_b1"
+      ],
+      "palette": {
+        "base": "#3B86C4",
+        "shade": "#1B4468",
+        "highlight": "#8CCBF0",
+        "accent": "#3B86C4"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "aspect": 15,
+          "syntax": 10
+        }
+      },
+      "subtitle": "Busy world of opinions and news"
+    },
+    {
+      "id": "arkhiv",
+      "name": "Arkhiv",
+      "skills": [
+        "vocab_b2"
+      ],
+      "palette": {
+        "base": "#7E64C9",
+        "shade": "#3D2B70",
+        "highlight": "#C4B2F2",
+        "accent": "#7E64C9"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "vocab_b1": 12,
+          "participles": 10
+        }
+      },
+      "subtitle": "Library world of records and precise words"
+    },
+    {
+      "id": "vershina",
+      "name": "Vershina",
+      "skills": [
+        "register",
+        "nuances",
+        "vocab_c1"
+      ],
+      "palette": {
+        "base": "#355070",
+        "shade": "#1A2738",
+        "highlight": "#8FA9C9",
+        "accent": "#B5838D"
+      },
+      "features": {
+        "rings": true,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "vocab_b2": 15,
+          "participles": 20
+        }
+      },
+      "subtitle": "Summit world of eloquence"
+    }
+  ]
+}

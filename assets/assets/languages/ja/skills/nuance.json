@@ -1,0 +1,418 @@
+{
+  "id": "nuance",
+  "name": "Fine Expressions",
+  "concept": "Obligation, tendency, emphasis",
+  "description": "What makes Japanese sound native: わけにはいかない, ざるをえない, がち, っぽい, ものだ, ことだ, こそ, さえ.",
+  "icon": "verb",
+  "color": "#6D597A",
+  "requires": {
+    "plain": 15
+  },
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which matches?",
+    "tiles": "Build it from the tiles",
+    "typed": "Type it",
+    "listen_choice": "What did you hear?",
+    "speak": "Read the example aloud",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Mood Reader",
+      "label": "Title: Mood Reader"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Subtle Speaker",
+      "label": "Title: Subtle Speaker"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Shades",
+      "label": "Title: Master of Shades"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "nua_cannot",
+      "title": "Can't Help, Can't Do",
+      "description": "わけにはいかない, ざるをえない. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jc1_wakeniwa",
+          "prompt": "can't very well (do)",
+          "answer": "わけにはいかない",
+          "audio": "わけにはいかない",
+          "meaning": "わけにはいかない: not acceptable to",
+          "example": "あしたはしけんだから、あそぶわけにはいかない。",
+          "exampleMeaning": "There's an exam tomorrow, so I can't very well go out.",
+          "cloze": "あしたはしけんだから、あそぶ[わけには]いかない。",
+          "clozeOptions": [
+            "ことは",
+            "はずが"
+          ],
+          "clozeMeaning": "There's an exam tomorrow, so I can't very well go out."
+        },
+        {
+          "id": "jc1_zaruwoenai",
+          "prompt": "have no choice but to cancel",
+          "answer": "ちゅうしせざるをえない",
+          "audio": "ちゅうしせざるをえない",
+          "meaning": "ない-stem + ざるをえない (する → せざる)",
+          "example": "あめなので、ちゅうしせざるをえない。",
+          "exampleMeaning": "Because of the rain, we have no choice but to cancel.",
+          "cloze": "あめなので、ちゅうし[せざるをえない]。",
+          "clozeOptions": [
+            "しなければ",
+            "するしか"
+          ],
+          "clozeMeaning": "Because of the rain, we have no choice but to cancel.",
+          "written": [
+            "中止せざるを得ない"
+          ]
+        },
+        {
+          "id": "jc1_zuniwa",
+          "prompt": "couldn't help crying",
+          "answer": "なかずにはいられなかった",
+          "audio": "なかずにはいられなかった",
+          "meaning": "ない-stem + ずにはいられない",
+          "example": "そのはなしをきいて、なかずにはいられなかった。",
+          "exampleMeaning": "Hearing that story, I couldn't help crying.",
+          "cloze": "そのはなしをきいて、[なかずには]いられなかった。",
+          "clozeOptions": [
+            "ないては",
+            "なくのは"
+          ],
+          "clozeMeaning": "Hearing that story, I couldn't help crying.",
+          "written": [
+            "泣かずにはいられなかった"
+          ]
+        },
+        {
+          "id": "jc1_kanenai",
+          "prompt": "could well (something bad)",
+          "answer": "かねない",
+          "audio": "かねない",
+          "meaning": "ます-stem + かねない: a real risk",
+          "example": "そんなうんてんでは、じこをおこしかねない。",
+          "exampleMeaning": "Driving like that, you could well cause an accident.",
+          "cloze": "そんなうんてんでは、じこをおこし[かねない]。",
+          "clozeOptions": [
+            "やすい",
+            "がちだ"
+          ],
+          "clozeMeaning": "Driving like that, you could well cause an accident."
+        },
+        {
+          "id": "jc1_nisuginai",
+          "prompt": "is merely",
+          "answer": "にすぎない",
+          "audio": "にすぎない",
+          "meaning": "にすぎない: no more than",
+          "example": "それはうわさにすぎない。",
+          "exampleMeaning": "That's merely a rumour.",
+          "cloze": "それはうわさ[にすぎない]。",
+          "clozeOptions": [
+            "にちがいない",
+            "にかぎる"
+          ],
+          "clozeMeaning": "That's merely a rumour.",
+          "written": [
+            "に過ぎない"
+          ]
+        },
+        {
+          "id": "jc1_towakagiranai",
+          "prompt": "is not necessarily",
+          "answer": "とはかぎらない",
+          "audio": "とはかぎらない",
+          "meaning": "とは限らない: not always",
+          "example": "たかいものがいいとはかぎらない。",
+          "exampleMeaning": "Expensive things aren't necessarily good.",
+          "cloze": "たかいものがいい[とはかぎらない]。",
+          "clozeOptions": [
+            "にすぎない",
+            "かねない"
+          ],
+          "clozeMeaning": "Expensive things aren't necessarily good.",
+          "written": [
+            "とは限らない"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nua_tendency",
+      "title": "Tendencies and Advice",
+      "description": "がち, っぽい, ものだ, ことだ. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "jc1_gachi",
+          "prompt": "tend to catch",
+          "answer": "ひきがち",
+          "audio": "ひきがち",
+          "meaning": "ます-stem + がち: tends to (bad things)",
+          "example": "ふゆはかぜをひきがちです。",
+          "exampleMeaning": "In winter I tend to catch colds.",
+          "cloze": "ふゆはかぜをひき[がち]です。",
+          "clozeOptions": [
+            "っぽい",
+            "かねない"
+          ],
+          "clozeMeaning": "In winter I tend to catch colds."
+        },
+        {
+          "id": "jc1_ppoi",
+          "prompt": "childish",
+          "answer": "こどもっぽい",
+          "audio": "こどもっぽい",
+          "meaning": "っぽい: -ish, casual",
+          "example": "かれはちょっとこどもっぽい。",
+          "exampleMeaning": "He's a bit childish.",
+          "cloze": "かれはちょっとこども[っぽい]。",
+          "clozeOptions": [
+            "がち",
+            "すぎ"
+          ],
+          "clozeMeaning": "He's a bit childish.",
+          "written": [
+            "子供っぽい"
+          ]
+        },
+        {
+          "id": "jc1_monoda",
+          "prompt": "used to play (fondly)",
+          "answer": "あそんだものだ",
+          "audio": "あそんだものだ",
+          "meaning": "た + ものだ: a fond memory",
+          "example": "こどものころ、よくこのかわであそんだものだ。",
+          "exampleMeaning": "As a child, I often used to play in this river.",
+          "cloze": "こどものころ、よくこのかわであそんだ[ものだ]。",
+          "clozeOptions": [
+            "ことだ",
+            "わけだ"
+          ],
+          "clozeMeaning": "As a child, I often used to play in this river."
+        },
+        {
+          "id": "jc1_kotoda",
+          "prompt": "you should practise",
+          "answer": "れんしゅうすることだ",
+          "audio": "れんしゅうすることだ",
+          "meaning": "dictionary form + ことだ: advice",
+          "example": "じょうずになりたければ、まいにちれんしゅうすることだ。",
+          "exampleMeaning": "If you want to get good, practise every day.",
+          "cloze": "じょうずになりたければ、まいにちれんしゅうする[ことだ]。",
+          "clozeOptions": [
+            "ものだ",
+            "わけだ"
+          ],
+          "clozeMeaning": "If you want to get good, practise every day."
+        },
+        {
+          "id": "jc1_dokoroka",
+          "prompt": "far from",
+          "answer": "どころか",
+          "audio": "どころか",
+          "meaning": "どころか: far from … in fact",
+          "example": "やすむどころか、いそがしくなった。",
+          "exampleMeaning": "Far from resting, I got busier.",
+          "cloze": "やすむ[どころか]、いそがしくなった。",
+          "clozeOptions": [
+            "ばかりか",
+            "だけでなく"
+          ],
+          "clozeMeaning": "Far from resting, I got busier."
+        },
+        {
+          "id": "jc1_nikagiru",
+          "prompt": "nothing beats",
+          "answer": "にかぎる",
+          "audio": "にかぎる",
+          "meaning": "に限る: the best is",
+          "example": "なつはつめたいビールにかぎる。",
+          "exampleMeaning": "Nothing beats a cold beer in summer.",
+          "cloze": "なつはつめたいビール[にかぎる]。",
+          "clozeOptions": [
+            "にすぎない",
+            "にとって"
+          ],
+          "clozeMeaning": "Nothing beats a cold beer in summer.",
+          "written": [
+            "に限る"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nua_emphasis",
+      "title": "Softening and Emphasis",
+      "description": "のではないか, こそ, さえ, まい. (C1)",
+      "xpPerCard": 22,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "tiles",
+        "typed",
+        "listen_choice",
+        "speak",
+        "gap_fill"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "jc1_nodewanaika",
+          "prompt": "isn't it perhaps",
+          "answer": "のではないか",
+          "audio": "のではないか",
+          "meaning": "のではないか: a soft claim",
+          "example": "このけいかくはむずかしいのではないか。",
+          "exampleMeaning": "Isn't this plan perhaps too difficult?",
+          "cloze": "このけいかくはむずかしい[のではないか]。",
+          "clozeOptions": [
+            "にかぎる",
+            "っぽい"
+          ],
+          "clozeMeaning": "Isn't this plan perhaps too difficult?"
+        },
+        {
+          "id": "jc1_kotonaku",
+          "prompt": "without (formal)",
+          "answer": "ことなく",
+          "audio": "ことなく",
+          "meaning": "dictionary form + ことなく",
+          "example": "かれはやすむことなく、はたらきつづけた。",
+          "exampleMeaning": "He kept working without rest.",
+          "cloze": "かれはやすむ[ことなく]、はたらきつづけた。",
+          "clozeOptions": [
+            "ことで",
+            "ために"
+          ],
+          "clozeMeaning": "He kept working without rest."
+        },
+        {
+          "id": "jc1_desae",
+          "prompt": "even",
+          "answer": "でさえ",
+          "audio": "でさえ",
+          "meaning": "さえ: even (surprisingly)",
+          "example": "せんせいでさえ、わからなかった。",
+          "exampleMeaning": "Even the teacher didn't know.",
+          "cloze": "せんせい[でさえ]、わからなかった。",
+          "clozeOptions": [
+            "だけ",
+            "しか"
+          ],
+          "clozeMeaning": "Even the teacher didn't know."
+        },
+        {
+          "id": "jc1_koso",
+          "prompt": "for sure this time; precisely",
+          "answer": "こそ",
+          "audio": "こそ",
+          "meaning": "こそ: strong emphasis",
+          "example": "ことしこそ、ごうかくしたい。",
+          "exampleMeaning": "This year for sure, I want to pass.",
+          "cloze": "ことし[こそ]、ごうかくしたい。",
+          "clozeOptions": [
+            "しか",
+            "さえ"
+          ],
+          "clozeMeaning": "This year for sure, I want to pass."
+        },
+        {
+          "id": "jc1_mai",
+          "prompt": "will surely not go",
+          "answer": "いくまい",
+          "audio": "いくまい",
+          "meaning": "dictionary form + まい: a formal \"will not\"",
+          "example": "にどとあのみせにはいくまい。",
+          "exampleMeaning": "I will never go to that shop again.",
+          "cloze": "にどとあのみせにはいく[まい]。",
+          "clozeOptions": [
+            "ない",
+            "よう"
+          ],
+          "clozeMeaning": "I will never go to that shop again.",
+          "written": [
+            "行くまい"
+          ]
+        },
+        {
+          "id": "jc1_toiuyori",
+          "prompt": "rather than",
+          "answer": "というより",
+          "audio": "というより",
+          "example": "かれはともだちというより、かぞくだ。",
+          "exampleMeaning": "He's family rather than a friend.",
+          "cloze": "かれはともだち[というより]、かぞくだ。",
+          "clozeOptions": [
+            "によって",
+            "にとって"
+          ],
+          "clozeMeaning": "He's family rather than a friend."
+        }
+      ]
+    }
+  ]
+}

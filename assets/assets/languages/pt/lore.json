@@ -1,0 +1,468 @@
+{
+  "stories": [
+    {
+      "id": "lore_aurora",
+      "planet": "aurora",
+      "title": "Bom dia, Aurora",
+      "titleMeaning": "Good Morning, Aurora",
+      "sentences": [
+        [
+          "Oi! Meu nome é Radar.",
+          "Hi! My name is Radar."
+        ],
+        [
+          "Sou um robô e sou piloto.",
+          "I'm a robot and I'm a pilot."
+        ],
+        [
+          "Minha nave é pequena, mas rápida.",
+          "My ship is small but fast."
+        ],
+        [
+          "Aurora é um planeta tranquilo.",
+          "Aurora is a quiet planet."
+        ],
+        [
+          "De manhã, o céu é cor-de-rosa.",
+          "In the morning the sky is pink."
+        ],
+        [
+          "Tchau, e até logo!",
+          "Bye, and see you later!"
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What is Radar?",
+          "options": [
+            "A robot pilot",
+            "A teacher",
+            "A planet",
+            "A child"
+          ],
+          "answer": "A robot pilot"
+        },
+        {
+          "q": "What colour is the morning sky?",
+          "options": [
+            "Pink",
+            "Blue",
+            "Green",
+            "Grey"
+          ],
+          "answer": "Pink"
+        }
+      ],
+      "requires": {
+        "skill": "lexicon",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_palavras",
+      "planet": "palavras",
+      "title": "Na feira",
+      "titleMeaning": "At the Market",
+      "sentences": [
+        [
+          "Em Palavras tem uma feira.",
+          "On Palavras there is a market."
+        ],
+        [
+          "Radar quer comprar pão e queijo.",
+          "Radar wants to buy bread and cheese."
+        ],
+        [
+          "— Bom dia! Quanto custa o pão?",
+          "\"Good morning! How much is the bread?\""
+        ],
+        [
+          "— Três reais. Mais alguma coisa?",
+          "\"Three reais. Anything else?\""
+        ],
+        [
+          "— Não, obrigado. Valeu!",
+          "\"No, thank you. Cheers!\""
+        ],
+        [
+          "Radar está feliz.",
+          "Radar is happy."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What does the bread cost?",
+          "options": [
+            "Three reais",
+            "Ten reais",
+            "Two reais",
+            "Five reais"
+          ],
+          "answer": "Three reais"
+        },
+        {
+          "q": "How does Radar feel?",
+          "options": [
+            "Happy",
+            "Tired",
+            "Ill",
+            "Angry"
+          ],
+          "answer": "Happy"
+        }
+      ],
+      "requires": {
+        "skill": "false_friends",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_oficina",
+      "planet": "oficina",
+      "title": "A oficina",
+      "titleMeaning": "The Workshop",
+      "sentences": [
+        [
+          "Em Oficina todo mundo trabalha.",
+          "On Oficina, everyone works."
+        ],
+        [
+          "O chefe se chama Pequeno, mas é muito alto.",
+          "The boss is called Pequeno, but he is very tall."
+        ],
+        [
+          "Ele conserta naves e gosta de cozinhar.",
+          "He repairs ships and likes cooking."
+        ],
+        [
+          "— Você pode me ajudar? — pergunta ele.",
+          "\"Can you help me?\" he asks."
+        ],
+        [
+          "— Claro! — diz Radar.",
+          "\"Of course!\" says Radar."
+        ],
+        [
+          "Juntos, eles consertam a nave.",
+          "Together they repair the ship."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "Who is Pequeno?",
+          "options": [
+            "The boss",
+            "A cook",
+            "A child",
+            "A pilot"
+          ],
+          "answer": "The boss"
+        },
+        {
+          "q": "What do they repair?",
+          "options": [
+            "The ship",
+            "The house",
+            "The car",
+            "The clock"
+          ],
+          "answer": "The ship"
+        }
+      ],
+      "requires": {
+        "skill": "irregular",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_frase",
+      "planet": "frase",
+      "title": "Ordem",
+      "titleMeaning": "Order",
+      "sentences": [
+        [
+          "Em Frase, cada palavra tem o seu lugar.",
+          "On Frase, every word has its place."
+        ],
+        [
+          "O adjetivo vem depois do nome.",
+          "The adjective comes after the noun."
+        ],
+        [
+          "Hoje Radar aprende essa regra.",
+          "Today Radar learns this rule."
+        ],
+        [
+          "Amanhã ele já sabe fazer frases longas.",
+          "Tomorrow he can already make long sentences."
+        ],
+        [
+          "As pessoas dizem: — Muito bem, Radar!",
+          "The people say: \"Very good, Radar!\""
+        ],
+        [
+          "Devagar se vai ao longe.",
+          "Slowly you go far."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "Where does the adjective go?",
+          "options": [
+            "After the noun",
+            "Before the noun",
+            "At the end",
+            "Anywhere"
+          ],
+          "answer": "After the noun"
+        },
+        {
+          "q": "What do the people say?",
+          "options": [
+            "Very good, Radar!",
+            "Goodbye!",
+            "Help!",
+            "No idea"
+          ],
+          "answer": "Very good, Radar!"
+        }
+      ],
+      "requires": {
+        "skill": "sentences",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_memoria",
+      "planet": "memoria",
+      "title": "Ontem",
+      "titleMeaning": "Yesterday",
+      "sentences": [
+        [
+          "Ontem Radar voou para Memória.",
+          "Yesterday Radar flew to Memória."
+        ],
+        [
+          "Lá ele conheceu um senhor idoso.",
+          "There he met an elderly gentleman."
+        ],
+        [
+          "O senhor lhe contou muitas histórias.",
+          "The gentleman told him many stories."
+        ],
+        [
+          "Quando ele era jovem, o planeta era verde.",
+          "When he was young, the planet was green."
+        ],
+        [
+          "Agora tudo é laranja, mas continua bonito.",
+          "Now everything is orange, but it is still beautiful."
+        ],
+        [
+          "Radar escutou e aprendeu muito.",
+          "Radar listened and learned a lot."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "Whom did Radar meet?",
+          "options": [
+            "An elderly gentleman",
+            "A child",
+            "A robot",
+            "A teacher"
+          ],
+          "answer": "An elderly gentleman"
+        },
+        {
+          "q": "What colour was the planet long ago?",
+          "options": [
+            "Green",
+            "Orange",
+            "Blue",
+            "Grey"
+          ],
+          "answer": "Green"
+        }
+      ],
+      "requires": {
+        "skill": "perfeito",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_amanha",
+      "planet": "amanha",
+      "title": "E se…",
+      "titleMeaning": "What If…",
+      "sentences": [
+        [
+          "Em Amanhã, todo mundo pergunta: — E se…?",
+          "On Amanhã, everyone asks: \"What if…?\""
+        ],
+        [
+          "— Se eu tivesse asas, voaria — diz uma criança.",
+          "\"If I had wings, I would fly,\" says a child."
+        ],
+        [
+          "— Se eu fosse jovem, dançaria — diz uma senhora.",
+          "\"If I were young, I would dance,\" says an old lady."
+        ],
+        [
+          "Radar pensa nisso por muito tempo.",
+          "Radar thinks about it for a long time."
+        ],
+        [
+          "— Se eu soubesse todas as línguas, nunca estaria sozinho.",
+          "\"If I knew every language, I would never be alone.\""
+        ],
+        [
+          "Todos sorriem. Seria lindo.",
+          "Everyone smiles. That would be lovely."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What would the child do with wings?",
+          "options": [
+            "Fly",
+            "Dance",
+            "Sing",
+            "Sleep"
+          ],
+          "answer": "Fly"
+        },
+        {
+          "q": "What does Radar wish for?",
+          "options": [
+            "To know every language",
+            "Wings",
+            "To be young",
+            "A new ship"
+          ],
+          "answer": "To know every language"
+        }
+      ],
+      "requires": {
+        "skill": "futuro",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_manchete",
+      "planet": "manchete",
+      "title": "O jornal de Manchete",
+      "titleMeaning": "The Newspaper of Manchete",
+      "sentences": [
+        [
+          "Em Manchete, todas as manhãs sai um jornal.",
+          "On Manchete, a newspaper comes out every morning."
+        ],
+        [
+          "Hoje ele diz que um robô pousou.",
+          "Today it says a robot has landed."
+        ],
+        [
+          "Diz-se que ele tem uma nave pequena e rápida.",
+          "It is said that he has a small, fast ship."
+        ],
+        [
+          "Parece que fala muitas línguas.",
+          "It seems he speaks many languages."
+        ],
+        [
+          "Radar lê a notícia e ri.",
+          "Radar reads the story and laughs."
+        ],
+        [
+          "— É tudo verdade — diz ele —, mas ainda estou aprendendo.",
+          "\"It's all true,\" he says, \"but I'm still learning.\""
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What does the newspaper report?",
+          "options": [
+            "A robot has landed",
+            "A storm is coming",
+            "A new law",
+            "A festival"
+          ],
+          "answer": "A robot has landed"
+        },
+        {
+          "q": "How does Radar react?",
+          "options": [
+            "He laughs",
+            "He gets angry",
+            "He leaves",
+            "He cries"
+          ],
+          "answer": "He laughs"
+        }
+      ],
+      "requires": {
+        "skill": "hipotese",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_cume",
+      "planet": "cume",
+      "title": "O conselho do cume",
+      "titleMeaning": "The Summit Council",
+      "sentences": [
+        [
+          "Em Cume, a cada cem anos, reúne-se o conselho de todas as línguas.",
+          "On Cume, every hundred years, the council of all languages meets."
+        ],
+        [
+          "Neste ano, a sessão começou ao amanhecer.",
+          "This year, the session began at dawn."
+        ],
+        [
+          "A presidente salientou que todas as línguas eram iguais.",
+          "The chair stressed that all languages were equal."
+        ],
+        [
+          "Alguns delegados, contudo, fizeram ressalvas.",
+          "Some delegates, however, voiced reservations."
+        ],
+        [
+          "Após um longo debate, chegou-se a um acordo.",
+          "After a long debate, an agreement was reached."
+        ],
+        [
+          "— Aconteça o que acontecer, continuarei aprendendo — disse Radar.",
+          "\"Whatever happens, I'll keep learning,\" said Radar."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "How often does the council meet?",
+          "options": [
+            "Every hundred years",
+            "Every year",
+            "Every ten years",
+            "Every month"
+          ],
+          "answer": "Every hundred years"
+        },
+        {
+          "q": "What did some delegates voice?",
+          "options": [
+            "Reservations",
+            "Joy",
+            "Anger",
+            "Nothing"
+          ],
+          "answer": "Reservations"
+        }
+      ],
+      "requires": {
+        "skill": "formal",
+        "stages": 2
+      }
+    }
+  ]
+}

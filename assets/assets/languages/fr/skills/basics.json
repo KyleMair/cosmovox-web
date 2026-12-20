@@ -1,0 +1,205 @@
+{
+  "id": "basics",
+  "name": "First Words",
+  "concept": "Greetings and polite phrases",
+  "description": "Say hello, thank you and goodbye, and get through your first conversation. French politeness matters: always start with bonjour.",
+  "icon": "speech",
+  "color": "#5B8DEF",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which French word matches?",
+    "listen_choice": "Which did you hear?",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Cadet",
+      "label": "Title: Cadet"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Envoy",
+      "label": "Title: Envoy"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Greetings",
+      "label": "Title: Master of Greetings"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "bas_hello",
+      "title": "Hello and Goodbye",
+      "description": "Bonjour, salut, au revoir. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "bas_bonjour",
+          "prompt": "bonjour",
+          "answer": "hello; good morning",
+          "meaning": "say it when you walk into a shop, too"
+        },
+        {
+          "id": "bas_salut",
+          "prompt": "salut",
+          "answer": "hi; bye (casual)",
+          "meaning": "only with friends; the t is silent"
+        },
+        {
+          "id": "bas_bonsoir",
+          "prompt": "bonsoir",
+          "answer": "good evening"
+        },
+        {
+          "id": "bas_au_revoir",
+          "prompt": "au revoir",
+          "answer": "goodbye"
+        },
+        {
+          "id": "bas_bonne_nuit",
+          "prompt": "bonne nuit",
+          "answer": "good night",
+          "meaning": "only when going to bed"
+        },
+        {
+          "id": "bas_a_bientot",
+          "prompt": "à bientôt",
+          "answer": "see you soon"
+        },
+        {
+          "id": "bas_a_demain",
+          "prompt": "à demain",
+          "answer": "see you tomorrow"
+        },
+        {
+          "id": "bas_ca_va",
+          "prompt": "ça va ?",
+          "answer": "how's it going?",
+          "meaning": "the answer is also ça va: fine"
+        },
+        {
+          "id": "bas_comment_allez_vous",
+          "prompt": "comment allez-vous ?",
+          "answer": "how are you? (polite)"
+        },
+        {
+          "id": "bas_bienvenue",
+          "prompt": "bienvenue",
+          "answer": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "bas_polite",
+      "title": "Please and Thank You",
+      "description": "Merci, s'il vous plaît, pardon. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "speak"
+      ],
+      "parts": [
+        "extractor"
+      ],
+      "cards": [
+        {
+          "id": "bas_merci",
+          "prompt": "merci",
+          "answer": "thank you"
+        },
+        {
+          "id": "bas_merci_beaucoup",
+          "prompt": "merci beaucoup",
+          "answer": "thank you very much"
+        },
+        {
+          "id": "bas_svp",
+          "prompt": "s'il vous plaît",
+          "answer": "please (polite)",
+          "meaning": "to a friend: s'il te plaît"
+        },
+        {
+          "id": "bas_de_rien",
+          "prompt": "de rien",
+          "answer": "you're welcome"
+        },
+        {
+          "id": "bas_pardon",
+          "prompt": "pardon",
+          "answer": "sorry; excuse me",
+          "meaning": "for bumping into someone or getting past"
+        },
+        {
+          "id": "bas_excusez_moi",
+          "prompt": "excusez-moi",
+          "answer": "excuse me (to get attention)"
+        },
+        {
+          "id": "bas_oui",
+          "prompt": "oui",
+          "answer": "yes"
+        },
+        {
+          "id": "bas_non",
+          "prompt": "non",
+          "answer": "no"
+        },
+        {
+          "id": "bas_je_ne_sais_pas",
+          "prompt": "je ne sais pas",
+          "answer": "I don't know"
+        },
+        {
+          "id": "bas_je_ne_comprends_pas",
+          "prompt": "je ne comprends pas",
+          "answer": "I don't understand"
+        }
+      ]
+    }
+  ]
+}
