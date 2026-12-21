@@ -1,0 +1,424 @@
+{
+  "id": "idioms",
+  "name": "Idioms",
+  "concept": "Four characters, a whole idea",
+  "description": "成语 are four-character idioms. Educated speech is full of them.",
+  "icon": "book",
+  "color": "#E0904F",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which one means this?",
+    "listen_choice": "Which did you hear?",
+    "typed": "Type the meaning in English",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Wordsmith",
+      "label": "Title: Wordsmith"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Idiom Captain",
+      "label": "Title: Idiom Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Idioms",
+      "label": "Title: Master of Idioms"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "idm_1",
+      "title": "Idioms: Effort and Learning",
+      "description": "Four-character idioms (成语) about work and study. (B2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "idm_yixin_yiyi",
+          "prompt": "一心一意",
+          "answer": "wholeheartedly",
+          "accept": [
+            "single-minded",
+            "with all one's heart"
+          ],
+          "reading": "yìxīn yíyì",
+          "hint": "one heart, one mind"
+        },
+        {
+          "id": "idm_bantu_er_fei",
+          "prompt": "半途而废",
+          "answer": "to give up halfway",
+          "accept": [
+            "give up halfway",
+            "quit halfway"
+          ],
+          "reading": "bàntú ér fèi",
+          "hint": "halfway along the road, then stop"
+        },
+        {
+          "id": "idm_shu_neng_sheng_qiao",
+          "prompt": "熟能生巧",
+          "answer": "practice makes perfect",
+          "reading": "shú néng shēng qiǎo",
+          "hint": "familiarity gives rise to skill"
+        },
+        {
+          "id": "idm_xue_yi_zhi_yong",
+          "prompt": "学以致用",
+          "answer": "to put learning into practice",
+          "accept": [
+            "put learning into practice",
+            "learn to use"
+          ],
+          "reading": "xué yǐ zhì yòng"
+        },
+        {
+          "id": "idm_jianchi_buxie",
+          "prompt": "坚持不懈",
+          "answer": "to persevere",
+          "accept": [
+            "persevere",
+            "persistent",
+            "unremitting"
+          ],
+          "reading": "jiānchí búxiè"
+        },
+        {
+          "id": "idm_zi_yan_zi_yu",
+          "prompt": "自言自语",
+          "answer": "to talk to oneself",
+          "accept": [
+            "talk to oneself",
+            "talk to yourself"
+          ],
+          "reading": "zì yán zì yǔ"
+        },
+        {
+          "id": "idm_quanli_yi_fu",
+          "prompt": "全力以赴",
+          "answer": "to go all out",
+          "accept": [
+            "go all out",
+            "give it everything"
+          ],
+          "reading": "quánlì yǐ fù"
+        },
+        {
+          "id": "idm_xunxu_jianjin",
+          "prompt": "循序渐进",
+          "answer": "step by step",
+          "accept": [
+            "gradually",
+            "little by little"
+          ],
+          "reading": "xúnxù jiànjìn"
+        },
+        {
+          "id": "idm_yi_ju_liang_de",
+          "prompt": "一举两得",
+          "answer": "two birds with one stone",
+          "accept": [
+            "kill two birds with one stone"
+          ],
+          "reading": "yì jǔ liǎng dé",
+          "hint": "one move, two gains"
+        },
+        {
+          "id": "idm_mamahuhu",
+          "prompt": "马马虎虎",
+          "answer": "so-so",
+          "accept": [
+            "careless",
+            "sloppy",
+            "so so"
+          ],
+          "reading": "mǎmǎhūhū",
+          "hint": "literally \"horse horse tiger tiger\""
+        }
+      ]
+    },
+    {
+      "id": "idm_2",
+      "title": "Idioms: People and Feelings",
+      "description": "Idioms for moods and characters. (B2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "idm_xinggao_cailie",
+          "prompt": "兴高采烈",
+          "answer": "in high spirits",
+          "accept": [
+            "delighted",
+            "elated"
+          ],
+          "reading": "xìnggāo cǎiliè"
+        },
+        {
+          "id": "idm_xinping_qihe",
+          "prompt": "心平气和",
+          "answer": "calm and composed",
+          "accept": [
+            "even-tempered",
+            "calmly"
+          ],
+          "reading": "xīnpíng qìhé",
+          "hint": "heart level, breath gentle"
+        },
+        {
+          "id": "idm_mudeng_koudai",
+          "prompt": "目瞪口呆",
+          "answer": "stunned",
+          "accept": [
+            "dumbstruck",
+            "speechless",
+            "gobsmacked"
+          ],
+          "reading": "mùdèng kǒudāi",
+          "hint": "eyes staring, mouth slack"
+        },
+        {
+          "id": "idm_yijian_zhongqing",
+          "prompt": "一见钟情",
+          "answer": "love at first sight",
+          "reading": "yíjiàn zhōngqíng"
+        },
+        {
+          "id": "idm_wujing_dacai",
+          "prompt": "无精打采",
+          "answer": "listless",
+          "accept": [
+            "dispirited",
+            "lethargic"
+          ],
+          "reading": "wújīng dǎcǎi"
+        },
+        {
+          "id": "idm_jinjin_youwei",
+          "prompt": "津津有味",
+          "answer": "with great relish",
+          "accept": [
+            "with relish",
+            "with gusto"
+          ],
+          "reading": "jīnjīn yǒuwèi"
+        },
+        {
+          "id": "idm_youyu_bu_jue",
+          "prompt": "犹豫不决",
+          "answer": "undecided",
+          "accept": [
+            "hesitant",
+            "indecisive"
+          ],
+          "reading": "yóuyù bù jué"
+        },
+        {
+          "id": "idm_zi_yiwei_shi",
+          "prompt": "自以为是",
+          "answer": "self-righteous",
+          "accept": [
+            "opinionated",
+            "thinking oneself right"
+          ],
+          "reading": "zì yǐwéi shì"
+        },
+        {
+          "id": "idm_da_chi_yi_jing",
+          "prompt": "大吃一惊",
+          "answer": "greatly surprised",
+          "accept": [
+            "shocked",
+            "astonished"
+          ],
+          "reading": "dà chī yì jīng",
+          "hint": "literally \"eat a big fright\""
+        },
+        {
+          "id": "idm_moming_qimiao",
+          "prompt": "莫名其妙",
+          "answer": "baffling",
+          "accept": [
+            "inexplicable",
+            "puzzling",
+            "for no reason"
+          ],
+          "reading": "mòmíng qímiào"
+        }
+      ]
+    },
+    {
+      "id": "idm_3",
+      "title": "Idioms: Situations",
+      "description": "Idioms for how things are. (B2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "idm_luanqibazao",
+          "prompt": "乱七八糟",
+          "answer": "in a mess",
+          "accept": [
+            "messy",
+            "chaotic",
+            "a mess"
+          ],
+          "reading": "luànqībāzāo",
+          "hint": "literally \"chaos seven, mess eight\""
+        },
+        {
+          "id": "idm_qianfang_baiji",
+          "prompt": "千方百计",
+          "answer": "by every possible means",
+          "accept": [
+            "every possible means",
+            "by hook or by crook"
+          ],
+          "reading": "qiānfāng bǎijì",
+          "hint": "a thousand ways, a hundred plans"
+        },
+        {
+          "id": "idm_yilu_ping_an",
+          "prompt": "一路平安",
+          "answer": "have a safe trip",
+          "accept": [
+            "safe trip",
+            "bon voyage"
+          ],
+          "reading": "yílù píng'ān"
+        },
+        {
+          "id": "idm_ruxiang_suisu",
+          "prompt": "入乡随俗",
+          "answer": "when in Rome do as the Romans do",
+          "accept": [
+            "when in Rome"
+          ],
+          "reading": "rùxiāng suísú",
+          "hint": "enter a village, follow its customs"
+        },
+        {
+          "id": "idm_gezhong_geyang",
+          "prompt": "各种各样",
+          "answer": "all kinds of",
+          "accept": [
+            "various",
+            "all sorts of"
+          ],
+          "reading": "gèzhǒng gèyàng"
+        },
+        {
+          "id": "idm_buzhi_bujue",
+          "prompt": "不知不觉",
+          "answer": "without realising",
+          "accept": [
+            "without realizing",
+            "unconsciously",
+            "without noticing"
+          ],
+          "reading": "bùzhī bùjué"
+        },
+        {
+          "id": "idm_yimu_yiyang",
+          "prompt": "一模一样",
+          "answer": "exactly the same",
+          "accept": [
+            "identical"
+          ],
+          "reading": "yìmú yíyàng"
+        },
+        {
+          "id": "idm_shiquan_shimei",
+          "prompt": "十全十美",
+          "answer": "perfect in every way",
+          "accept": [
+            "perfect",
+            "flawless"
+          ],
+          "reading": "shíquán shíměi"
+        },
+        {
+          "id": "idm_lisuo_dangran",
+          "prompt": "理所当然",
+          "answer": "only natural",
+          "accept": [
+            "naturally",
+            "taken for granted",
+            "of course"
+          ],
+          "reading": "lǐsuǒ dāngrán"
+        },
+        {
+          "id": "idm_yuzhong_butong",
+          "prompt": "与众不同",
+          "answer": "out of the ordinary",
+          "accept": [
+            "unique",
+            "distinctive",
+            "different from others"
+          ],
+          "reading": "yǔzhòng bùtóng"
+        }
+      ]
+    }
+  ]
+}

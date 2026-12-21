@@ -25,7 +25,22 @@
     "skills/complements.json",
     "skills/connectors.json",
     "skills/listening_a2.json",
-    "skills/reading_a2.json"
+    "skills/reading_a2.json",
+    "skills/vocab_b1.json",
+    "skills/listening_b1.json",
+    "skills/emphasis.json",
+    "skills/conditions.json",
+    "skills/reading_b1.json",
+    "skills/vocab_b2.json",
+    "skills/listening_b2.json",
+    "skills/formal.json",
+    "skills/idioms.json",
+    "skills/reading_b2.json",
+    "skills/vocab_c1.json",
+    "skills/listening_c1.json",
+    "skills/written.json",
+    "skills/sayings.json",
+    "skills/reading_c1.json"
   ],
   "speech": {
     "locale": "zh-CN",
@@ -401,6 +416,161 @@
         }
       },
       "subtitle": "Woven world of links and bridges"
+    },
+    {
+      "id": "shijie",
+      "name": "Shijie",
+      "skills": [
+        "vocab_b1",
+        "listening_b1"
+      ],
+      "palette": {
+        "base": "#4F9FE0",
+        "shade": "#1F4A7A",
+        "highlight": "#A8CCF5",
+        "accent": "#70B0E8"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "connectors": 8,
+          "listening_a2": 5
+        }
+      },
+      "subtitle": "Wide world of journeys and news"
+    },
+    {
+      "id": "qiangdiao",
+      "name": "Qiangdiao",
+      "skills": [
+        "emphasis",
+        "conditions",
+        "reading_b1"
+      ],
+      "palette": {
+        "base": "#E07B4F",
+        "shade": "#7A3A1F",
+        "highlight": "#F5B8A0",
+        "accent": "#E89870"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "vocab_b1": 8,
+          "listening_b1": 4
+        }
+      },
+      "subtitle": "Sharp world where every word is stressed"
+    },
+    {
+      "id": "keji",
+      "name": "Keji",
+      "skills": [
+        "vocab_b2",
+        "listening_b2"
+      ],
+      "palette": {
+        "base": "#4FB3E0",
+        "shade": "#1F5A7A",
+        "highlight": "#A8DCF5",
+        "accent": "#70C4E8"
+      },
+      "features": {
+        "rings": true,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "emphasis": 8,
+          "conditions": 8,
+          "reading_b1": 5
+        }
+      },
+      "subtitle": "Humming world of labs and markets"
+    },
+    {
+      "id": "chengyu",
+      "name": "Chengyu",
+      "skills": [
+        "formal",
+        "idioms",
+        "reading_b2"
+      ],
+      "palette": {
+        "base": "#C9504F",
+        "shade": "#6B2423",
+        "highlight": "#F0A8A0",
+        "accent": "#E07B70"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "vocab_b2": 8,
+          "listening_b2": 4
+        }
+      },
+      "subtitle": "Ancient world of four-character sayings"
+    },
+    {
+      "id": "shumian",
+      "name": "Shumian",
+      "skills": [
+        "vocab_c1",
+        "listening_c1"
+      ],
+      "palette": {
+        "base": "#7F6FE0",
+        "shade": "#3A307A",
+        "highlight": "#C8C0F5",
+        "accent": "#A898F0"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "formal": 8,
+          "idioms": 8,
+          "reading_b2": 5
+        }
+      },
+      "subtitle": "Scholarly world of fine distinctions"
+    },
+    {
+      "id": "zhihui",
+      "name": "Zhihui",
+      "skills": [
+        "written",
+        "sayings",
+        "reading_c1"
+      ],
+      "palette": {
+        "base": "#E0B04F",
+        "shade": "#7A5A1F",
+        "highlight": "#F5DCA0",
+        "accent": "#E8C070"
+      },
+      "features": {
+        "rings": true,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "vocab_c1": 8,
+          "listening_c1": 4
+        }
+      },
+      "subtitle": "Golden world of old wisdom"
     }
   ]
 }

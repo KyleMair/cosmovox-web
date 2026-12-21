@@ -1,0 +1,505 @@
+{
+  "id": "conditions",
+  "name": "More Links",
+  "concept": "不管, 既然, 越…越",
+  "description": "No matter what, since, only if, the more… the more, and otherwise.",
+  "icon": "cases",
+  "color": "#9B7FE0",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this sentence mean?",
+    "reverse_choice": "Which sentence says this?",
+    "listen_choice": "Which sentence did you hear?",
+    "speak": "Read the sentence aloud",
+    "word_order": "Put the words in order",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Bridge Builder",
+      "label": "Title: Bridge Builder"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Logic Captain",
+      "label": "Title: Logic Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Conditions",
+      "label": "Title: Master of Conditions"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "cnd_1",
+      "title": "No Matter: 不管 and 无论",
+      "description": "不管/无论 + a question or a choice, then 都. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "cnd_buguan_duo_mang_ta_mei_tian_",
+          "prompt": "不管多忙，他每天都运动。",
+          "answer": "However busy he is, he exercises every day.",
+          "reading": "bùguǎn duō máng, tā měi tiān dōu yùndòng.",
+          "exampleMeaning": "However busy he is, he exercises every day.",
+          "order": "不管 多 忙 他 每天 都 运动",
+          "cloze": "不管多忙，他每天[都]运动。",
+          "clozeOptions": [
+            "就",
+            "才"
+          ],
+          "clozeMeaning": "However busy he is, he exercises every day."
+        },
+        {
+          "id": "cnd_buguan_ni_qu_bu_qu_wo_dou_qu",
+          "prompt": "不管你去不去，我都去。",
+          "answer": "Whether you go or not, I'm going.",
+          "reading": "bùguǎn nǐ qù bu qù, wǒ dōu qù.",
+          "exampleMeaning": "Whether you go or not, I'm going.",
+          "order": "不管 你 去不去 我 都 去",
+          "cloze": "[不管]你去不去，我都去。",
+          "clozeOptions": [
+            "虽然",
+            "因为"
+          ],
+          "clozeMeaning": "Whether you go or not, I'm going."
+        },
+        {
+          "id": "cnd_wulun_yudao_shenme_kunnan_wo",
+          "prompt": "无论遇到什么困难，我们都不放弃。",
+          "answer": "Whatever problems we meet, we won't give up.",
+          "reading": "wúlùn yùdào shénme kùnnan, wǒmen dōu bú fàngqì.",
+          "exampleMeaning": "Whatever problems we meet, we won't give up.",
+          "order": "无论 遇到 什么 困难 我们 都 不放弃",
+          "cloze": "[无论]遇到什么困难，我们都不放弃。",
+          "clozeOptions": [
+            "虽然",
+            "因为"
+          ],
+          "clozeMeaning": "Whatever problems we meet, we won't give up."
+        },
+        {
+          "id": "cnd_wulun_shei_lai_dou_huanying",
+          "prompt": "无论谁来，都欢迎。",
+          "answer": "Whoever comes is welcome.",
+          "reading": "wúlùn shéi lái, dōu huānyíng.",
+          "exampleMeaning": "Whoever comes is welcome.",
+          "order": "无论 谁 来 都 欢迎",
+          "cloze": "无论谁来，[都]欢迎。",
+          "clozeOptions": [
+            "才",
+            "很"
+          ],
+          "clozeMeaning": "Whoever comes is welcome."
+        },
+        {
+          "id": "cnd_buguan_zenmeyang_wo_dou_zhic",
+          "prompt": "不管怎么样，我都支持你。",
+          "answer": "Whatever happens, I'm on your side.",
+          "reading": "bùguǎn zěnmeyàng, wǒ dōu zhīchí nǐ.",
+          "exampleMeaning": "Whatever happens, I'm on your side.",
+          "order": "不管 怎么样 我 都 支持 你",
+          "cloze": "不管怎么样，我[都]支持你。",
+          "clozeOptions": [
+            "才",
+            "很"
+          ],
+          "clozeMeaning": "Whatever happens, I'm on your side."
+        },
+        {
+          "id": "cnd_buguan_tianqi_hao_bu_hao_bis",
+          "prompt": "不管天气好不好，比赛都会进行。",
+          "answer": "The match goes ahead whatever the weather.",
+          "reading": "bùguǎn tiānqì hǎo bu hǎo, bǐsài dōu huì jìnxíng.",
+          "exampleMeaning": "The match goes ahead whatever the weather.",
+          "order": "不管 天气 好不好 比赛 都会 进行",
+          "cloze": "不管天气[好不好]，比赛都会进行。",
+          "clozeOptions": [
+            "很好",
+            "不好"
+          ],
+          "clozeMeaning": "The match goes ahead whatever the weather."
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    },
+    {
+      "id": "cnd_2",
+      "title": "Since and Only If: 既然, 只有…才",
+      "description": "既然…就: since that is so. 只有…才: only if. 只要…就: as long as. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "cnd_jiran_ni_lai_le_jiu_yiqi_chi",
+          "prompt": "既然你来了，就一起吃饭吧。",
+          "answer": "Since you're here, let's eat together.",
+          "reading": "jìrán nǐ lái le, jiù yìqǐ chī fàn ba.",
+          "exampleMeaning": "Since you're here, let's eat together.",
+          "order": "既然 你 来了 就 一起 吃饭 吧",
+          "cloze": "[既然]你来了，就一起吃饭吧。",
+          "clozeOptions": [
+            "虽然",
+            "不管"
+          ],
+          "clozeMeaning": "Since you're here, let's eat together."
+        },
+        {
+          "id": "cnd_jiran_xia_yu_le_women_jiu_bi",
+          "prompt": "既然下雨了，我们就别去了。",
+          "answer": "Since it's raining, let's not go.",
+          "reading": "jìrán xià yǔ le, wǒmen jiù bié qù le.",
+          "exampleMeaning": "Since it's raining, let's not go.",
+          "order": "既然 下雨了 我们 就 别 去了",
+          "cloze": "既然下雨了，我们[就]别去了。",
+          "clozeOptions": [
+            "才",
+            "都"
+          ],
+          "clozeMeaning": "Since it's raining, let's not go."
+        },
+        {
+          "id": "cnd_zhiyou_nuli_cai_neng_chenggo",
+          "prompt": "只有努力，才能成功。",
+          "answer": "Only hard work brings success.",
+          "reading": "zhǐyǒu nǔlì, cái néng chénggōng.",
+          "exampleMeaning": "Only hard work brings success.",
+          "order": "只有 努力 才 能 成功",
+          "cloze": "只有努力，[才]能成功。",
+          "clozeOptions": [
+            "就",
+            "都"
+          ],
+          "clozeMeaning": "Only hard work brings success."
+        },
+        {
+          "id": "cnd_zhiyao_ni_yuanyi_wo_jiu_bang",
+          "prompt": "只要你愿意，我就帮你。",
+          "answer": "As long as you're willing, I'll help you.",
+          "reading": "zhǐyào nǐ yuànyì, wǒ jiù bāng nǐ.",
+          "exampleMeaning": "As long as you're willing, I'll help you.",
+          "order": "只要 你 愿意 我 就 帮 你",
+          "cloze": "[只要]你愿意，我就帮你。",
+          "clozeOptions": [
+            "只有",
+            "虽然"
+          ],
+          "clozeMeaning": "As long as you're willing, I'll help you."
+        },
+        {
+          "id": "cnd_zhiyou_ta_cai_neng_jiejue_zh",
+          "prompt": "只有他才能解决这个问题。",
+          "answer": "Only he can solve this problem.",
+          "reading": "zhǐyǒu tā cái néng jiějué zhège wèntí.",
+          "exampleMeaning": "Only he can solve this problem.",
+          "order": "只有 他 才能 解决 这个 问题",
+          "cloze": "只有他[才]能解决这个问题。",
+          "clozeOptions": [
+            "就",
+            "都"
+          ],
+          "clozeMeaning": "Only he can solve this problem."
+        },
+        {
+          "id": "cnd_jiran_ni_bu_xihuan_weishenme",
+          "prompt": "既然你不喜欢，为什么还买？",
+          "answer": "If you don't like it, why buy it?",
+          "reading": "jìrán nǐ bù xǐhuan, wèishénme hái mǎi?",
+          "exampleMeaning": "If you don't like it, why buy it?",
+          "order": "既然 你 不喜欢 为什么 还 买",
+          "cloze": "既然你不喜欢，为什么[还]买？",
+          "clozeOptions": [
+            "都",
+            "才"
+          ],
+          "clozeMeaning": "If you don't like it, why buy it?"
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    },
+    {
+      "id": "cnd_3",
+      "title": "The More… 越…越, 又…又",
+      "description": "越 A 越 B: the more A, the more B. 又 A 又 B: both A and B. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "cnd_yue_kuai_yue_hao",
+          "prompt": "越快越好。",
+          "answer": "The sooner the better.",
+          "reading": "yuè kuài yuè hǎo.",
+          "exampleMeaning": "The sooner the better.",
+          "order": "越 快 越 好",
+          "cloze": "越快[越]好。",
+          "clozeOptions": [
+            "很",
+            "更"
+          ],
+          "clozeMeaning": "The sooner the better."
+        },
+        {
+          "id": "cnd_yu_yue_xia_yue_da",
+          "prompt": "雨越下越大。",
+          "answer": "The rain is getting heavier and heavier.",
+          "reading": "yǔ yuè xià yuè dà.",
+          "exampleMeaning": "The rain is getting heavier and heavier.",
+          "order": "雨 越 下 越 大",
+          "cloze": "雨越下[越]大。",
+          "clozeOptions": [
+            "很",
+            "真"
+          ],
+          "clozeMeaning": "The rain is getting heavier and heavier."
+        },
+        {
+          "id": "cnd_ta_yue_shuo_yue_shengqi",
+          "prompt": "他越说越生气。",
+          "answer": "The more he talked, the angrier he got.",
+          "reading": "tā yuè shuō yuè shēngqì.",
+          "exampleMeaning": "The more he talked, the angrier he got.",
+          "order": "他 越 说 越 生气",
+          "cloze": "他[越]说越生气。",
+          "clozeOptions": [
+            "很",
+            "也"
+          ],
+          "clozeMeaning": "The more he talked, the angrier he got."
+        },
+        {
+          "id": "cnd_zhege_cai_you_pianyi_you_hao",
+          "prompt": "这个菜又便宜又好吃。",
+          "answer": "This dish is cheap and tasty.",
+          "reading": "zhège cài yòu piányi yòu hǎochī.",
+          "exampleMeaning": "This dish is cheap and tasty.",
+          "order": "这个 菜 又 便宜 又 好吃",
+          "cloze": "这个菜又便宜[又]好吃。",
+          "clozeOptions": [
+            "和",
+            "跟"
+          ],
+          "clozeMeaning": "This dish is cheap and tasty."
+        },
+        {
+          "id": "cnd_ta_you_congming_you_piaolian",
+          "prompt": "她又聪明又漂亮。",
+          "answer": "She is clever and pretty.",
+          "reading": "tā yòu cōngming yòu piàoliang.",
+          "exampleMeaning": "She is clever and pretty.",
+          "order": "她 又 聪明 又 漂亮",
+          "cloze": "她[又]聪明又漂亮。",
+          "clozeOptions": [
+            "和",
+            "跟"
+          ],
+          "clozeMeaning": "She is clever and pretty."
+        },
+        {
+          "id": "cnd_zhongwen_yue_xue_yue_you_yis",
+          "prompt": "中文越学越有意思。",
+          "answer": "The more you learn Chinese, the more fun it gets.",
+          "reading": "Zhōngwén yuè xué yuè yǒu yìsi.",
+          "exampleMeaning": "The more you learn Chinese, the more fun it gets.",
+          "order": "中文 越 学 越 有意思",
+          "cloze": "中文越学越[有]意思。",
+          "clozeOptions": [
+            "很",
+            "太"
+          ],
+          "clozeMeaning": "The more you learn Chinese, the more fun it gets."
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    },
+    {
+      "id": "cnd_4",
+      "title": "Not Only, Instead, Otherwise",
+      "description": "不仅…还, 而是, 不然, 否则, 反而, 除非. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "cnd_ta_bujin_hui_shuo_zhongwen_h",
+          "prompt": "他不仅会说中文，还会写汉字。",
+          "answer": "He can not only speak Chinese but write characters too.",
+          "reading": "tā bùjǐn huì shuō Zhōngwén, hái huì xiě Hànzì.",
+          "exampleMeaning": "He can not only speak Chinese but write characters too.",
+          "order": "他 不仅 会 说 中文 还会 写汉字",
+          "cloze": "他[不仅]会说中文，还会写汉字。",
+          "clozeOptions": [
+            "虽然",
+            "因为"
+          ],
+          "clozeMeaning": "He can not only speak Chinese but write characters too."
+        },
+        {
+          "id": "cnd_kuai_zou_ba_buran_yao_chidao",
+          "prompt": "快走吧，不然要迟到了。",
+          "answer": "Hurry up, or we'll be late.",
+          "reading": "kuài zǒu ba, bùrán yào chídào le.",
+          "exampleMeaning": "Hurry up, or we'll be late.",
+          "order": "快 走 吧 不然 要 迟到了",
+          "cloze": "快走吧，[不然]要迟到了。",
+          "clozeOptions": [
+            "所以",
+            "但是"
+          ],
+          "clozeMeaning": "Hurry up, or we'll be late."
+        },
+        {
+          "id": "cnd_ta_mei_qu_shangban_er_shi_qu",
+          "prompt": "他没去上班，而是去看病了。",
+          "answer": "He didn't go to work; he went to the doctor instead.",
+          "reading": "tā méi qù shàngbān, ér shì qù kàn bìng le.",
+          "exampleMeaning": "He didn't go to work; he went to the doctor instead.",
+          "order": "他 没 去上班 而是 去 看病了",
+          "cloze": "他没去上班，[而是]去看病了。",
+          "clozeOptions": [
+            "如果",
+            "虽然"
+          ],
+          "clozeMeaning": "He didn't go to work; he went to the doctor instead."
+        },
+        {
+          "id": "cnd_ni_zuihao_dai_san_fouze_hui_",
+          "prompt": "你最好带伞，否则会淋湿。",
+          "answer": "You'd better take an umbrella, or you'll get wet.",
+          "reading": "nǐ zuìhǎo dài sǎn, fǒuzé huì lín shī.",
+          "exampleMeaning": "You'd better take an umbrella, or you'll get wet.",
+          "order": "你 最好 带伞 否则 会 淋湿",
+          "cloze": "你最好带伞，[否则]会淋湿。",
+          "clozeOptions": [
+            "所以",
+            "因为"
+          ],
+          "clozeMeaning": "You'd better take an umbrella, or you'll get wet."
+        },
+        {
+          "id": "cnd_wo_budan_mei_shengqi_fan_er_",
+          "prompt": "我不但没生气，反而很高兴。",
+          "answer": "Far from being angry, I was pleased.",
+          "reading": "wǒ búdàn méi shēngqì, fǎn'ér hěn gāoxìng.",
+          "exampleMeaning": "Far from being angry, I was pleased.",
+          "order": "我 不但 没 生气 反而 很 高兴",
+          "cloze": "我不但没生气，[反而]很高兴。",
+          "clozeOptions": [
+            "所以",
+            "如果"
+          ],
+          "clozeMeaning": "Far from being angry, I was pleased."
+        },
+        {
+          "id": "cnd_chufei_ni_qu_fouze_wo_bu_qu",
+          "prompt": "除非你去，否则我不去。",
+          "answer": "I'm not going unless you go.",
+          "reading": "chúfēi nǐ qù, fǒuzé wǒ bú qù.",
+          "exampleMeaning": "I'm not going unless you go.",
+          "order": "除非 你 去 否则 我 不 去",
+          "cloze": "[除非]你去，否则我不去。",
+          "clozeOptions": [
+            "因为",
+            "虽然"
+          ],
+          "clozeMeaning": "I'm not going unless you go."
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    }
+  ]
+}

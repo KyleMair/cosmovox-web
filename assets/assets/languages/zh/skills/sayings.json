@@ -1,0 +1,417 @@
+{
+  "id": "sayings",
+  "name": "Fables and Sayings",
+  "concept": "Idioms with stories behind them",
+  "description": "Idioms that each tell an old fable, and the sayings people use every day.",
+  "icon": "book",
+  "color": "#E0B04F",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which one means this?",
+    "listen_choice": "Which did you hear?",
+    "typed": "Type the meaning in English",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Storyteller",
+      "label": "Title: Storyteller"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Fable Captain",
+      "label": "Title: Fable Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Sayings",
+      "label": "Title: Master of Sayings"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "say_1",
+      "title": "Idioms from Stories",
+      "description": "Each idiom is a whole fable in four characters. (C1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "say_hua_she_tian_zu",
+          "prompt": "画蛇添足",
+          "answer": "to overdo it",
+          "accept": [
+            "overdo it",
+            "gild the lily",
+            "spoil it by adding more"
+          ],
+          "reading": "huà shé tiān zú",
+          "hint": "drawing legs on a snake"
+        },
+        {
+          "id": "say_shou_zhu_dai_tu",
+          "prompt": "守株待兔",
+          "answer": "to wait for luck",
+          "accept": [
+            "wait for luck",
+            "wait for a windfall"
+          ],
+          "reading": "shǒu zhū dài tù",
+          "hint": "waiting by a tree stump for another hare to run into it"
+        },
+        {
+          "id": "say_wang_yang_bu_lao",
+          "prompt": "亡羊补牢",
+          "answer": "better late than never",
+          "reading": "wáng yáng bǔ láo",
+          "hint": "mending the pen after losing a sheep"
+        },
+        {
+          "id": "say_dui_niu_tan_qin",
+          "prompt": "对牛弹琴",
+          "answer": "to waste words on the wrong audience",
+          "accept": [
+            "cast pearls before swine",
+            "preach to deaf ears",
+            "waste words on the wrong audience"
+          ],
+          "reading": "duì niú tán qín",
+          "hint": "playing the zither to a cow"
+        },
+        {
+          "id": "say_jing_di_zhi_wa",
+          "prompt": "井底之蛙",
+          "answer": "a narrow-minded person",
+          "accept": [
+            "frog in a well",
+            "narrow-minded",
+            "someone with a narrow view"
+          ],
+          "reading": "jǐng dǐ zhī wā",
+          "hint": "a frog at the bottom of a well"
+        },
+        {
+          "id": "say_yan_er_dao_ling",
+          "prompt": "掩耳盗铃",
+          "answer": "to fool oneself",
+          "accept": [
+            "fool oneself",
+            "self-deception",
+            "fool yourself"
+          ],
+          "reading": "yǎn ěr dào líng",
+          "hint": "covering your ears to steal a bell"
+        },
+        {
+          "id": "say_ke_zhou_qiu_jian",
+          "prompt": "刻舟求剑",
+          "answer": "to cling to old ways",
+          "accept": [
+            "cling to old ways",
+            "inflexible",
+            "stuck in the past"
+          ],
+          "reading": "kè zhōu qiú jiàn",
+          "hint": "marking the boat to find a sword dropped in the river"
+        },
+        {
+          "id": "say_sai_weng_shi_ma",
+          "prompt": "塞翁失马",
+          "answer": "a blessing in disguise",
+          "accept": [
+            "blessing in disguise"
+          ],
+          "reading": "sài wēng shī mǎ",
+          "hint": "the old man at the border loses his horse"
+        },
+        {
+          "id": "say_hu_jia_hu_wei",
+          "prompt": "狐假虎威",
+          "answer": "to bully with borrowed power",
+          "accept": [
+            "bully with borrowed power",
+            "borrowed authority"
+          ],
+          "reading": "hú jiǎ hǔ wēi",
+          "hint": "the fox borrows the tiger's might"
+        },
+        {
+          "id": "say_zi_xiang_maodun",
+          "prompt": "自相矛盾",
+          "answer": "self-contradictory",
+          "accept": [
+            "to contradict oneself",
+            "contradict oneself",
+            "contradictory"
+          ],
+          "reading": "zì xiāng máodùn",
+          "hint": "the man selling an unstoppable spear and an unbreakable shield"
+        }
+      ]
+    },
+    {
+      "id": "say_2",
+      "title": "Sayings",
+      "description": "Everyday sayings (俗语). (C1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "say_san_ge_chou_pijiang_ding_ge_",
+          "prompt": "三个臭皮匠，顶个诸葛亮",
+          "answer": "two heads are better than one",
+          "reading": "sān ge chòu píjiang, dǐng ge Zhūgě Liàng",
+          "hint": "three cobblers make one Zhuge Liang, the great strategist"
+        },
+        {
+          "id": "say_bu_dao_changcheng_fei_haohan",
+          "prompt": "不到长城非好汉",
+          "answer": "no hero until you reach the Great Wall",
+          "accept": [
+            "not a hero until you reach the great wall"
+          ],
+          "reading": "bú dào Chángchéng fēi hǎohàn",
+          "hint": "said by Mao; now on every tourist T-shirt"
+        },
+        {
+          "id": "say_pianyi_mei_hao_huo",
+          "prompt": "便宜没好货",
+          "answer": "you get what you pay for",
+          "reading": "piányi méi hǎo huò",
+          "hint": "cheap goods are never good"
+        },
+        {
+          "id": "say_huo_dao_lao_xue_dao_lao",
+          "prompt": "活到老，学到老",
+          "answer": "never too old to learn",
+          "accept": [
+            "live and learn",
+            "you are never too old to learn"
+          ],
+          "reading": "huó dào lǎo, xué dào lǎo"
+        },
+        {
+          "id": "say_yi_fen_qian_yi_fen_huo",
+          "prompt": "一分钱一分货",
+          "answer": "quality matches the price",
+          "accept": [
+            "quality matches price"
+          ],
+          "reading": "yì fēn qián yì fēn huò",
+          "hint": "one cent, one cent of goods"
+        },
+        {
+          "id": "say_yuanqin_buru_jinlin",
+          "prompt": "远亲不如近邻",
+          "answer": "a near neighbour beats a far relative",
+          "accept": [
+            "neighbours matter more than distant family"
+          ],
+          "reading": "yuǎnqīn bùrú jìnlín"
+        },
+        {
+          "id": "say_che_dao_shan_qian_bi_you_lu",
+          "prompt": "车到山前必有路",
+          "answer": "things will work out",
+          "accept": [
+            "there is always a way",
+            "it will work out"
+          ],
+          "reading": "chē dào shān qián bì yǒu lù",
+          "hint": "when the cart reaches the mountain, there will be a road"
+        },
+        {
+          "id": "say_shuo_cao_cao_cao_cao_dao",
+          "prompt": "说曹操，曹操到",
+          "answer": "speak of the devil",
+          "reading": "shuō Cáo Cāo, Cáo Cāo dào",
+          "hint": "mention Cao Cao and Cao Cao appears"
+        },
+        {
+          "id": "say_haoshi_bu_chu_men_huaishi_ch",
+          "prompt": "好事不出门，坏事传千里",
+          "answer": "bad news travels fast",
+          "reading": "hǎoshì bù chū mén, huàishì chuán qiān lǐ"
+        },
+        {
+          "id": "say_qian_li_zhi_xing_shi_yu_zu_x",
+          "prompt": "千里之行，始于足下",
+          "answer": "a long journey starts with one step",
+          "accept": [
+            "every journey begins with a single step",
+            "a journey of a thousand miles begins with one step"
+          ],
+          "reading": "qiān lǐ zhī xíng, shǐ yú zú xià",
+          "hint": "from the Daodejing"
+        }
+      ]
+    },
+    {
+      "id": "say_3",
+      "title": "Idioms for Writing",
+      "description": "Idioms that make an essay sound educated. (C1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "say_zhong_suo_zhou_zhi",
+          "prompt": "众所周知",
+          "answer": "as everyone knows",
+          "accept": [
+            "as is well known",
+            "well known"
+          ],
+          "reading": "zhòng suǒ zhōu zhī"
+        },
+        {
+          "id": "say_xian_er_yi_jian",
+          "prompt": "显而易见",
+          "answer": "obvious",
+          "accept": [
+            "clearly",
+            "evidently",
+            "self-evident"
+          ],
+          "reading": "xiǎn ér yì jiàn"
+        },
+        {
+          "id": "say_guigen_daodi",
+          "prompt": "归根到底",
+          "answer": "in the final analysis",
+          "accept": [
+            "ultimately",
+            "at the end of the day"
+          ],
+          "reading": "guīgēn dàodǐ"
+        },
+        {
+          "id": "say_ceng_chu_bu_qiong",
+          "prompt": "层出不穷",
+          "answer": "emerging endlessly",
+          "accept": [
+            "endless",
+            "one after another"
+          ],
+          "reading": "céng chū bù qióng"
+        },
+        {
+          "id": "say_jushi_wenming",
+          "prompt": "举世闻名",
+          "answer": "world-famous",
+          "accept": [
+            "world famous",
+            "famous worldwide"
+          ],
+          "reading": "jǔshì wénmíng"
+        },
+        {
+          "id": "say_shishi_qiushi",
+          "prompt": "实事求是",
+          "answer": "to seek truth from facts",
+          "accept": [
+            "seek truth from facts",
+            "be realistic",
+            "pragmatic"
+          ],
+          "reading": "shíshì qiúshì"
+        },
+        {
+          "id": "say_pobujidai",
+          "prompt": "迫不及待",
+          "answer": "unable to wait",
+          "accept": [
+            "impatient",
+            "eager",
+            "can't wait"
+          ],
+          "reading": "pòbùjídài"
+        },
+        {
+          "id": "say_buke_siyi",
+          "prompt": "不可思议",
+          "answer": "unbelievable",
+          "accept": [
+            "inconceivable",
+            "incredible"
+          ],
+          "reading": "bùkě sīyì"
+        },
+        {
+          "id": "say_qiadao_haochu",
+          "prompt": "恰到好处",
+          "answer": "just right",
+          "accept": [
+            "exactly right"
+          ],
+          "reading": "qiàdào hǎochù"
+        },
+        {
+          "id": "say_wei_bu_zu_dao",
+          "prompt": "微不足道",
+          "answer": "insignificant",
+          "accept": [
+            "trivial",
+            "negligible"
+          ],
+          "reading": "wēi bù zú dào"
+        }
+      ]
+    }
+  ]
+}

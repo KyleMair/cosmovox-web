@@ -1,0 +1,505 @@
+{
+  "id": "formal",
+  "name": "Formal Links",
+  "concept": "由于, 尽管, 此外, 以便",
+  "description": "Written Chinese links ideas with its own words: 由于 for because, 尽管 for although, 因此 for so.",
+  "icon": "speech",
+  "color": "#C9504F",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this sentence mean?",
+    "reverse_choice": "Which sentence says this?",
+    "listen_choice": "Which sentence did you hear?",
+    "speak": "Read the sentence aloud",
+    "word_order": "Put the words in order",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Scribe",
+      "label": "Title: Scribe"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Formal Captain",
+      "label": "Title: Formal Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Links",
+      "label": "Title: Master of Links"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "frm_1",
+      "title": "Cause and Result: 由于, 因此",
+      "description": "Written cause and effect: 由于, 因此, 从而, 之所以…是因为, 以免. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "frm_youyu_tianqi_yuanyin_hangban",
+          "prompt": "由于天气原因，航班取消了。",
+          "answer": "The flight was cancelled because of the weather.",
+          "reading": "yóuyú tiānqì yuányīn, hángbān qǔxiāo le.",
+          "exampleMeaning": "The flight was cancelled because of the weather.",
+          "order": "由于 天气 原因 航班 取消了",
+          "cloze": "[由于]天气原因，航班取消了。",
+          "clozeOptions": [
+            "虽然",
+            "尽管"
+          ],
+          "clozeMeaning": "The flight was cancelled because of the weather."
+        },
+        {
+          "id": "frm_ta_gongzuo_hen_nuli_yinci_de",
+          "prompt": "他工作很努力，因此得到了提升。",
+          "answer": "He worked hard and was therefore promoted.",
+          "reading": "tā gōngzuò hěn nǔlì, yīncǐ dédào le tíshēng.",
+          "exampleMeaning": "He worked hard and was therefore promoted.",
+          "order": "他 工作 很努力 因此 得到了 提升",
+          "cloze": "他工作很努力，[因此]得到了提升。",
+          "clozeOptions": [
+            "但是",
+            "尽管"
+          ],
+          "clozeMeaning": "He worked hard and was therefore promoted."
+        },
+        {
+          "id": "frm_gongsi_gaijin_le_jishu_cong_",
+          "prompt": "公司改进了技术，从而降低了成本。",
+          "answer": "The company improved its technology, thereby cutting costs.",
+          "reading": "gōngsī gǎijìn le jìshù, cóng'ér jiàngdī le chéngběn.",
+          "exampleMeaning": "The company improved its technology, thereby cutting costs.",
+          "order": "公司 改进了 技术 从而 降低了 成本",
+          "cloze": "公司改进了技术，[从而]降低了成本。",
+          "clozeOptions": [
+            "然而",
+            "尽管"
+          ],
+          "clozeMeaning": "The company improved its technology, thereby cutting costs."
+        },
+        {
+          "id": "frm_zhisuoyi_chidao_shi_yinwei_d",
+          "prompt": "之所以迟到，是因为堵车。",
+          "answer": "The reason I was late was the traffic.",
+          "reading": "zhīsuǒyǐ chídào, shì yīnwèi dǔchē.",
+          "exampleMeaning": "The reason I was late was the traffic.",
+          "order": "之所以 迟到 是 因为 堵车",
+          "cloze": "之所以迟到，是[因为]堵车。",
+          "clozeOptions": [
+            "所以",
+            "因此"
+          ],
+          "clozeMeaning": "The reason I was late was the traffic."
+        },
+        {
+          "id": "frm_jiran_ruci_women_zhihao_fang",
+          "prompt": "既然如此，我们只好放弃。",
+          "answer": "In that case, we'll have to give up.",
+          "reading": "jìrán rúcǐ, wǒmen zhǐhǎo fàngqì.",
+          "exampleMeaning": "In that case, we'll have to give up.",
+          "order": "既然 如此 我们 只好 放弃",
+          "cloze": "既然如此，我们[只好]放弃。",
+          "clozeOptions": [
+            "不但",
+            "虽然"
+          ],
+          "clozeMeaning": "In that case, we'll have to give up."
+        },
+        {
+          "id": "frm_qing_tiqian_chufa_yimian_chi",
+          "prompt": "请提前出发，以免迟到。",
+          "answer": "Please set off early so as not to be late.",
+          "reading": "qǐng tíqián chūfā, yǐmiǎn chídào.",
+          "exampleMeaning": "Please set off early so as not to be late.",
+          "order": "请 提前 出发 以免 迟到",
+          "cloze": "请提前出发，[以免]迟到。",
+          "clozeOptions": [
+            "因此",
+            "由于"
+          ],
+          "clozeMeaning": "Please set off early so as not to be late."
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    },
+    {
+      "id": "frm_2",
+      "title": "Contrast: 尽管, 却, 然而",
+      "description": "Although, yet, however; even if; rather than; would rather. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "frm_jinguan_xia_zhe_yu_bisai_hai",
+          "prompt": "尽管下着雨，比赛还是继续进行。",
+          "answer": "Although it was raining, the match carried on.",
+          "reading": "jǐnguǎn xià zhe yǔ, bǐsài háishi jìxù jìnxíng.",
+          "exampleMeaning": "Although it was raining, the match carried on.",
+          "order": "尽管 下着雨 比赛 还是 继续 进行",
+          "cloze": "[尽管]下着雨，比赛还是继续进行。",
+          "clozeOptions": [
+            "因为",
+            "由于"
+          ],
+          "clozeMeaning": "Although it was raining, the match carried on."
+        },
+        {
+          "id": "frm_ta_hen_you_qian_que_bu_kuail",
+          "prompt": "他很有钱，却不快乐。",
+          "answer": "He is rich, yet not happy.",
+          "reading": "tā hěn yǒu qián, què bú kuàilè.",
+          "exampleMeaning": "He is rich, yet not happy.",
+          "order": "他 很 有钱 却 不 快乐",
+          "cloze": "他很有钱，[却]不快乐。",
+          "clozeOptions": [
+            "就",
+            "才"
+          ],
+          "clozeMeaning": "He is rich, yet not happy."
+        },
+        {
+          "id": "frm_jihua_hen_hao_ran_er_hen_nan",
+          "prompt": "计划很好，然而很难实现。",
+          "answer": "The plan is good; however, it is hard to carry out.",
+          "reading": "jìhuà hěn hǎo, rán'ér hěn nán shíxiàn.",
+          "exampleMeaning": "The plan is good; however, it is hard to carry out.",
+          "order": "计划 很好 然而 很难 实现",
+          "cloze": "计划很好，[然而]很难实现。",
+          "clozeOptions": [
+            "因此",
+            "于是"
+          ],
+          "clozeMeaning": "The plan is good; however, it is hard to carry out."
+        },
+        {
+          "id": "frm_jishi_shibai_le_ye_bu_yao_fa",
+          "prompt": "即使失败了，也不要放弃。",
+          "answer": "Even if you fail, don't give up.",
+          "reading": "jíshǐ shībài le, yě bú yào fàngqì.",
+          "exampleMeaning": "Even if you fail, don't give up.",
+          "order": "即使 失败了 也 不要 放弃",
+          "cloze": "即使失败了，[也]不要放弃。",
+          "clozeOptions": [
+            "就",
+            "才"
+          ],
+          "clozeMeaning": "Even if you fail, don't give up."
+        },
+        {
+          "id": "frm_yuqi_zai_jia_deng_buru_chuqu",
+          "prompt": "与其在家等，不如出去找。",
+          "answer": "Rather than wait at home, better go out and look.",
+          "reading": "yǔqí zài jiā děng, bùrú chūqu zhǎo.",
+          "exampleMeaning": "Rather than wait at home, better go out and look.",
+          "order": "与其 在家 等 不如 出去 找",
+          "cloze": "与其在家等，[不如]出去找。",
+          "clozeOptions": [
+            "而且",
+            "所以"
+          ],
+          "clozeMeaning": "Rather than wait at home, better go out and look."
+        },
+        {
+          "id": "frm_ningke_zoulu_ye_bu_zuo_ta_de",
+          "prompt": "宁可走路，也不坐他的车。",
+          "answer": "I'd rather walk than ride in his car.",
+          "reading": "nìngkě zǒulù, yě bú zuò tā de chē.",
+          "exampleMeaning": "I'd rather walk than ride in his car.",
+          "order": "宁可 走路 也 不 坐 他的车",
+          "cloze": "[宁可]走路，也不坐他的车。",
+          "clozeOptions": [
+            "因为",
+            "虽然"
+          ],
+          "clozeMeaning": "I'd rather walk than ride in his car."
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    },
+    {
+      "id": "frm_3",
+      "title": "Adding and Summing Up",
+      "description": "此外, 甚至, 并且, 首先…其次, 总之, 换句话说. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "frm_zhe_jia_jiudian_hen_ganjing_",
+          "prompt": "这家酒店很干净，此外价格也合理。",
+          "answer": "This hotel is clean; besides, it's reasonably priced.",
+          "reading": "zhè jiā jiǔdiàn hěn gānjìng, cǐwài jiàgé yě hélǐ.",
+          "exampleMeaning": "This hotel is clean; besides, it's reasonably priced.",
+          "order": "这家 酒店 很干净 此外 价格 也 合理",
+          "cloze": "这家酒店很干净，[此外]价格也合理。",
+          "clozeOptions": [
+            "然而",
+            "否则"
+          ],
+          "clozeMeaning": "This hotel is clean; besides, it's reasonably priced."
+        },
+        {
+          "id": "frm_ta_shenzhi_lian_ziji_de_shen",
+          "prompt": "他甚至连自己的生日都忘了。",
+          "answer": "He even forgot his own birthday.",
+          "reading": "tā shènzhì lián zìjǐ de shēngrì dōu wàng le.",
+          "exampleMeaning": "He even forgot his own birthday.",
+          "order": "他 甚至 连 自己的 生日 都 忘了",
+          "cloze": "他[甚至]连自己的生日都忘了。",
+          "clozeOptions": [
+            "因此",
+            "然而"
+          ],
+          "clozeMeaning": "He even forgot his own birthday."
+        },
+        {
+          "id": "frm_women_taolun_le_wenti_bingqi",
+          "prompt": "我们讨论了问题，并且找到了办法。",
+          "answer": "We discussed the problem and found a solution.",
+          "reading": "wǒmen tǎolùn le wèntí, bìngqiě zhǎodào le bànfǎ.",
+          "exampleMeaning": "We discussed the problem and found a solution.",
+          "order": "我们 讨论了 问题 并且 找到了 办法",
+          "cloze": "我们讨论了问题，[并且]找到了办法。",
+          "clozeOptions": [
+            "然而",
+            "否则"
+          ],
+          "clozeMeaning": "We discussed the problem and found a solution."
+        },
+        {
+          "id": "frm_shouxian_yao_liaojie_qingkua",
+          "prompt": "首先要了解情况，其次要制定计划。",
+          "answer": "First understand the situation, then make a plan.",
+          "reading": "shǒuxiān yào liǎojiě qíngkuàng, qícì yào zhìdìng jìhuà.",
+          "exampleMeaning": "First understand the situation, then make a plan.",
+          "order": "首先 要 了解 情况 其次 要 制定计划",
+          "cloze": "首先要了解情况，[其次]要制定计划。",
+          "clozeOptions": [
+            "否则",
+            "尽管"
+          ],
+          "clozeMeaning": "First understand the situation, then make a plan."
+        },
+        {
+          "id": "frm_zongzhi_zhe_ci_huodong_hen_c",
+          "prompt": "总之，这次活动很成功。",
+          "answer": "In short, the event was a success.",
+          "reading": "zǒngzhī, zhè cì huódòng hěn chénggōng.",
+          "exampleMeaning": "In short, the event was a success.",
+          "order": "总之 这次 活动 很 成功",
+          "cloze": "[总之]，这次活动很成功。",
+          "clozeOptions": [
+            "尽管",
+            "即使"
+          ],
+          "clozeMeaning": "In short, the event was a success."
+        },
+        {
+          "id": "frm_huan_ju_hua_shuo_women_xuyao",
+          "prompt": "换句话说，我们需要更多时间。",
+          "answer": "In other words, we need more time.",
+          "reading": "huàn jù huà shuō, wǒmen xūyào gèng duō shíjiān.",
+          "exampleMeaning": "In other words, we need more time.",
+          "order": "换句话说 我们 需要 更多 时间",
+          "cloze": "[换句话说]，我们需要更多时间。",
+          "clozeOptions": [
+            "尽管",
+            "即使"
+          ],
+          "clozeMeaning": "In other words, we need more time."
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    },
+    {
+      "id": "frm_4",
+      "title": "Purpose and Condition",
+      "description": "为了, 以便, 一旦, 凡是, 假如, 不论. (B2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "frm_weile_tigao_zhongwen_shuipin",
+          "prompt": "为了提高中文水平，他每天看新闻。",
+          "answer": "To improve his Chinese, he watches the news every day.",
+          "reading": "wèile tígāo Zhōngwén shuǐpíng, tā měi tiān kàn xīnwén.",
+          "exampleMeaning": "To improve his Chinese, he watches the news every day.",
+          "order": "为了 提高 中文水平 他 每天 看新闻",
+          "cloze": "[为了]提高中文水平，他每天看新闻。",
+          "clozeOptions": [
+            "尽管",
+            "即使"
+          ],
+          "clozeMeaning": "To improve his Chinese, he watches the news every day."
+        },
+        {
+          "id": "frm_qing_liuxia_dianhua_yibian_w",
+          "prompt": "请留下电话，以便我们联系你。",
+          "answer": "Please leave your number so that we can contact you.",
+          "reading": "qǐng liúxià diànhuà, yǐbiàn wǒmen liánxì nǐ.",
+          "exampleMeaning": "Please leave your number so that we can contact you.",
+          "order": "请 留下 电话 以便 我们 联系 你",
+          "cloze": "请留下电话，[以便]我们联系你。",
+          "clozeOptions": [
+            "以免",
+            "尽管"
+          ],
+          "clozeMeaning": "Please leave your number so that we can contact you."
+        },
+        {
+          "id": "frm_yidan_jueding_le_jiu_bu_yao_",
+          "prompt": "一旦决定了，就不要改变。",
+          "answer": "Once you've decided, don't change your mind.",
+          "reading": "yídàn juédìng le, jiù bú yào gǎibiàn.",
+          "exampleMeaning": "Once you've decided, don't change your mind.",
+          "order": "一旦 决定了 就 不要 改变",
+          "cloze": "[一旦]决定了，就不要改变。",
+          "clozeOptions": [
+            "尽管",
+            "虽然"
+          ],
+          "clozeMeaning": "Once you've decided, don't change your mind."
+        },
+        {
+          "id": "frm_fanshi_canjia_de_ren_dou_you",
+          "prompt": "凡是参加的人都有礼物。",
+          "answer": "Everyone who takes part gets a gift.",
+          "reading": "fánshì cānjiā de rén dōu yǒu lǐwù.",
+          "exampleMeaning": "Everyone who takes part gets a gift.",
+          "order": "凡是 参加的人 都 有 礼物",
+          "cloze": "凡是参加的人[都]有礼物。",
+          "clozeOptions": [
+            "才",
+            "却"
+          ],
+          "clozeMeaning": "Everyone who takes part gets a gift."
+        },
+        {
+          "id": "frm_jiaru_ni_shi_wo_ni_hui_zenme",
+          "prompt": "假如你是我，你会怎么做？",
+          "answer": "If you were me, what would you do?",
+          "reading": "jiǎrú nǐ shì wǒ, nǐ huì zěnme zuò?",
+          "exampleMeaning": "If you were me, what would you do?",
+          "order": "假如 你 是 我 你 会 怎么做",
+          "cloze": "[假如]你是我，你会怎么做？",
+          "clozeOptions": [
+            "尽管",
+            "因此"
+          ],
+          "clozeMeaning": "If you were me, what would you do?"
+        },
+        {
+          "id": "frm_bulun_jieguo_ruhe_women_dou_",
+          "prompt": "不论结果如何，我们都尽力了。",
+          "answer": "Whatever the result, we did our best.",
+          "reading": "búlùn jiéguǒ rúhé, wǒmen dōu jìnlì le.",
+          "exampleMeaning": "Whatever the result, we did our best.",
+          "order": "不论 结果 如何 我们 都 尽力了",
+          "cloze": "不论结果[如何]，我们都尽力了。",
+          "clozeOptions": [
+            "怎么",
+            "什么"
+          ],
+          "clozeMeaning": "Whatever the result, we did our best."
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    }
+  ]
+}

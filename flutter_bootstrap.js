@@ -47,6 +47,6 @@ _flutter.supportsDart2Wasm = (WebAssembly.validate(new Uint8Array([0,97,115,109,
 _flutter.loader.load({
   config: { suppressMultithreadingWarning: true },
   serviceWorkerSettings: {
-    serviceWorkerVersion: "4151502374" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */,
+    serviceWorkerVersion: "4261155597" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */,
   },
 });

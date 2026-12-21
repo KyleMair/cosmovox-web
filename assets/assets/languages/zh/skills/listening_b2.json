@@ -1,0 +1,256 @@
+{
+  "id": "listening_b2",
+  "name": "Listening IV",
+  "concept": "News, meetings, opinions",
+  "description": "Newsreaders, meetings and people giving their views.",
+  "icon": "ear",
+  "color": "#4FB3E0",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which phrase means this?",
+    "listen_choice": "What did you hear?",
+    "speak": "Say it aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Newshound",
+      "label": "Title: Newshound"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Echo Captain Listening",
+      "label": "Title: Echo Captain Listening"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of IV",
+      "label": "Title: Master of IV"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lis4_1",
+      "title": "The News",
+      "description": "Phrases newsreaders use. (B2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis4_ju_baodao",
+          "prompt": "据报道",
+          "answer": "According to reports",
+          "reading": "jù bàodào"
+        },
+        {
+          "id": "lis4_jizhe_cong_xianchang_fa_hui_",
+          "prompt": "记者从现场发回报道",
+          "answer": "The reporter is reporting from the scene",
+          "reading": "jìzhě cóng xiànchǎng fā huí bàodào"
+        },
+        {
+          "id": "lis4_shigu_yuanyin_zhengzai_diaoc",
+          "prompt": "事故原因正在调查中",
+          "answer": "The cause of the accident is under investigation",
+          "reading": "shìgù yuányīn zhèngzài diàochá zhōng"
+        },
+        {
+          "id": "lis4_mingtian_you_da_dao_baoyu",
+          "prompt": "明天有大到暴雨",
+          "answer": "Heavy to torrential rain tomorrow",
+          "reading": "míngtiān yǒu dà dào bàoyǔ"
+        },
+        {
+          "id": "lis4_wujia_chixu_shangzhang",
+          "prompt": "物价持续上涨",
+          "answer": "Prices keep rising",
+          "reading": "wùjià chíxù shàngzhǎng"
+        },
+        {
+          "id": "lis4_shuangfang_qianshu_le_xieyi",
+          "prompt": "双方签署了协议",
+          "answer": "Both sides signed an agreement",
+          "reading": "shuāngfāng qiānshǔ le xiéyì"
+        },
+        {
+          "id": "lis4_xiamian_bosong_yi_tiao_zhong",
+          "prompt": "下面播送一条重要消息",
+          "answer": "Here is an important announcement",
+          "reading": "xiàmian bōsòng yì tiáo zhòngyào xiāoxi"
+        },
+        {
+          "id": "lis4_yishang_jiu_shi_jintian_de_x",
+          "prompt": "以上就是今天的新闻",
+          "answer": "That's today's news",
+          "reading": "yǐshàng jiù shì jīntiān de xīnwén"
+        }
+      ]
+    },
+    {
+      "id": "lis4_2",
+      "title": "In a Meeting",
+      "description": "Running and joining a meeting. (B2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis4_women_kaishi_kaihui_ba",
+          "prompt": "我们开始开会吧",
+          "answer": "Let's start the meeting",
+          "reading": "wǒmen kāishǐ kāihuì ba"
+        },
+        {
+          "id": "lis4_jintian_zhuyao_taolun_san_ge",
+          "prompt": "今天主要讨论三个问题",
+          "answer": "Today we're mainly discussing three issues",
+          "reading": "jīntiān zhǔyào tǎolùn sān ge wèntí"
+        },
+        {
+          "id": "lis4_wo_buchong_yi_dian",
+          "prompt": "我补充一点",
+          "answer": "Let me add one point",
+          "reading": "wǒ bǔchōng yì diǎn"
+        },
+        {
+          "id": "lis4_wo_bu_tai_tongyi_zhege_kanfa",
+          "prompt": "我不太同意这个看法",
+          "answer": "I don't quite agree with that view",
+          "reading": "wǒ bú tài tóngyì zhège kànfǎ"
+        },
+        {
+          "id": "lis4_zhege_wenti_women_xia_ci_zai",
+          "prompt": "这个问题我们下次再讨论",
+          "answer": "We'll discuss this next time",
+          "reading": "zhège wèntí wǒmen xià cì zài tǎolùn"
+        },
+        {
+          "id": "lis4_qing_dajia_fabiao_yijian",
+          "prompt": "请大家发表意见",
+          "answer": "Please share your opinions",
+          "reading": "qǐng dàjiā fābiǎo yìjiàn"
+        },
+        {
+          "id": "lis4_shijian_youxian",
+          "prompt": "时间有限",
+          "answer": "Time is limited",
+          "reading": "shíjiān yǒuxiàn"
+        },
+        {
+          "id": "lis4_huiyi_dao_ci_jieshu",
+          "prompt": "会议到此结束",
+          "answer": "The meeting is now over",
+          "reading": "huìyì dào cǐ jiéshù"
+        }
+      ]
+    },
+    {
+      "id": "lis4_3",
+      "title": "Giving Opinions",
+      "description": "Agreeing, disagreeing, hedging. (B2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis4_zai_wo_kanlai",
+          "prompt": "在我看来",
+          "answer": "In my view",
+          "reading": "zài wǒ kànlái"
+        },
+        {
+          "id": "lis4_shuo_shihua",
+          "prompt": "说实话",
+          "answer": "To be honest",
+          "reading": "shuō shíhuà"
+        },
+        {
+          "id": "lis4_wo_juede_ni_shuo_de_you_daol",
+          "prompt": "我觉得你说得有道理",
+          "answer": "I think you have a point",
+          "reading": "wǒ juéde nǐ shuō de yǒu dàolǐ"
+        },
+        {
+          "id": "lis4_hua_sui_ruci",
+          "prompt": "话虽如此",
+          "answer": "That said",
+          "reading": "huà suī rúcǐ"
+        },
+        {
+          "id": "lis4_zhe_yao_kan_qingkuang",
+          "prompt": "这要看情况",
+          "answer": "It depends",
+          "reading": "zhè yào kàn qíngkuàng"
+        },
+        {
+          "id": "lis4_cong_ling_yi_ge_jiaodu_kan",
+          "prompt": "从另一个角度看",
+          "answer": "From another angle",
+          "reading": "cóng lìng yí ge jiǎodù kàn"
+        },
+        {
+          "id": "lis4_wo_wanquan_tongyi",
+          "prompt": "我完全同意",
+          "answer": "I completely agree",
+          "reading": "wǒ wánquán tóngyì"
+        },
+        {
+          "id": "lis4_kongpa_bu_xing",
+          "prompt": "恐怕不行",
+          "answer": "I'm afraid not",
+          "reading": "kǒngpà bù xíng"
+        }
+      ]
+    }
+  ]
+}

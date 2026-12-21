@@ -289,6 +289,192 @@
         "skill": "connectors",
         "stages": 2
       }
+    },
+    {
+      "id": "lore_shijie",
+      "planet": "shijie",
+      "title": "第一次去上海",
+      "titleMeaning": "First Time in Shanghai",
+      "sentences": [
+        [
+          "去年我是坐飞机去上海的。",
+          "Last year I flew to Shanghai."
+        ],
+        [
+          "因为航班晚了三个小时，我半夜才到酒店。",
+          "The flight was three hours late, so I didn't reach the hotel until midnight."
+        ],
+        [
+          "第二天，导游带我们去了很多景点。",
+          "The next day the guide took us to lots of sights."
+        ],
+        [
+          "上海又大又热闹，连晚上都有很多人。",
+          "Shanghai is big and lively; even at night it is full of people."
+        ],
+        [
+          "除了逛街以外，我还吃了很多小笼包。",
+          "As well as shopping, I ate lots of soup dumplings."
+        ],
+        [
+          "不管多累，我每天都写日记。",
+          "However tired I was, I wrote my diary every day."
+        ],
+        [
+          "这次旅游让我越来越喜欢中国文化。",
+          "The trip made me like Chinese culture more and more."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "When did the pilot reach the hotel?",
+          "options": [
+            "At midnight",
+            "In the morning",
+            "At lunchtime",
+            "Three days later"
+          ],
+          "answer": "At midnight"
+        },
+        {
+          "q": "What did the pilot do every day?",
+          "options": [
+            "Wrote a diary",
+            "Went running",
+            "Called home",
+            "Took a taxi"
+          ],
+          "answer": "Wrote a diary"
+        }
+      ],
+      "requires": {
+        "skill": "vocab_b1",
+        "stages": 3
+      }
+    },
+    {
+      "id": "lore_keji",
+      "planet": "keji",
+      "title": "机器人同事",
+      "titleMeaning": "The Robot Colleague",
+      "sentences": [
+        [
+          "我们公司最近来了一个新同事：一个机器人。",
+          "Our company recently got a new colleague: a robot."
+        ],
+        [
+          "它会说八种语言，而且从来不累。",
+          "It speaks eight languages and never gets tired."
+        ],
+        [
+          "开会的时候，它总是第一个发表意见。",
+          "In meetings it is always the first to give its opinion."
+        ],
+        [
+          "尽管它很聪明，却不懂我们的笑话。",
+          "Although it is very clever, it does not get our jokes."
+        ],
+        [
+          "有一次，经理说“辛苦了”，它回答：“我不辛苦，我有电。”",
+          "Once the manager said \"Thanks for your hard work\", and it replied: \"It is not hard, I have power.\""
+        ],
+        [
+          "大家都笑了，机器人却莫名其妙。",
+          "Everyone laughed, but the robot was baffled."
+        ],
+        [
+          "总之，有了它，我们的工作轻松多了。",
+          "In short, with it around, our work is much easier."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What does the robot not understand?",
+          "options": [
+            "Jokes",
+            "Languages",
+            "Meetings",
+            "Maths"
+          ],
+          "answer": "Jokes"
+        },
+        {
+          "q": "How many languages does it speak?",
+          "options": [
+            "Eight",
+            "Two",
+            "Five",
+            "Twenty"
+          ],
+          "answer": "Eight"
+        }
+      ],
+      "requires": {
+        "skill": "vocab_b2",
+        "stages": 3
+      }
+    },
+    {
+      "id": "lore_zhihui",
+      "planet": "zhihui",
+      "title": "塞翁失马",
+      "titleMeaning": "The Old Man Loses His Horse",
+      "sentences": [
+        [
+          "古时候，边塞住着一位老人。",
+          "Long ago, an old man lived on the frontier."
+        ],
+        [
+          "有一天，他的马跑到了国外，邻居们都来安慰他。",
+          "One day his horse ran off across the border, and the neighbours came to console him."
+        ],
+        [
+          "老人却说：“这未必是坏事。”",
+          "But the old man said: \"This is not necessarily a bad thing.\""
+        ],
+        [
+          "几个月后，那匹马竟然带着一匹好马回来了。",
+          "A few months later, the horse came back with a fine horse in tow."
+        ],
+        [
+          "后来，他的儿子骑马时摔断了腿。",
+          "Later his son fell while riding and broke his leg."
+        ],
+        [
+          "不久战争爆发，年轻人都去打仗，他的儿子却因为腿伤留在了家里。",
+          "Soon war broke out and the young men went to fight, but his son stayed home because of his leg."
+        ],
+        [
+          "由此可见，好事和坏事是可以互相转化的。",
+          "From this we can see that good and bad fortune can turn into each other."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What did the lost horse bring back?",
+          "options": [
+            "Another horse",
+            "A sword",
+            "Gold",
+            "A letter"
+          ],
+          "answer": "Another horse"
+        },
+        {
+          "q": "Why did the son not go to war?",
+          "options": [
+            "His leg was broken",
+            "He was too young",
+            "He ran away",
+            "He was ill"
+          ],
+          "answer": "His leg was broken"
+        }
+      ],
+      "requires": {
+        "skill": "sayings",
+        "stages": 2
+      }
     }
   ]
 }

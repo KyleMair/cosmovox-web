@@ -1,0 +1,174 @@
+{
+  "id": "reading_c1",
+  "name": "Reading V",
+  "concept": "C1 words and idioms",
+  "description": "Read C1 words, written style and fables from their characters alone.",
+  "icon": "reading",
+  "color": "#C9A04F",
+  "requires": {},
+  "instructions": {
+    "choice": "How is this read?",
+    "typed": "Type it in pinyin",
+    "listen_choice": "Which did you hear?"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Sage Reader",
+      "label": "Title: Sage Reader"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Scroll Captain Reading",
+      "label": "Title: Scroll Captain Reading"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of V",
+      "label": "Title: Master of V"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "read5_1",
+      "title": "Read C1 Words",
+      "description": "Media, law and ideas without pinyin. (C1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "typed",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "read5_yulun",
+          "prompt": "舆论",
+          "answer": "yúlùn"
+        },
+        {
+          "id": "read5_qushi",
+          "prompt": "趋势",
+          "answer": "qūshì"
+        },
+        {
+          "id": "read5_zhexue",
+          "prompt": "哲学",
+          "answer": "zhéxué"
+        },
+        {
+          "id": "read5_ganga",
+          "prompt": "尴尬",
+          "answer": "gāngà"
+        },
+        {
+          "id": "read5_longduan",
+          "prompt": "垄断",
+          "answer": "lǒngduàn"
+        },
+        {
+          "id": "read5_mibu",
+          "prompt": "弥补",
+          "answer": "míbǔ"
+        },
+        {
+          "id": "read5_linggan",
+          "prompt": "灵感",
+          "answer": "línggǎn"
+        },
+        {
+          "id": "read5_yaoyan",
+          "prompt": "谣言",
+          "answer": "yáoyán"
+        }
+      ]
+    },
+    {
+      "id": "read5_2",
+      "title": "Read C1 Phrases",
+      "description": "Written style and idioms from characters alone. (C1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "typed",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "read5_zhong_suo_zhou_zhi",
+          "prompt": "众所周知",
+          "answer": "zhòng suǒ zhōu zhī"
+        },
+        {
+          "id": "read5_hua_she_tian_zu",
+          "prompt": "画蛇添足",
+          "answer": "huà shé tiān zú"
+        },
+        {
+          "id": "read5_jianyu_muqian_de_qingkuang",
+          "prompt": "鉴于目前的情况",
+          "answer": "jiànyú mùqián de qíngkuàng"
+        },
+        {
+          "id": "read5_hekuang_haizi_ne",
+          "prompt": "何况孩子呢",
+          "answer": "hékuàng háizi ne"
+        },
+        {
+          "id": "read5_fei_ta_bu_ke",
+          "prompt": "非他不可",
+          "answer": "fēi tā bù kě"
+        },
+        {
+          "id": "read5_you_ci_ke_jian",
+          "prompt": "由此可见",
+          "answer": "yóu cǐ kě jiàn"
+        },
+        {
+          "id": "read5_sai_weng_shi_ma",
+          "prompt": "塞翁失马",
+          "answer": "sài wēng shī mǎ"
+        },
+        {
+          "id": "read5_qian_li_zhi_xing_shi_yu_zu_x",
+          "prompt": "千里之行始于足下",
+          "answer": "qiān lǐ zhī xíng shǐ yú zú xià"
+        }
+      ]
+    }
+  ]
+}

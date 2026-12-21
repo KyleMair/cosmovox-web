@@ -1,0 +1,257 @@
+{
+  "id": "listening_b1",
+  "name": "Listening III",
+  "concept": "Flat, interview, bank",
+  "description": "What you will hear renting a flat, at a job interview and at the bank.",
+  "icon": "ear",
+  "color": "#4FB3A8",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which phrase means this?",
+    "listen_choice": "What did you hear?",
+    "speak": "Say it aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Keen Ear",
+      "label": "Title: Keen Ear"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Echo Captain Listening",
+      "label": "Title: Echo Captain Listening"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of III",
+      "label": "Title: Master of III"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lis3_1",
+      "title": "Renting a Flat",
+      "description": "Rent, deposits, moving in. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis3_zhege_fangzi_yi_ge_yue_duosh",
+          "prompt": "这个房子一个月多少钱",
+          "answer": "How much is this flat a month?",
+          "reading": "zhège fángzi yí ge yuè duōshao qián"
+        },
+        {
+          "id": "lis3_ya_yi_fu_san",
+          "prompt": "押一付三",
+          "answer": "One month's deposit, three months' rent up front",
+          "reading": "yā yī fù sān",
+          "hint": "a common rental deal"
+        },
+        {
+          "id": "lis3_shuidian_fei_ling_suan",
+          "prompt": "水电费另算",
+          "answer": "Water and electricity are extra",
+          "reading": "shuǐdiàn fèi lìng suàn"
+        },
+        {
+          "id": "lis3_li_ditiezhan_hen_jin",
+          "prompt": "离地铁站很近",
+          "answer": "It's close to the metro station",
+          "reading": "lí dìtiězhàn hěn jìn"
+        },
+        {
+          "id": "lis3_keyi_yang_chongwu_ma",
+          "prompt": "可以养宠物吗",
+          "answer": "Can I keep pets?",
+          "reading": "kěyǐ yǎng chǒngwù ma"
+        },
+        {
+          "id": "lis3_shenme_shihou_keyi_ban_jinla",
+          "prompt": "什么时候可以搬进来",
+          "answer": "When can I move in?",
+          "reading": "shénme shíhou kěyǐ bān jìnlai"
+        },
+        {
+          "id": "lis3_hetong_qian_yi_nian",
+          "prompt": "合同签一年",
+          "answer": "The contract is for a year",
+          "reading": "hétong qiān yì nián"
+        },
+        {
+          "id": "lis3_jiaju_dou_shi_xin_de",
+          "prompt": "家具都是新的",
+          "answer": "The furniture is all new",
+          "reading": "jiājù dōu shì xīn de"
+        }
+      ]
+    },
+    {
+      "id": "lis3_2",
+      "title": "A Job Interview",
+      "description": "What the interviewer asks. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis3_qing_jieshao_yixia_ni_ziji",
+          "prompt": "请介绍一下你自己",
+          "answer": "Please tell us about yourself",
+          "reading": "qǐng jièshào yíxià nǐ zìjǐ"
+        },
+        {
+          "id": "lis3_ni_weishenme_xiang_lai_women",
+          "prompt": "你为什么想来我们公司",
+          "answer": "Why do you want to join our company?",
+          "reading": "nǐ wèishénme xiǎng lái wǒmen gōngsī"
+        },
+        {
+          "id": "lis3_ni_you_shenme_gongzuo_jingya",
+          "prompt": "你有什么工作经验",
+          "answer": "What work experience do you have?",
+          "reading": "nǐ yǒu shénme gōngzuò jīngyàn"
+        },
+        {
+          "id": "lis3_ni_de_youdian_shi_shenme",
+          "prompt": "你的优点是什么",
+          "answer": "What are your strengths?",
+          "reading": "nǐ de yōudiǎn shì shénme"
+        },
+        {
+          "id": "lis3_ni_qiwang_de_gongzi_shi_duos",
+          "prompt": "你期望的工资是多少",
+          "answer": "What salary are you hoping for?",
+          "reading": "nǐ qīwàng de gōngzī shì duōshao"
+        },
+        {
+          "id": "lis3_ni_shenme_shihou_keyi_shangb",
+          "prompt": "你什么时候可以上班",
+          "answer": "When could you start?",
+          "reading": "nǐ shénme shíhou kěyǐ shàngbān"
+        },
+        {
+          "id": "lis3_women_hui_jinkuai_tongzhi_ni",
+          "prompt": "我们会尽快通知你",
+          "answer": "We'll let you know as soon as we can",
+          "reading": "wǒmen huì jǐnkuài tōngzhī nǐ"
+        },
+        {
+          "id": "lis3_ni_hai_you_shenme_wenti_ma",
+          "prompt": "你还有什么问题吗",
+          "answer": "Do you have any questions for us?",
+          "reading": "nǐ hái yǒu shénme wèntí ma"
+        }
+      ]
+    },
+    {
+      "id": "lis3_3",
+      "title": "At the Bank",
+      "description": "Accounts, money changing, cash machines. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis3_wo_xiang_kai_yi_ge_zhanghu",
+          "prompt": "我想开一个账户",
+          "answer": "I'd like to open an account",
+          "reading": "wǒ xiǎng kāi yí ge zhànghù"
+        },
+        {
+          "id": "lis3_wo_xiang_huan_qian",
+          "prompt": "我想换钱",
+          "answer": "I'd like to change money",
+          "reading": "wǒ xiǎng huàn qián"
+        },
+        {
+          "id": "lis3_jintian_de_huilv_shi_duoshao",
+          "prompt": "今天的汇率是多少",
+          "answer": "What's today's exchange rate?",
+          "reading": "jīntiān de huìlǜ shì duōshao"
+        },
+        {
+          "id": "lis3_qing_xian_qu_hao",
+          "prompt": "请先取号",
+          "answer": "Please take a number first",
+          "reading": "qǐng xiān qǔ hào"
+        },
+        {
+          "id": "lis3_qing_zai_zher_qianzi",
+          "prompt": "请在这儿签字",
+          "answer": "Please sign here",
+          "reading": "qǐng zài zhèr qiānzì"
+        },
+        {
+          "id": "lis3_qing_shuru_mima",
+          "prompt": "请输入密码",
+          "answer": "Please enter your PIN",
+          "reading": "qǐng shūrù mìmǎ"
+        },
+        {
+          "id": "lis3_wo_de_ka_bei_tun_le",
+          "prompt": "我的卡被吞了",
+          "answer": "The machine swallowed my card",
+          "reading": "wǒ de kǎ bèi tūn le"
+        },
+        {
+          "id": "lis3_wo_yao_qu_qian",
+          "prompt": "我要取钱",
+          "answer": "I want to withdraw money",
+          "reading": "wǒ yào qǔ qián"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "id": "reading_b1",
+  "name": "Reading III",
+  "concept": "B1 words, grammar and signs",
+  "description": "Read B1 words, phrases and public signs from their characters alone.",
+  "icon": "reading",
+  "color": "#C9A04F",
+  "requires": {},
+  "instructions": {
+    "choice": "How is this read?",
+    "typed": "Type it in pinyin",
+    "listen_choice": "Which did you hear?"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Sign Reader",
+      "label": "Title: Sign Reader"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Scroll Captain Reading",
+      "label": "Title: Scroll Captain Reading"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of III",
+      "label": "Title: Master of III"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "read3_1",
+      "title": "Read B1 Words",
+      "description": "Society, money and feelings without pinyin. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "typed",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "read3_huanjing",
+          "prompt": "环境",
+          "answer": "huánjìng"
+        },
+        {
+          "id": "read3_jingji",
+          "prompt": "经济",
+          "answer": "jīngjì"
+        },
+        {
+          "id": "read3_wenhua",
+          "prompt": "文化",
+          "answer": "wénhuà"
+        },
+        {
+          "id": "read3_jingyan",
+          "prompt": "经验",
+          "answer": "jīngyàn"
+        },
+        {
+          "id": "read3_zhiliang",
+          "prompt": "质量",
+          "answer": "zhìliàng"
+        },
+        {
+          "id": "read3_wuran",
+          "prompt": "污染",
+          "answer": "wūrǎn"
+        },
+        {
+          "id": "read3_anpai",
+          "prompt": "安排",
+          "answer": "ānpái"
+        },
+        {
+          "id": "read3_shiwang",
+          "prompt": "失望",
+          "answer": "shīwàng"
+        }
+      ]
+    },
+    {
+      "id": "read3_2",
+      "title": "Read B1 Phrases",
+      "description": "Emphasis and linking words from characters alone. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "typed",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "read3_wo_shi_zuotian_dao_de",
+          "prompt": "我是昨天到的",
+          "answer": "wǒ shì zuótiān dào de"
+        },
+        {
+          "id": "read3_lian_haizi_dou_zhidao",
+          "prompt": "连孩子都知道",
+          "answer": "lián háizi dōu zhīdào"
+        },
+        {
+          "id": "read3_yue_kuai_yue_hao",
+          "prompt": "越快越好",
+          "answer": "yuè kuài yuè hǎo"
+        },
+        {
+          "id": "read3_buguan_zenmeyang",
+          "prompt": "不管怎么样",
+          "answer": "bùguǎn zěnmeyàng"
+        },
+        {
+          "id": "read3_zhiyou_nuli_cai_neng_chenggo",
+          "prompt": "只有努力才能成功",
+          "answer": "zhǐyǒu nǔlì cái néng chénggōng"
+        },
+        {
+          "id": "read3_you_pianyi_you_haochi",
+          "prompt": "又便宜又好吃",
+          "answer": "yòu piányi yòu hǎochī"
+        },
+        {
+          "id": "read3_chule_ta_yiwai",
+          "prompt": "除了他以外",
+          "answer": "chúle tā yǐwài"
+        },
+        {
+          "id": "read3_nandao_ni_wang_le_ma",
+          "prompt": "难道你忘了吗",
+          "answer": "nándào nǐ wàng le ma"
+        }
+      ]
+    },
+    {
+      "id": "read3_3",
+      "title": "Read Signs",
+      "description": "Notices you will see in public. (B1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "typed",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "read3_jinzhi_xiyan",
+          "prompt": "禁止吸烟",
+          "answer": "jìnzhǐ xīyān"
+        },
+        {
+          "id": "read3_qing_wu_paizhao",
+          "prompt": "请勿拍照",
+          "answer": "qǐng wù pāizhào"
+        },
+        {
+          "id": "read3_chukou",
+          "prompt": "出口",
+          "answer": "chūkǒu"
+        },
+        {
+          "id": "read3_rukou",
+          "prompt": "入口",
+          "answer": "rùkǒu"
+        },
+        {
+          "id": "read3_xiaoxin_di_hua",
+          "prompt": "小心地滑",
+          "answer": "xiǎoxīn dì huá"
+        },
+        {
+          "id": "read3_yingye_shijian",
+          "prompt": "营业时间",
+          "answer": "yíngyè shíjiān"
+        },
+        {
+          "id": "read3_mianfei_tingche",
+          "prompt": "免费停车",
+          "answer": "miǎnfèi tíngchē"
+        },
+        {
+          "id": "read3_xishoujian",
+          "prompt": "洗手间",
+          "answer": "xǐshǒujiān"
+        }
+      ]
+    }
+  ]
+}

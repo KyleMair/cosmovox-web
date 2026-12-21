@@ -1,0 +1,769 @@
+{
+  "id": "vocab_c1",
+  "name": "Fine Distinctions",
+  "concept": "Academic, legal, literary",
+  "description": "Academic terms, media, law, literature, subtle feelings and abstract verbs.",
+  "icon": "book",
+  "color": "#7F6FE0",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which one means this?",
+    "listen_choice": "Which did you hear?",
+    "typed": "Type the meaning in English",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Scholar",
+      "label": "Title: Scholar"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Sage Captain",
+      "label": "Title: Sage Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Distinctions",
+      "label": "Title: Master of Distinctions"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "c1w_1",
+      "title": "Academic Language",
+      "description": "Concepts, factors, trends, conclusions. (C1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "c1w_jiashe",
+          "prompt": "假设",
+          "answer": "hypothesis",
+          "accept": [
+            "to suppose",
+            "assumption",
+            "suppose"
+          ],
+          "reading": "jiǎshè"
+        },
+        {
+          "id": "c1w_fenxi",
+          "prompt": "分析",
+          "answer": "to analyse",
+          "accept": [
+            "analyse",
+            "analyze",
+            "analysis"
+          ],
+          "reading": "fēnxī"
+        },
+        {
+          "id": "c1w_gainian",
+          "prompt": "概念",
+          "answer": "concept",
+          "accept": [
+            "notion"
+          ],
+          "reading": "gàiniàn"
+        },
+        {
+          "id": "c1w_jielun",
+          "prompt": "结论",
+          "answer": "conclusion",
+          "reading": "jiélùn"
+        },
+        {
+          "id": "c1w_xianxiang",
+          "prompt": "现象",
+          "answer": "phenomenon",
+          "reading": "xiànxiàng"
+        },
+        {
+          "id": "c1w_yinsu",
+          "prompt": "因素",
+          "answer": "factor",
+          "accept": [
+            "element"
+          ],
+          "reading": "yīnsù"
+        },
+        {
+          "id": "c1w_qushi",
+          "prompt": "趋势",
+          "answer": "trend",
+          "accept": [
+            "tendency"
+          ],
+          "reading": "qūshì"
+        },
+        {
+          "id": "c1w_benzhi",
+          "prompt": "本质",
+          "answer": "essence",
+          "accept": [
+            "nature",
+            "intrinsic quality"
+          ],
+          "reading": "běnzhì"
+        },
+        {
+          "id": "c1w_xiangdui",
+          "prompt": "相对",
+          "answer": "relative",
+          "accept": [
+            "relatively"
+          ],
+          "reading": "xiāngduì"
+        },
+        {
+          "id": "c1w_yiju",
+          "prompt": "依据",
+          "answer": "basis",
+          "accept": [
+            "grounds",
+            "according to"
+          ],
+          "reading": "yījù"
+        }
+      ]
+    },
+    {
+      "id": "c1w_2",
+      "title": "Media and Public Life",
+      "description": "Public opinion, rumours, transparency. (C1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "c1w_yulun",
+          "prompt": "舆论",
+          "answer": "public opinion",
+          "reading": "yúlùn"
+        },
+        {
+          "id": "c1w_meiti",
+          "prompt": "媒体",
+          "answer": "media",
+          "accept": [
+            "the media"
+          ],
+          "reading": "méitǐ"
+        },
+        {
+          "id": "c1w_caifang",
+          "prompt": "采访",
+          "answer": "to interview (press)",
+          "accept": [
+            "to interview",
+            "interview",
+            "interview (press)"
+          ],
+          "reading": "cǎifǎng",
+          "hint": "what a journalist does"
+        },
+        {
+          "id": "c1w_xuanchuan",
+          "prompt": "宣传",
+          "answer": "publicity",
+          "accept": [
+            "propaganda",
+            "to publicise",
+            "promotion",
+            "publicise"
+          ],
+          "reading": "xuānchuán"
+        },
+        {
+          "id": "c1w_zhengyi",
+          "prompt": "争议",
+          "answer": "controversy",
+          "accept": [
+            "dispute"
+          ],
+          "reading": "zhēngyì"
+        },
+        {
+          "id": "c1w_gongzhong",
+          "prompt": "公众",
+          "answer": "the public",
+          "accept": [
+            "public"
+          ],
+          "reading": "gōngzhòng"
+        },
+        {
+          "id": "c1w_touming",
+          "prompt": "透明",
+          "answer": "transparent",
+          "accept": [
+            "transparency"
+          ],
+          "reading": "tòumíng"
+        },
+        {
+          "id": "c1w_jiandu",
+          "prompt": "监督",
+          "answer": "oversight",
+          "accept": [
+            "to supervise",
+            "supervision",
+            "to monitor",
+            "supervise",
+            "monitor"
+          ],
+          "reading": "jiāndū"
+        },
+        {
+          "id": "c1w_fabu",
+          "prompt": "发布",
+          "answer": "to release",
+          "accept": [
+            "release",
+            "to publish",
+            "to announce",
+            "publish",
+            "announce"
+          ],
+          "reading": "fābù"
+        },
+        {
+          "id": "c1w_yaoyan",
+          "prompt": "谣言",
+          "answer": "rumour",
+          "accept": [
+            "rumor"
+          ],
+          "reading": "yáoyán"
+        }
+      ]
+    },
+    {
+      "id": "c1w_3",
+      "title": "Business and Law",
+      "description": "Contracts, rights, lawsuits, bankruptcy. (C1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "c1w_hetong",
+          "prompt": "合同",
+          "answer": "contract",
+          "reading": "hétong"
+        },
+        {
+          "id": "c1w_falv",
+          "prompt": "法律",
+          "answer": "law",
+          "accept": [
+            "the law",
+            "legal"
+          ],
+          "reading": "fǎlǜ"
+        },
+        {
+          "id": "c1w_quanli",
+          "prompt": "权利",
+          "answer": "right (entitlement)",
+          "accept": [
+            "right",
+            "rights"
+          ],
+          "reading": "quánlì",
+          "hint": "sounds the same as 权力, power"
+        },
+        {
+          "id": "c1w_yiwu",
+          "prompt": "义务",
+          "answer": "obligation",
+          "accept": [
+            "duty"
+          ],
+          "reading": "yìwù"
+        },
+        {
+          "id": "c1w_weifan",
+          "prompt": "违反",
+          "answer": "to violate",
+          "accept": [
+            "violate",
+            "to break (a rule)",
+            "breach",
+            "break (a rule)"
+          ],
+          "reading": "wéifǎn"
+        },
+        {
+          "id": "c1w_peichang",
+          "prompt": "赔偿",
+          "answer": "compensation",
+          "accept": [
+            "to compensate",
+            "damages",
+            "compensate"
+          ],
+          "reading": "péicháng"
+        },
+        {
+          "id": "c1w_susong",
+          "prompt": "诉讼",
+          "answer": "lawsuit",
+          "accept": [
+            "litigation"
+          ],
+          "reading": "sùsòng"
+        },
+        {
+          "id": "c1w_gufen",
+          "prompt": "股份",
+          "answer": "shares",
+          "accept": [
+            "stock",
+            "stake"
+          ],
+          "reading": "gǔfèn"
+        },
+        {
+          "id": "c1w_pochan",
+          "prompt": "破产",
+          "answer": "to go bankrupt",
+          "accept": [
+            "bankrupt",
+            "bankruptcy",
+            "go bankrupt"
+          ],
+          "reading": "pòchǎn"
+        },
+        {
+          "id": "c1w_longduan",
+          "prompt": "垄断",
+          "answer": "monopoly",
+          "accept": [
+            "to monopolise",
+            "monopolise"
+          ],
+          "reading": "lǒngduàn"
+        }
+      ]
+    },
+    {
+      "id": "c1w_4",
+      "title": "Literature and Thought",
+      "description": "Philosophy, symbols, plots, inspiration. (C1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "c1w_zhexue",
+          "prompt": "哲学",
+          "answer": "philosophy",
+          "reading": "zhéxué"
+        },
+        {
+          "id": "c1w_sixiang",
+          "prompt": "思想",
+          "answer": "thought (ideas)",
+          "accept": [
+            "thought",
+            "ideology",
+            "thinking"
+          ],
+          "reading": "sīxiǎng"
+        },
+        {
+          "id": "c1w_xiangzheng",
+          "prompt": "象征",
+          "answer": "symbol",
+          "accept": [
+            "to symbolise",
+            "symbolize",
+            "symbolise"
+          ],
+          "reading": "xiàngzhēng"
+        },
+        {
+          "id": "c1w_biyu",
+          "prompt": "比喻",
+          "answer": "metaphor",
+          "accept": [
+            "figure of speech",
+            "analogy"
+          ],
+          "reading": "bǐyù"
+        },
+        {
+          "id": "c1w_zuopin",
+          "prompt": "作品",
+          "answer": "work (of art)",
+          "accept": [
+            "work",
+            "works",
+            "piece of work"
+          ],
+          "reading": "zuòpǐn"
+        },
+        {
+          "id": "c1w_zhurengong",
+          "prompt": "主人公",
+          "answer": "protagonist",
+          "accept": [
+            "main character",
+            "hero"
+          ],
+          "reading": "zhǔréngōng"
+        },
+        {
+          "id": "c1w_qingjie",
+          "prompt": "情节",
+          "answer": "plot",
+          "accept": [
+            "storyline"
+          ],
+          "reading": "qíngjié"
+        },
+        {
+          "id": "c1w_miaoxie",
+          "prompt": "描写",
+          "answer": "to depict",
+          "accept": [
+            "depict",
+            "to describe",
+            "description",
+            "describe"
+          ],
+          "reading": "miáoxiě"
+        },
+        {
+          "id": "c1w_linggan",
+          "prompt": "灵感",
+          "answer": "inspiration",
+          "reading": "línggǎn"
+        },
+        {
+          "id": "c1w_jingjie",
+          "prompt": "境界",
+          "answer": "realm",
+          "accept": [
+            "state",
+            "level (of mind)"
+          ],
+          "reading": "jìngjiè"
+        }
+      ]
+    },
+    {
+      "id": "c1w_5",
+      "title": "Subtle Feelings",
+      "description": "Ashamed, wronged, resigned, awkward. (C1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "c1w_cankui",
+          "prompt": "惭愧",
+          "answer": "ashamed",
+          "reading": "cánkuì"
+        },
+        {
+          "id": "c1w_weiqu",
+          "prompt": "委屈",
+          "answer": "wronged",
+          "accept": [
+            "aggrieved",
+            "hard done by"
+          ],
+          "reading": "wěiqu",
+          "hint": "hurt by unfair treatment"
+        },
+        {
+          "id": "c1w_xinwei",
+          "prompt": "欣慰",
+          "answer": "gratified",
+          "accept": [
+            "relieved",
+            "pleased"
+          ],
+          "reading": "xīnwèi"
+        },
+        {
+          "id": "c1w_wunai",
+          "prompt": "无奈",
+          "answer": "resigned",
+          "accept": [
+            "helpless",
+            "no choice"
+          ],
+          "reading": "wúnài",
+          "hint": "there is nothing you can do"
+        },
+        {
+          "id": "c1w_ganga",
+          "prompt": "尴尬",
+          "answer": "awkward",
+          "accept": [
+            "embarrassing",
+            "embarrassed"
+          ],
+          "reading": "gāngà"
+        },
+        {
+          "id": "c1w_yihan",
+          "prompt": "遗憾",
+          "answer": "a pity",
+          "accept": [
+            "pity",
+            "regret",
+            "shame"
+          ],
+          "reading": "yíhàn",
+          "hint": "很遗憾: it is a pity"
+        },
+        {
+          "id": "c1w_gankai",
+          "prompt": "感慨",
+          "answer": "to sigh with emotion",
+          "accept": [
+            "sigh with emotion",
+            "deeply moved"
+          ],
+          "reading": "gǎnkǎi"
+        },
+        {
+          "id": "c1w_zhenxi",
+          "prompt": "珍惜",
+          "answer": "to cherish",
+          "accept": [
+            "cherish",
+            "to treasure",
+            "value",
+            "treasure"
+          ],
+          "reading": "zhēnxī"
+        },
+        {
+          "id": "c1w_xianmu",
+          "prompt": "羡慕",
+          "answer": "to envy",
+          "accept": [
+            "envy",
+            "envious"
+          ],
+          "reading": "xiànmù",
+          "hint": "friendly envy, not jealousy"
+        },
+        {
+          "id": "c1w_jingpei",
+          "prompt": "敬佩",
+          "answer": "to admire",
+          "accept": [
+            "admire",
+            "to respect",
+            "respect"
+          ],
+          "reading": "jìngpèi"
+        }
+      ]
+    },
+    {
+      "id": "c1w_6",
+      "title": "Abstract Verbs",
+      "description": "Promote, lead to, overcome, implement. (C1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "c1w_cujin",
+          "prompt": "促进",
+          "answer": "to promote",
+          "accept": [
+            "promote",
+            "to boost",
+            "to further",
+            "boost",
+            "further"
+          ],
+          "reading": "cùjìn"
+        },
+        {
+          "id": "c1w_daozhi",
+          "prompt": "导致",
+          "answer": "to lead to",
+          "accept": [
+            "lead to",
+            "to cause",
+            "result in",
+            "cause"
+          ],
+          "reading": "dǎozhì",
+          "hint": "usually for bad results"
+        },
+        {
+          "id": "c1w_tixian",
+          "prompt": "体现",
+          "answer": "to embody",
+          "accept": [
+            "embody",
+            "to reflect",
+            "reflect"
+          ],
+          "reading": "tǐxiàn"
+        },
+        {
+          "id": "c1w_weichi",
+          "prompt": "维持",
+          "answer": "to sustain",
+          "accept": [
+            "sustain",
+            "to maintain",
+            "maintain"
+          ],
+          "reading": "wéichí"
+        },
+        {
+          "id": "c1w_kefu",
+          "prompt": "克服",
+          "answer": "to overcome",
+          "accept": [
+            "overcome"
+          ],
+          "reading": "kèfú"
+        },
+        {
+          "id": "c1w_yingdui",
+          "prompt": "应对",
+          "answer": "to cope with",
+          "accept": [
+            "cope with",
+            "to deal with",
+            "respond to",
+            "deal with"
+          ],
+          "reading": "yìngduì"
+        },
+        {
+          "id": "c1w_shishi",
+          "prompt": "实施",
+          "answer": "to implement",
+          "accept": [
+            "implement",
+            "to carry out",
+            "carry out"
+          ],
+          "reading": "shíshī"
+        },
+        {
+          "id": "c1w_chengdan",
+          "prompt": "承担",
+          "answer": "to take on",
+          "accept": [
+            "take on",
+            "to bear",
+            "shoulder",
+            "bear"
+          ],
+          "reading": "chéngdān",
+          "hint": "responsibility or costs"
+        },
+        {
+          "id": "c1w_hushi",
+          "prompt": "忽视",
+          "answer": "to overlook",
+          "accept": [
+            "overlook",
+            "to ignore",
+            "neglect",
+            "ignore"
+          ],
+          "reading": "hūshì"
+        },
+        {
+          "id": "c1w_mibu",
+          "prompt": "弥补",
+          "answer": "to make up for",
+          "accept": [
+            "make up for",
+            "compensate for"
+          ],
+          "reading": "míbǔ"
+        }
+      ]
+    }
+  ]
+}

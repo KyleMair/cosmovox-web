@@ -1,0 +1,174 @@
+{
+  "id": "reading_b2",
+  "name": "Reading IV",
+  "concept": "B2 words and idioms",
+  "description": "Read B2 words, formal phrases and idioms from their characters alone.",
+  "icon": "reading",
+  "color": "#C9A04F",
+  "requires": {},
+  "instructions": {
+    "choice": "How is this read?",
+    "typed": "Type it in pinyin",
+    "listen_choice": "Which did you hear?"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Bookworm",
+      "label": "Title: Bookworm"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Scroll Captain Reading",
+      "label": "Title: Scroll Captain Reading"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of IV",
+      "label": "Title: Master of IV"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "read4_1",
+      "title": "Read B2 Words",
+      "description": "Science, culture and business without pinyin. (B2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "typed",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "read4_kexue",
+          "prompt": "科学",
+          "answer": "kēxué"
+        },
+        {
+          "id": "read4_chuantong",
+          "prompt": "传统",
+          "answer": "chuántǒng"
+        },
+        {
+          "id": "read4_jingzheng",
+          "prompt": "竞争",
+          "answer": "jìngzhēng"
+        },
+        {
+          "id": "read4_xingge",
+          "prompt": "性格",
+          "answer": "xìnggé"
+        },
+        {
+          "id": "read4_jiankang",
+          "prompt": "健康",
+          "answer": "jiànkāng"
+        },
+        {
+          "id": "read4_guandian",
+          "prompt": "观点",
+          "answer": "guāndiǎn"
+        },
+        {
+          "id": "read4_touzi",
+          "prompt": "投资",
+          "answer": "tóuzī"
+        },
+        {
+          "id": "read4_bowuguan",
+          "prompt": "博物馆",
+          "answer": "bówùguǎn"
+        }
+      ]
+    },
+    {
+      "id": "read4_2",
+      "title": "Read B2 Phrases",
+      "description": "Formal links and idioms from characters alone. (B2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "typed",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "read4_youyu_tianqi_yuanyin",
+          "prompt": "由于天气原因",
+          "answer": "yóuyú tiānqì yuányīn"
+        },
+        {
+          "id": "read4_jinguan_ruci",
+          "prompt": "尽管如此",
+          "answer": "jǐnguǎn rúcǐ"
+        },
+        {
+          "id": "read4_yuqi_dengdai_buru_xingdong",
+          "prompt": "与其等待不如行动",
+          "answer": "yǔqí děngdài bùrú xíngdòng"
+        },
+        {
+          "id": "read4_shu_neng_sheng_qiao",
+          "prompt": "熟能生巧",
+          "answer": "shú néng shēng qiǎo"
+        },
+        {
+          "id": "read4_yi_ju_liang_de",
+          "prompt": "一举两得",
+          "answer": "yì jǔ liǎng dé"
+        },
+        {
+          "id": "read4_ruxiang_suisu",
+          "prompt": "入乡随俗",
+          "answer": "rùxiāng suísú"
+        },
+        {
+          "id": "read4_zongzhi",
+          "prompt": "总之",
+          "answer": "zǒngzhī"
+        },
+        {
+          "id": "read4_ju_baodao",
+          "prompt": "据报道",
+          "answer": "jù bàodào"
+        }
+      ]
+    }
+  ]
+}

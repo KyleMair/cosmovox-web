@@ -1,0 +1,260 @@
+{
+  "id": "listening_c1",
+  "name": "Listening V",
+  "concept": "Lectures, speeches, slang",
+  "description": "Lecturers, formal speeches, and the casual phrases friends use.",
+  "icon": "ear",
+  "color": "#4FB36F",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which phrase means this?",
+    "listen_choice": "What did you hear?",
+    "speak": "Say it aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Perfect Pitch",
+      "label": "Title: Perfect Pitch"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Echo Captain Listening",
+      "label": "Title: Echo Captain Listening"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of V",
+      "label": "Title: Master of V"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lis5_1",
+      "title": "A Lecture",
+      "description": "How a lecturer frames an argument. (C1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis5_jintian_women_lai_tantao_yi_",
+          "prompt": "今天我们来探讨一个问题",
+          "answer": "Today let's explore a question",
+          "reading": "jīntiān wǒmen lái tàntǎo yí ge wèntí"
+        },
+        {
+          "id": "lis5_shouxian_huigu_yixia_lishi_b",
+          "prompt": "首先回顾一下历史背景",
+          "answer": "First, a look back at the historical background",
+          "reading": "shǒuxiān huígù yíxià lìshǐ bèijǐng"
+        },
+        {
+          "id": "lis5_zhe_yi_guandian_cunzai_zheng",
+          "prompt": "这一观点存在争议",
+          "answer": "This view is controversial",
+          "reading": "zhè yí guāndiǎn cúnzài zhēngyì"
+        },
+        {
+          "id": "lis5_huan_ge_jiaodu_lai_kan",
+          "prompt": "换个角度来看",
+          "answer": "Looking at it another way",
+          "reading": "huàn ge jiǎodù lái kàn"
+        },
+        {
+          "id": "lis5_ju_ge_lizi",
+          "prompt": "举个例子",
+          "answer": "Let me give an example",
+          "reading": "jǔ ge lìzi"
+        },
+        {
+          "id": "lis5_you_ci_ke_jian",
+          "prompt": "由此可见",
+          "answer": "From this we can see",
+          "reading": "yóu cǐ kě jiàn"
+        },
+        {
+          "id": "lis5_zhe_yi_dian_zhide_zhuyi",
+          "prompt": "这一点值得注意",
+          "answer": "This point deserves attention",
+          "reading": "zhè yì diǎn zhíde zhùyì"
+        },
+        {
+          "id": "lis5_xia_jie_ke_women_jixu",
+          "prompt": "下节课我们继续",
+          "answer": "We'll continue next lesson",
+          "reading": "xià jié kè wǒmen jìxù"
+        }
+      ]
+    },
+    {
+      "id": "lis5_2",
+      "title": "Formal Speeches",
+      "description": "Openings and closings of a formal speech. (C1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis5_zunjing_de_gewei_laibin",
+          "prompt": "尊敬的各位来宾",
+          "answer": "Distinguished guests",
+          "reading": "zūnjìng de gèwèi láibīn"
+        },
+        {
+          "id": "lis5_nvshimen_xianshengmen",
+          "prompt": "女士们，先生们",
+          "answer": "Ladies and gentlemen",
+          "reading": "nǚshìmen, xiānshengmen"
+        },
+        {
+          "id": "lis5_wo_jin_daibiao_gongsi",
+          "prompt": "我谨代表公司",
+          "answer": "On behalf of the company",
+          "reading": "wǒ jǐn dàibiǎo gōngsī",
+          "hint": "谨 adds humility"
+        },
+        {
+          "id": "lis5_biaoshi_relie_de_huanying",
+          "prompt": "表示热烈的欢迎",
+          "answer": "Extend a warm welcome",
+          "reading": "biǎoshì rèliè de huānyíng"
+        },
+        {
+          "id": "lis5_zhongxin_ganxie_dajia_de_zhi",
+          "prompt": "衷心感谢大家的支持",
+          "answer": "Heartfelt thanks for your support",
+          "reading": "zhōngxīn gǎnxiè dàjiā de zhīchí"
+        },
+        {
+          "id": "lis5_yuzhu_huiyi_yuanman_chenggon",
+          "prompt": "预祝会议圆满成功",
+          "answer": "Wishing the conference every success",
+          "reading": "yùzhù huìyì yuánmǎn chénggōng"
+        },
+        {
+          "id": "lis5_rang_women_gongtong_nuli",
+          "prompt": "让我们共同努力",
+          "answer": "Let us work together",
+          "reading": "ràng wǒmen gòngtóng nǔlì"
+        },
+        {
+          "id": "lis5_xiexie_gewei",
+          "prompt": "谢谢各位",
+          "answer": "Thank you, everyone",
+          "reading": "xièxie gèwèi"
+        }
+      ]
+    },
+    {
+      "id": "lis5_3",
+      "title": "Casual Speech",
+      "description": "What friends say that textbooks leave out. (C1)",
+      "xpPerCard": 14,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis5_de_le_ba",
+          "prompt": "得了吧",
+          "answer": "Come off it",
+          "reading": "dé le ba"
+        },
+        {
+          "id": "lis5_mei_menr",
+          "prompt": "没门儿",
+          "answer": "No way",
+          "reading": "méi ménr",
+          "hint": "literally \"no door\""
+        },
+        {
+          "id": "lis5_zhen_gou_yisi",
+          "prompt": "真够意思",
+          "answer": "That's really decent of you",
+          "reading": "zhēn gòu yìsi"
+        },
+        {
+          "id": "lis5_bie_ti_le",
+          "prompt": "别提了",
+          "answer": "Don't even get me started",
+          "reading": "bié tí le",
+          "hint": "something went badly"
+        },
+        {
+          "id": "lis5_ni_shuo_ne",
+          "prompt": "你说呢",
+          "answer": "What do you think?",
+          "reading": "nǐ shuō ne"
+        },
+        {
+          "id": "lis5_sui_ni_bian",
+          "prompt": "随你便",
+          "answer": "Suit yourself",
+          "reading": "suí nǐ biàn"
+        },
+        {
+          "id": "lis5_you_shenme_dabuliao_de",
+          "prompt": "有什么大不了的",
+          "answer": "What's the big deal?",
+          "reading": "yǒu shénme dàbùliǎo de"
+        },
+        {
+          "id": "lis5_wo_fu_le_ni_le",
+          "prompt": "我服了你了",
+          "answer": "You win, I give up",
+          "reading": "wǒ fú le nǐ le",
+          "hint": "half annoyed, half impressed"
+        }
+      ]
+    }
+  ]
+}

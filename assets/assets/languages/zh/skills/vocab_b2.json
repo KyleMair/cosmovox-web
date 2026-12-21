@@ -1,0 +1,718 @@
+{
+  "id": "vocab_b2",
+  "name": "Ideas and Issues",
+  "concept": "Science, business, culture",
+  "description": "Science, the economy, personality, history, health and debate.",
+  "icon": "book",
+  "color": "#5F9FE0",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which one means this?",
+    "listen_choice": "Which did you hear?",
+    "typed": "Type the meaning in English",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Thinker",
+      "label": "Title: Thinker"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Idea Captain",
+      "label": "Title: Idea Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Issues",
+      "label": "Title: Master of Issues"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b2w_1",
+      "title": "Science and Technology",
+      "description": "Research, data, software, AI. (B2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "b2w_kexue",
+          "prompt": "科学",
+          "answer": "science",
+          "accept": [
+            "scientific"
+          ],
+          "reading": "kēxué"
+        },
+        {
+          "id": "b2w_jishu",
+          "prompt": "技术",
+          "answer": "technology",
+          "accept": [
+            "technique",
+            "skill"
+          ],
+          "reading": "jìshù"
+        },
+        {
+          "id": "b2w_yanjiu",
+          "prompt": "研究",
+          "answer": "research",
+          "accept": [
+            "to research",
+            "to study",
+            "research",
+            "study"
+          ],
+          "reading": "yánjiū"
+        },
+        {
+          "id": "b2w_faming",
+          "prompt": "发明",
+          "answer": "to invent",
+          "accept": [
+            "invent",
+            "invention"
+          ],
+          "reading": "fāmíng"
+        },
+        {
+          "id": "b2w_shuju",
+          "prompt": "数据",
+          "answer": "data",
+          "reading": "shùjù"
+        },
+        {
+          "id": "b2w_wangluo",
+          "prompt": "网络",
+          "answer": "network",
+          "accept": [
+            "the internet",
+            "internet",
+            "online"
+          ],
+          "reading": "wǎngluò"
+        },
+        {
+          "id": "b2w_rengong_zhineng",
+          "prompt": "人工智能",
+          "answer": "artificial intelligence",
+          "accept": [
+            "AI"
+          ],
+          "reading": "réngōng zhìnéng",
+          "hint": "literally \"man-made intelligence\""
+        },
+        {
+          "id": "b2w_shiyan",
+          "prompt": "实验",
+          "answer": "experiment",
+          "reading": "shíyàn"
+        },
+        {
+          "id": "b2w_lilun",
+          "prompt": "理论",
+          "answer": "theory",
+          "reading": "lǐlùn"
+        },
+        {
+          "id": "b2w_ruanjian",
+          "prompt": "软件",
+          "answer": "software",
+          "reading": "ruǎnjiàn",
+          "hint": "literally \"soft part\"; hardware is 硬件"
+        }
+      ]
+    },
+    {
+      "id": "b2w_2",
+      "title": "Economy and Business",
+      "description": "Markets, profit, clients, trade. (B2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "b2w_shichang",
+          "prompt": "市场",
+          "answer": "market",
+          "reading": "shìchǎng"
+        },
+        {
+          "id": "b2w_touzi",
+          "prompt": "投资",
+          "answer": "to invest",
+          "accept": [
+            "invest",
+            "investment"
+          ],
+          "reading": "tóuzī"
+        },
+        {
+          "id": "b2w_jingzheng",
+          "prompt": "竞争",
+          "answer": "competition",
+          "accept": [
+            "to compete",
+            "compete"
+          ],
+          "reading": "jìngzhēng"
+        },
+        {
+          "id": "b2w_chanpin",
+          "prompt": "产品",
+          "answer": "product",
+          "accept": [
+            "products"
+          ],
+          "reading": "chǎnpǐn"
+        },
+        {
+          "id": "b2w_kehu",
+          "prompt": "客户",
+          "answer": "client",
+          "accept": [
+            "customer"
+          ],
+          "reading": "kèhù"
+        },
+        {
+          "id": "b2w_lirun",
+          "prompt": "利润",
+          "answer": "profit",
+          "accept": [
+            "profits"
+          ],
+          "reading": "lìrùn"
+        },
+        {
+          "id": "b2w_hezuo",
+          "prompt": "合作",
+          "answer": "to cooperate",
+          "accept": [
+            "cooperate",
+            "cooperation",
+            "to work together",
+            "work together"
+          ],
+          "reading": "hézuò"
+        },
+        {
+          "id": "b2w_tanpan",
+          "prompt": "谈判",
+          "answer": "to negotiate",
+          "accept": [
+            "negotiate",
+            "negotiation"
+          ],
+          "reading": "tánpàn"
+        },
+        {
+          "id": "b2w_chengben",
+          "prompt": "成本",
+          "answer": "cost (of production)",
+          "accept": [
+            "cost",
+            "costs"
+          ],
+          "reading": "chéngběn"
+        },
+        {
+          "id": "b2w_maoyi",
+          "prompt": "贸易",
+          "answer": "trade",
+          "accept": [
+            "commerce"
+          ],
+          "reading": "màoyì"
+        }
+      ]
+    },
+    {
+      "id": "b2w_3",
+      "title": "Personality",
+      "description": "Patient, honest, stubborn, modest. (B2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "b2w_xingge",
+          "prompt": "性格",
+          "answer": "personality",
+          "accept": [
+            "character",
+            "temperament"
+          ],
+          "reading": "xìnggé"
+        },
+        {
+          "id": "b2w_naixin",
+          "prompt": "耐心",
+          "answer": "patient",
+          "accept": [
+            "patience"
+          ],
+          "reading": "nàixīn"
+        },
+        {
+          "id": "b2w_chengshi",
+          "prompt": "诚实",
+          "answer": "honest",
+          "reading": "chéngshí"
+        },
+        {
+          "id": "b2w_zixin",
+          "prompt": "自信",
+          "answer": "confident",
+          "accept": [
+            "self-confident"
+          ],
+          "reading": "zìxìn"
+        },
+        {
+          "id": "b2w_qianxu",
+          "prompt": "谦虚",
+          "answer": "modest",
+          "accept": [
+            "humble"
+          ],
+          "reading": "qiānxū",
+          "hint": "a virtue: praise is met with 哪里哪里"
+        },
+        {
+          "id": "b2w_guzhi",
+          "prompt": "固执",
+          "answer": "stubborn",
+          "accept": [
+            "obstinate"
+          ],
+          "reading": "gùzhí"
+        },
+        {
+          "id": "b2w_yonggan",
+          "prompt": "勇敢",
+          "answer": "brave",
+          "accept": [
+            "courageous"
+          ],
+          "reading": "yǒnggǎn"
+        },
+        {
+          "id": "b2w_lengjing",
+          "prompt": "冷静",
+          "answer": "calm",
+          "accept": [
+            "composed",
+            "cool-headed"
+          ],
+          "reading": "lěngjìng"
+        },
+        {
+          "id": "b2w_youmo",
+          "prompt": "幽默",
+          "answer": "humorous",
+          "accept": [
+            "funny",
+            "humour"
+          ],
+          "reading": "yōumò",
+          "hint": "a sound loan from \"humour\""
+        },
+        {
+          "id": "b2w_cuxin",
+          "prompt": "粗心",
+          "answer": "careless",
+          "reading": "cūxīn"
+        }
+      ]
+    },
+    {
+      "id": "b2w_4",
+      "title": "Culture and History",
+      "description": "Traditions, dynasties, calligraphy. (B2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "b2w_chuantong",
+          "prompt": "传统",
+          "answer": "tradition",
+          "accept": [
+            "traditional"
+          ],
+          "reading": "chuántǒng"
+        },
+        {
+          "id": "b2w_jieri",
+          "prompt": "节日",
+          "answer": "festival",
+          "accept": [
+            "holiday"
+          ],
+          "reading": "jiérì"
+        },
+        {
+          "id": "b2w_fengsu",
+          "prompt": "风俗",
+          "answer": "custom",
+          "accept": [
+            "customs"
+          ],
+          "reading": "fēngsú"
+        },
+        {
+          "id": "b2w_yishu",
+          "prompt": "艺术",
+          "answer": "art",
+          "accept": [
+            "arts"
+          ],
+          "reading": "yìshù"
+        },
+        {
+          "id": "b2w_wenxue",
+          "prompt": "文学",
+          "answer": "literature",
+          "reading": "wénxué"
+        },
+        {
+          "id": "b2w_chaodai",
+          "prompt": "朝代",
+          "answer": "dynasty",
+          "reading": "cháodài",
+          "hint": "唐朝, 宋朝, 明朝, 清朝"
+        },
+        {
+          "id": "b2w_huangdi",
+          "prompt": "皇帝",
+          "answer": "emperor",
+          "reading": "huángdì"
+        },
+        {
+          "id": "b2w_gudai",
+          "prompt": "古代",
+          "answer": "ancient times",
+          "accept": [
+            "ancient"
+          ],
+          "reading": "gǔdài"
+        },
+        {
+          "id": "b2w_bowuguan",
+          "prompt": "博物馆",
+          "answer": "museum",
+          "reading": "bówùguǎn"
+        },
+        {
+          "id": "b2w_shufa",
+          "prompt": "书法",
+          "answer": "calligraphy",
+          "reading": "shūfǎ",
+          "hint": "literally \"the way of writing\""
+        }
+      ]
+    },
+    {
+      "id": "b2w_5",
+      "title": "Health and Lifestyle",
+      "description": "Nutrition, stress, habits. (B2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "b2w_jiankang",
+          "prompt": "健康",
+          "answer": "healthy",
+          "accept": [
+            "health"
+          ],
+          "reading": "jiànkāng"
+        },
+        {
+          "id": "b2w_yingyang",
+          "prompt": "营养",
+          "answer": "nutrition",
+          "accept": [
+            "nourishment"
+          ],
+          "reading": "yíngyǎng"
+        },
+        {
+          "id": "b2w_duanlian",
+          "prompt": "锻炼",
+          "answer": "to work out",
+          "accept": [
+            "work out",
+            "exercise",
+            "to train",
+            "train"
+          ],
+          "reading": "duànliàn"
+        },
+        {
+          "id": "b2w_yali",
+          "prompt": "压力",
+          "answer": "stress",
+          "accept": [
+            "pressure"
+          ],
+          "reading": "yālì"
+        },
+        {
+          "id": "b2w_shimian",
+          "prompt": "失眠",
+          "answer": "insomnia",
+          "accept": [
+            "to be unable to sleep",
+            "be unable to sleep"
+          ],
+          "reading": "shīmián"
+        },
+        {
+          "id": "b2w_xinli",
+          "prompt": "心理",
+          "answer": "psychological",
+          "accept": [
+            "psychology",
+            "mental"
+          ],
+          "reading": "xīnlǐ"
+        },
+        {
+          "id": "b2w_xiguan",
+          "prompt": "习惯",
+          "answer": "habit",
+          "accept": [
+            "to be used to",
+            "used to",
+            "be used to"
+          ],
+          "reading": "xíguàn"
+        },
+        {
+          "id": "b2w_jianfei",
+          "prompt": "减肥",
+          "answer": "to lose weight",
+          "accept": [
+            "lose weight",
+            "diet",
+            "to diet"
+          ],
+          "reading": "jiǎnféi"
+        },
+        {
+          "id": "b2w_jieyan",
+          "prompt": "戒烟",
+          "answer": "to quit smoking",
+          "accept": [
+            "quit smoking",
+            "give up smoking"
+          ],
+          "reading": "jièyān"
+        },
+        {
+          "id": "b2w_baochi",
+          "prompt": "保持",
+          "answer": "to keep (maintain)",
+          "accept": [
+            "to keep",
+            "keep",
+            "maintain",
+            "to maintain",
+            "keep (maintain)"
+          ],
+          "reading": "bǎochí"
+        }
+      ]
+    },
+    {
+      "id": "b2w_6",
+      "title": "Opinions and Debate",
+      "description": "Agree, oppose, prove, doubt. (B2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "b2w_guandian",
+          "prompt": "观点",
+          "answer": "point of view",
+          "accept": [
+            "viewpoint",
+            "opinion"
+          ],
+          "reading": "guāndiǎn"
+        },
+        {
+          "id": "b2w_zhichi",
+          "prompt": "支持",
+          "answer": "to support",
+          "accept": [
+            "support"
+          ],
+          "reading": "zhīchí"
+        },
+        {
+          "id": "b2w_fandui",
+          "prompt": "反对",
+          "answer": "to oppose",
+          "accept": [
+            "oppose",
+            "to object",
+            "against",
+            "object"
+          ],
+          "reading": "fǎnduì"
+        },
+        {
+          "id": "b2w_tongyi",
+          "prompt": "同意",
+          "answer": "to agree",
+          "accept": [
+            "agree"
+          ],
+          "reading": "tóngyì"
+        },
+        {
+          "id": "b2w_liyou",
+          "prompt": "理由",
+          "answer": "reason",
+          "accept": [
+            "grounds"
+          ],
+          "reading": "lǐyóu"
+        },
+        {
+          "id": "b2w_zhengming",
+          "prompt": "证明",
+          "answer": "to prove",
+          "accept": [
+            "prove",
+            "proof",
+            "certificate"
+          ],
+          "reading": "zhèngmíng"
+        },
+        {
+          "id": "b2w_chengren",
+          "prompt": "承认",
+          "answer": "to admit",
+          "accept": [
+            "admit",
+            "to acknowledge",
+            "acknowledge"
+          ],
+          "reading": "chéngrèn"
+        },
+        {
+          "id": "b2w_huaiyi",
+          "prompt": "怀疑",
+          "answer": "to doubt",
+          "accept": [
+            "doubt",
+            "to suspect",
+            "suspect"
+          ],
+          "reading": "huáiyí"
+        },
+        {
+          "id": "b2w_taolun",
+          "prompt": "讨论",
+          "answer": "to discuss",
+          "accept": [
+            "discuss",
+            "discussion"
+          ],
+          "reading": "tǎolùn"
+        },
+        {
+          "id": "b2w_jianyi",
+          "prompt": "建议",
+          "answer": "suggestion",
+          "accept": [
+            "to suggest",
+            "suggest",
+            "advice"
+          ],
+          "reading": "jiànyì"
+        }
+      ]
+    }
+  ]
+}

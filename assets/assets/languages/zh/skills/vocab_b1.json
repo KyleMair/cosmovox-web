@@ -1,0 +1,689 @@
+{
+  "id": "vocab_b1",
+  "name": "Wider World",
+  "concept": "Travel, work, money, society",
+  "description": "Words for travel, feelings, careers, shopping, the environment and the news.",
+  "icon": "book",
+  "color": "#4F9FE0",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which one means this?",
+    "listen_choice": "Which did you hear?",
+    "typed": "Type the meaning in English",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Traveller",
+      "label": "Title: Traveller"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "World Captain",
+      "label": "Title: World Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Words",
+      "label": "Title: Master of Words"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b1w_1",
+      "title": "Travel and Plans",
+      "description": "Visas, luggage, flights, sights. (B1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "b1w_lvyou",
+          "prompt": "旅游",
+          "answer": "to travel",
+          "accept": [
+            "travel",
+            "tourism",
+            "to tour",
+            "tour"
+          ],
+          "reading": "lǚyóu",
+          "hint": "for fun; a business trip is 出差"
+        },
+        {
+          "id": "b1w_qianzheng",
+          "prompt": "签证",
+          "answer": "visa",
+          "reading": "qiānzhèng"
+        },
+        {
+          "id": "b1w_xingli",
+          "prompt": "行李",
+          "answer": "luggage",
+          "accept": [
+            "baggage"
+          ],
+          "reading": "xíngli"
+        },
+        {
+          "id": "b1w_hangban",
+          "prompt": "航班",
+          "answer": "flight",
+          "accept": [
+            "flight number"
+          ],
+          "reading": "hángbān"
+        },
+        {
+          "id": "b1w_jingdian",
+          "prompt": "景点",
+          "answer": "tourist sight",
+          "accept": [
+            "sight",
+            "attraction",
+            "scenic spot"
+          ],
+          "reading": "jǐngdiǎn"
+        },
+        {
+          "id": "b1w_daoyou",
+          "prompt": "导游",
+          "answer": "tour guide",
+          "accept": [
+            "guide"
+          ],
+          "reading": "dǎoyóu"
+        },
+        {
+          "id": "b1w_jihua",
+          "prompt": "计划",
+          "answer": "plan",
+          "accept": [
+            "to plan",
+            "plan"
+          ],
+          "reading": "jìhuà"
+        },
+        {
+          "id": "b1w_anpai",
+          "prompt": "安排",
+          "answer": "to arrange",
+          "accept": [
+            "arrange",
+            "arrangement"
+          ],
+          "reading": "ānpái"
+        },
+        {
+          "id": "b1w_tiqian",
+          "prompt": "提前",
+          "answer": "in advance",
+          "accept": [
+            "ahead of time",
+            "early"
+          ],
+          "reading": "tíqián",
+          "hint": "提前一天: a day early"
+        },
+        {
+          "id": "b1w_chuchai",
+          "prompt": "出差",
+          "answer": "to go on a business trip",
+          "accept": [
+            "business trip",
+            "go on a business trip"
+          ],
+          "reading": "chūchāi"
+        }
+      ]
+    },
+    {
+      "id": "b1w_2",
+      "title": "Feelings",
+      "description": "Excited, nervous, disappointed, proud. (B1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "b1w_jidong",
+          "prompt": "激动",
+          "answer": "excited",
+          "accept": [
+            "thrilled",
+            "moved"
+          ],
+          "reading": "jīdòng"
+        },
+        {
+          "id": "b1w_shiwang",
+          "prompt": "失望",
+          "answer": "disappointed",
+          "reading": "shīwàng"
+        },
+        {
+          "id": "b1w_haixiu",
+          "prompt": "害羞",
+          "answer": "shy",
+          "accept": [
+            "bashful"
+          ],
+          "reading": "hàixiū"
+        },
+        {
+          "id": "b1w_jinzhang",
+          "prompt": "紧张",
+          "answer": "nervous",
+          "accept": [
+            "tense",
+            "anxious"
+          ],
+          "reading": "jǐnzhāng"
+        },
+        {
+          "id": "b1w_fangxin",
+          "prompt": "放心",
+          "answer": "to stop worrying",
+          "accept": [
+            "relax",
+            "rest assured",
+            "at ease",
+            "stop worrying"
+          ],
+          "reading": "fàngxīn",
+          "hint": "放心吧: don't worry"
+        },
+        {
+          "id": "b1w_houhui",
+          "prompt": "后悔",
+          "answer": "to regret",
+          "accept": [
+            "regret"
+          ],
+          "reading": "hòuhuǐ"
+        },
+        {
+          "id": "b1w_gandong",
+          "prompt": "感动",
+          "answer": "touched",
+          "accept": [
+            "moved"
+          ],
+          "reading": "gǎndòng",
+          "hint": "by kindness or a story"
+        },
+        {
+          "id": "b1w_jiao_ao",
+          "prompt": "骄傲",
+          "answer": "proud",
+          "accept": [
+            "arrogant"
+          ],
+          "reading": "jiāo'ào",
+          "hint": "can be praise or criticism"
+        },
+        {
+          "id": "b1w_wuliao",
+          "prompt": "无聊",
+          "answer": "bored",
+          "accept": [
+            "boring"
+          ],
+          "reading": "wúliáo"
+        },
+        {
+          "id": "b1w_danxin",
+          "prompt": "担心",
+          "answer": "to worry",
+          "accept": [
+            "worry",
+            "worried"
+          ],
+          "reading": "dānxīn"
+        }
+      ]
+    },
+    {
+      "id": "b1w_3",
+      "title": "Work and Careers",
+      "description": "Salary, interviews, colleagues, overtime. (B1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "b1w_gongzi",
+          "prompt": "工资",
+          "answer": "salary",
+          "accept": [
+            "wages",
+            "pay"
+          ],
+          "reading": "gōngzī"
+        },
+        {
+          "id": "b1w_mianshi",
+          "prompt": "面试",
+          "answer": "job interview",
+          "accept": [
+            "interview"
+          ],
+          "reading": "miànshì"
+        },
+        {
+          "id": "b1w_jingyan",
+          "prompt": "经验",
+          "answer": "experience",
+          "reading": "jīngyàn"
+        },
+        {
+          "id": "b1w_tongshi",
+          "prompt": "同事",
+          "answer": "colleague",
+          "accept": [
+            "coworker"
+          ],
+          "reading": "tóngshì"
+        },
+        {
+          "id": "b1w_jingli",
+          "prompt": "经理",
+          "answer": "manager",
+          "reading": "jīnglǐ"
+        },
+        {
+          "id": "b1w_jiaban",
+          "prompt": "加班",
+          "answer": "to work overtime",
+          "accept": [
+            "overtime",
+            "work late",
+            "work overtime"
+          ],
+          "reading": "jiābān"
+        },
+        {
+          "id": "b1w_cizhi",
+          "prompt": "辞职",
+          "answer": "to resign",
+          "accept": [
+            "resign",
+            "to quit a job",
+            "quit",
+            "quit a job"
+          ],
+          "reading": "cízhí"
+        },
+        {
+          "id": "b1w_zhaopin",
+          "prompt": "招聘",
+          "answer": "to recruit",
+          "accept": [
+            "recruit",
+            "hire",
+            "to hire"
+          ],
+          "reading": "zhāopìn"
+        },
+        {
+          "id": "b1w_zhuanye",
+          "prompt": "专业",
+          "answer": "major",
+          "accept": [
+            "subject",
+            "professional",
+            "speciality"
+          ],
+          "reading": "zhuānyè",
+          "hint": "what you study at university"
+        },
+        {
+          "id": "b1w_nengli",
+          "prompt": "能力",
+          "answer": "ability",
+          "accept": [
+            "capability",
+            "skill"
+          ],
+          "reading": "nénglì"
+        }
+      ]
+    },
+    {
+      "id": "b1w_4",
+      "title": "Money and Shopping",
+      "description": "Cards, cash, discounts, returns. (B1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "b1w_jiage",
+          "prompt": "价格",
+          "answer": "price",
+          "reading": "jiàgé"
+        },
+        {
+          "id": "b1w_dazhe",
+          "prompt": "打折",
+          "answer": "discount",
+          "accept": [
+            "to give a discount",
+            "on sale",
+            "give a discount"
+          ],
+          "reading": "dǎzhé",
+          "hint": "打八折: 20% off, paying eight tenths"
+        },
+        {
+          "id": "b1w_xinyongka",
+          "prompt": "信用卡",
+          "answer": "credit card",
+          "reading": "xìnyòngkǎ"
+        },
+        {
+          "id": "b1w_xianjin",
+          "prompt": "现金",
+          "answer": "cash",
+          "reading": "xiànjīn"
+        },
+        {
+          "id": "b1w_fukuan",
+          "prompt": "付款",
+          "answer": "to pay",
+          "accept": [
+            "pay",
+            "payment"
+          ],
+          "reading": "fùkuǎn"
+        },
+        {
+          "id": "b1w_shouju",
+          "prompt": "收据",
+          "answer": "receipt",
+          "reading": "shōujù"
+        },
+        {
+          "id": "b1w_tuihuo",
+          "prompt": "退货",
+          "answer": "to return goods",
+          "accept": [
+            "return",
+            "refund",
+            "return goods"
+          ],
+          "reading": "tuìhuò"
+        },
+        {
+          "id": "b1w_zhiliang",
+          "prompt": "质量",
+          "answer": "quality",
+          "reading": "zhìliàng"
+        },
+        {
+          "id": "b1w_mianfei",
+          "prompt": "免费",
+          "answer": "free (of charge)",
+          "accept": [
+            "free",
+            "for free"
+          ],
+          "reading": "miǎnfèi"
+        },
+        {
+          "id": "b1w_langfei",
+          "prompt": "浪费",
+          "answer": "to waste",
+          "accept": [
+            "waste"
+          ],
+          "reading": "làngfèi"
+        }
+      ]
+    },
+    {
+      "id": "b1w_5",
+      "title": "Nature and Environment",
+      "description": "Forests, climate, pollution. (B1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "b1w_huanjing",
+          "prompt": "环境",
+          "answer": "environment",
+          "accept": [
+            "surroundings"
+          ],
+          "reading": "huánjìng"
+        },
+        {
+          "id": "b1w_wuran",
+          "prompt": "污染",
+          "answer": "pollution",
+          "accept": [
+            "to pollute",
+            "pollute"
+          ],
+          "reading": "wūrǎn"
+        },
+        {
+          "id": "b1w_senlin",
+          "prompt": "森林",
+          "answer": "forest",
+          "reading": "sēnlín",
+          "hint": "three trees: 木 木 木"
+        },
+        {
+          "id": "b1w_zhiwu",
+          "prompt": "植物",
+          "answer": "plant",
+          "accept": [
+            "plants"
+          ],
+          "reading": "zhíwù"
+        },
+        {
+          "id": "b1w_dongwu",
+          "prompt": "动物",
+          "answer": "animal",
+          "accept": [
+            "animals"
+          ],
+          "reading": "dòngwù"
+        },
+        {
+          "id": "b1w_qihou",
+          "prompt": "气候",
+          "answer": "climate",
+          "reading": "qìhòu"
+        },
+        {
+          "id": "b1w_wendu",
+          "prompt": "温度",
+          "answer": "temperature",
+          "reading": "wēndù"
+        },
+        {
+          "id": "b1w_baohu",
+          "prompt": "保护",
+          "answer": "to protect",
+          "accept": [
+            "protect",
+            "protection"
+          ],
+          "reading": "bǎohù"
+        },
+        {
+          "id": "b1w_laji",
+          "prompt": "垃圾",
+          "answer": "rubbish",
+          "accept": [
+            "garbage",
+            "trash"
+          ],
+          "reading": "lājī"
+        },
+        {
+          "id": "b1w_haiyang",
+          "prompt": "海洋",
+          "answer": "ocean",
+          "accept": [
+            "sea"
+          ],
+          "reading": "hǎiyáng"
+        }
+      ]
+    },
+    {
+      "id": "b1w_6",
+      "title": "News and Society",
+      "description": "Economy, government, culture, history. (B1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "b1w_xinwen",
+          "prompt": "新闻",
+          "answer": "news",
+          "reading": "xīnwén"
+        },
+        {
+          "id": "b1w_shehui",
+          "prompt": "社会",
+          "answer": "society",
+          "reading": "shèhuì"
+        },
+        {
+          "id": "b1w_fazhan",
+          "prompt": "发展",
+          "answer": "to develop",
+          "accept": [
+            "develop",
+            "development"
+          ],
+          "reading": "fāzhǎn"
+        },
+        {
+          "id": "b1w_jingji",
+          "prompt": "经济",
+          "answer": "economy",
+          "accept": [
+            "economic"
+          ],
+          "reading": "jīngjì"
+        },
+        {
+          "id": "b1w_zhengfu",
+          "prompt": "政府",
+          "answer": "government",
+          "reading": "zhèngfǔ"
+        },
+        {
+          "id": "b1w_guoji",
+          "prompt": "国际",
+          "answer": "international",
+          "reading": "guójì"
+        },
+        {
+          "id": "b1w_wenhua",
+          "prompt": "文化",
+          "answer": "culture",
+          "reading": "wénhuà"
+        },
+        {
+          "id": "b1w_lishi",
+          "prompt": "历史",
+          "answer": "history",
+          "reading": "lìshǐ"
+        },
+        {
+          "id": "b1w_shijie",
+          "prompt": "世界",
+          "answer": "world",
+          "reading": "shìjiè"
+        },
+        {
+          "id": "b1w_renkou",
+          "prompt": "人口",
+          "answer": "population",
+          "reading": "rénkǒu",
+          "hint": "literally \"people mouths\""
+        }
+      ]
+    }
+  ]
+}

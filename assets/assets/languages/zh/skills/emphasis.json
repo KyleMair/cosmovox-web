@@ -1,0 +1,505 @@
+{
+  "id": "emphasis",
+  "name": "Focus and Emphasis",
+  "concept": "是…的, 连…都, 就 and 才",
+  "description": "是…的 puts the spotlight on when, where or how. 连…都 means even. 就 and 才 say sooner or later than expected.",
+  "icon": "speech",
+  "color": "#E07B4F",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this sentence mean?",
+    "reverse_choice": "Which sentence says this?",
+    "listen_choice": "Which sentence did you hear?",
+    "speak": "Read the sentence aloud",
+    "word_order": "Put the words in order",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Spotlight",
+      "label": "Title: Spotlight"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Focus Captain",
+      "label": "Title: Focus Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Emphasis",
+      "label": "Title: Master of Emphasis"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "emp_1",
+      "title": "是…的: When, Where, How",
+      "description": "是…的 puts the focus on a detail of something that already happened. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "emp_wo_shi_zuotian_dao_de",
+          "prompt": "我是昨天到的。",
+          "answer": "I arrived yesterday.",
+          "reading": "wǒ shì zuótiān dào de.",
+          "exampleMeaning": "I arrived yesterday.",
+          "order": "我 是 昨天 到 的",
+          "cloze": "我是昨天到[的]。",
+          "clozeOptions": [
+            "了",
+            "过"
+          ],
+          "clozeMeaning": "I arrived yesterday."
+        },
+        {
+          "id": "emp_ni_shi_zenme_lai_de",
+          "prompt": "你是怎么来的？",
+          "answer": "How did you get here?",
+          "reading": "nǐ shì zěnme lái de?",
+          "exampleMeaning": "How did you get here?",
+          "order": "你 是 怎么 来 的",
+          "cloze": "你[是]怎么来的？",
+          "clozeOptions": [
+            "在",
+            "很"
+          ],
+          "clozeMeaning": "How did you get here?"
+        },
+        {
+          "id": "emp_women_shi_zai_beijing_renshi",
+          "prompt": "我们是在北京认识的。",
+          "answer": "We met in Beijing.",
+          "reading": "wǒmen shì zài Běijīng rènshi de.",
+          "exampleMeaning": "We met in Beijing.",
+          "order": "我们 是 在北京 认识 的",
+          "cloze": "我们是[在]北京认识的。",
+          "clozeOptions": [
+            "到",
+            "给"
+          ],
+          "clozeMeaning": "We met in Beijing."
+        },
+        {
+          "id": "emp_ta_shi_zuo_feiji_qu_de",
+          "prompt": "他是坐飞机去的。",
+          "answer": "He went by plane.",
+          "reading": "tā shì zuò fēijī qù de.",
+          "exampleMeaning": "He went by plane.",
+          "order": "他 是 坐 飞机 去 的",
+          "cloze": "他是[坐]飞机去的。",
+          "clozeOptions": [
+            "做",
+            "在"
+          ],
+          "clozeMeaning": "He went by plane."
+        },
+        {
+          "id": "emp_zhe_ben_shu_shi_shei_xie_de",
+          "prompt": "这本书是谁写的？",
+          "answer": "Who wrote this book?",
+          "reading": "zhè běn shū shì shéi xiě de?",
+          "exampleMeaning": "Who wrote this book?",
+          "order": "这本书 是 谁 写 的",
+          "cloze": "这本书是[谁]写的？",
+          "clozeOptions": [
+            "哪",
+            "什么"
+          ],
+          "clozeMeaning": "Who wrote this book?"
+        },
+        {
+          "id": "emp_wo_bu_shi_yi_ge_ren_lai_de",
+          "prompt": "我不是一个人来的。",
+          "answer": "I didn't come alone.",
+          "reading": "wǒ bú shì yí ge rén lái de.",
+          "exampleMeaning": "I didn't come alone.",
+          "order": "我 不是 一个人 来 的",
+          "cloze": "我[不]是一个人来的。",
+          "clozeOptions": [
+            "没",
+            "别"
+          ],
+          "clozeMeaning": "I didn't come alone."
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    },
+    {
+      "id": "emp_2",
+      "title": "Even and Except: 连…都, 除了",
+      "description": "连…都/也: even. 除了…以外: except, or as well as. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "emp_lian_haizi_dou_zhidao",
+          "prompt": "连孩子都知道。",
+          "answer": "Even children know that.",
+          "reading": "lián háizi dōu zhīdào.",
+          "exampleMeaning": "Even children know that.",
+          "order": "连 孩子 都 知道",
+          "cloze": "[连]孩子都知道。",
+          "clozeOptions": [
+            "把",
+            "比"
+          ],
+          "clozeMeaning": "Even children know that."
+        },
+        {
+          "id": "emp_ta_lian_yi_ju_zhongwen_ye_bu",
+          "prompt": "他连一句中文也不会说。",
+          "answer": "He can't say a single sentence in Chinese.",
+          "reading": "tā lián yí jù Zhōngwén yě bú huì shuō.",
+          "exampleMeaning": "He can't say a single sentence in Chinese.",
+          "order": "他 连 一句 中文 也 不会 说",
+          "cloze": "他连一句中文[也]不会说。",
+          "clozeOptions": [
+            "很",
+            "太"
+          ],
+          "clozeMeaning": "He can't say a single sentence in Chinese."
+        },
+        {
+          "id": "emp_wo_mang_de_lian_fan_dou_mei_",
+          "prompt": "我忙得连饭都没吃。",
+          "answer": "I was so busy I didn't even eat.",
+          "reading": "wǒ máng de lián fàn dōu méi chī.",
+          "exampleMeaning": "I was so busy I didn't even eat.",
+          "order": "我 忙得 连 饭 都 没 吃",
+          "cloze": "我忙[得]连饭都没吃。",
+          "clozeOptions": [
+            "的",
+            "地"
+          ],
+          "clozeMeaning": "I was so busy I didn't even eat."
+        },
+        {
+          "id": "emp_chule_ta_yiwai_dajia_dou_lai",
+          "prompt": "除了他以外，大家都来了。",
+          "answer": "Everyone came except him.",
+          "reading": "chúle tā yǐwài, dàjiā dōu lái le.",
+          "exampleMeaning": "Everyone came except him.",
+          "order": "除了 他 以外 大家 都 来了",
+          "cloze": "[除了]他以外，大家都来了。",
+          "clozeOptions": [
+            "虽然",
+            "因为"
+          ],
+          "clozeMeaning": "Everyone came except him."
+        },
+        {
+          "id": "emp_chule_zhongwen_wo_hai_hui_sh",
+          "prompt": "除了中文，我还会说法语。",
+          "answer": "As well as Chinese, I can speak French.",
+          "reading": "chúle Zhōngwén, wǒ hái huì shuō Fǎyǔ.",
+          "exampleMeaning": "As well as Chinese, I can speak French.",
+          "order": "除了 中文 我 还 会 说 法语",
+          "cloze": "除了中文，我[还]会说法语。",
+          "clozeOptions": [
+            "都",
+            "就"
+          ],
+          "clozeMeaning": "As well as Chinese, I can speak French."
+        },
+        {
+          "id": "emp_wo_lian_ta_de_mingzi_dou_wan",
+          "prompt": "我连他的名字都忘了。",
+          "answer": "I've even forgotten his name.",
+          "reading": "wǒ lián tā de míngzi dōu wàng le.",
+          "exampleMeaning": "I've even forgotten his name.",
+          "order": "我 连 他的 名字 都 忘了",
+          "cloze": "我连他的名字[都]忘了。",
+          "clozeOptions": [
+            "很",
+            "还"
+          ],
+          "clozeMeaning": "I've even forgotten his name."
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    },
+    {
+      "id": "emp_3",
+      "title": "Sooner or Later: 就 and 才",
+      "description": "就: earlier or easier than expected. 才: later or harder, and never with 了. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "emp_ta_ba_dian_jiu_lai_le",
+          "prompt": "他八点就来了。",
+          "answer": "He was here as early as eight.",
+          "reading": "tā bā diǎn jiù lái le.",
+          "exampleMeaning": "He was here as early as eight.",
+          "order": "他 八点 就 来了",
+          "cloze": "他八点[就]来了。",
+          "clozeOptions": [
+            "才",
+            "再"
+          ],
+          "clozeMeaning": "He was here as early as eight."
+        },
+        {
+          "id": "emp_ta_shi_dian_cai_lai_tai_wan_",
+          "prompt": "他十点才来，太晚了。",
+          "answer": "He didn't come until ten. Far too late.",
+          "reading": "tā shí diǎn cái lái, tài wǎn le.",
+          "exampleMeaning": "He didn't come until ten. Far too late.",
+          "order": "他 十点 才 来 太晚了",
+          "cloze": "他十点[才]来，太晚了。",
+          "clozeOptions": [
+            "就",
+            "都"
+          ],
+          "clozeMeaning": "He didn't come until ten. Far too late."
+        },
+        {
+          "id": "emp_ni_zenme_xianzai_cai_qichuan",
+          "prompt": "你怎么现在才起床？",
+          "answer": "Why are you only getting up now?",
+          "reading": "nǐ zěnme xiànzài cái qǐchuáng?",
+          "exampleMeaning": "Why are you only getting up now?",
+          "order": "你 怎么 现在 才 起床",
+          "cloze": "你怎么现在[才]起床？",
+          "clozeOptions": [
+            "了",
+            "过"
+          ],
+          "clozeMeaning": "Why are you only getting up now?"
+        },
+        {
+          "id": "emp_zhiyou_ta_cai_zhidao",
+          "prompt": "只有他才知道。",
+          "answer": "Only he knows.",
+          "reading": "zhǐyǒu tā cái zhīdào.",
+          "exampleMeaning": "Only he knows.",
+          "order": "只有 他 才 知道",
+          "cloze": "只有他[才]知道。",
+          "clozeOptions": [
+            "就",
+            "都"
+          ],
+          "clozeMeaning": "Only he knows."
+        },
+        {
+          "id": "emp_yaoshi_ni_bu_xiang_qu_jiu_bi",
+          "prompt": "要是你不想去，就别去了。",
+          "answer": "If you don't want to go, don't.",
+          "reading": "yàoshi nǐ bù xiǎng qù, jiù bié qù le.",
+          "exampleMeaning": "If you don't want to go, don't.",
+          "order": "要是 你 不想 去 就 别 去了",
+          "cloze": "要是你不想去，[就]别去了。",
+          "clozeOptions": [
+            "才",
+            "都"
+          ],
+          "clozeMeaning": "If you don't want to go, don't."
+        },
+        {
+          "id": "emp_wo_zao_jiu_zhidao_le",
+          "prompt": "我早就知道了。",
+          "answer": "I knew long ago.",
+          "reading": "wǒ zǎo jiù zhīdào le.",
+          "exampleMeaning": "I knew long ago.",
+          "order": "我 早 就 知道了",
+          "cloze": "我早[就]知道了。",
+          "clozeOptions": [
+            "才",
+            "再"
+          ],
+          "clozeMeaning": "I knew long ago."
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    },
+    {
+      "id": "emp_4",
+      "title": "Questions That Aren't Questions",
+      "description": "不是…吗, 难道, 怎么会: questions that make a point. (B1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "emp_ni_bu_shi_shuo_guo_ma",
+          "prompt": "你不是说过吗？",
+          "answer": "Didn't you say so?",
+          "reading": "nǐ bú shì shuō guo ma?",
+          "exampleMeaning": "Didn't you say so?",
+          "order": "你 不是 说过 吗",
+          "cloze": "你[不是]说过吗？",
+          "clozeOptions": [
+            "别",
+            "不要"
+          ],
+          "clozeMeaning": "Didn't you say so?"
+        },
+        {
+          "id": "emp_zhe_bu_shi_hen_jiandan_ma",
+          "prompt": "这不是很简单吗？",
+          "answer": "Isn't this really easy?",
+          "reading": "zhè bú shì hěn jiǎndān ma?",
+          "exampleMeaning": "Isn't this really easy?",
+          "order": "这 不是 很 简单 吗",
+          "cloze": "这不是很简单[吗]？",
+          "clozeOptions": [
+            "过",
+            "着"
+          ],
+          "clozeMeaning": "Isn't this really easy?"
+        },
+        {
+          "id": "emp_wo_zenme_hui_zhidao",
+          "prompt": "我怎么会知道？",
+          "answer": "How would I know?",
+          "reading": "wǒ zěnme huì zhīdào?",
+          "exampleMeaning": "How would I know?",
+          "order": "我 怎么 会 知道",
+          "cloze": "我怎么[会]知道？",
+          "clozeOptions": [
+            "是",
+            "在"
+          ],
+          "clozeMeaning": "How would I know?"
+        },
+        {
+          "id": "emp_nandao_ni_wang_le_ma",
+          "prompt": "难道你忘了吗？",
+          "answer": "Don't tell me you've forgotten?",
+          "reading": "nándào nǐ wàng le ma?",
+          "exampleMeaning": "Don't tell me you've forgotten?",
+          "order": "难道 你 忘了 吗",
+          "cloze": "[难道]你忘了吗？",
+          "clozeOptions": [
+            "因为",
+            "虽然"
+          ],
+          "clozeMeaning": "Don't tell me you've forgotten?"
+        },
+        {
+          "id": "emp_shei_bu_xiang_qu_ne",
+          "prompt": "谁不想去呢？",
+          "answer": "Who wouldn't want to go?",
+          "reading": "shéi bù xiǎng qù ne?",
+          "exampleMeaning": "Who wouldn't want to go?",
+          "order": "谁 不想 去 呢",
+          "cloze": "谁不想去[呢]？",
+          "clozeOptions": [
+            "过",
+            "着"
+          ],
+          "clozeMeaning": "Who wouldn't want to go?"
+        },
+        {
+          "id": "emp_zhe_you_shenme_hao_pa_de",
+          "prompt": "这有什么好怕的？",
+          "answer": "What's there to be afraid of?",
+          "reading": "zhè yǒu shénme hǎo pà de?",
+          "exampleMeaning": "What's there to be afraid of?",
+          "order": "这 有 什么 好 怕 的",
+          "cloze": "这有[什么]好怕的？",
+          "clozeOptions": [
+            "哪",
+            "多"
+          ],
+          "clozeMeaning": "What's there to be afraid of?"
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    }
+  ]
+}

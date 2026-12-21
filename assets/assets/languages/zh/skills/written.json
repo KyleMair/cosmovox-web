@@ -1,0 +1,505 @@
+{
+  "id": "written",
+  "name": "Written Style",
+  "concept": "之, 于, 以, 何况",
+  "description": "Formal writing borrows from classical Chinese: 之 for 的, 于 for 在, 其 for his or their.",
+  "icon": "reading",
+  "color": "#B05FE0",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this sentence mean?",
+    "reverse_choice": "Which sentence says this?",
+    "listen_choice": "Which sentence did you hear?",
+    "speak": "Read the sentence aloud",
+    "word_order": "Put the words in order",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Essayist",
+      "label": "Title: Essayist"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Brush Captain",
+      "label": "Title: Brush Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Writing",
+      "label": "Title: Master of Writing"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "wrt_1",
+      "title": "Classical Words: 之, 于, 以, 其",
+      "description": "Written Chinese keeps words from the classical language. (C1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "wrt_zhe_shi_women_de_zeren_zhi_y",
+          "prompt": "这是我们的责任之一。",
+          "answer": "This is one of our responsibilities.",
+          "reading": "zhè shì wǒmen de zérèn zhī yī.",
+          "exampleMeaning": "This is one of our responsibilities.",
+          "order": "这 是 我们的 责任 之一",
+          "cloze": "这是我们的责任[之]一。",
+          "clozeOptions": [
+            "的",
+            "个"
+          ],
+          "clozeMeaning": "This is one of our responsibilities."
+        },
+        {
+          "id": "wrt_beijing_weiyu_zhongguo_beibu",
+          "prompt": "北京位于中国北部。",
+          "answer": "Beijing lies in northern China.",
+          "reading": "Běijīng wèiyú Zhōngguó běibù.",
+          "exampleMeaning": "Beijing lies in northern China.",
+          "order": "北京 位于 中国 北部",
+          "cloze": "北京[位于]中国北部。",
+          "clozeOptions": [
+            "关于",
+            "对于"
+          ],
+          "clozeMeaning": "Beijing lies in northern China."
+        },
+        {
+          "id": "wrt_ta_yi_youyi_de_chengji_biye",
+          "prompt": "他以优异的成绩毕业。",
+          "answer": "He graduated with excellent results.",
+          "reading": "tā yǐ yōuyì de chéngjì bìyè.",
+          "exampleMeaning": "He graduated with excellent results.",
+          "order": "他 以 优异的 成绩 毕业",
+          "cloze": "他[以]优异的成绩毕业。",
+          "clozeOptions": [
+            "被",
+            "把"
+          ],
+          "clozeMeaning": "He graduated with excellent results."
+        },
+        {
+          "id": "wrt_women_ying_zunzhong_qi_xuanz",
+          "prompt": "我们应尊重其选择。",
+          "answer": "We should respect their choice.",
+          "reading": "wǒmen yīng zūnzhòng qí xuǎnzé.",
+          "exampleMeaning": "We should respect their choice.",
+          "order": "我们 应 尊重 其 选择",
+          "cloze": "我们应尊重[其]选择。",
+          "clozeOptions": [
+            "之",
+            "于"
+          ],
+          "clozeMeaning": "We should respect their choice."
+        },
+        {
+          "id": "wrt_ci_shi_yu_ni_wuguan",
+          "prompt": "此事与你无关。",
+          "answer": "This matter has nothing to do with you.",
+          "reading": "cǐ shì yǔ nǐ wúguān.",
+          "exampleMeaning": "This matter has nothing to do with you.",
+          "order": "此事 与 你 无关",
+          "cloze": "此事[与]你无关。",
+          "clozeOptions": [
+            "被",
+            "把"
+          ],
+          "clozeMeaning": "This matter has nothing to do with you."
+        },
+        {
+          "id": "wrt_gai_gongsi_chengli_yu_qunian",
+          "prompt": "该公司成立于去年。",
+          "answer": "The company was founded last year.",
+          "reading": "gāi gōngsī chénglì yú qùnián.",
+          "exampleMeaning": "The company was founded last year.",
+          "order": "该 公司 成立 于 去年",
+          "cloze": "该公司成立[于]去年。",
+          "clozeOptions": [
+            "把",
+            "被"
+          ],
+          "clozeMeaning": "The company was founded last year."
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    },
+    {
+      "id": "wrt_2",
+      "title": "Set Patterns: 以…为, 未必, 何必",
+      "description": "以 A 为 B, 不得不, 未必, 何必, 并非, 值得. (C1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "wrt_women_yi_xuesheng_wei_zhongx",
+          "prompt": "我们以学生为中心。",
+          "answer": "We put students at the centre.",
+          "reading": "wǒmen yǐ xuésheng wéi zhōngxīn.",
+          "exampleMeaning": "We put students at the centre.",
+          "order": "我们 以 学生 为 中心",
+          "cloze": "我们以学生[为]中心。",
+          "clozeOptions": [
+            "是",
+            "做"
+          ],
+          "clozeMeaning": "We put students at the centre."
+        },
+        {
+          "id": "wrt_wo_budebu_chengren_ta_shi_du",
+          "prompt": "我不得不承认他是对的。",
+          "answer": "I have to admit he's right.",
+          "reading": "wǒ bùdébù chéngrèn tā shì duì de.",
+          "exampleMeaning": "I have to admit he's right.",
+          "order": "我 不得不 承认 他 是 对的",
+          "cloze": "我不得不承认他[是]对的。",
+          "clozeOptions": [
+            "在",
+            "有"
+          ],
+          "clozeMeaning": "I have to admit he's right."
+        },
+        {
+          "id": "wrt_gui_de_dongxi_weibi_hao",
+          "prompt": "贵的东西未必好。",
+          "answer": "Expensive things aren't necessarily good.",
+          "reading": "guì de dōngxi wèibì hǎo.",
+          "exampleMeaning": "Expensive things aren't necessarily good.",
+          "order": "贵的 东西 未必 好",
+          "cloze": "贵的东西[未必]好。",
+          "clozeOptions": [
+            "从来",
+            "曾经"
+          ],
+          "clozeMeaning": "Expensive things aren't necessarily good."
+        },
+        {
+          "id": "wrt_ni_hebi_zheme_zhaoji",
+          "prompt": "你何必这么着急？",
+          "answer": "Why be in such a hurry?",
+          "reading": "nǐ hébì zhème zháojí?",
+          "exampleMeaning": "Why be in such a hurry?",
+          "order": "你 何必 这么 着急",
+          "cloze": "你[何必]这么着急？",
+          "clozeOptions": [
+            "何时",
+            "何处"
+          ],
+          "clozeMeaning": "Why be in such a hurry?"
+        },
+        {
+          "id": "wrt_ta_bingfei_bu_xiang_bangmang",
+          "prompt": "他并非不想帮忙。",
+          "answer": "It's not that he doesn't want to help.",
+          "reading": "tā bìngfēi bù xiǎng bāngmáng.",
+          "exampleMeaning": "It's not that he doesn't want to help.",
+          "order": "他 并非 不想 帮忙",
+          "cloze": "他[并非]不想帮忙。",
+          "clozeOptions": [
+            "并且",
+            "而且"
+          ],
+          "clozeMeaning": "It's not that he doesn't want to help."
+        },
+        {
+          "id": "wrt_zhege_wenti_zhide_women_shen",
+          "prompt": "这个问题值得我们深思。",
+          "answer": "This question deserves careful thought.",
+          "reading": "zhège wèntí zhíde wǒmen shēnsī.",
+          "exampleMeaning": "This question deserves careful thought.",
+          "order": "这个 问题 值得 我们 深思",
+          "cloze": "这个问题[值得]我们深思。",
+          "clozeOptions": [
+            "觉得",
+            "可能"
+          ],
+          "clozeMeaning": "This question deserves careful thought."
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    },
+    {
+      "id": "wrt_3",
+      "title": "Formal Links: 鉴于, 何况, 况且",
+      "description": "鉴于, 何况, 况且, 进而, 无论如何, 据. (C1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "wrt_jianyu_muqian_de_qingkuang_h",
+          "prompt": "鉴于目前的情况，会议推迟。",
+          "answer": "In view of the situation, the meeting is postponed.",
+          "reading": "jiànyú mùqián de qíngkuàng, huìyì tuīchí.",
+          "exampleMeaning": "In view of the situation, the meeting is postponed.",
+          "order": "鉴于 目前的 情况 会议 推迟",
+          "cloze": "[鉴于]目前的情况，会议推迟。",
+          "clozeOptions": [
+            "尽管",
+            "除非"
+          ],
+          "clozeMeaning": "In view of the situation, the meeting is postponed."
+        },
+        {
+          "id": "wrt_daren_dou_zuo_bu_dao_hekuang",
+          "prompt": "大人都做不到，何况孩子呢？",
+          "answer": "Even adults can't do it, let alone children.",
+          "reading": "dàrén dōu zuò bu dào, hékuàng háizi ne?",
+          "exampleMeaning": "Even adults can't do it, let alone children.",
+          "order": "大人 都 做不到 何况 孩子 呢",
+          "cloze": "大人都做不到，[何况]孩子呢？",
+          "clozeOptions": [
+            "因此",
+            "从而"
+          ],
+          "clozeMeaning": "Even adults can't do it, let alone children."
+        },
+        {
+          "id": "wrt_tian_tai_wan_le_kuangqie_hai",
+          "prompt": "天太晚了，况且还在下雨。",
+          "answer": "It's very late, and besides, it's still raining.",
+          "reading": "tiān tài wǎn le, kuàngqiě hái zài xià yǔ.",
+          "exampleMeaning": "It's very late, and besides, it's still raining.",
+          "order": "天 太晚了 况且 还在 下雨",
+          "cloze": "天太晚了，[况且]还在下雨。",
+          "clozeOptions": [
+            "否则",
+            "以免"
+          ],
+          "clozeMeaning": "It's very late, and besides, it's still raining."
+        },
+        {
+          "id": "wrt_xian_liaojie_wenti_jin_er_zh",
+          "prompt": "先了解问题，进而找到解决办法。",
+          "answer": "First understand the problem, then go on to find a solution.",
+          "reading": "xiān liǎojiě wèntí, jìn'ér zhǎodào jiějué bànfǎ.",
+          "exampleMeaning": "First understand the problem, then go on to find a solution.",
+          "order": "先 了解 问题 进而 找到 解决办法",
+          "cloze": "先了解问题，[进而]找到解决办法。",
+          "clozeOptions": [
+            "以免",
+            "况且"
+          ],
+          "clozeMeaning": "First understand the problem, then go on to find a solution."
+        },
+        {
+          "id": "wrt_wulun_ruhe_women_bixu_anshi_",
+          "prompt": "无论如何，我们必须按时完成。",
+          "answer": "Whatever happens, we must finish on time.",
+          "reading": "wúlùn rúhé, wǒmen bìxū ànshí wánchéng.",
+          "exampleMeaning": "Whatever happens, we must finish on time.",
+          "order": "无论如何 我们 必须 按时 完成",
+          "cloze": "[无论如何]，我们必须按时完成。",
+          "clozeOptions": [
+            "以免",
+            "从而"
+          ],
+          "clozeMeaning": "Whatever happens, we must finish on time."
+        },
+        {
+          "id": "wrt_ju_tongji_canjia_renshu_chao",
+          "prompt": "据统计，参加人数超过一万。",
+          "answer": "According to the figures, over ten thousand took part.",
+          "reading": "jù tǒngjì, cānjiā rénshù chāoguò yí wàn.",
+          "exampleMeaning": "According to the figures, over ten thousand took part.",
+          "order": "据 统计 参加 人数 超过 一万",
+          "cloze": "[据]统计，参加人数超过一万。",
+          "clozeOptions": [
+            "被",
+            "把"
+          ],
+          "clozeMeaning": "According to the figures, over ten thousand took part."
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    },
+    {
+      "id": "wrt_4",
+      "title": "Strong Statements",
+      "description": "非…不可, 毫不, 绝不, 不由得, 令人. (C1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "wrt_zhe_jian_shi_fei_ta_bu_ke",
+          "prompt": "这件事非他不可。",
+          "answer": "Only he can do this.",
+          "reading": "zhè jiàn shì fēi tā bù kě.",
+          "exampleMeaning": "Only he can do this.",
+          "order": "这件事 非 他 不可",
+          "cloze": "这件事[非]他不可。",
+          "clozeOptions": [
+            "是",
+            "被"
+          ],
+          "clozeMeaning": "Only he can do this."
+        },
+        {
+          "id": "wrt_ta_hao_bu_youyu_de_daying_le",
+          "prompt": "他毫不犹豫地答应了。",
+          "answer": "He agreed without the slightest hesitation.",
+          "reading": "tā háo bù yóuyù de dāying le.",
+          "exampleMeaning": "He agreed without the slightest hesitation.",
+          "order": "他 毫不 犹豫 地 答应了",
+          "cloze": "他毫不犹豫[地]答应了。",
+          "clozeOptions": [
+            "的",
+            "得"
+          ],
+          "clozeMeaning": "He agreed without the slightest hesitation."
+        },
+        {
+          "id": "wrt_wo_jue_bu_hui_fangqi",
+          "prompt": "我绝不会放弃。",
+          "answer": "I will never give up.",
+          "reading": "wǒ jué bú huì fàngqì.",
+          "exampleMeaning": "I will never give up.",
+          "order": "我 绝不 会 放弃",
+          "cloze": "我[绝]不会放弃。",
+          "clozeOptions": [
+            "很",
+            "太"
+          ],
+          "clozeMeaning": "I will never give up."
+        },
+        {
+          "id": "wrt_ta_buyoude_xiao_le_qilai",
+          "prompt": "他不由得笑了起来。",
+          "answer": "He couldn't help laughing.",
+          "reading": "tā bùyóude xiào le qǐlai.",
+          "exampleMeaning": "He couldn't help laughing.",
+          "order": "他 不由得 笑了 起来",
+          "cloze": "他不由得笑了[起来]。",
+          "clozeOptions": [
+            "上来",
+            "下去"
+          ],
+          "clozeMeaning": "He couldn't help laughing."
+        },
+        {
+          "id": "wrt_zhe_ben_shu_wo_bai_kan_bu_ya",
+          "prompt": "这本书我百看不厌。",
+          "answer": "I never tire of reading this book.",
+          "reading": "zhè běn shū wǒ bǎi kàn bú yàn.",
+          "exampleMeaning": "I never tire of reading this book.",
+          "order": "这本书 我 百看不厌",
+          "cloze": "这本书我百看不[厌]。",
+          "clozeOptions": [
+            "累",
+            "完"
+          ],
+          "clozeMeaning": "I never tire of reading this book."
+        },
+        {
+          "id": "wrt_ta_de_hua_ling_ren_shensi",
+          "prompt": "他的话令人深思。",
+          "answer": "His words make you think.",
+          "reading": "tā de huà lìng rén shēnsī.",
+          "exampleMeaning": "His words make you think.",
+          "order": "他的 话 令人 深思",
+          "cloze": "他的话[令]人深思。",
+          "clozeOptions": [
+            "被",
+            "把"
+          ],
+          "clozeMeaning": "His words make you think."
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    }
+  ]
+}
