@@ -1,0 +1,720 @@
+{
+  "id": "tones",
+  "name": "Tones",
+  "concept": "Four tones change the word",
+  "description": "Mandarin has four tones and a light neutral one. mā is mum, mǎ is horse: the tone is part of the word.",
+  "icon": "ear",
+  "color": "#E0A84F",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this mean?",
+    "listen_choice": "Which did you hear?"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Tone Tuner",
+      "label": "Title: Tone Tuner"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Pitch Captain",
+      "label": "Title: Pitch Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Tones",
+      "label": "Title: Master of Tones"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "tone_1",
+      "title": "The Four Tones",
+      "description": "mā má mǎ mà, and the light ma. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "tone_ma",
+          "prompt": "mā",
+          "answer": "mum",
+          "audio": "妈",
+          "hint": "tone 1: high and level",
+          "example": "妈",
+          "confusables": [
+            "tone_ma2",
+            "tone_ma3",
+            "tone_ma4",
+            "tone_ma5"
+          ]
+        },
+        {
+          "id": "tone_ma2",
+          "prompt": "má",
+          "answer": "numb",
+          "audio": "麻",
+          "hint": "tone 2: rising",
+          "example": "麻",
+          "confusables": [
+            "tone_ma",
+            "tone_ma3",
+            "tone_ma4",
+            "tone_ma5"
+          ]
+        },
+        {
+          "id": "tone_ma3",
+          "prompt": "mǎ",
+          "answer": "horse",
+          "audio": "马",
+          "hint": "tone 3: low, dipping",
+          "example": "马",
+          "confusables": [
+            "tone_ma",
+            "tone_ma2",
+            "tone_ma4",
+            "tone_ma5"
+          ]
+        },
+        {
+          "id": "tone_ma4",
+          "prompt": "mà",
+          "answer": "to scold",
+          "audio": "骂",
+          "hint": "tone 4: sharp fall",
+          "example": "骂",
+          "confusables": [
+            "tone_ma",
+            "tone_ma2",
+            "tone_ma3",
+            "tone_ma5"
+          ]
+        },
+        {
+          "id": "tone_ma5",
+          "prompt": "ma",
+          "answer": "question word",
+          "audio": "吗",
+          "hint": "neutral: short and light",
+          "example": "吗",
+          "confusables": [
+            "tone_ma",
+            "tone_ma2",
+            "tone_ma3",
+            "tone_ma4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tone_2",
+      "title": "Hearing Tones",
+      "description": "bā to bà, yī to yì. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "tone_ba",
+          "prompt": "bā",
+          "answer": "eight",
+          "audio": "八",
+          "hint": "tone 1: high and level",
+          "example": "八",
+          "confusables": [
+            "tone_ba2",
+            "tone_ba3",
+            "tone_ba4"
+          ]
+        },
+        {
+          "id": "tone_ba2",
+          "prompt": "bá",
+          "answer": "to pull out",
+          "audio": "拔",
+          "hint": "tone 2: rising",
+          "example": "拔",
+          "confusables": [
+            "tone_ba",
+            "tone_ba3",
+            "tone_ba4"
+          ]
+        },
+        {
+          "id": "tone_ba3",
+          "prompt": "bǎ",
+          "answer": "to hold",
+          "audio": "把",
+          "hint": "tone 3: low, dipping",
+          "example": "把",
+          "confusables": [
+            "tone_ba",
+            "tone_ba2",
+            "tone_ba4"
+          ]
+        },
+        {
+          "id": "tone_ba4",
+          "prompt": "bà",
+          "answer": "dad",
+          "audio": "爸",
+          "hint": "tone 4: sharp fall",
+          "example": "爸",
+          "confusables": [
+            "tone_ba",
+            "tone_ba2",
+            "tone_ba3"
+          ]
+        },
+        {
+          "id": "tone_yi",
+          "prompt": "yī",
+          "answer": "one",
+          "audio": "一",
+          "hint": "tone 1: high and level",
+          "example": "一",
+          "confusables": [
+            "tone_yi2",
+            "tone_yi3",
+            "tone_yi4"
+          ]
+        },
+        {
+          "id": "tone_yi2",
+          "prompt": "yí",
+          "answer": "aunt",
+          "audio": "姨",
+          "hint": "tone 2: rising",
+          "example": "姨",
+          "confusables": [
+            "tone_yi",
+            "tone_yi3",
+            "tone_yi4"
+          ]
+        },
+        {
+          "id": "tone_yi3",
+          "prompt": "yǐ",
+          "answer": "chair",
+          "audio": "椅",
+          "hint": "tone 3: low, dipping",
+          "example": "椅",
+          "confusables": [
+            "tone_yi",
+            "tone_yi2",
+            "tone_yi4"
+          ]
+        },
+        {
+          "id": "tone_yi4",
+          "prompt": "yì",
+          "answer": "meaning",
+          "audio": "意",
+          "hint": "tone 4: sharp fall",
+          "example": "意",
+          "confusables": [
+            "tone_yi",
+            "tone_yi2",
+            "tone_yi3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tone_3",
+      "title": "More Tone Sets",
+      "description": "shū to shù, tāng to tàng. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "tone_shu",
+          "prompt": "shū",
+          "answer": "book",
+          "audio": "书",
+          "hint": "tone 1: high and level",
+          "example": "书",
+          "confusables": [
+            "tone_shu2",
+            "tone_shu3",
+            "tone_shu4"
+          ]
+        },
+        {
+          "id": "tone_shu2",
+          "prompt": "shú",
+          "answer": "ripe",
+          "audio": "熟",
+          "hint": "tone 2: rising",
+          "example": "熟",
+          "confusables": [
+            "tone_shu",
+            "tone_shu3",
+            "tone_shu4"
+          ]
+        },
+        {
+          "id": "tone_shu3",
+          "prompt": "shǔ",
+          "answer": "mouse",
+          "audio": "鼠",
+          "hint": "tone 3: low, dipping",
+          "example": "鼠",
+          "confusables": [
+            "tone_shu",
+            "tone_shu2",
+            "tone_shu4"
+          ]
+        },
+        {
+          "id": "tone_shu4",
+          "prompt": "shù",
+          "answer": "tree",
+          "audio": "树",
+          "hint": "tone 4: sharp fall",
+          "example": "树",
+          "confusables": [
+            "tone_shu",
+            "tone_shu2",
+            "tone_shu3"
+          ]
+        },
+        {
+          "id": "tone_tang",
+          "prompt": "tāng",
+          "answer": "soup",
+          "audio": "汤",
+          "hint": "tone 1: high and level",
+          "example": "汤",
+          "confusables": [
+            "tone_tang2",
+            "tone_tang3",
+            "tone_tang4"
+          ]
+        },
+        {
+          "id": "tone_tang2",
+          "prompt": "táng",
+          "answer": "sugar",
+          "audio": "糖",
+          "hint": "tone 2: rising",
+          "example": "糖",
+          "confusables": [
+            "tone_tang",
+            "tone_tang3",
+            "tone_tang4"
+          ]
+        },
+        {
+          "id": "tone_tang3",
+          "prompt": "tǎng",
+          "answer": "to lie down",
+          "audio": "躺",
+          "hint": "tone 3: low, dipping",
+          "example": "躺",
+          "confusables": [
+            "tone_tang",
+            "tone_tang2",
+            "tone_tang4"
+          ]
+        },
+        {
+          "id": "tone_tang4",
+          "prompt": "tàng",
+          "answer": "scalding",
+          "audio": "烫",
+          "hint": "tone 4: sharp fall",
+          "example": "烫",
+          "confusables": [
+            "tone_tang",
+            "tone_tang2",
+            "tone_tang3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tone_4",
+      "title": "Tone Workout",
+      "description": "wēn, qī, tū in all four tones. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "tone_wen",
+          "prompt": "wēn",
+          "answer": "warm",
+          "audio": "温",
+          "hint": "tone 1: high and level",
+          "example": "温",
+          "confusables": [
+            "tone_wen2",
+            "tone_wen3",
+            "tone_wen4"
+          ]
+        },
+        {
+          "id": "tone_wen2",
+          "prompt": "wén",
+          "answer": "writing",
+          "audio": "文",
+          "hint": "tone 2: rising",
+          "example": "文",
+          "confusables": [
+            "tone_wen",
+            "tone_wen3",
+            "tone_wen4"
+          ]
+        },
+        {
+          "id": "tone_wen3",
+          "prompt": "wěn",
+          "answer": "steady",
+          "audio": "稳",
+          "hint": "tone 3: low, dipping",
+          "example": "稳",
+          "confusables": [
+            "tone_wen",
+            "tone_wen2",
+            "tone_wen4"
+          ]
+        },
+        {
+          "id": "tone_wen4",
+          "prompt": "wèn",
+          "answer": "to ask",
+          "audio": "问",
+          "hint": "tone 4: sharp fall",
+          "example": "问",
+          "confusables": [
+            "tone_wen",
+            "tone_wen2",
+            "tone_wen3"
+          ]
+        },
+        {
+          "id": "tone_qi",
+          "prompt": "qī",
+          "answer": "seven",
+          "audio": "七",
+          "hint": "tone 1: high and level",
+          "example": "七",
+          "confusables": [
+            "tone_qi2",
+            "tone_qi3",
+            "tone_qi4"
+          ]
+        },
+        {
+          "id": "tone_qi2",
+          "prompt": "qí",
+          "answer": "to ride",
+          "audio": "骑",
+          "hint": "tone 2: rising",
+          "example": "骑",
+          "confusables": [
+            "tone_qi",
+            "tone_qi3",
+            "tone_qi4"
+          ]
+        },
+        {
+          "id": "tone_qi3",
+          "prompt": "qǐ",
+          "answer": "to rise",
+          "audio": "起",
+          "hint": "tone 3: low, dipping",
+          "example": "起",
+          "confusables": [
+            "tone_qi",
+            "tone_qi2",
+            "tone_qi4"
+          ]
+        },
+        {
+          "id": "tone_qi4",
+          "prompt": "qì",
+          "answer": "air",
+          "audio": "气",
+          "hint": "tone 4: sharp fall",
+          "example": "气",
+          "confusables": [
+            "tone_qi",
+            "tone_qi2",
+            "tone_qi3"
+          ]
+        },
+        {
+          "id": "tone_tu",
+          "prompt": "tū",
+          "answer": "bald",
+          "audio": "秃",
+          "hint": "tone 1: high and level",
+          "example": "秃",
+          "confusables": [
+            "tone_tu2",
+            "tone_tu3",
+            "tone_tu4"
+          ]
+        },
+        {
+          "id": "tone_tu2",
+          "prompt": "tú",
+          "answer": "picture",
+          "audio": "图",
+          "hint": "tone 2: rising",
+          "example": "图",
+          "confusables": [
+            "tone_tu",
+            "tone_tu3",
+            "tone_tu4"
+          ]
+        },
+        {
+          "id": "tone_tu3",
+          "prompt": "tǔ",
+          "answer": "earth",
+          "audio": "土",
+          "hint": "tone 3: low, dipping",
+          "example": "土",
+          "confusables": [
+            "tone_tu",
+            "tone_tu2",
+            "tone_tu4"
+          ]
+        },
+        {
+          "id": "tone_tu4",
+          "prompt": "tù",
+          "answer": "rabbit",
+          "audio": "兔",
+          "hint": "tone 4: sharp fall",
+          "example": "兔",
+          "confusables": [
+            "tone_tu",
+            "tone_tu2",
+            "tone_tu3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tone_5",
+      "title": "Tones in Words",
+      "description": "Two syllables, two tones. (A1)",
+      "xpPerCard": 10,
+      "exercises": [
+        "listen_choice",
+        "choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "tonew_ni_hao",
+          "prompt": "nǐ hǎo",
+          "answer": "hello",
+          "audio": "你好",
+          "hint": "two tone 3s: the first one rises, \"ní hǎo\"",
+          "example": "你好",
+          "confusables": [
+            "tonew_zhongguo",
+            "tonew_beijing",
+            "tonew_laoshi"
+          ]
+        },
+        {
+          "id": "tonew_zhongguo",
+          "prompt": "Zhōngguó",
+          "answer": "China",
+          "audio": "中国",
+          "hint": "tone 1 then tone 2",
+          "example": "中国",
+          "confusables": [
+            "tonew_beijing",
+            "tonew_laoshi",
+            "tonew_xuesheng"
+          ]
+        },
+        {
+          "id": "tonew_beijing",
+          "prompt": "Běijīng",
+          "answer": "Beijing",
+          "audio": "北京",
+          "hint": "tone 3 then tone 1",
+          "example": "北京",
+          "confusables": [
+            "tonew_laoshi",
+            "tonew_xuesheng",
+            "tonew_xiexie"
+          ]
+        },
+        {
+          "id": "tonew_laoshi",
+          "prompt": "lǎoshī",
+          "answer": "teacher",
+          "audio": "老师",
+          "hint": "tone 3 then tone 1",
+          "example": "老师",
+          "confusables": [
+            "tonew_xuesheng",
+            "tonew_xiexie",
+            "tonew_shanghai"
+          ]
+        },
+        {
+          "id": "tonew_xuesheng",
+          "prompt": "xuésheng",
+          "answer": "student",
+          "audio": "学生",
+          "hint": "the second syllable is light",
+          "example": "学生",
+          "confusables": [
+            "tonew_xiexie",
+            "tonew_shanghai",
+            "tonew_mianbao"
+          ]
+        },
+        {
+          "id": "tonew_xiexie",
+          "prompt": "xièxie",
+          "answer": "thank you",
+          "audio": "谢谢",
+          "hint": "a fall, then a light syllable",
+          "example": "谢谢",
+          "confusables": [
+            "tonew_shanghai",
+            "tonew_mianbao",
+            "tonew_zaijian"
+          ]
+        },
+        {
+          "id": "tonew_shanghai",
+          "prompt": "Shànghǎi",
+          "answer": "Shanghai",
+          "audio": "上海",
+          "hint": "tone 4 then tone 3",
+          "example": "上海",
+          "confusables": [
+            "tonew_mianbao",
+            "tonew_zaijian",
+            "tonew_kafei"
+          ]
+        },
+        {
+          "id": "tonew_mianbao",
+          "prompt": "miànbāo",
+          "answer": "bread",
+          "audio": "面包",
+          "hint": "tone 4 then tone 1",
+          "example": "面包",
+          "confusables": [
+            "tonew_zaijian",
+            "tonew_kafei",
+            "tonew_pingguo"
+          ]
+        },
+        {
+          "id": "tonew_zaijian",
+          "prompt": "zàijiàn",
+          "answer": "goodbye",
+          "audio": "再见",
+          "hint": "two falls",
+          "example": "再见",
+          "confusables": [
+            "tonew_kafei",
+            "tonew_pingguo",
+            "tonew_dianhua"
+          ]
+        },
+        {
+          "id": "tonew_kafei",
+          "prompt": "kāfēi",
+          "answer": "coffee",
+          "audio": "咖啡",
+          "hint": "two level tones",
+          "example": "咖啡",
+          "confusables": [
+            "tonew_pingguo",
+            "tonew_dianhua",
+            "tonew_ni_hao"
+          ]
+        },
+        {
+          "id": "tonew_pingguo",
+          "prompt": "píngguǒ",
+          "answer": "apple",
+          "audio": "苹果",
+          "hint": "tone 2 then tone 3",
+          "example": "苹果",
+          "confusables": [
+            "tonew_dianhua",
+            "tonew_ni_hao",
+            "tonew_zhongguo"
+          ]
+        },
+        {
+          "id": "tonew_dianhua",
+          "prompt": "diànhuà",
+          "answer": "phone",
+          "audio": "电话",
+          "hint": "two falls",
+          "example": "电话",
+          "confusables": [
+            "tonew_ni_hao",
+            "tonew_zhongguo",
+            "tonew_beijing"
+          ]
+        }
+      ]
+    }
+  ]
+}

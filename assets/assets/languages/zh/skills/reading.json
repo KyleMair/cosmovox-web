@@ -1,0 +1,228 @@
+{
+  "id": "reading",
+  "name": "Reading",
+  "concept": "Characters to sounds",
+  "description": "Read words you know from their characters alone, with no pinyin to help. Type tones with the tone keys or numbers: ni3 hao3.",
+  "icon": "reading",
+  "color": "#C9A04F",
+  "requires": {},
+  "instructions": {
+    "choice": "How is this read?",
+    "typed": "Type it in pinyin",
+    "listen_choice": "Which did you hear?"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Reader",
+      "label": "Title: Reader"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Scroll Captain",
+      "label": "Title: Scroll Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Reading",
+      "label": "Title: Master of Reading"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "read_1",
+      "title": "Read Two Characters",
+      "description": "Say the word from its characters. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "typed",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "read_zhongguo",
+          "prompt": "中国",
+          "answer": "Zhōngguó"
+        },
+        {
+          "id": "read_ni_hao",
+          "prompt": "你好",
+          "answer": "nǐ hǎo"
+        },
+        {
+          "id": "read_xiexie",
+          "prompt": "谢谢",
+          "answer": "xièxie"
+        },
+        {
+          "id": "read_laoshi",
+          "prompt": "老师",
+          "answer": "lǎoshī"
+        },
+        {
+          "id": "read_pengyou",
+          "prompt": "朋友",
+          "answer": "péngyou"
+        },
+        {
+          "id": "read_xuesheng",
+          "prompt": "学生",
+          "answer": "xuésheng"
+        },
+        {
+          "id": "read_zaijian",
+          "prompt": "再见",
+          "answer": "zàijiàn"
+        },
+        {
+          "id": "read_xihuan",
+          "prompt": "喜欢",
+          "answer": "xǐhuan"
+        }
+      ]
+    },
+    {
+      "id": "read_2",
+      "title": "Read Everyday Words",
+      "description": "Days, food, places. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "typed",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "read_jintian",
+          "prompt": "今天",
+          "answer": "jīntiān"
+        },
+        {
+          "id": "read_mingtian",
+          "prompt": "明天",
+          "answer": "míngtiān"
+        },
+        {
+          "id": "read_mifan",
+          "prompt": "米饭",
+          "answer": "mǐfàn"
+        },
+        {
+          "id": "read_kafei",
+          "prompt": "咖啡",
+          "answer": "kāfēi"
+        },
+        {
+          "id": "read_yisheng",
+          "prompt": "医生",
+          "answer": "yīshēng"
+        },
+        {
+          "id": "read_shangdian",
+          "prompt": "商店",
+          "answer": "shāngdiàn"
+        },
+        {
+          "id": "read_piaoliang",
+          "prompt": "漂亮",
+          "answer": "piàoliang"
+        },
+        {
+          "id": "read_zhidao",
+          "prompt": "知道",
+          "answer": "zhīdào"
+        }
+      ]
+    },
+    {
+      "id": "read_3",
+      "title": "Read Phrases",
+      "description": "Short phrases, tones and all. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "typed",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "read_wo_shi_xuesheng",
+          "prompt": "我是学生",
+          "answer": "wǒ shì xuésheng"
+        },
+        {
+          "id": "read_ni_hao_ma",
+          "prompt": "你好吗",
+          "answer": "nǐ hǎo ma"
+        },
+        {
+          "id": "read_wo_hen_hao",
+          "prompt": "我很好",
+          "answer": "wǒ hěn hǎo"
+        },
+        {
+          "id": "read_bu_keqi",
+          "prompt": "不客气",
+          "answer": "bú kèqi"
+        },
+        {
+          "id": "read_duibuqi",
+          "prompt": "对不起",
+          "answer": "duìbuqǐ"
+        },
+        {
+          "id": "read_mei_guanxi",
+          "prompt": "没关系",
+          "answer": "méi guānxi"
+        },
+        {
+          "id": "read_wo_he_cha",
+          "prompt": "我喝茶",
+          "answer": "wǒ hē chá"
+        },
+        {
+          "id": "read_ta_hen_mang",
+          "prompt": "他很忙",
+          "answer": "tā hěn máng"
+        }
+      ]
+    }
+  ]
+}

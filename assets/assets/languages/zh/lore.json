@@ -1,0 +1,178 @@
+{
+  "stories": [
+    {
+      "id": "lore_nihao",
+      "planet": "nihao",
+      "title": "你好！",
+      "titleMeaning": "Hello!",
+      "sentences": [
+        [
+          "我叫雷达。",
+          "I'm Radar."
+        ],
+        [
+          "我是飞行员。",
+          "I'm a pilot."
+        ],
+        [
+          "这是我的飞船。",
+          "This is my spaceship."
+        ],
+        [
+          "我的飞船很小，但是很快。",
+          "My ship is small, but it is fast."
+        ],
+        [
+          "认识你很高兴！",
+          "Nice to meet you!"
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What is the pilot's ship like?",
+          "options": [
+            "Small but fast",
+            "Big and slow",
+            "Old",
+            "New and expensive"
+          ],
+          "answer": "Small but fast"
+        },
+        {
+          "q": "What is the pilot's job?",
+          "options": [
+            "Pilot",
+            "Teacher",
+            "Doctor",
+            "Student"
+          ],
+          "answer": "Pilot"
+        }
+      ],
+      "requires": {
+        "skill": "greetings",
+        "stages": 2
+      }
+    },
+    {
+      "id": "lore_meishi",
+      "planet": "meishi",
+      "title": "饭店",
+      "titleMeaning": "The Restaurant",
+      "sentences": [
+        [
+          "我饿了。",
+          "I'm hungry."
+        ],
+        [
+          "我们去饭店吧。",
+          "Let's go to a restaurant."
+        ],
+        [
+          "服务员，请给我菜单。",
+          "Waiter, the menu please."
+        ],
+        [
+          "我要饺子和一杯茶。",
+          "I'd like dumplings and a cup of tea."
+        ],
+        [
+          "饺子很好吃！",
+          "The dumplings are delicious!"
+        ],
+        [
+          "服务员，买单！",
+          "Waiter, the bill!"
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What did the pilot order?",
+          "options": [
+            "Dumplings and tea",
+            "Noodles and beer",
+            "Rice and coffee",
+            "Bread and milk"
+          ],
+          "answer": "Dumplings and tea"
+        },
+        {
+          "q": "How were the dumplings?",
+          "options": [
+            "Delicious",
+            "Cold",
+            "Expensive",
+            "Too spicy"
+          ],
+          "answer": "Delicious"
+        }
+      ],
+      "requires": {
+        "skill": "food",
+        "stages": 3
+      }
+    },
+    {
+      "id": "lore_wenti",
+      "planet": "wenti",
+      "title": "去北京",
+      "titleMeaning": "Going to Beijing",
+      "sentences": [
+        [
+          "明天我去北京。",
+          "Tomorrow I'm going to Beijing."
+        ],
+        [
+          "北京很大，人很多。",
+          "Beijing is big, and there are lots of people."
+        ],
+        [
+          "我坐火车去。",
+          "I'm going by train."
+        ],
+        [
+          "请问，火车站在哪儿？",
+          "Excuse me, where is the train station?"
+        ],
+        [
+          "往前走，再往左拐。",
+          "Go straight ahead, then turn left."
+        ],
+        [
+          "谢谢！",
+          "Thanks!"
+        ],
+        [
+          "不客气。",
+          "You're welcome."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "How is the pilot travelling?",
+          "options": [
+            "By train",
+            "By plane",
+            "By car",
+            "On foot"
+          ],
+          "answer": "By train"
+        },
+        {
+          "q": "Where is the station?",
+          "options": [
+            "Straight ahead, then left",
+            "Straight ahead, then right",
+            "Behind the hotel",
+            "Next to the bank"
+          ],
+          "answer": "Straight ahead, then left"
+        }
+      ],
+      "requires": {
+        "skill": "places",
+        "stages": 2
+      }
+    }
+  ]
+}

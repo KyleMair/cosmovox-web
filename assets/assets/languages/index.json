@@ -37,6 +37,11 @@
       "nativeName": "Português"
     },
     {
+      "id": "zh",
+      "name": "Chinese (Mandarin)",
+      "nativeName": "中文"
+    },
+    {
       "id": "en_es",
       "name": "English",
       "nativeName": "Inglés para hispanohablantes",

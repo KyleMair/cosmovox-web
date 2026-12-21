@@ -1,0 +1,597 @@
+{
+  "id": "characters",
+  "name": "Characters",
+  "concept": "Pictures, ideas and parts",
+  "description": "Chinese characters began as pictures. Many are built from smaller parts that hint at meaning or sound.",
+  "icon": "book",
+  "color": "#C9504F",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this character mean?",
+    "reverse_choice": "Which character means this?",
+    "listen_choice": "Which did you hear?",
+    "typed": "Type the meaning in English",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Brush Hand",
+      "label": "Title: Brush Hand"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Character Captain",
+      "label": "Title: Character Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Characters",
+      "label": "Title: Master of Characters"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "chr_1",
+      "title": "Picture Characters",
+      "description": "Characters that started as drawings. (A1)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "chr_person",
+          "prompt": "人",
+          "answer": "person",
+          "reading": "rén",
+          "hint": "a person walking",
+          "example": "中国人",
+          "exampleMeaning": "Chinese person"
+        },
+        {
+          "id": "chr_mouth",
+          "prompt": "口",
+          "answer": "mouth",
+          "reading": "kǒu",
+          "hint": "an open mouth",
+          "example": "人口",
+          "exampleMeaning": "population"
+        },
+        {
+          "id": "chr_mountain",
+          "prompt": "山",
+          "answer": "mountain",
+          "reading": "shān",
+          "hint": "three peaks",
+          "example": "火山",
+          "exampleMeaning": "volcano"
+        },
+        {
+          "id": "chr_water",
+          "prompt": "水",
+          "answer": "water",
+          "reading": "shuǐ",
+          "hint": "a stream with splashes",
+          "example": "喝水",
+          "exampleMeaning": "drink water"
+        },
+        {
+          "id": "chr_fire",
+          "prompt": "火",
+          "answer": "fire",
+          "reading": "huǒ",
+          "hint": "flames rising",
+          "example": "火车",
+          "exampleMeaning": "train"
+        },
+        {
+          "id": "chr_sun",
+          "prompt": "日",
+          "answer": "sun; day",
+          "accept": [
+            "sun",
+            "day"
+          ],
+          "reading": "rì",
+          "hint": "the sun with a spot",
+          "example": "生日",
+          "exampleMeaning": "birthday"
+        },
+        {
+          "id": "chr_moon",
+          "prompt": "月",
+          "answer": "moon; month",
+          "accept": [
+            "moon",
+            "month"
+          ],
+          "reading": "yuè",
+          "hint": "a crescent moon",
+          "example": "一月",
+          "exampleMeaning": "January"
+        },
+        {
+          "id": "chr_tree",
+          "prompt": "木",
+          "answer": "tree; wood",
+          "accept": [
+            "tree",
+            "wood"
+          ],
+          "reading": "mù",
+          "hint": "a tree with roots",
+          "example": "木头",
+          "exampleMeaning": "wood"
+        },
+        {
+          "id": "chr_woman",
+          "prompt": "女",
+          "answer": "woman",
+          "reading": "nǚ",
+          "hint": "a kneeling figure",
+          "example": "女人",
+          "exampleMeaning": "woman"
+        },
+        {
+          "id": "chr_child",
+          "prompt": "子",
+          "answer": "child",
+          "reading": "zǐ",
+          "hint": "a baby with open arms",
+          "example": "孩子",
+          "exampleMeaning": "child"
+        }
+      ]
+    },
+    {
+      "id": "chr_2",
+      "title": "Simple Ideas",
+      "description": "Marks for places and sizes. (A1)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "chr_up",
+          "prompt": "上",
+          "answer": "up; on",
+          "accept": [
+            "up",
+            "on"
+          ],
+          "reading": "shàng",
+          "hint": "a mark above the line",
+          "example": "上面",
+          "exampleMeaning": "on top"
+        },
+        {
+          "id": "chr_down",
+          "prompt": "下",
+          "answer": "down; under",
+          "accept": [
+            "down",
+            "under"
+          ],
+          "reading": "xià",
+          "hint": "a mark below the line",
+          "example": "下面",
+          "exampleMeaning": "underneath"
+        },
+        {
+          "id": "chr_middle",
+          "prompt": "中",
+          "answer": "middle",
+          "reading": "zhōng",
+          "hint": "a line through the centre",
+          "example": "中国",
+          "exampleMeaning": "China"
+        },
+        {
+          "id": "chr_big",
+          "prompt": "大",
+          "answer": "big",
+          "reading": "dà",
+          "hint": "a person with arms spread wide",
+          "example": "大学",
+          "exampleMeaning": "university"
+        },
+        {
+          "id": "chr_small",
+          "prompt": "小",
+          "answer": "small",
+          "reading": "xiǎo",
+          "hint": "a few small dots",
+          "example": "小猫",
+          "exampleMeaning": "kitten"
+        },
+        {
+          "id": "chr_sky",
+          "prompt": "天",
+          "answer": "sky; day",
+          "accept": [
+            "sky",
+            "day"
+          ],
+          "reading": "tiān",
+          "hint": "a big person under the sky",
+          "example": "今天",
+          "exampleMeaning": "today"
+        },
+        {
+          "id": "chr_field",
+          "prompt": "田",
+          "answer": "field",
+          "reading": "tián",
+          "hint": "a field split into plots",
+          "example": "田地",
+          "exampleMeaning": "farmland"
+        },
+        {
+          "id": "chr_door",
+          "prompt": "门",
+          "answer": "door",
+          "reading": "mén",
+          "hint": "a doorway",
+          "example": "门口",
+          "exampleMeaning": "doorway"
+        }
+      ]
+    },
+    {
+      "id": "chr_3",
+      "title": "Combined Characters",
+      "description": "Two pictures make a new idea. (A1)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "chr_bright",
+          "prompt": "明",
+          "answer": "bright",
+          "reading": "míng",
+          "hint": "sun 日 + moon 月",
+          "example": "明天",
+          "exampleMeaning": "tomorrow"
+        },
+        {
+          "id": "chr_to_rest",
+          "prompt": "休",
+          "answer": "to rest",
+          "reading": "xiū",
+          "hint": "a person 亻 leaning on a tree 木",
+          "example": "休息",
+          "exampleMeaning": "to rest"
+        },
+        {
+          "id": "chr_woods",
+          "prompt": "林",
+          "answer": "woods",
+          "reading": "lín",
+          "hint": "two trees",
+          "example": "树林",
+          "exampleMeaning": "woods"
+        },
+        {
+          "id": "chr_forest",
+          "prompt": "森",
+          "answer": "forest",
+          "reading": "sēn",
+          "hint": "three trees",
+          "example": "森林",
+          "exampleMeaning": "forest"
+        },
+        {
+          "id": "chr_good",
+          "prompt": "好",
+          "answer": "good",
+          "reading": "hǎo",
+          "hint": "woman 女 + child 子",
+          "example": "你好",
+          "exampleMeaning": "hello"
+        },
+        {
+          "id": "chr_male",
+          "prompt": "男",
+          "answer": "male",
+          "reading": "nán",
+          "hint": "field 田 + strength 力",
+          "example": "男人",
+          "exampleMeaning": "man"
+        },
+        {
+          "id": "chr_from",
+          "prompt": "从",
+          "answer": "from",
+          "reading": "cóng",
+          "hint": "one person following another",
+          "example": "从来",
+          "exampleMeaning": "always"
+        },
+        {
+          "id": "chr_crowd",
+          "prompt": "众",
+          "answer": "crowd",
+          "reading": "zhòng",
+          "hint": "three people",
+          "example": "大众",
+          "exampleMeaning": "the public"
+        }
+      ]
+    },
+    {
+      "id": "chr_4",
+      "title": "Everyday Characters",
+      "description": "The ones on every page. (A1)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "chr_not",
+          "prompt": "不",
+          "answer": "not",
+          "reading": "bù",
+          "hint": "becomes bú before tone 4: 不是 bú shì",
+          "example": "不是",
+          "exampleMeaning": "is not"
+        },
+        {
+          "id": "chr_to_be",
+          "prompt": "是",
+          "answer": "to be",
+          "reading": "shì",
+          "hint": "links two nouns: 我是学生",
+          "example": "我是",
+          "exampleMeaning": "I am"
+        },
+        {
+          "id": "chr_to_have",
+          "prompt": "有",
+          "answer": "to have; there is",
+          "accept": [
+            "to have",
+            "there is"
+          ],
+          "reading": "yǒu",
+          "example": "没有",
+          "exampleMeaning": "not have"
+        },
+        {
+          "id": "chr_s",
+          "prompt": "的",
+          "answer": "'s (possession)",
+          "accept": [
+            "'s"
+          ],
+          "reading": "de",
+          "hint": "like an apostrophe-s",
+          "example": "我的",
+          "exampleMeaning": "my"
+        },
+        {
+          "id": "chr_very",
+          "prompt": "很",
+          "answer": "very",
+          "reading": "hěn",
+          "example": "很好",
+          "exampleMeaning": "very good"
+        },
+        {
+          "id": "chr_at",
+          "prompt": "在",
+          "answer": "at; in",
+          "accept": [
+            "at",
+            "in"
+          ],
+          "reading": "zài",
+          "example": "在家",
+          "exampleMeaning": "at home"
+        },
+        {
+          "id": "chr_this",
+          "prompt": "这",
+          "answer": "this",
+          "reading": "zhè",
+          "example": "这个",
+          "exampleMeaning": "this one"
+        },
+        {
+          "id": "chr_that",
+          "prompt": "那",
+          "answer": "that",
+          "reading": "nà",
+          "example": "那个",
+          "exampleMeaning": "that one"
+        },
+        {
+          "id": "chr_also",
+          "prompt": "也",
+          "answer": "also",
+          "reading": "yě",
+          "hint": "goes before the verb: 我也是",
+          "example": "我也是",
+          "exampleMeaning": "me too"
+        },
+        {
+          "id": "chr_and",
+          "prompt": "和",
+          "answer": "and",
+          "reading": "hé",
+          "hint": "joins nouns only: 你和我",
+          "example": "你和我",
+          "exampleMeaning": "you and me"
+        }
+      ]
+    },
+    {
+      "id": "chr_5",
+      "title": "Radicals",
+      "description": "Parts that hint at meaning. (A1)",
+      "xpPerCard": 10,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "typed"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "chr_person2",
+          "prompt": "亻",
+          "answer": "person (radical)",
+          "accept": [
+            "person"
+          ],
+          "reading": "rén",
+          "hint": "person 人, squeezed to the left side",
+          "example": "你",
+          "exampleMeaning": "you",
+          "audio": ""
+        },
+        {
+          "id": "chr_water2",
+          "prompt": "氵",
+          "answer": "water (radical)",
+          "accept": [
+            "water"
+          ],
+          "reading": "shuǐ",
+          "hint": "three drops of water",
+          "example": "河",
+          "exampleMeaning": "river",
+          "audio": ""
+        },
+        {
+          "id": "chr_roof",
+          "prompt": "宀",
+          "answer": "roof (radical)",
+          "accept": [
+            "roof"
+          ],
+          "reading": "mián",
+          "hint": "a roof over the top",
+          "example": "家",
+          "exampleMeaning": "home",
+          "audio": ""
+        },
+        {
+          "id": "chr_hand",
+          "prompt": "扌",
+          "answer": "hand (radical)",
+          "accept": [
+            "hand"
+          ],
+          "reading": "shǒu",
+          "hint": "hand 手, squeezed to the left side",
+          "example": "打",
+          "exampleMeaning": "to hit",
+          "audio": ""
+        },
+        {
+          "id": "chr_speech",
+          "prompt": "讠",
+          "answer": "speech (radical)",
+          "accept": [
+            "speech"
+          ],
+          "reading": "yán",
+          "hint": "words: talking, asking",
+          "example": "说",
+          "exampleMeaning": "to speak",
+          "audio": ""
+        },
+        {
+          "id": "chr_grass",
+          "prompt": "艹",
+          "answer": "grass (radical)",
+          "accept": [
+            "grass"
+          ],
+          "reading": "cǎo",
+          "hint": "two sprouts on top",
+          "example": "茶",
+          "exampleMeaning": "tea",
+          "audio": ""
+        },
+        {
+          "id": "chr_food",
+          "prompt": "饣",
+          "answer": "food (radical)",
+          "accept": [
+            "food"
+          ],
+          "reading": "shí",
+          "hint": "food 食, squeezed to the left side",
+          "example": "饭",
+          "exampleMeaning": "meal",
+          "audio": ""
+        },
+        {
+          "id": "chr_heart",
+          "prompt": "心",
+          "answer": "heart",
+          "reading": "xīn",
+          "hint": "a heart with drops",
+          "example": "想",
+          "exampleMeaning": "to think",
+          "audio": ""
+        }
+      ]
+    }
+  ]
+}

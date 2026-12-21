@@ -1,0 +1,292 @@
+{
+  "id": "greetings",
+  "name": "Greetings",
+  "concept": "Hello, thanks, sorry",
+  "description": "The phrases you need on your first day: greetings, thanks, apologies and introductions.",
+  "icon": "speech",
+  "color": "#4FB36F",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which one means this?",
+    "listen_choice": "Which did you hear?",
+    "typed": "Type the meaning in English",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Friendly Voice",
+      "label": "Title: Friendly Voice"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Greeting Captain",
+      "label": "Title: Greeting Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Greetings",
+      "label": "Title: Master of Greetings"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "grt_1",
+      "title": "Hello and Thanks",
+      "description": "Hello, thank you, sorry, goodbye. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "grt_ni_hao",
+          "prompt": "你好",
+          "answer": "hello",
+          "accept": [
+            "hi"
+          ],
+          "reading": "nǐ hǎo",
+          "hint": "two tone 3s: say \"ní hǎo\""
+        },
+        {
+          "id": "grt_nin_hao",
+          "prompt": "您好",
+          "answer": "hello (polite)",
+          "accept": [
+            "hello"
+          ],
+          "reading": "nín hǎo",
+          "hint": "您 is a polite \"you\""
+        },
+        {
+          "id": "grt_xiexie",
+          "prompt": "谢谢",
+          "answer": "thank you",
+          "accept": [
+            "thanks"
+          ],
+          "reading": "xièxie"
+        },
+        {
+          "id": "grt_bu_keqi",
+          "prompt": "不客气",
+          "answer": "you're welcome",
+          "accept": [
+            "you are welcome"
+          ],
+          "reading": "bú kèqi",
+          "hint": "不 becomes bú before tone 4"
+        },
+        {
+          "id": "grt_duibuqi",
+          "prompt": "对不起",
+          "answer": "sorry",
+          "accept": [
+            "i'm sorry",
+            "i am sorry"
+          ],
+          "reading": "duìbuqǐ"
+        },
+        {
+          "id": "grt_mei_guanxi",
+          "prompt": "没关系",
+          "answer": "it's OK",
+          "accept": [
+            "it is ok",
+            "never mind",
+            "no problem",
+            "it's okay"
+          ],
+          "reading": "méi guānxi",
+          "hint": "the reply to 对不起"
+        },
+        {
+          "id": "grt_zaijian",
+          "prompt": "再见",
+          "answer": "goodbye",
+          "accept": [
+            "bye",
+            "see you"
+          ],
+          "reading": "zàijiàn",
+          "hint": "literally \"again see\""
+        },
+        {
+          "id": "grt_qing",
+          "prompt": "请",
+          "answer": "please",
+          "reading": "qǐng",
+          "hint": "goes first: 请坐, please sit"
+        },
+        {
+          "id": "grt_zaoshang_hao",
+          "prompt": "早上好",
+          "answer": "good morning",
+          "reading": "zǎoshang hǎo"
+        },
+        {
+          "id": "grt_wan_an",
+          "prompt": "晚安",
+          "answer": "good night",
+          "reading": "wǎn'ān",
+          "hint": "said before bed"
+        }
+      ]
+    },
+    {
+      "id": "grt_2",
+      "title": "Meeting People",
+      "description": "Names, how are you, nice to meet you. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "grt_ni_jiao_shenme_mingzi",
+          "prompt": "你叫什么名字",
+          "answer": "what's your name",
+          "accept": [
+            "what is your name"
+          ],
+          "reading": "nǐ jiào shénme míngzi"
+        },
+        {
+          "id": "grt_wo_jiao",
+          "prompt": "我叫",
+          "answer": "my name is",
+          "accept": [
+            "i'm called",
+            "i am called"
+          ],
+          "reading": "wǒ jiào",
+          "hint": "then your name: 我叫雷达"
+        },
+        {
+          "id": "grt_renshi_ni_hen_gaoxing",
+          "prompt": "认识你很高兴",
+          "answer": "nice to meet you",
+          "accept": [
+            "pleased to meet you"
+          ],
+          "reading": "rènshi nǐ hěn gāoxìng"
+        },
+        {
+          "id": "grt_ni_hao_ma",
+          "prompt": "你好吗",
+          "answer": "how are you",
+          "reading": "nǐ hǎo ma",
+          "hint": "吗 turns it into a question"
+        },
+        {
+          "id": "grt_wo_hen_hao",
+          "prompt": "我很好",
+          "answer": "I'm fine",
+          "accept": [
+            "i am fine",
+            "i'm good",
+            "i am good",
+            "i'm very well"
+          ],
+          "reading": "wǒ hěn hǎo"
+        },
+        {
+          "id": "grt_ni_ne",
+          "prompt": "你呢",
+          "answer": "and you",
+          "accept": [
+            "how about you",
+            "what about you"
+          ],
+          "reading": "nǐ ne",
+          "hint": "呢 bounces the question back"
+        },
+        {
+          "id": "grt_shi_de",
+          "prompt": "是的",
+          "answer": "yes",
+          "accept": [
+            "yes, it is",
+            "that's right"
+          ],
+          "reading": "shì de",
+          "hint": "Chinese often answers by repeating the verb instead"
+        },
+        {
+          "id": "grt_bu_shi",
+          "prompt": "不是",
+          "answer": "no, it isn't",
+          "accept": [
+            "no",
+            "it is not",
+            "it isn't"
+          ],
+          "reading": "bú shì"
+        },
+        {
+          "id": "grt_hao_de",
+          "prompt": "好的",
+          "answer": "OK",
+          "accept": [
+            "okay",
+            "all right",
+            "alright",
+            "sure"
+          ],
+          "reading": "hǎo de"
+        },
+        {
+          "id": "grt_huanying",
+          "prompt": "欢迎",
+          "answer": "welcome",
+          "reading": "huānyíng"
+        }
+      ]
+    }
+  ]
+}

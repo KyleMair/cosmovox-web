@@ -1,0 +1,443 @@
+{
+  "id": "verbs",
+  "name": "Verbs",
+  "concept": "Never conjugated",
+  "description": "Chinese verbs never change: 我去, 他去, 我们去. Time words and 了 say when.",
+  "icon": "verb",
+  "color": "#E0C04F",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which one means this?",
+    "listen_choice": "Which did you hear?",
+    "typed": "Type the meaning in English",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Doer",
+      "label": "Title: Doer"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Action Captain",
+      "label": "Title: Action Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Verbs",
+      "label": "Title: Master of Verbs"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "vb_1",
+      "title": "Everyday Verbs",
+      "description": "Go, come, look, listen, buy. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "vb_qu",
+          "prompt": "去",
+          "answer": "to go",
+          "accept": [
+            "go"
+          ],
+          "reading": "qù"
+        },
+        {
+          "id": "vb_lai",
+          "prompt": "来",
+          "answer": "to come",
+          "accept": [
+            "come"
+          ],
+          "reading": "lái"
+        },
+        {
+          "id": "vb_kan",
+          "prompt": "看",
+          "answer": "to look; to watch",
+          "accept": [
+            "to look",
+            "to watch",
+            "look",
+            "watch",
+            "to see",
+            "see",
+            "to read"
+          ],
+          "reading": "kàn"
+        },
+        {
+          "id": "vb_ting",
+          "prompt": "听",
+          "answer": "to listen",
+          "accept": [
+            "listen",
+            "to hear",
+            "hear"
+          ],
+          "reading": "tīng"
+        },
+        {
+          "id": "vb_shuo",
+          "prompt": "说",
+          "answer": "to speak; to say",
+          "accept": [
+            "to speak",
+            "to say",
+            "speak",
+            "say",
+            "to talk"
+          ],
+          "reading": "shuō"
+        },
+        {
+          "id": "vb_du",
+          "prompt": "读",
+          "answer": "to read",
+          "accept": [
+            "read",
+            "to study"
+          ],
+          "reading": "dú",
+          "hint": "reading aloud, or studying"
+        },
+        {
+          "id": "vb_xie",
+          "prompt": "写",
+          "answer": "to write",
+          "accept": [
+            "write"
+          ],
+          "reading": "xiě"
+        },
+        {
+          "id": "vb_zuo",
+          "prompt": "做",
+          "answer": "to do; to make",
+          "accept": [
+            "to do",
+            "to make",
+            "do",
+            "make"
+          ],
+          "reading": "zuò"
+        },
+        {
+          "id": "vb_mai",
+          "prompt": "买",
+          "answer": "to buy",
+          "accept": [
+            "buy"
+          ],
+          "reading": "mǎi",
+          "hint": "tone 3; 卖 mài, tone 4, is to sell"
+        },
+        {
+          "id": "vb_mai2",
+          "prompt": "卖",
+          "answer": "to sell",
+          "accept": [
+            "sell"
+          ],
+          "reading": "mài"
+        }
+      ]
+    },
+    {
+      "id": "vb_2",
+      "title": "Wants and Abilities",
+      "description": "Want, like, can, study, work. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "vb_xiang",
+          "prompt": "想",
+          "answer": "to want; to think",
+          "accept": [
+            "to want",
+            "to think",
+            "want",
+            "think",
+            "would like",
+            "to miss"
+          ],
+          "reading": "xiǎng"
+        },
+        {
+          "id": "vb_yao",
+          "prompt": "要",
+          "answer": "to want; will",
+          "accept": [
+            "to want",
+            "will",
+            "want",
+            "need",
+            "to need"
+          ],
+          "reading": "yào",
+          "hint": "stronger than 想"
+        },
+        {
+          "id": "vb_xihuan",
+          "prompt": "喜欢",
+          "answer": "to like",
+          "accept": [
+            "like"
+          ],
+          "reading": "xǐhuan"
+        },
+        {
+          "id": "vb_ai",
+          "prompt": "爱",
+          "answer": "to love",
+          "accept": [
+            "love"
+          ],
+          "reading": "ài"
+        },
+        {
+          "id": "vb_hui",
+          "prompt": "会",
+          "answer": "can (a learned skill)",
+          "accept": [
+            "can",
+            "to be able to",
+            "will"
+          ],
+          "reading": "huì",
+          "hint": "我会说中文: I can speak Chinese"
+        },
+        {
+          "id": "vb_neng",
+          "prompt": "能",
+          "answer": "can (be able)",
+          "accept": [
+            "can",
+            "to be able to"
+          ],
+          "reading": "néng"
+        },
+        {
+          "id": "vb_keyi",
+          "prompt": "可以",
+          "answer": "may; can (allowed)",
+          "accept": [
+            "may",
+            "can (allowed)",
+            "can",
+            "to be allowed to"
+          ],
+          "reading": "kěyǐ"
+        },
+        {
+          "id": "vb_xuexi",
+          "prompt": "学习",
+          "answer": "to study",
+          "accept": [
+            "study",
+            "to learn",
+            "learn"
+          ],
+          "reading": "xuéxí"
+        },
+        {
+          "id": "vb_gongzuo",
+          "prompt": "工作",
+          "answer": "to work; job",
+          "accept": [
+            "to work",
+            "job",
+            "work"
+          ],
+          "reading": "gōngzuò"
+        },
+        {
+          "id": "vb_zhu",
+          "prompt": "住",
+          "answer": "to live (somewhere)",
+          "accept": [
+            "to live",
+            "live",
+            "to stay"
+          ],
+          "reading": "zhù"
+        }
+      ]
+    },
+    {
+      "id": "vb_3",
+      "title": "Daily Life",
+      "description": "Sleep, get up, open, wait, give. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "vb_shuijiao",
+          "prompt": "睡觉",
+          "answer": "to sleep",
+          "accept": [
+            "sleep",
+            "go to bed",
+            "to go to bed"
+          ],
+          "reading": "shuìjiào"
+        },
+        {
+          "id": "vb_qichuang",
+          "prompt": "起床",
+          "answer": "to get up",
+          "accept": [
+            "get up",
+            "to get out of bed"
+          ],
+          "reading": "qǐchuáng"
+        },
+        {
+          "id": "vb_kai",
+          "prompt": "开",
+          "answer": "to open",
+          "accept": [
+            "open",
+            "to turn on",
+            "to drive"
+          ],
+          "reading": "kāi"
+        },
+        {
+          "id": "vb_guan",
+          "prompt": "关",
+          "answer": "to close",
+          "accept": [
+            "close",
+            "shut",
+            "to turn off"
+          ],
+          "reading": "guān"
+        },
+        {
+          "id": "vb_zuo2",
+          "prompt": "坐",
+          "answer": "to sit",
+          "accept": [
+            "sit",
+            "to take (a bus)",
+            "to take"
+          ],
+          "reading": "zuò",
+          "hint": "also for riding: 坐火车, take the train"
+        },
+        {
+          "id": "vb_deng",
+          "prompt": "等",
+          "answer": "to wait",
+          "accept": [
+            "wait"
+          ],
+          "reading": "děng"
+        },
+        {
+          "id": "vb_hui2",
+          "prompt": "回",
+          "answer": "to return",
+          "accept": [
+            "return",
+            "to go back",
+            "go back"
+          ],
+          "reading": "huí"
+        },
+        {
+          "id": "vb_zhao",
+          "prompt": "找",
+          "answer": "to look for",
+          "accept": [
+            "look for",
+            "to find",
+            "find"
+          ],
+          "reading": "zhǎo"
+        },
+        {
+          "id": "vb_gei",
+          "prompt": "给",
+          "answer": "to give",
+          "accept": [
+            "give",
+            "for"
+          ],
+          "reading": "gěi"
+        },
+        {
+          "id": "vb_zhidao",
+          "prompt": "知道",
+          "answer": "to know",
+          "accept": [
+            "know"
+          ],
+          "reading": "zhīdào",
+          "hint": "knowing a fact"
+        }
+      ]
+    }
+  ]
+}

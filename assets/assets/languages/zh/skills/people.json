@@ -1,0 +1,370 @@
+{
+  "id": "people",
+  "name": "People",
+  "concept": "Family and friends",
+  "description": "Pronouns, family and the people around you. Brothers and sisters are always older or younger.",
+  "icon": "book",
+  "color": "#5F9FE0",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which one means this?",
+    "listen_choice": "Which did you hear?",
+    "typed": "Type the meaning in English",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Family Friend",
+      "label": "Title: Family Friend"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Clan Captain",
+      "label": "Title: Clan Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of People",
+      "label": "Title: Master of People"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "ppl_1",
+      "title": "Pronouns",
+      "description": "I, you, he, she, we, they. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "ppl_wo",
+          "prompt": "我",
+          "answer": "I; me",
+          "accept": [
+            "I",
+            "me"
+          ],
+          "reading": "wǒ"
+        },
+        {
+          "id": "ppl_ni",
+          "prompt": "你",
+          "answer": "you",
+          "reading": "nǐ"
+        },
+        {
+          "id": "ppl_nin",
+          "prompt": "您",
+          "answer": "you (polite)",
+          "accept": [
+            "you"
+          ],
+          "reading": "nín",
+          "hint": "for elders, teachers, customers"
+        },
+        {
+          "id": "ppl_ta",
+          "prompt": "他",
+          "answer": "he; him",
+          "accept": [
+            "he",
+            "him"
+          ],
+          "reading": "tā",
+          "hint": "sounds the same as 她: only the writing differs"
+        },
+        {
+          "id": "ppl_ta2",
+          "prompt": "她",
+          "answer": "she; her",
+          "accept": [
+            "she",
+            "her"
+          ],
+          "reading": "tā",
+          "hint": "woman radical 女 on the left"
+        },
+        {
+          "id": "ppl_women",
+          "prompt": "我们",
+          "answer": "we; us",
+          "accept": [
+            "we",
+            "us"
+          ],
+          "reading": "wǒmen",
+          "hint": "们 makes a pronoun plural"
+        },
+        {
+          "id": "ppl_nimen",
+          "prompt": "你们",
+          "answer": "you (plural)",
+          "accept": [
+            "you",
+            "you all",
+            "you guys"
+          ],
+          "reading": "nǐmen"
+        },
+        {
+          "id": "ppl_tamen",
+          "prompt": "他们",
+          "answer": "they; them",
+          "accept": [
+            "they",
+            "them"
+          ],
+          "reading": "tāmen"
+        }
+      ]
+    },
+    {
+      "id": "ppl_2",
+      "title": "Family",
+      "description": "Parents, brothers and sisters, children. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "ppl_baba",
+          "prompt": "爸爸",
+          "answer": "dad",
+          "accept": [
+            "father",
+            "daddy"
+          ],
+          "reading": "bàba"
+        },
+        {
+          "id": "ppl_mama",
+          "prompt": "妈妈",
+          "answer": "mum",
+          "accept": [
+            "mom",
+            "mother",
+            "mommy",
+            "mummy"
+          ],
+          "reading": "māma"
+        },
+        {
+          "id": "ppl_gege",
+          "prompt": "哥哥",
+          "answer": "older brother",
+          "accept": [
+            "big brother",
+            "elder brother"
+          ],
+          "reading": "gēge",
+          "hint": "Chinese always says older or younger"
+        },
+        {
+          "id": "ppl_jiejie",
+          "prompt": "姐姐",
+          "answer": "older sister",
+          "accept": [
+            "big sister",
+            "elder sister"
+          ],
+          "reading": "jiějie"
+        },
+        {
+          "id": "ppl_didi",
+          "prompt": "弟弟",
+          "answer": "younger brother",
+          "accept": [
+            "little brother"
+          ],
+          "reading": "dìdi"
+        },
+        {
+          "id": "ppl_meimei",
+          "prompt": "妹妹",
+          "answer": "younger sister",
+          "accept": [
+            "little sister"
+          ],
+          "reading": "mèimei"
+        },
+        {
+          "id": "ppl_erzi",
+          "prompt": "儿子",
+          "answer": "son",
+          "reading": "érzi"
+        },
+        {
+          "id": "ppl_nv_er",
+          "prompt": "女儿",
+          "answer": "daughter",
+          "reading": "nǚ'ér"
+        },
+        {
+          "id": "ppl_jia",
+          "prompt": "家",
+          "answer": "home; family",
+          "accept": [
+            "home",
+            "family",
+            "house"
+          ],
+          "reading": "jiā"
+        },
+        {
+          "id": "ppl_haizi",
+          "prompt": "孩子",
+          "answer": "child",
+          "accept": [
+            "kid",
+            "children"
+          ],
+          "reading": "háizi"
+        }
+      ]
+    },
+    {
+      "id": "ppl_3",
+      "title": "People Around You",
+      "description": "Friends, teachers, doctors. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "ppl_pengyou",
+          "prompt": "朋友",
+          "answer": "friend",
+          "accept": [
+            "friends"
+          ],
+          "reading": "péngyou"
+        },
+        {
+          "id": "ppl_laoshi",
+          "prompt": "老师",
+          "answer": "teacher",
+          "reading": "lǎoshī",
+          "hint": "also used as a title: 王老师, Teacher Wang"
+        },
+        {
+          "id": "ppl_xuesheng",
+          "prompt": "学生",
+          "answer": "student",
+          "reading": "xuésheng"
+        },
+        {
+          "id": "ppl_yisheng",
+          "prompt": "医生",
+          "answer": "doctor",
+          "reading": "yīshēng"
+        },
+        {
+          "id": "ppl_xiansheng",
+          "prompt": "先生",
+          "answer": "Mr; sir",
+          "accept": [
+            "Mr",
+            "sir",
+            "mister",
+            "husband"
+          ],
+          "reading": "xiānsheng",
+          "hint": "after the surname: 王先生"
+        },
+        {
+          "id": "ppl_xiaojie",
+          "prompt": "小姐",
+          "answer": "Miss",
+          "accept": [
+            "young lady"
+          ],
+          "reading": "xiǎojiě"
+        },
+        {
+          "id": "ppl_tongxue",
+          "prompt": "同学",
+          "answer": "classmate",
+          "reading": "tóngxué"
+        },
+        {
+          "id": "ppl_nanren",
+          "prompt": "男人",
+          "answer": "man",
+          "accept": [
+            "men"
+          ],
+          "reading": "nánrén"
+        },
+        {
+          "id": "ppl_nvren",
+          "prompt": "女人",
+          "answer": "woman",
+          "accept": [
+            "women"
+          ],
+          "reading": "nǚrén"
+        },
+        {
+          "id": "ppl_mingzi",
+          "prompt": "名字",
+          "answer": "name",
+          "reading": "míngzi"
+        }
+      ]
+    }
+  ]
+}

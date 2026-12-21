@@ -1,0 +1,354 @@
+{
+  "id": "questions",
+  "name": "Questions",
+  "concept": "Add 吗, or put the question word in place",
+  "description": "Add 吗 to make a yes/no question. Question words stay where the answer goes: 你去哪儿？",
+  "icon": "speech",
+  "color": "#E05F9F",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this sentence mean?",
+    "reverse_choice": "Which sentence says this?",
+    "listen_choice": "Which sentence did you hear?",
+    "speak": "Read the sentence aloud",
+    "word_order": "Put the words in order",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Curious Pilot",
+      "label": "Title: Curious Pilot"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Question Captain",
+      "label": "Title: Question Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Questions",
+      "label": "Title: Master of Questions"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "qst_1",
+      "title": "吗 and 呢",
+      "description": "Yes/no questions, and \"and you?\". (A1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "qst_ni_shi_xuesheng_ma",
+          "prompt": "你是学生吗？",
+          "answer": "Are you a student?",
+          "reading": "nǐ shì xuésheng ma?",
+          "exampleMeaning": "Are you a student?",
+          "order": "你 是 学生 吗",
+          "cloze": "你是学生[吗]？",
+          "clozeOptions": [
+            "很",
+            "也"
+          ],
+          "clozeMeaning": "Are you a student?"
+        },
+        {
+          "id": "qst_ni_he_cha_ma",
+          "prompt": "你喝茶吗？",
+          "answer": "Do you drink tea?",
+          "reading": "nǐ hē chá ma?",
+          "exampleMeaning": "Do you drink tea?",
+          "order": "你 喝 茶 吗",
+          "cloze": "你喝茶[吗]？",
+          "clozeOptions": [
+            "很",
+            "个"
+          ],
+          "clozeMeaning": "Do you drink tea?"
+        },
+        {
+          "id": "qst_ta_shi_laoshi_ma",
+          "prompt": "他是老师吗？",
+          "answer": "Is he a teacher?",
+          "reading": "tā shì lǎoshī ma?",
+          "exampleMeaning": "Is he a teacher?",
+          "order": "他 是 老师 吗",
+          "cloze": "他是老师[吗]？",
+          "clozeOptions": [
+            "很",
+            "也"
+          ],
+          "clozeMeaning": "Is he a teacher?"
+        },
+        {
+          "id": "qst_wo_hen_hao_ni_ne",
+          "prompt": "我很好，你呢？",
+          "answer": "I'm fine, and you?",
+          "reading": "wǒ hěn hǎo, nǐ ne?",
+          "exampleMeaning": "I'm fine, and you?",
+          "order": "我 很 好 你 呢",
+          "cloze": "我很好，你[呢]？",
+          "clozeOptions": [
+            "吗",
+            "了"
+          ],
+          "clozeMeaning": "I'm fine, and you?"
+        },
+        {
+          "id": "qst_ni_mang_ma",
+          "prompt": "你忙吗？",
+          "answer": "Are you busy?",
+          "reading": "nǐ máng ma?",
+          "exampleMeaning": "Are you busy?",
+          "order": "你 忙 吗",
+          "cloze": "你忙[吗]？",
+          "clozeOptions": [
+            "个",
+            "是"
+          ],
+          "clozeMeaning": "Are you busy?"
+        },
+        {
+          "id": "qst_ni_qu_bu_qu",
+          "prompt": "你去不去？",
+          "answer": "Are you going or not?",
+          "reading": "nǐ qù bu qù?",
+          "exampleMeaning": "Are you going or not?",
+          "order": "你 去 不 去",
+          "cloze": "你去[不]去？",
+          "clozeOptions": [
+            "很",
+            "吗"
+          ],
+          "clozeMeaning": "Are you going or not?"
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    },
+    {
+      "id": "qst_2",
+      "title": "Question Words",
+      "description": "What, who, where, how, why. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "qst_shenme",
+          "prompt": "什么",
+          "answer": "what",
+          "reading": "shénme",
+          "hint": "stays where the answer would go: 你吃什么？"
+        },
+        {
+          "id": "qst_shei",
+          "prompt": "谁",
+          "answer": "who",
+          "accept": [
+            "whom"
+          ],
+          "reading": "shéi",
+          "hint": "also said shuí"
+        },
+        {
+          "id": "qst_nar",
+          "prompt": "哪儿",
+          "answer": "where",
+          "reading": "nǎr",
+          "hint": "also 哪里 nǎlǐ"
+        },
+        {
+          "id": "qst_na",
+          "prompt": "哪",
+          "answer": "which",
+          "reading": "nǎ",
+          "hint": "哪个: which one"
+        },
+        {
+          "id": "qst_zenme",
+          "prompt": "怎么",
+          "answer": "how",
+          "reading": "zěnme"
+        },
+        {
+          "id": "qst_weishenme",
+          "prompt": "为什么",
+          "answer": "why",
+          "reading": "wèishénme",
+          "hint": "literally \"for what\""
+        },
+        {
+          "id": "qst_shenme_shihou",
+          "prompt": "什么时候",
+          "answer": "when",
+          "reading": "shénme shíhou",
+          "hint": "literally \"what time\""
+        },
+        {
+          "id": "qst_zenmeyang",
+          "prompt": "怎么样",
+          "answer": "how is it",
+          "accept": [
+            "how about",
+            "how",
+            "how's it going"
+          ],
+          "reading": "zěnmeyàng"
+        },
+        {
+          "id": "qst_duoshao_qian",
+          "prompt": "多少钱",
+          "answer": "how much (money)",
+          "accept": [
+            "how much",
+            "how much is it"
+          ],
+          "reading": "duōshao qián"
+        },
+        {
+          "id": "qst_ji_dian",
+          "prompt": "几点",
+          "answer": "what time",
+          "accept": [
+            "what time is it"
+          ],
+          "reading": "jǐ diǎn"
+        }
+      ],
+      "instructions": {
+        "choice": "What does this mean?",
+        "reverse_choice": "Which one means this?",
+        "listen_choice": "Which did you hear?",
+        "typed": "Type the meaning in English",
+        "speak": "Read this aloud"
+      }
+    },
+    {
+      "id": "qst_3",
+      "title": "Asking Questions",
+      "description": "The question word sits where the answer goes. (A1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "qst_zhe_shi_shenme",
+          "prompt": "这是什么？",
+          "answer": "What is this?",
+          "reading": "zhè shì shénme?",
+          "exampleMeaning": "What is this?",
+          "order": "这 是 什么"
+        },
+        {
+          "id": "qst_ta_shi_shei",
+          "prompt": "他是谁？",
+          "answer": "Who is he?",
+          "reading": "tā shì shéi?",
+          "exampleMeaning": "Who is he?",
+          "order": "他 是 谁"
+        },
+        {
+          "id": "qst_ni_qu_nar",
+          "prompt": "你去哪儿？",
+          "answer": "Where are you going?",
+          "reading": "nǐ qù nǎr?",
+          "exampleMeaning": "Where are you going?",
+          "order": "你 去 哪儿"
+        },
+        {
+          "id": "qst_xianzai_ji_dian",
+          "prompt": "现在几点？",
+          "answer": "What time is it now?",
+          "reading": "xiànzài jǐ diǎn?",
+          "exampleMeaning": "What time is it now?",
+          "order": "现在 几 点"
+        },
+        {
+          "id": "qst_zhege_duoshao_qian",
+          "prompt": "这个多少钱？",
+          "answer": "How much is this?",
+          "reading": "zhège duōshao qián?",
+          "exampleMeaning": "How much is this?",
+          "order": "这个 多少 钱"
+        },
+        {
+          "id": "qst_ni_weishenme_xue_zhongwen",
+          "prompt": "你为什么学中文？",
+          "answer": "Why are you learning Chinese?",
+          "reading": "nǐ wèishénme xué Zhōngwén?",
+          "exampleMeaning": "Why are you learning Chinese?",
+          "order": "你 为什么 学 中文"
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    }
+  ]
+}

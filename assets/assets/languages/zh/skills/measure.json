@@ -1,0 +1,267 @@
+{
+  "id": "measure",
+  "name": "Measure Words",
+  "concept": "A word between number and noun",
+  "description": "Chinese says \"one 本 book\" and \"one 杯 tea\": every counted thing takes a measure word.",
+  "icon": "cases",
+  "color": "#4FB3A8",
+  "requires": {},
+  "instructions": {
+    "gap_fill": "Which measure word fits?",
+    "choice": "How do you say this?",
+    "reverse_choice": "What does this mean?",
+    "listen_choice": "What did you hear?",
+    "tiles": "Build it from characters"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Counter of Things",
+      "label": "Title: Counter of Things"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Measure Captain",
+      "label": "Title: Measure Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Measures",
+      "label": "Title: Master of Measures"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "mw_1",
+      "title": "个, 本, 杯 and More",
+      "description": "Every counted noun needs a measure word. (A1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "tiles"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "mw_a_person",
+          "prompt": "a person",
+          "answer": "一个人",
+          "audio": "一个人",
+          "reading": "yí ge rén",
+          "hint": "个: the all-purpose measure word",
+          "cloze": "他是一[个]好人。",
+          "clozeOptions": [
+            "本",
+            "只"
+          ],
+          "clozeMeaning": "He is a good person."
+        },
+        {
+          "id": "mw_a_book",
+          "prompt": "a book",
+          "answer": "一本书",
+          "audio": "一本书",
+          "reading": "yì běn shū",
+          "hint": "本: books and notebooks",
+          "cloze": "我有一[本]书。",
+          "clozeOptions": [
+            "个",
+            "张"
+          ],
+          "clozeMeaning": "I have a book."
+        },
+        {
+          "id": "mw_a_cup_of_tea",
+          "prompt": "a cup of tea",
+          "answer": "一杯茶",
+          "audio": "一杯茶",
+          "reading": "yì bēi chá",
+          "hint": "杯: cups and glasses",
+          "cloze": "我要一[杯]茶。",
+          "clozeOptions": [
+            "本",
+            "条"
+          ],
+          "clozeMeaning": "I'd like a cup of tea."
+        },
+        {
+          "id": "mw_a_cat",
+          "prompt": "a cat",
+          "answer": "一只猫",
+          "audio": "一只猫",
+          "reading": "yì zhī māo",
+          "hint": "只: most animals",
+          "cloze": "我家有一[只]猫。",
+          "clozeOptions": [
+            "本",
+            "张"
+          ],
+          "clozeMeaning": "My family has a cat."
+        },
+        {
+          "id": "mw_a_ticket",
+          "prompt": "a ticket",
+          "answer": "一张票",
+          "audio": "一张票",
+          "reading": "yì zhāng piào",
+          "hint": "张: flat things like paper and tickets",
+          "cloze": "我买了一[张]票。",
+          "clozeOptions": [
+            "本",
+            "杯"
+          ],
+          "clozeMeaning": "I bought a ticket."
+        },
+        {
+          "id": "mw_a_piece_of_clothing",
+          "prompt": "a piece of clothing",
+          "answer": "一件衣服",
+          "audio": "一件衣服",
+          "reading": "yí jiàn yīfu",
+          "hint": "件: clothes, and matters",
+          "cloze": "这[件]衣服很漂亮。",
+          "clozeOptions": [
+            "张",
+            "本"
+          ],
+          "clozeMeaning": "This piece of clothing is pretty."
+        }
+      ]
+    },
+    {
+      "id": "mw_2",
+      "title": "Long, Paired and Polite",
+      "description": "Rivers, cars, shoes, guests; and 两. (A1)",
+      "xpPerCard": 16,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "tiles"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "mw_a_river",
+          "prompt": "a river",
+          "answer": "一条河",
+          "audio": "一条河",
+          "reading": "yì tiáo hé",
+          "hint": "条: long, thin things: rivers, roads, fish",
+          "cloze": "这是一[条]河。",
+          "clozeOptions": [
+            "张",
+            "只"
+          ],
+          "clozeMeaning": "This is a river."
+        },
+        {
+          "id": "mw_a_car",
+          "prompt": "a car",
+          "answer": "一辆车",
+          "audio": "一辆车",
+          "reading": "yí liàng chē",
+          "hint": "辆: vehicles",
+          "cloze": "他有一[辆]车。",
+          "clozeOptions": [
+            "条",
+            "本"
+          ],
+          "clozeMeaning": "He has a car."
+        },
+        {
+          "id": "mw_a_pair_of_shoes",
+          "prompt": "a pair of shoes",
+          "answer": "一双鞋",
+          "audio": "一双鞋",
+          "reading": "yì shuāng xié",
+          "hint": "双: pairs",
+          "cloze": "我买了一[双]鞋。",
+          "clozeOptions": [
+            "杯",
+            "本"
+          ],
+          "clozeMeaning": "I bought a pair of shoes."
+        },
+        {
+          "id": "mw_three_teachers_polite",
+          "prompt": "three teachers (polite)",
+          "answer": "三位老师",
+          "audio": "三位老师",
+          "reading": "sān wèi lǎoshī",
+          "hint": "位: people, politely",
+          "cloze": "我们有三[位]老师。",
+          "clozeOptions": [
+            "只",
+            "条"
+          ],
+          "clozeMeaning": "We have three teachers."
+        },
+        {
+          "id": "mw_two_people",
+          "prompt": "two people",
+          "answer": "两个人",
+          "audio": "两个人",
+          "reading": "liǎng ge rén",
+          "hint": "两, not 二, before a measure word",
+          "cloze": "我家有[两]个人。",
+          "clozeOptions": [
+            "二"
+          ],
+          "clozeMeaning": "There are two people in my family."
+        },
+        {
+          "id": "mw_how_many_people",
+          "prompt": "how many people",
+          "answer": "几个人",
+          "audio": "几个人",
+          "reading": "jǐ ge rén",
+          "hint": "几 asks about small numbers",
+          "cloze": "你家有[几]个人？",
+          "clozeOptions": [
+            "什么",
+            "多"
+          ],
+          "clozeMeaning": "How many people are in your family?"
+        }
+      ]
+    }
+  ]
+}

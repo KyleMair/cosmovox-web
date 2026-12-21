@@ -1,0 +1,355 @@
+{
+  "id": "food",
+  "name": "Food and Drink",
+  "concept": "Tea, rice, dumplings",
+  "description": "Drinks, dishes and fruit, and saying you are hungry.",
+  "icon": "book",
+  "color": "#E0904F",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which one means this?",
+    "listen_choice": "Which did you hear?",
+    "typed": "Type the meaning in English",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Tea Taster",
+      "label": "Title: Tea Taster"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Banquet Captain",
+      "label": "Title: Banquet Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Food",
+      "label": "Title: Master of Food"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "food_1",
+      "title": "Drinks",
+      "description": "Tea, coffee, milk, juice. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "food_cha",
+          "prompt": "茶",
+          "answer": "tea",
+          "reading": "chá"
+        },
+        {
+          "id": "food_kafei",
+          "prompt": "咖啡",
+          "answer": "coffee",
+          "reading": "kāfēi",
+          "hint": "borrowed from \"coffee\""
+        },
+        {
+          "id": "food_niunai",
+          "prompt": "牛奶",
+          "answer": "milk",
+          "reading": "niúnǎi",
+          "hint": "literally \"cow milk\""
+        },
+        {
+          "id": "food_guozhi",
+          "prompt": "果汁",
+          "answer": "juice",
+          "accept": [
+            "fruit juice"
+          ],
+          "reading": "guǒzhī"
+        },
+        {
+          "id": "food_pijiu",
+          "prompt": "啤酒",
+          "answer": "beer",
+          "reading": "píjiǔ"
+        },
+        {
+          "id": "food_kaishui",
+          "prompt": "开水",
+          "answer": "boiled water",
+          "accept": [
+            "hot water"
+          ],
+          "reading": "kāishuǐ",
+          "hint": "what Chinese restaurants pour first"
+        },
+        {
+          "id": "food_kele",
+          "prompt": "可乐",
+          "answer": "cola",
+          "accept": [
+            "coke"
+          ],
+          "reading": "kělè"
+        },
+        {
+          "id": "food_he",
+          "prompt": "喝",
+          "answer": "to drink",
+          "accept": [
+            "drink"
+          ],
+          "reading": "hē"
+        },
+        {
+          "id": "food_beizi",
+          "prompt": "杯子",
+          "answer": "cup",
+          "accept": [
+            "glass",
+            "mug"
+          ],
+          "reading": "bēizi"
+        }
+      ]
+    },
+    {
+      "id": "food_2",
+      "title": "Food",
+      "description": "Rice, noodles, dumplings. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "food_mifan",
+          "prompt": "米饭",
+          "answer": "rice",
+          "accept": [
+            "cooked rice"
+          ],
+          "reading": "mǐfàn"
+        },
+        {
+          "id": "food_miantiao",
+          "prompt": "面条",
+          "answer": "noodles",
+          "reading": "miàntiáo"
+        },
+        {
+          "id": "food_jiaozi",
+          "prompt": "饺子",
+          "answer": "dumplings",
+          "accept": [
+            "dumpling"
+          ],
+          "reading": "jiǎozi"
+        },
+        {
+          "id": "food_baozi",
+          "prompt": "包子",
+          "answer": "steamed bun",
+          "accept": [
+            "bun",
+            "buns"
+          ],
+          "reading": "bāozi"
+        },
+        {
+          "id": "food_jidan",
+          "prompt": "鸡蛋",
+          "answer": "egg",
+          "accept": [
+            "eggs"
+          ],
+          "reading": "jīdàn",
+          "hint": "literally \"chicken egg\""
+        },
+        {
+          "id": "food_rou",
+          "prompt": "肉",
+          "answer": "meat",
+          "reading": "ròu",
+          "hint": "on its own it usually means pork"
+        },
+        {
+          "id": "food_yu",
+          "prompt": "鱼",
+          "answer": "fish",
+          "reading": "yú"
+        },
+        {
+          "id": "food_cai",
+          "prompt": "菜",
+          "answer": "dish; vegetables",
+          "accept": [
+            "dish",
+            "vegetables",
+            "vegetable",
+            "food"
+          ],
+          "reading": "cài"
+        },
+        {
+          "id": "food_chi",
+          "prompt": "吃",
+          "answer": "to eat",
+          "accept": [
+            "eat"
+          ],
+          "reading": "chī"
+        },
+        {
+          "id": "food_fan",
+          "prompt": "饭",
+          "answer": "meal; food",
+          "accept": [
+            "meal",
+            "food",
+            "rice"
+          ],
+          "reading": "fàn",
+          "hint": "吃饭, \"eat rice\", means to have a meal"
+        }
+      ]
+    },
+    {
+      "id": "food_3",
+      "title": "Fruit and More",
+      "description": "Apples, bread, hungry, tasty. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "food_pingguo",
+          "prompt": "苹果",
+          "answer": "apple",
+          "accept": [
+            "apples"
+          ],
+          "reading": "píngguǒ"
+        },
+        {
+          "id": "food_xiangjiao",
+          "prompt": "香蕉",
+          "answer": "banana",
+          "accept": [
+            "bananas"
+          ],
+          "reading": "xiāngjiāo"
+        },
+        {
+          "id": "food_shuiguo",
+          "prompt": "水果",
+          "answer": "fruit",
+          "reading": "shuǐguǒ"
+        },
+        {
+          "id": "food_xigua",
+          "prompt": "西瓜",
+          "answer": "watermelon",
+          "reading": "xīguā",
+          "hint": "literally \"western melon\""
+        },
+        {
+          "id": "food_mianbao",
+          "prompt": "面包",
+          "answer": "bread",
+          "reading": "miànbāo"
+        },
+        {
+          "id": "food_haochi",
+          "prompt": "好吃",
+          "answer": "tasty",
+          "accept": [
+            "delicious",
+            "good"
+          ],
+          "reading": "hǎochī",
+          "hint": "literally \"good to eat\""
+        },
+        {
+          "id": "food_e",
+          "prompt": "饿",
+          "answer": "hungry",
+          "reading": "è",
+          "hint": "我饿了: I am hungry"
+        },
+        {
+          "id": "food_ke",
+          "prompt": "渴",
+          "answer": "thirsty",
+          "reading": "kě"
+        },
+        {
+          "id": "food_fandian",
+          "prompt": "饭店",
+          "answer": "restaurant",
+          "accept": [
+            "hotel"
+          ],
+          "reading": "fàndiàn"
+        },
+        {
+          "id": "food_caidan",
+          "prompt": "菜单",
+          "answer": "menu",
+          "reading": "càidān"
+        }
+      ]
+    }
+  ]
+}

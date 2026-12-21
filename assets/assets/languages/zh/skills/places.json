@@ -1,0 +1,365 @@
+{
+  "id": "places",
+  "name": "Places",
+  "concept": "Town, directions, countries",
+  "description": "Places in town, where things are, and the names of countries and languages.",
+  "icon": "motion",
+  "color": "#4F9FE0",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which one means this?",
+    "listen_choice": "Which did you hear?",
+    "typed": "Type the meaning in English",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Navigator",
+      "label": "Title: Navigator"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Map Captain",
+      "label": "Title: Map Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Places",
+      "label": "Title: Master of Places"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "plc_1",
+      "title": "Places in Town",
+      "description": "School, hospital, shop, station. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "plc_xuexiao",
+          "prompt": "学校",
+          "answer": "school",
+          "reading": "xuéxiào"
+        },
+        {
+          "id": "plc_yiyuan",
+          "prompt": "医院",
+          "answer": "hospital",
+          "reading": "yīyuàn"
+        },
+        {
+          "id": "plc_shangdian",
+          "prompt": "商店",
+          "answer": "shop",
+          "accept": [
+            "store"
+          ],
+          "reading": "shāngdiàn"
+        },
+        {
+          "id": "plc_yinhang",
+          "prompt": "银行",
+          "answer": "bank",
+          "reading": "yínháng"
+        },
+        {
+          "id": "plc_jichang",
+          "prompt": "机场",
+          "answer": "airport",
+          "reading": "jīchǎng",
+          "hint": "literally \"machine field\""
+        },
+        {
+          "id": "plc_huochezhan",
+          "prompt": "火车站",
+          "answer": "train station",
+          "accept": [
+            "railway station",
+            "station"
+          ],
+          "reading": "huǒchēzhàn",
+          "hint": "火车 is \"fire vehicle\": a train"
+        },
+        {
+          "id": "plc_chaoshi",
+          "prompt": "超市",
+          "answer": "supermarket",
+          "reading": "chāoshì"
+        },
+        {
+          "id": "plc_gongyuan",
+          "prompt": "公园",
+          "answer": "park",
+          "reading": "gōngyuán"
+        },
+        {
+          "id": "plc_cesuo",
+          "prompt": "厕所",
+          "answer": "toilet",
+          "accept": [
+            "bathroom",
+            "restroom"
+          ],
+          "reading": "cèsuǒ"
+        },
+        {
+          "id": "plc_jiudian",
+          "prompt": "酒店",
+          "answer": "hotel",
+          "reading": "jiǔdiàn"
+        }
+      ]
+    },
+    {
+      "id": "plc_2",
+      "title": "Where Things Are",
+      "description": "Here, there, in front, left, right. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "plc_zher",
+          "prompt": "这儿",
+          "answer": "here",
+          "reading": "zhèr"
+        },
+        {
+          "id": "plc_nar",
+          "prompt": "那儿",
+          "answer": "there",
+          "reading": "nàr"
+        },
+        {
+          "id": "plc_qianmian",
+          "prompt": "前面",
+          "answer": "in front",
+          "accept": [
+            "front",
+            "ahead"
+          ],
+          "reading": "qiánmian"
+        },
+        {
+          "id": "plc_houmian",
+          "prompt": "后面",
+          "answer": "behind",
+          "accept": [
+            "back",
+            "at the back"
+          ],
+          "reading": "hòumian"
+        },
+        {
+          "id": "plc_zuobian",
+          "prompt": "左边",
+          "answer": "left",
+          "accept": [
+            "left side",
+            "on the left"
+          ],
+          "reading": "zuǒbian"
+        },
+        {
+          "id": "plc_youbian",
+          "prompt": "右边",
+          "answer": "right",
+          "accept": [
+            "right side",
+            "on the right"
+          ],
+          "reading": "yòubian"
+        },
+        {
+          "id": "plc_limian",
+          "prompt": "里面",
+          "answer": "inside",
+          "accept": [
+            "in"
+          ],
+          "reading": "lǐmian"
+        },
+        {
+          "id": "plc_waimian",
+          "prompt": "外面",
+          "answer": "outside",
+          "accept": [
+            "out"
+          ],
+          "reading": "wàimian"
+        },
+        {
+          "id": "plc_pangbian",
+          "prompt": "旁边",
+          "answer": "next to",
+          "accept": [
+            "beside"
+          ],
+          "reading": "pángbiān"
+        },
+        {
+          "id": "plc_duimian",
+          "prompt": "对面",
+          "answer": "opposite",
+          "accept": [
+            "across from"
+          ],
+          "reading": "duìmiàn"
+        }
+      ]
+    },
+    {
+      "id": "plc_3",
+      "title": "Countries and Cities",
+      "description": "China, Beijing, languages, the world. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "plc_zhongguo",
+          "prompt": "中国",
+          "answer": "China",
+          "reading": "Zhōngguó",
+          "hint": "literally \"middle country\""
+        },
+        {
+          "id": "plc_beijing",
+          "prompt": "北京",
+          "answer": "Beijing",
+          "reading": "Běijīng",
+          "hint": "\"northern capital\""
+        },
+        {
+          "id": "plc_shanghai",
+          "prompt": "上海",
+          "answer": "Shanghai",
+          "reading": "Shànghǎi"
+        },
+        {
+          "id": "plc_meiguo",
+          "prompt": "美国",
+          "answer": "America",
+          "accept": [
+            "usa",
+            "the us",
+            "united states",
+            "the usa",
+            "us"
+          ],
+          "reading": "Měiguó",
+          "hint": "\"beautiful country\""
+        },
+        {
+          "id": "plc_yingguo",
+          "prompt": "英国",
+          "answer": "Britain",
+          "accept": [
+            "uk",
+            "the uk",
+            "england",
+            "united kingdom"
+          ],
+          "reading": "Yīngguó"
+        },
+        {
+          "id": "plc_zhongwen",
+          "prompt": "中文",
+          "answer": "Chinese (language)",
+          "accept": [
+            "Chinese",
+            "chinese",
+            "mandarin"
+          ],
+          "reading": "Zhōngwén"
+        },
+        {
+          "id": "plc_yingwen",
+          "prompt": "英文",
+          "answer": "English (language)",
+          "accept": [
+            "English",
+            "english"
+          ],
+          "reading": "Yīngwén"
+        },
+        {
+          "id": "plc_guojia",
+          "prompt": "国家",
+          "answer": "country",
+          "accept": [
+            "nation"
+          ],
+          "reading": "guójiā"
+        },
+        {
+          "id": "plc_chengshi",
+          "prompt": "城市",
+          "answer": "city",
+          "reading": "chéngshì"
+        },
+        {
+          "id": "plc_shijie",
+          "prompt": "世界",
+          "answer": "world",
+          "reading": "shìjiè"
+        }
+      ]
+    }
+  ]
+}

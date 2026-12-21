@@ -1,0 +1,585 @@
+{
+  "id": "sounds",
+  "name": "Pinyin Sounds",
+  "concept": "Letters that sound different",
+  "description": "Pinyin spells Mandarin in Latin letters, but q, x, zh and c are not English sounds. Learn them by ear.",
+  "icon": "alphabet",
+  "color": "#E07B4F",
+  "requires": {},
+  "instructions": {
+    "choice": "How does this sound?",
+    "listen_choice": "Which did you hear?"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Sound Scout",
+      "label": "Title: Sound Scout"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Pinyin Captain",
+      "label": "Title: Pinyin Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Sounds",
+      "label": "Title: Master of Sounds"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "snd_1",
+      "title": "Like English",
+      "description": "b, p, m, f, d, t, n, l, g, k, h: close to English. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "snd_bo",
+          "prompt": "bō",
+          "answer": "b as in \"spy\": no puff of air",
+          "audio": "波",
+          "example": "波浪",
+          "exampleMeaning": "wave",
+          "confusables": [
+            "snd_po",
+            "snd_fo",
+            "snd_de"
+          ]
+        },
+        {
+          "id": "snd_po",
+          "prompt": "pō",
+          "answer": "p with a puff of air",
+          "audio": "坡",
+          "example": "山坡",
+          "exampleMeaning": "hillside",
+          "confusables": [
+            "snd_bo",
+            "snd_fo",
+            "snd_de"
+          ]
+        },
+        {
+          "id": "snd_de",
+          "prompt": "dé",
+          "answer": "d as in \"stay\": no puff",
+          "audio": "得",
+          "example": "得到",
+          "exampleMeaning": "to get",
+          "confusables": [
+            "snd_te",
+            "snd_ge",
+            "snd_bo"
+          ]
+        },
+        {
+          "id": "snd_te",
+          "prompt": "tè",
+          "answer": "t with a puff of air",
+          "audio": "特",
+          "example": "特别",
+          "exampleMeaning": "special",
+          "confusables": [
+            "snd_de",
+            "snd_ke",
+            "snd_bo"
+          ]
+        },
+        {
+          "id": "snd_ge",
+          "prompt": "gē",
+          "answer": "g as in \"sky\": no puff",
+          "audio": "哥",
+          "example": "哥哥",
+          "exampleMeaning": "older brother",
+          "confusables": [
+            "snd_ke",
+            "snd_he",
+            "snd_de"
+          ]
+        },
+        {
+          "id": "snd_ke",
+          "prompt": "kè",
+          "answer": "k with a puff of air",
+          "audio": "课",
+          "example": "上课",
+          "exampleMeaning": "to have class",
+          "confusables": [
+            "snd_ge",
+            "snd_he",
+            "snd_te"
+          ]
+        },
+        {
+          "id": "snd_he",
+          "prompt": "hē",
+          "answer": "h from the throat, like Scottish \"loch\"",
+          "audio": "喝",
+          "example": "喝水",
+          "exampleMeaning": "drink water",
+          "confusables": [
+            "snd_ge",
+            "snd_ke",
+            "snd_fo"
+          ]
+        },
+        {
+          "id": "snd_fo",
+          "prompt": "fō",
+          "answer": "f as in \"fall\"",
+          "audio": "佛",
+          "example": "佛教",
+          "exampleMeaning": "Buddhism",
+          "confusables": [
+            "snd_bo",
+            "snd_po",
+            "snd_he"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snd_2",
+      "title": "J, Q, X",
+      "description": "j, q, x: tongue flat behind the lower teeth, always before i or ü. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "snd_ji",
+          "prompt": "jī",
+          "answer": "j: like \"jee\", tongue flat",
+          "audio": "鸡",
+          "example": "鸡蛋",
+          "exampleMeaning": "egg",
+          "confusables": [
+            "snd_qi",
+            "snd_xi",
+            "snd_ju"
+          ]
+        },
+        {
+          "id": "snd_qi",
+          "prompt": "qī",
+          "answer": "q: like \"chee\" with a puff",
+          "audio": "七",
+          "example": "七月",
+          "exampleMeaning": "July",
+          "confusables": [
+            "snd_ji",
+            "snd_xi",
+            "snd_ju"
+          ]
+        },
+        {
+          "id": "snd_xi",
+          "prompt": "xī",
+          "answer": "x: like \"she\", lips spread",
+          "audio": "西",
+          "example": "西瓜",
+          "exampleMeaning": "watermelon",
+          "confusables": [
+            "snd_ji",
+            "snd_qi",
+            "snd_ju"
+          ]
+        },
+        {
+          "id": "snd_ju",
+          "prompt": "jú",
+          "answer": "ju: the u here is ü",
+          "audio": "橘",
+          "example": "橘子",
+          "exampleMeaning": "tangerine",
+          "confusables": [
+            "snd_qu",
+            "snd_xue",
+            "snd_ji"
+          ]
+        },
+        {
+          "id": "snd_qu",
+          "prompt": "qù",
+          "answer": "qu: the u here is ü",
+          "audio": "去",
+          "example": "去年",
+          "exampleMeaning": "last year",
+          "confusables": [
+            "snd_ju",
+            "snd_xue",
+            "snd_qi"
+          ]
+        },
+        {
+          "id": "snd_xue",
+          "prompt": "xué",
+          "answer": "xue: \"shweh\" with rounded lips",
+          "audio": "学",
+          "example": "学习",
+          "exampleMeaning": "to study",
+          "confusables": [
+            "snd_ju",
+            "snd_qu",
+            "snd_xi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snd_3",
+      "title": "ZH, CH, SH, R",
+      "description": "zh, ch, sh, r: tongue curled back. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "snd_zhi",
+          "prompt": "zhī",
+          "answer": "zh: like \"jr\", tongue curled back",
+          "audio": "知",
+          "example": "知道",
+          "exampleMeaning": "to know",
+          "confusables": [
+            "snd_chi",
+            "snd_shi",
+            "snd_ri"
+          ]
+        },
+        {
+          "id": "snd_chi",
+          "prompt": "chī",
+          "answer": "ch: like \"chr\" with a puff",
+          "audio": "吃",
+          "example": "吃饭",
+          "exampleMeaning": "to eat",
+          "confusables": [
+            "snd_zhi",
+            "snd_shi",
+            "snd_ri"
+          ]
+        },
+        {
+          "id": "snd_shi",
+          "prompt": "shī",
+          "answer": "sh: like \"shr\", tongue curled",
+          "audio": "师",
+          "example": "老师",
+          "exampleMeaning": "teacher",
+          "confusables": [
+            "snd_ri",
+            "snd_zhi",
+            "snd_chi"
+          ]
+        },
+        {
+          "id": "snd_ri",
+          "prompt": "rì",
+          "answer": "r: between \"r\" and the s in \"pleasure\"",
+          "audio": "日",
+          "example": "日本",
+          "exampleMeaning": "Japan",
+          "confusables": [
+            "snd_shi",
+            "snd_zhi",
+            "snd_chi"
+          ]
+        },
+        {
+          "id": "snd_zhong",
+          "prompt": "zhōng",
+          "answer": "zhong: \"jrong\"",
+          "audio": "中",
+          "example": "中国",
+          "exampleMeaning": "China",
+          "confusables": [
+            "snd_zhi",
+            "snd_chi",
+            "snd_shi"
+          ]
+        },
+        {
+          "id": "snd_shuo",
+          "prompt": "shuō",
+          "answer": "shuo: \"shrwo\"",
+          "audio": "说",
+          "example": "说话",
+          "exampleMeaning": "to speak",
+          "confusables": [
+            "snd_zhi",
+            "snd_chi",
+            "snd_shi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snd_4",
+      "title": "Z, C, S",
+      "description": "z, c, s: tongue behind the top teeth, and i after them is a buzz. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "snd_zi",
+          "prompt": "zī",
+          "answer": "z: like \"ds\" in \"beds\"",
+          "audio": "资",
+          "example": "工资",
+          "exampleMeaning": "wages",
+          "confusables": [
+            "snd_ci",
+            "snd_si",
+            "snd_zai"
+          ]
+        },
+        {
+          "id": "snd_ci",
+          "prompt": "cī",
+          "answer": "c: like \"ts\" in \"cats\", with a puff",
+          "audio": "疵",
+          "example": "瑕疵",
+          "exampleMeaning": "flaw",
+          "confusables": [
+            "snd_zi",
+            "snd_si",
+            "snd_zai"
+          ]
+        },
+        {
+          "id": "snd_si",
+          "prompt": "sī",
+          "answer": "s: a buzzing \"sz\", not \"see\"",
+          "audio": "丝",
+          "example": "丝绸",
+          "exampleMeaning": "silk",
+          "confusables": [
+            "snd_zi",
+            "snd_ci",
+            "snd_zai"
+          ]
+        },
+        {
+          "id": "snd_zai",
+          "prompt": "zài",
+          "answer": "zai: \"dzai\"",
+          "audio": "在",
+          "example": "现在",
+          "exampleMeaning": "now",
+          "confusables": [
+            "snd_cai",
+            "snd_zi",
+            "snd_ci"
+          ]
+        },
+        {
+          "id": "snd_cai",
+          "prompt": "cài",
+          "answer": "cai: \"tsai\"",
+          "audio": "菜",
+          "example": "青菜",
+          "exampleMeaning": "greens",
+          "confusables": [
+            "snd_zai",
+            "snd_zi",
+            "snd_ci"
+          ]
+        },
+        {
+          "id": "snd_san",
+          "prompt": "sān",
+          "answer": "san: \"sahn\"",
+          "audio": "三",
+          "example": "三月",
+          "exampleMeaning": "March",
+          "confusables": [
+            "snd_zi",
+            "snd_ci",
+            "snd_si"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snd_5",
+      "title": "Tricky Finals",
+      "description": "e, ü, -ian, -ui, -iu, -ong, -eng, -un. (A1)",
+      "xpPerCard": 8,
+      "exercises": [
+        "choice",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "snd_e",
+          "prompt": "è",
+          "answer": "e: like \"uh\" from the back of the throat",
+          "audio": "饿",
+          "example": "饿了",
+          "exampleMeaning": "hungry",
+          "confusables": [
+            "snd_nv",
+            "snd_lv",
+            "snd_tian"
+          ]
+        },
+        {
+          "id": "snd_nv",
+          "prompt": "nǚ",
+          "answer": "ü: say \"ee\" with rounded lips",
+          "audio": "女",
+          "example": "女儿",
+          "exampleMeaning": "daughter",
+          "confusables": [
+            "snd_lv",
+            "snd_e",
+            "snd_tian"
+          ]
+        },
+        {
+          "id": "snd_lv",
+          "prompt": "lǚ",
+          "answer": "lü: \"lee\" with rounded lips",
+          "audio": "旅",
+          "example": "旅游",
+          "exampleMeaning": "to travel",
+          "confusables": [
+            "snd_nv",
+            "snd_e",
+            "snd_tian"
+          ]
+        },
+        {
+          "id": "snd_tian",
+          "prompt": "tiān",
+          "answer": "ian: rhymes with \"yen\"",
+          "audio": "天",
+          "example": "今天",
+          "exampleMeaning": "today",
+          "confusables": [
+            "snd_e",
+            "snd_nv",
+            "snd_lv"
+          ]
+        },
+        {
+          "id": "snd_dui",
+          "prompt": "duì",
+          "answer": "ui: said \"way\": duì is \"dway\"",
+          "audio": "对",
+          "example": "不对",
+          "exampleMeaning": "not right",
+          "confusables": [
+            "snd_e",
+            "snd_nv",
+            "snd_lv"
+          ]
+        },
+        {
+          "id": "snd_liu",
+          "prompt": "liù",
+          "answer": "iu: said \"yo\": liù is \"lyo\"",
+          "audio": "六",
+          "example": "六月",
+          "exampleMeaning": "June",
+          "confusables": [
+            "snd_e",
+            "snd_nv",
+            "snd_lv"
+          ]
+        },
+        {
+          "id": "snd_dong",
+          "prompt": "dōng",
+          "answer": "ong: \"oong\", as in \"book\" plus ng",
+          "audio": "东",
+          "example": "东西",
+          "exampleMeaning": "thing",
+          "confusables": [
+            "snd_e",
+            "snd_nv",
+            "snd_lv"
+          ]
+        },
+        {
+          "id": "snd_leng",
+          "prompt": "lěng",
+          "answer": "eng: \"uhng\"",
+          "audio": "冷",
+          "example": "冷水",
+          "exampleMeaning": "cold water",
+          "confusables": [
+            "snd_e",
+            "snd_nv",
+            "snd_lv"
+          ]
+        },
+        {
+          "id": "snd_chun",
+          "prompt": "chūn",
+          "answer": "un: \"wun\": chūn is \"chwun\"",
+          "audio": "春",
+          "example": "春天",
+          "exampleMeaning": "spring",
+          "confusables": [
+            "snd_e",
+            "snd_nv",
+            "snd_lv"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,391 @@
+{
+  "id": "adjectives",
+  "name": "Adjectives",
+  "concept": "No \"is\" before an adjective",
+  "description": "Adjectives work like verbs: 我很忙 is \"I very busy\". 很 fills the gap 是 would leave.",
+  "icon": "book",
+  "color": "#7FBF4F",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which one means this?",
+    "listen_choice": "Which did you hear?",
+    "typed": "Type the meaning in English",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Describer",
+      "label": "Title: Describer"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Colour Captain",
+      "label": "Title: Colour Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Adjectives",
+      "label": "Title: Master of Adjectives"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "adj_1",
+      "title": "Describing Things",
+      "description": "Expensive, cheap, new, fast, far. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "adj_duo",
+          "prompt": "多",
+          "answer": "many; much",
+          "accept": [
+            "many",
+            "much",
+            "a lot",
+            "lots"
+          ],
+          "reading": "duō"
+        },
+        {
+          "id": "adj_shao",
+          "prompt": "少",
+          "answer": "few; little",
+          "accept": [
+            "few",
+            "little",
+            "less"
+          ],
+          "reading": "shǎo"
+        },
+        {
+          "id": "adj_gui",
+          "prompt": "贵",
+          "answer": "expensive",
+          "reading": "guì"
+        },
+        {
+          "id": "adj_pianyi",
+          "prompt": "便宜",
+          "answer": "cheap",
+          "accept": [
+            "inexpensive"
+          ],
+          "reading": "piányi"
+        },
+        {
+          "id": "adj_xin",
+          "prompt": "新",
+          "answer": "new",
+          "reading": "xīn"
+        },
+        {
+          "id": "adj_jiu",
+          "prompt": "旧",
+          "answer": "old (things)",
+          "accept": [
+            "old",
+            "used"
+          ],
+          "reading": "jiù",
+          "hint": "for people, 老 lǎo"
+        },
+        {
+          "id": "adj_kuai",
+          "prompt": "快",
+          "answer": "fast",
+          "accept": [
+            "quick",
+            "quickly"
+          ],
+          "reading": "kuài"
+        },
+        {
+          "id": "adj_man",
+          "prompt": "慢",
+          "answer": "slow",
+          "accept": [
+            "slowly"
+          ],
+          "reading": "màn"
+        },
+        {
+          "id": "adj_yuan",
+          "prompt": "远",
+          "answer": "far",
+          "reading": "yuǎn"
+        },
+        {
+          "id": "adj_jin",
+          "prompt": "近",
+          "answer": "near",
+          "accept": [
+            "close"
+          ],
+          "reading": "jìn"
+        }
+      ],
+      "instructions": {
+        "choice": "What does this mean?",
+        "reverse_choice": "Which one means this?",
+        "listen_choice": "Which did you hear?",
+        "typed": "Type the meaning in English",
+        "speak": "Read this aloud"
+      }
+    },
+    {
+      "id": "adj_2",
+      "title": "Feelings and Weather",
+      "description": "Cold, hot, busy, tired, happy. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "adj_leng",
+          "prompt": "冷",
+          "answer": "cold",
+          "reading": "lěng"
+        },
+        {
+          "id": "adj_re",
+          "prompt": "热",
+          "answer": "hot",
+          "reading": "rè"
+        },
+        {
+          "id": "adj_mang",
+          "prompt": "忙",
+          "answer": "busy",
+          "reading": "máng"
+        },
+        {
+          "id": "adj_lei",
+          "prompt": "累",
+          "answer": "tired",
+          "reading": "lèi"
+        },
+        {
+          "id": "adj_gaoxing",
+          "prompt": "高兴",
+          "answer": "happy",
+          "accept": [
+            "glad"
+          ],
+          "reading": "gāoxìng"
+        },
+        {
+          "id": "adj_piaoliang",
+          "prompt": "漂亮",
+          "answer": "pretty",
+          "accept": [
+            "beautiful"
+          ],
+          "reading": "piàoliang"
+        },
+        {
+          "id": "adj_gao",
+          "prompt": "高",
+          "answer": "tall; high",
+          "accept": [
+            "tall",
+            "high"
+          ],
+          "reading": "gāo"
+        },
+        {
+          "id": "adj_haokan",
+          "prompt": "好看",
+          "answer": "good-looking",
+          "accept": [
+            "nice",
+            "pretty",
+            "good looking"
+          ],
+          "reading": "hǎokàn",
+          "hint": "literally \"good to look at\""
+        },
+        {
+          "id": "adj_nan",
+          "prompt": "难",
+          "answer": "difficult",
+          "accept": [
+            "hard"
+          ],
+          "reading": "nán"
+        },
+        {
+          "id": "adj_rongyi",
+          "prompt": "容易",
+          "answer": "easy",
+          "reading": "róngyì"
+        }
+      ],
+      "instructions": {
+        "choice": "What does this mean?",
+        "reverse_choice": "Which one means this?",
+        "listen_choice": "Which did you hear?",
+        "typed": "Type the meaning in English",
+        "speak": "Read this aloud"
+      }
+    },
+    {
+      "id": "adj_3",
+      "title": "很 Joins Them",
+      "description": "No 是 before an adjective: 我很忙. (A1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "adj_wo_hen_mang",
+          "prompt": "我很忙。",
+          "answer": "I'm busy.",
+          "reading": "wǒ hěn máng.",
+          "exampleMeaning": "I'm busy.",
+          "order": "我 很 忙",
+          "cloze": "我[很]忙。",
+          "clozeOptions": [
+            "是",
+            "的"
+          ],
+          "clozeMeaning": "I'm busy."
+        },
+        {
+          "id": "adj_jintian_hen_leng",
+          "prompt": "今天很冷。",
+          "answer": "It's cold today.",
+          "reading": "jīntiān hěn lěng.",
+          "exampleMeaning": "It's cold today.",
+          "order": "今天 很 冷",
+          "cloze": "今天[很]冷。",
+          "clozeOptions": [
+            "是",
+            "个"
+          ],
+          "clozeMeaning": "It's cold today."
+        },
+        {
+          "id": "adj_zhege_hen_gui",
+          "prompt": "这个很贵。",
+          "answer": "This one is expensive.",
+          "reading": "zhège hěn guì.",
+          "exampleMeaning": "This one is expensive.",
+          "order": "这个 很 贵",
+          "cloze": "这个[很]贵。",
+          "clozeOptions": [
+            "是",
+            "个"
+          ],
+          "clozeMeaning": "This one is expensive."
+        },
+        {
+          "id": "adj_ta_hen_piaoliang",
+          "prompt": "她很漂亮。",
+          "answer": "She's pretty.",
+          "reading": "tā hěn piàoliang.",
+          "exampleMeaning": "She's pretty.",
+          "order": "她 很 漂亮",
+          "cloze": "她[很]漂亮。",
+          "clozeOptions": [
+            "是",
+            "的"
+          ],
+          "clozeMeaning": "She's pretty."
+        },
+        {
+          "id": "adj_zhongwen_bu_nan",
+          "prompt": "中文不难。",
+          "answer": "Chinese isn't hard.",
+          "reading": "Zhōngwén bù nán.",
+          "exampleMeaning": "Chinese isn't hard.",
+          "order": "中文 不 难",
+          "cloze": "中文[不]难。",
+          "clozeOptions": [
+            "没",
+            "是"
+          ],
+          "clozeMeaning": "Chinese isn't hard."
+        },
+        {
+          "id": "adj_ta_tai_lei_le",
+          "prompt": "他太累了。",
+          "answer": "He's too tired.",
+          "reading": "tā tài lèi le.",
+          "exampleMeaning": "He's too tired.",
+          "order": "他 太 累 了",
+          "cloze": "他[太]累了。",
+          "clozeOptions": [
+            "是",
+            "个"
+          ],
+          "clozeMeaning": "He's too tired."
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    }
+  ]
+}

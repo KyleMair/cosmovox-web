@@ -1,0 +1,492 @@
+{
+  "id": "numbers",
+  "name": "Numbers and Time",
+  "concept": "Counting, dates, the clock",
+  "description": "Numbers build like Lego: 二十三 is two-ten-three. Months and weekdays are numbered too.",
+  "icon": "book",
+  "color": "#9B7FE0",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which one means this?",
+    "listen_choice": "Which did you hear?",
+    "typed": "Type the meaning in English",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Counter",
+      "label": "Title: Counter"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Clock Captain",
+      "label": "Title: Clock Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Numbers",
+      "label": "Title: Master of Numbers"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "num_1",
+      "title": "One to Ten",
+      "description": "Counting on your fingers. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "num_yi",
+          "prompt": "一",
+          "answer": "one",
+          "accept": [
+            "1"
+          ],
+          "reading": "yī",
+          "hint": "changes tone before other syllables: 一个 yí ge"
+        },
+        {
+          "id": "num_er",
+          "prompt": "二",
+          "answer": "two",
+          "accept": [
+            "2"
+          ],
+          "reading": "èr"
+        },
+        {
+          "id": "num_san",
+          "prompt": "三",
+          "answer": "three",
+          "accept": [
+            "3"
+          ],
+          "reading": "sān"
+        },
+        {
+          "id": "num_si",
+          "prompt": "四",
+          "answer": "four",
+          "accept": [
+            "4"
+          ],
+          "reading": "sì",
+          "hint": "sounds like 死 \"death\", so 4 is unlucky"
+        },
+        {
+          "id": "num_wu",
+          "prompt": "五",
+          "answer": "five",
+          "accept": [
+            "5"
+          ],
+          "reading": "wǔ"
+        },
+        {
+          "id": "num_liu",
+          "prompt": "六",
+          "answer": "six",
+          "accept": [
+            "6"
+          ],
+          "reading": "liù"
+        },
+        {
+          "id": "num_qi",
+          "prompt": "七",
+          "answer": "seven",
+          "accept": [
+            "7"
+          ],
+          "reading": "qī"
+        },
+        {
+          "id": "num_ba",
+          "prompt": "八",
+          "answer": "eight",
+          "accept": [
+            "8"
+          ],
+          "reading": "bā",
+          "hint": "a lucky number"
+        },
+        {
+          "id": "num_jiu",
+          "prompt": "九",
+          "answer": "nine",
+          "accept": [
+            "9"
+          ],
+          "reading": "jiǔ"
+        },
+        {
+          "id": "num_shi",
+          "prompt": "十",
+          "answer": "ten",
+          "accept": [
+            "10"
+          ],
+          "reading": "shí"
+        }
+      ]
+    },
+    {
+      "id": "num_2",
+      "title": "Bigger Numbers",
+      "description": "Tens, hundreds, thousands. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "num_ling",
+          "prompt": "零",
+          "answer": "zero",
+          "accept": [
+            "0"
+          ],
+          "reading": "líng"
+        },
+        {
+          "id": "num_shiyi",
+          "prompt": "十一",
+          "answer": "eleven",
+          "accept": [
+            "11"
+          ],
+          "reading": "shíyī",
+          "hint": "ten-one"
+        },
+        {
+          "id": "num_ershi",
+          "prompt": "二十",
+          "answer": "twenty",
+          "accept": [
+            "20"
+          ],
+          "reading": "èrshí",
+          "hint": "two-ten"
+        },
+        {
+          "id": "num_jiushijiu",
+          "prompt": "九十九",
+          "answer": "ninety-nine",
+          "accept": [
+            "99",
+            "ninety nine"
+          ],
+          "reading": "jiǔshíjiǔ",
+          "hint": "nine-ten-nine"
+        },
+        {
+          "id": "num_yibai",
+          "prompt": "一百",
+          "answer": "one hundred",
+          "accept": [
+            "100",
+            "a hundred",
+            "hundred"
+          ],
+          "reading": "yìbǎi"
+        },
+        {
+          "id": "num_yiqian",
+          "prompt": "一千",
+          "answer": "one thousand",
+          "accept": [
+            "1000",
+            "a thousand",
+            "thousand"
+          ],
+          "reading": "yìqiān"
+        },
+        {
+          "id": "num_yiwan",
+          "prompt": "一万",
+          "answer": "ten thousand",
+          "accept": [
+            "10000",
+            "10,000"
+          ],
+          "reading": "yíwàn",
+          "hint": "Chinese counts big numbers in ten-thousands"
+        },
+        {
+          "id": "num_liang",
+          "prompt": "两",
+          "answer": "two (of something)",
+          "accept": [
+            "two"
+          ],
+          "reading": "liǎng",
+          "hint": "used before a measure word: 两个"
+        },
+        {
+          "id": "num_ji",
+          "prompt": "几",
+          "answer": "how many (small number)",
+          "accept": [
+            "how many",
+            "a few"
+          ],
+          "reading": "jǐ"
+        },
+        {
+          "id": "num_duoshao",
+          "prompt": "多少",
+          "answer": "how many; how much",
+          "accept": [
+            "how many",
+            "how much"
+          ],
+          "reading": "duōshao",
+          "hint": "for any amount"
+        }
+      ]
+    },
+    {
+      "id": "num_3",
+      "title": "Days and Dates",
+      "description": "Today, tomorrow, weekdays, birthdays. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "num_jintian",
+          "prompt": "今天",
+          "answer": "today",
+          "reading": "jīntiān"
+        },
+        {
+          "id": "num_mingtian",
+          "prompt": "明天",
+          "answer": "tomorrow",
+          "reading": "míngtiān"
+        },
+        {
+          "id": "num_zuotian",
+          "prompt": "昨天",
+          "answer": "yesterday",
+          "reading": "zuótiān"
+        },
+        {
+          "id": "num_nian",
+          "prompt": "年",
+          "answer": "year",
+          "reading": "nián"
+        },
+        {
+          "id": "num_yiyue",
+          "prompt": "一月",
+          "answer": "January",
+          "reading": "yīyuè",
+          "hint": "months are numbered: 一月 is month one"
+        },
+        {
+          "id": "num_xingqiyi",
+          "prompt": "星期一",
+          "answer": "Monday",
+          "reading": "xīngqīyī",
+          "hint": "weekdays are numbered too: week-one"
+        },
+        {
+          "id": "num_xingqitian",
+          "prompt": "星期天",
+          "answer": "Sunday",
+          "reading": "xīngqītiān",
+          "hint": "also 星期日"
+        },
+        {
+          "id": "num_zhoumo",
+          "prompt": "周末",
+          "answer": "weekend",
+          "reading": "zhōumò"
+        },
+        {
+          "id": "num_shengri",
+          "prompt": "生日",
+          "answer": "birthday",
+          "reading": "shēngrì"
+        },
+        {
+          "id": "num_hao",
+          "prompt": "号",
+          "answer": "day of the month; number",
+          "accept": [
+            "day of the month",
+            "number",
+            "date"
+          ],
+          "reading": "hào",
+          "hint": "五月一号: May 1st"
+        }
+      ]
+    },
+    {
+      "id": "num_4",
+      "title": "Clock Time",
+      "description": "O'clock, half past, morning, evening. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "num_xianzai",
+          "prompt": "现在",
+          "answer": "now",
+          "reading": "xiànzài"
+        },
+        {
+          "id": "num_dian",
+          "prompt": "点",
+          "answer": "o'clock",
+          "accept": [
+            "oclock",
+            "hour"
+          ],
+          "reading": "diǎn"
+        },
+        {
+          "id": "num_fen",
+          "prompt": "分",
+          "answer": "minute",
+          "accept": [
+            "minutes"
+          ],
+          "reading": "fēn"
+        },
+        {
+          "id": "num_ban",
+          "prompt": "半",
+          "answer": "half",
+          "accept": [
+            "half past"
+          ],
+          "reading": "bàn"
+        },
+        {
+          "id": "num_san_dian",
+          "prompt": "三点",
+          "answer": "three o'clock",
+          "accept": [
+            "3 oclock",
+            "3 o'clock",
+            "three oclock",
+            "3:00"
+          ],
+          "reading": "sān diǎn"
+        },
+        {
+          "id": "num_liang_dian_ban",
+          "prompt": "两点半",
+          "answer": "half past two",
+          "accept": [
+            "2:30",
+            "two thirty"
+          ],
+          "reading": "liǎng diǎn bàn",
+          "hint": "两, not 二, for two o’clock"
+        },
+        {
+          "id": "num_zaoshang",
+          "prompt": "早上",
+          "answer": "morning",
+          "accept": [
+            "in the morning"
+          ],
+          "reading": "zǎoshang"
+        },
+        {
+          "id": "num_zhongwu",
+          "prompt": "中午",
+          "answer": "noon",
+          "accept": [
+            "midday"
+          ],
+          "reading": "zhōngwǔ"
+        },
+        {
+          "id": "num_xiawu",
+          "prompt": "下午",
+          "answer": "afternoon",
+          "accept": [
+            "in the afternoon"
+          ],
+          "reading": "xiàwǔ"
+        },
+        {
+          "id": "num_wanshang",
+          "prompt": "晚上",
+          "answer": "evening",
+          "accept": [
+            "night",
+            "in the evening"
+          ],
+          "reading": "wǎnshang"
+        }
+      ]
+    }
+  ]
+}

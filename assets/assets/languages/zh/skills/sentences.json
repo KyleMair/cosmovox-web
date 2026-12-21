@@ -1,0 +1,342 @@
+{
+  "id": "sentences",
+  "name": "Sentences",
+  "concept": "Who, when, where, then the verb",
+  "description": "Subject first, then time and place, then the verb and object. 了 after a verb says it happened.",
+  "icon": "speech",
+  "color": "#9B7FE0",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this sentence mean?",
+    "reverse_choice": "Which sentence says this?",
+    "listen_choice": "Which sentence did you hear?",
+    "speak": "Read the sentence aloud",
+    "word_order": "Put the words in order",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Phrase Builder",
+      "label": "Title: Phrase Builder"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Sentence Captain",
+      "label": "Title: Sentence Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Sentences",
+      "label": "Title: Master of Sentences"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "sen_1",
+      "title": "Subject, Verb, Object",
+      "description": "The same order as English. (A1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sen_wo_shi_xuesheng",
+          "prompt": "我是学生。",
+          "answer": "I am a student.",
+          "reading": "wǒ shì xuésheng.",
+          "exampleMeaning": "I am a student.",
+          "order": "我 是 学生"
+        },
+        {
+          "id": "sen_ta_shi_laoshi",
+          "prompt": "他是老师。",
+          "answer": "He is a teacher.",
+          "reading": "tā shì lǎoshī.",
+          "exampleMeaning": "He is a teacher.",
+          "order": "他 是 老师"
+        },
+        {
+          "id": "sen_wo_he_cha",
+          "prompt": "我喝茶。",
+          "answer": "I drink tea.",
+          "reading": "wǒ hē chá.",
+          "exampleMeaning": "I drink tea.",
+          "order": "我 喝 茶"
+        },
+        {
+          "id": "sen_ta_chi_mifan",
+          "prompt": "她吃米饭。",
+          "answer": "She eats rice.",
+          "reading": "tā chī mǐfàn.",
+          "exampleMeaning": "She eats rice.",
+          "order": "她 吃 米饭"
+        },
+        {
+          "id": "sen_women_xuexi_zhongwen",
+          "prompt": "我们学习中文。",
+          "answer": "We study Chinese.",
+          "reading": "wǒmen xuéxí Zhōngwén.",
+          "exampleMeaning": "We study Chinese.",
+          "order": "我们 学习 中文"
+        },
+        {
+          "id": "sen_wo_bu_he_kafei",
+          "prompt": "我不喝咖啡。",
+          "answer": "I don't drink coffee.",
+          "reading": "wǒ bù hē kāfēi.",
+          "exampleMeaning": "I don't drink coffee.",
+          "order": "我 不 喝 咖啡"
+        },
+        {
+          "id": "sen_wo_ai_wo_de_jia",
+          "prompt": "我爱我的家。",
+          "answer": "I love my family.",
+          "reading": "wǒ ài wǒ de jiā.",
+          "exampleMeaning": "I love my family.",
+          "order": "我 爱 我的 家"
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    },
+    {
+      "id": "sen_2",
+      "title": "Time and Place Come Early",
+      "description": "When and where go before the verb. (A1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sen_wo_jintian_gongzuo",
+          "prompt": "我今天工作。",
+          "answer": "I work today.",
+          "reading": "wǒ jīntiān gōngzuò.",
+          "exampleMeaning": "I work today.",
+          "order": "我 今天 工作",
+          "orderAccept": [
+            "今天 我 工作"
+          ]
+        },
+        {
+          "id": "sen_ta_mingtian_qu_beijing",
+          "prompt": "他明天去北京。",
+          "answer": "He's going to Beijing tomorrow.",
+          "reading": "tā míngtiān qù Běijīng.",
+          "exampleMeaning": "He's going to Beijing tomorrow.",
+          "order": "他 明天 去 北京",
+          "orderAccept": [
+            "明天 他 去 北京"
+          ]
+        },
+        {
+          "id": "sen_women_wanshang_kan_dianshi",
+          "prompt": "我们晚上看电视。",
+          "answer": "We watch TV in the evening.",
+          "reading": "wǒmen wǎnshang kàn diànshì.",
+          "exampleMeaning": "We watch TV in the evening.",
+          "order": "我们 晚上 看 电视",
+          "orderAccept": [
+            "晚上 我们 看 电视"
+          ]
+        },
+        {
+          "id": "sen_wo_zai_jia_chi_fan",
+          "prompt": "我在家吃饭。",
+          "answer": "I eat at home.",
+          "reading": "wǒ zài jiā chī fàn.",
+          "exampleMeaning": "I eat at home.",
+          "order": "我 在 家 吃饭"
+        },
+        {
+          "id": "sen_ta_zai_xuexiao_xuexi",
+          "prompt": "她在学校学习。",
+          "answer": "She studies at school.",
+          "reading": "tā zài xuéxiào xuéxí.",
+          "exampleMeaning": "She studies at school.",
+          "order": "她 在 学校 学习"
+        },
+        {
+          "id": "sen_wo_mei_tian_he_cha",
+          "prompt": "我每天喝茶。",
+          "answer": "I drink tea every day.",
+          "reading": "wǒ měi tiān hē chá.",
+          "exampleMeaning": "I drink tea every day.",
+          "order": "我 每天 喝 茶",
+          "orderAccept": [
+            "每天 我 喝 茶"
+          ]
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    },
+    {
+      "id": "sen_3",
+      "title": "Done: 了",
+      "description": "了 after a verb: it happened. (A1)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "sen_wo_chi_le_fan",
+          "prompt": "我吃了饭。",
+          "answer": "I ate.",
+          "reading": "wǒ chī le fàn.",
+          "exampleMeaning": "I ate.",
+          "order": "我 吃了 饭",
+          "cloze": "我吃[了]饭。",
+          "clozeOptions": [
+            "很",
+            "吗"
+          ],
+          "clozeMeaning": "I ate."
+        },
+        {
+          "id": "sen_ta_mai_le_yi_ben_shu",
+          "prompt": "他买了一本书。",
+          "answer": "He bought a book.",
+          "reading": "tā mǎi le yì běn shū.",
+          "exampleMeaning": "He bought a book.",
+          "order": "他 买了 一本 书",
+          "cloze": "他买[了]一本书。",
+          "clozeOptions": [
+            "很",
+            "的"
+          ],
+          "clozeMeaning": "He bought a book."
+        },
+        {
+          "id": "sen_women_dao_le",
+          "prompt": "我们到了。",
+          "answer": "We've arrived.",
+          "reading": "wǒmen dào le.",
+          "exampleMeaning": "We've arrived.",
+          "order": "我们 到 了",
+          "cloze": "我们到[了]。",
+          "clozeOptions": [
+            "很",
+            "在"
+          ],
+          "clozeMeaning": "We've arrived."
+        },
+        {
+          "id": "sen_xia_yu_le",
+          "prompt": "下雨了。",
+          "answer": "It's started raining.",
+          "reading": "xià yǔ le.",
+          "exampleMeaning": "It's started raining.",
+          "order": "下 雨 了",
+          "cloze": "下雨[了]。",
+          "clozeOptions": [
+            "很",
+            "个"
+          ],
+          "clozeMeaning": "It's started raining."
+        },
+        {
+          "id": "sen_wo_he_le_liang_bei_cha",
+          "prompt": "我喝了两杯茶。",
+          "answer": "I drank two cups of tea.",
+          "reading": "wǒ hē le liǎng bēi chá.",
+          "exampleMeaning": "I drank two cups of tea.",
+          "order": "我 喝了 两杯 茶",
+          "cloze": "我喝[了]两杯茶。",
+          "clozeOptions": [
+            "很",
+            "是"
+          ],
+          "clozeMeaning": "I drank two cups of tea."
+        },
+        {
+          "id": "sen_ni_chi_fan_le_ma",
+          "prompt": "你吃饭了吗？",
+          "answer": "Have you eaten?",
+          "reading": "nǐ chī fàn le ma?",
+          "exampleMeaning": "Have you eaten?",
+          "order": "你 吃饭 了 吗",
+          "cloze": "你吃饭[了]吗？",
+          "clozeOptions": [
+            "很",
+            "个"
+          ],
+          "clozeMeaning": "Have you eaten?"
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    }
+  ]
+}

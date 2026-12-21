@@ -1,0 +1,262 @@
+{
+  "id": "listening",
+  "name": "Listening",
+  "concept": "Everyday phrases by ear",
+  "description": "What you will hear in shops, restaurants and on the street.",
+  "icon": "ear",
+  "color": "#4FB3E0",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which phrase means this?",
+    "listen_choice": "What did you hear?",
+    "speak": "Say it aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Sharp Ear",
+      "label": "Title: Sharp Ear"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Echo Captain",
+      "label": "Title: Echo Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Listening",
+      "label": "Title: Master of Listening"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lis_1",
+      "title": "In a Shop",
+      "description": "What you will hear when shopping. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_huanying_guanglin",
+          "prompt": "欢迎光临",
+          "answer": "Welcome! (shop greeting)",
+          "reading": "huānyíng guānglín",
+          "hint": "staff say it as you walk in"
+        },
+        {
+          "id": "lis_yao_zhege",
+          "prompt": "要这个",
+          "answer": "I want this one",
+          "reading": "yào zhège"
+        },
+        {
+          "id": "lis_tai_gui_le",
+          "prompt": "太贵了",
+          "answer": "That's too expensive",
+          "reading": "tài guì le"
+        },
+        {
+          "id": "lis_pianyi_yidian_ba",
+          "prompt": "便宜一点吧",
+          "answer": "Make it a bit cheaper?",
+          "reading": "piányi yìdiǎn ba",
+          "hint": "bargaining at a market"
+        },
+        {
+          "id": "lis_keyi_shua_ka_ma",
+          "prompt": "可以刷卡吗",
+          "answer": "Can I pay by card?",
+          "reading": "kěyǐ shuā kǎ ma"
+        },
+        {
+          "id": "lis_yao_daizi_ma",
+          "prompt": "要袋子吗",
+          "answer": "Do you need a bag?",
+          "reading": "yào dàizi ma"
+        },
+        {
+          "id": "lis_yigong_duoshao_qian",
+          "prompt": "一共多少钱",
+          "answer": "How much altogether?",
+          "reading": "yígòng duōshao qián"
+        },
+        {
+          "id": "lis_bu_yao_le",
+          "prompt": "不要了",
+          "answer": "I don't want it any more",
+          "reading": "bú yào le"
+        }
+      ]
+    },
+    {
+      "id": "lis_2",
+      "title": "At a Restaurant",
+      "description": "Ordering, the bill, not too spicy. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_ji_wei",
+          "prompt": "几位",
+          "answer": "How many people?",
+          "reading": "jǐ wèi",
+          "hint": "how many in your party"
+        },
+        {
+          "id": "lis_qing_zuo",
+          "prompt": "请坐",
+          "answer": "Please sit down",
+          "reading": "qǐng zuò"
+        },
+        {
+          "id": "lis_fuwuyuan",
+          "prompt": "服务员",
+          "answer": "Waiter!",
+          "reading": "fúwùyuán",
+          "hint": "how you call the staff"
+        },
+        {
+          "id": "lis_maidan",
+          "prompt": "买单",
+          "answer": "The bill, please",
+          "reading": "mǎidān"
+        },
+        {
+          "id": "lis_bu_yao_la",
+          "prompt": "不要辣",
+          "answer": "Not spicy, please",
+          "reading": "bú yào là"
+        },
+        {
+          "id": "lis_zai_lai_yi_ge",
+          "prompt": "再来一个",
+          "answer": "One more, please",
+          "reading": "zài lái yí ge"
+        },
+        {
+          "id": "lis_haochi_ma",
+          "prompt": "好吃吗",
+          "answer": "Is it good?",
+          "reading": "hǎochī ma"
+        },
+        {
+          "id": "lis_man_yong",
+          "prompt": "慢用",
+          "answer": "Enjoy your meal",
+          "reading": "màn yòng",
+          "hint": "literally \"use slowly\""
+        }
+      ]
+    },
+    {
+      "id": "lis_3",
+      "title": "Getting Around",
+      "description": "Directions in the street. (A1)",
+      "xpPerCard": 12,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis_qingwen",
+          "prompt": "请问",
+          "answer": "Excuse me (may I ask)",
+          "reading": "qǐngwèn",
+          "hint": "starts a question to a stranger"
+        },
+        {
+          "id": "lis_wang_qian_zou",
+          "prompt": "往前走",
+          "answer": "Go straight ahead",
+          "reading": "wǎng qián zǒu"
+        },
+        {
+          "id": "lis_wang_zuo_guai",
+          "prompt": "往左拐",
+          "answer": "Turn left",
+          "reading": "wǎng zuǒ guǎi"
+        },
+        {
+          "id": "lis_wang_you_guai",
+          "prompt": "往右拐",
+          "answer": "Turn right",
+          "reading": "wǎng yòu guǎi"
+        },
+        {
+          "id": "lis_zai_nar",
+          "prompt": "在哪儿",
+          "answer": "Where is it?",
+          "reading": "zài nǎr"
+        },
+        {
+          "id": "lis_bu_yuan",
+          "prompt": "不远",
+          "answer": "It's not far",
+          "reading": "bù yuǎn"
+        },
+        {
+          "id": "lis_dao_le",
+          "prompt": "到了",
+          "answer": "We're here",
+          "reading": "dào le"
+        },
+        {
+          "id": "lis_xiaoxin",
+          "prompt": "小心",
+          "answer": "Careful!",
+          "reading": "xiǎoxīn"
+        }
+      ]
+    }
+  ]
+}

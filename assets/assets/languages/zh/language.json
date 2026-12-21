@@ -1,0 +1,268 @@
+{
+  "id": "zh",
+  "name": "Chinese (Mandarin)",
+  "nativeName": "中文",
+  "from": "en",
+  "skills": [
+    "skills/tones.json",
+    "skills/sounds.json",
+    "skills/characters.json",
+    "skills/greetings.json",
+    "skills/people.json",
+    "skills/food.json",
+    "skills/numbers.json",
+    "skills/measure.json",
+    "skills/verbs.json",
+    "skills/sentences.json",
+    "skills/questions.json",
+    "skills/places.json",
+    "skills/adjectives.json",
+    "skills/listening.json",
+    "skills/reading.json"
+  ],
+  "speech": {
+    "locale": "zh-CN",
+    "locales": [
+      "zh-CN",
+      "cmn-Hans-CN",
+      "zh-Hans-CN"
+    ]
+  },
+  "planets": [
+    {
+      "id": "shengyin",
+      "name": "Shengyin",
+      "skills": [
+        "tones",
+        "sounds"
+      ],
+      "palette": {
+        "base": "#E0B04F",
+        "shade": "#7A5A1F",
+        "highlight": "#F5DCA0",
+        "accent": "#E8C070"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {},
+      "subtitle": "Ringing world of the four tones"
+    },
+    {
+      "id": "hanzi",
+      "name": "Hanzi",
+      "skills": [
+        "characters"
+      ],
+      "palette": {
+        "base": "#C9504F",
+        "shade": "#6B2423",
+        "highlight": "#F0A8A0",
+        "accent": "#E07B70"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "tones": 8,
+          "sounds": 5
+        }
+      },
+      "subtitle": "Carved world of the first characters"
+    },
+    {
+      "id": "nihao",
+      "name": "Nihao",
+      "skills": [
+        "greetings",
+        "people"
+      ],
+      "palette": {
+        "base": "#4FB36F",
+        "shade": "#22603A",
+        "highlight": "#A8E8B8",
+        "accent": "#70D090"
+      },
+      "features": {
+        "rings": false,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "characters": 8
+        }
+      },
+      "subtitle": "Friendly world of first words"
+    },
+    {
+      "id": "meishi",
+      "name": "Meishi",
+      "skills": [
+        "food"
+      ],
+      "palette": {
+        "base": "#E0904F",
+        "shade": "#7A4A1F",
+        "highlight": "#F5C8A0",
+        "accent": "#E8A870"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "greetings": 10
+        }
+      },
+      "subtitle": "Steaming world of tea and dumplings"
+    },
+    {
+      "id": "shuzi",
+      "name": "Shuzi",
+      "skills": [
+        "numbers"
+      ],
+      "palette": {
+        "base": "#9B7FE0",
+        "shade": "#4A3A7A",
+        "highlight": "#D0C0F5",
+        "accent": "#B8A0F0"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "people": 8
+        }
+      },
+      "subtitle": "Clockwork world of numbers"
+    },
+    {
+      "id": "liangci",
+      "name": "Liangci",
+      "skills": [
+        "measure"
+      ],
+      "palette": {
+        "base": "#4FB3A8",
+        "shade": "#1F5A54",
+        "highlight": "#A0E0D8",
+        "accent": "#70C8BE"
+      },
+      "features": {
+        "rings": true,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "numbers": 8,
+          "food": 8
+        }
+      },
+      "subtitle": "Orderly world where everything is counted"
+    },
+    {
+      "id": "juzi",
+      "name": "Juzi",
+      "skills": [
+        "verbs",
+        "sentences"
+      ],
+      "palette": {
+        "base": "#E0C04F",
+        "shade": "#7A661F",
+        "highlight": "#F5E8A0",
+        "accent": "#E8D070"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "measure": 6
+        }
+      },
+      "subtitle": "Busy world of things being done"
+    },
+    {
+      "id": "wenti",
+      "name": "Wenti",
+      "skills": [
+        "questions",
+        "places"
+      ],
+      "palette": {
+        "base": "#E05F9F",
+        "shade": "#7A2A50",
+        "highlight": "#F5B0D0",
+        "accent": "#E880B8"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "sentences": 8
+        }
+      },
+      "subtitle": "Curious world of questions and roads"
+    },
+    {
+      "id": "xingrong",
+      "name": "Xingrong",
+      "skills": [
+        "adjectives",
+        "listening"
+      ],
+      "palette": {
+        "base": "#7FBF4F",
+        "shade": "#3A6022",
+        "highlight": "#C8E8A8",
+        "accent": "#A0D870"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "questions": 8,
+          "places": 6
+        }
+      },
+      "subtitle": "Colourful world of description"
+    },
+    {
+      "id": "yuedu",
+      "name": "Yuedu",
+      "skills": [
+        "reading"
+      ],
+      "palette": {
+        "base": "#C9A04F",
+        "shade": "#6B5023",
+        "highlight": "#F0DCA8",
+        "accent": "#E0C070"
+      },
+      "features": {
+        "rings": true,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "adjectives": 8,
+          "listening": 6
+        }
+      },
+      "subtitle": "Quiet world of the written word"
+    }
+  ]
+}
