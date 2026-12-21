@@ -28,6 +28,16 @@
       "zh-Hans-CN"
     ]
   },
+  "fonts": [
+    {
+      "family": "NotoSansSC",
+      "asset": "fonts/NotoSansSC-Regular.ttf"
+    },
+    {
+      "family": "NotoSansSC",
+      "asset": "fonts/NotoSansSC-Bold.ttf"
+    }
+  ],
   "planets": [
     {
       "id": "shengyin",
