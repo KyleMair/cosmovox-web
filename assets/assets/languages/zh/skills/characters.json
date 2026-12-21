@@ -306,6 +306,9 @@
           "id": "chr_to_rest",
           "prompt": "休",
           "answer": "to rest",
+          "accept": [
+            "rest"
+          ],
           "reading": "xiū",
           "hint": "a person 亻 leaning on a tree 木",
           "example": "休息",
@@ -393,6 +396,9 @@
           "id": "chr_to_be",
           "prompt": "是",
           "answer": "to be",
+          "accept": [
+            "be"
+          ],
           "reading": "shì",
           "hint": "links two nouns: 我是学生",
           "example": "我是",
@@ -404,7 +410,9 @@
           "answer": "to have; there is",
           "accept": [
             "to have",
-            "there is"
+            "there is",
+            "have; there is",
+            "have"
           ],
           "reading": "yǒu",
           "example": "没有",

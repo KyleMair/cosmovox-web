@@ -173,6 +173,122 @@
         "skill": "places",
         "stages": 2
       }
+    },
+    {
+      "id": "lore_shenghuo",
+      "planet": "shenghuo",
+      "title": "下雨天",
+      "titleMeaning": "A Rainy Day",
+      "sentences": [
+        [
+          "今天的天气不好。",
+          "The weather is bad today."
+        ],
+        [
+          "外面在下雨，还刮风。",
+          "It's raining outside, and it's windy too."
+        ],
+        [
+          "我不想出去，所以在家休息。",
+          "I don't want to go out, so I'm resting at home."
+        ],
+        [
+          "我一边喝茶，一边看电影。",
+          "I'm drinking tea while I watch a film."
+        ],
+        [
+          "我的猫在床上睡觉。",
+          "My cat is sleeping on the bed."
+        ],
+        [
+          "下雨天也很好！",
+          "Rainy days are nice too!"
+        ]
+      ],
+      "questions": [
+        {
+          "q": "What is the weather like?",
+          "options": [
+            "Rainy and windy",
+            "Sunny and hot",
+            "Snowy",
+            "Cloudy but dry"
+          ],
+          "answer": "Rainy and windy"
+        },
+        {
+          "q": "What is the pilot doing?",
+          "options": [
+            "Drinking tea and watching a film",
+            "Running in the rain",
+            "Cleaning the room",
+            "Going to work"
+          ],
+          "answer": "Drinking tea and watching a film"
+        }
+      ],
+      "requires": {
+        "skill": "vocab_a2",
+        "stages": 4
+      }
+    },
+    {
+      "id": "lore_lianjie",
+      "planet": "lianjie",
+      "title": "我生病了",
+      "titleMeaning": "I Got Ill",
+      "sentences": [
+        [
+          "昨天我感冒了。",
+          "Yesterday I caught a cold."
+        ],
+        [
+          "我头疼，还发烧了。",
+          "My head hurt, and I had a fever."
+        ],
+        [
+          "因为我生病了，所以没去上班。",
+          "Because I was ill, I didn't go to work."
+        ],
+        [
+          "医生说：“多喝水，好好休息。”",
+          "The doctor said: \"Drink lots of water and get plenty of rest.\""
+        ],
+        [
+          "我吃了药，睡了十个小时。",
+          "I took the medicine and slept for ten hours."
+        ],
+        [
+          "今天我的身体比昨天好多了。",
+          "Today I feel much better than yesterday."
+        ]
+      ],
+      "questions": [
+        {
+          "q": "Why did the pilot miss work?",
+          "options": [
+            "They were ill",
+            "It was raining",
+            "They overslept",
+            "Their bike was stolen"
+          ],
+          "answer": "They were ill"
+        },
+        {
+          "q": "How long did the pilot sleep?",
+          "options": [
+            "Ten hours",
+            "Two hours",
+            "Half an hour",
+            "All day"
+          ],
+          "answer": "Ten hours"
+        }
+      ],
+      "requires": {
+        "skill": "connectors",
+        "stages": 2
+      }
     }
   ]
 }

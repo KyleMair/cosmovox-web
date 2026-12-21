@@ -18,7 +18,14 @@
     "skills/places.json",
     "skills/adjectives.json",
     "skills/listening.json",
-    "skills/reading.json"
+    "skills/reading.json",
+    "skills/vocab_a2.json",
+    "skills/aspect.json",
+    "skills/compare.json",
+    "skills/complements.json",
+    "skills/connectors.json",
+    "skills/listening_a2.json",
+    "skills/reading_a2.json"
   ],
   "speech": {
     "locale": "zh-CN",
@@ -273,6 +280,126 @@
         }
       },
       "subtitle": "Quiet world of the written word"
+    },
+    {
+      "id": "shenghuo",
+      "name": "Shenghuo",
+      "skills": [
+        "vocab_a2"
+      ],
+      "palette": {
+        "base": "#4FB3E0",
+        "shade": "#1F5A7A",
+        "highlight": "#A8DCF5",
+        "accent": "#70C4E8"
+      },
+      "features": {
+        "rings": false,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "reading": 6,
+          "adjectives": 10
+        }
+      },
+      "subtitle": "Bustling world of daily life"
+    },
+    {
+      "id": "guoqu",
+      "name": "Guoqu",
+      "skills": [
+        "aspect"
+      ],
+      "palette": {
+        "base": "#E07B4F",
+        "shade": "#7A3A1F",
+        "highlight": "#F5B8A0",
+        "accent": "#E89870"
+      },
+      "features": {
+        "rings": true,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "vocab_a2": 8,
+          "sentences": 10
+        }
+      },
+      "subtitle": "Layered world where time leaves marks"
+    },
+    {
+      "id": "bijiao",
+      "name": "Bijiao",
+      "skills": [
+        "compare"
+      ],
+      "palette": {
+        "base": "#9B7FE0",
+        "shade": "#4A3A7A",
+        "highlight": "#D0C0F5",
+        "accent": "#B8A0F0"
+      },
+      "features": {
+        "rings": false,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "aspect": 8
+        }
+      },
+      "subtitle": "Twin world of measures and contrasts"
+    },
+    {
+      "id": "buyu",
+      "name": "Buyu",
+      "skills": [
+        "complements"
+      ],
+      "palette": {
+        "base": "#4FB36F",
+        "shade": "#22603A",
+        "highlight": "#A8E8B8",
+        "accent": "#70D090"
+      },
+      "features": {
+        "rings": true,
+        "craters": false
+      },
+      "requires": {
+        "skills": {
+          "compare": 8,
+          "vocab_a2": 12
+        }
+      },
+      "subtitle": "Restless world of comings and goings"
+    },
+    {
+      "id": "lianjie",
+      "name": "Lianjie",
+      "skills": [
+        "connectors",
+        "listening_a2",
+        "reading_a2"
+      ],
+      "palette": {
+        "base": "#E05F9F",
+        "shade": "#7A2A50",
+        "highlight": "#F5B0D0",
+        "accent": "#E880B8"
+      },
+      "features": {
+        "rings": true,
+        "craters": true
+      },
+      "requires": {
+        "skills": {
+          "complements": 8
+        }
+      },
+      "subtitle": "Woven world of links and bridges"
     }
   ]
 }

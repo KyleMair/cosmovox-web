@@ -1,0 +1,174 @@
+{
+  "id": "reading_a2",
+  "name": "Reading II",
+  "concept": "A2 words and grammar",
+  "description": "Read A2 words and phrases from their characters alone.",
+  "icon": "reading",
+  "color": "#C9A04F",
+  "requires": {},
+  "instructions": {
+    "choice": "How is this read?",
+    "typed": "Type it in pinyin",
+    "listen_choice": "Which did you hear?"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Page Turner",
+      "label": "Title: Page Turner"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Scroll Captain Reading",
+      "label": "Title: Scroll Captain Reading"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of II",
+      "label": "Title: Master of II"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "read2_1",
+      "title": "Read A2 Words",
+      "description": "Weather, health, things at home. (A2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "typed",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "read2_tianqi",
+          "prompt": "天气",
+          "answer": "tiānqì"
+        },
+        {
+          "id": "read2_shenti",
+          "prompt": "身体",
+          "answer": "shēntǐ"
+        },
+        {
+          "id": "read2_yifu",
+          "prompt": "衣服",
+          "answer": "yīfu"
+        },
+        {
+          "id": "read2_diannao",
+          "prompt": "电脑",
+          "answer": "diànnǎo"
+        },
+        {
+          "id": "read2_shouji",
+          "prompt": "手机",
+          "answer": "shǒujī"
+        },
+        {
+          "id": "read2_feiji",
+          "prompt": "飞机",
+          "answer": "fēijī"
+        },
+        {
+          "id": "read2_kaoshi",
+          "prompt": "考试",
+          "answer": "kǎoshì"
+        },
+        {
+          "id": "read2_yundong",
+          "prompt": "运动",
+          "answer": "yùndòng"
+        }
+      ]
+    },
+    {
+      "id": "read2_2",
+      "title": "Read A2 Phrases",
+      "description": "Grammar you know, from characters alone. (A2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "choice",
+        "typed",
+        "listen_choice"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "read2_wo_qu_guo_zhongguo",
+          "prompt": "我去过中国",
+          "answer": "wǒ qù guo Zhōngguó"
+        },
+        {
+          "id": "read2_ta_bi_wo_gao",
+          "prompt": "他比我高",
+          "answer": "tā bǐ wǒ gāo"
+        },
+        {
+          "id": "read2_wo_ting_bu_dong",
+          "prompt": "我听不懂",
+          "answer": "wǒ tīng bu dǒng"
+        },
+        {
+          "id": "read2_tian_leng_le",
+          "prompt": "天冷了",
+          "answer": "tiān lěng le"
+        },
+        {
+          "id": "read2_wo_youdianr_lei",
+          "prompt": "我有点儿累",
+          "answer": "wǒ yǒudiǎnr lèi"
+        },
+        {
+          "id": "read2_ta_shuo_de_hen_hao",
+          "prompt": "他说得很好",
+          "answer": "tā shuō de hěn hǎo"
+        },
+        {
+          "id": "read2_yue_lai_yue_hao",
+          "prompt": "越来越好",
+          "answer": "yuè lái yuè hǎo"
+        },
+        {
+          "id": "read2_yinwei_xia_yu",
+          "prompt": "因为下雨",
+          "answer": "yīnwèi xià yǔ"
+        }
+      ]
+    }
+  ]
+}

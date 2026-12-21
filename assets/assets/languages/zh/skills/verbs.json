@@ -107,7 +107,9 @@
             "watch",
             "to see",
             "see",
-            "to read"
+            "to read",
+            "look; to watch",
+            "read"
           ],
           "reading": "kàn"
         },
@@ -131,7 +133,9 @@
             "to say",
             "speak",
             "say",
-            "to talk"
+            "to talk",
+            "speak; to say",
+            "talk"
           ],
           "reading": "shuō"
         },
@@ -141,7 +145,8 @@
           "answer": "to read",
           "accept": [
             "read",
-            "to study"
+            "to study",
+            "study"
           ],
           "reading": "dú",
           "hint": "reading aloud, or studying"
@@ -163,7 +168,8 @@
             "to do",
             "to make",
             "do",
-            "make"
+            "make",
+            "do; to make"
           ],
           "reading": "zuò"
         },
@@ -212,7 +218,9 @@
             "want",
             "think",
             "would like",
-            "to miss"
+            "to miss",
+            "want; to think",
+            "miss"
           ],
           "reading": "xiǎng"
         },
@@ -225,7 +233,8 @@
             "will",
             "want",
             "need",
-            "to need"
+            "to need",
+            "want; will"
           ],
           "reading": "yào",
           "hint": "stronger than 想"
@@ -255,7 +264,8 @@
           "accept": [
             "can",
             "to be able to",
-            "will"
+            "will",
+            "be able to"
           ],
           "reading": "huì",
           "hint": "我会说中文: I can speak Chinese"
@@ -266,7 +276,8 @@
           "answer": "can (be able)",
           "accept": [
             "can",
-            "to be able to"
+            "to be able to",
+            "be able to"
           ],
           "reading": "néng"
         },
@@ -278,7 +289,8 @@
             "may",
             "can (allowed)",
             "can",
-            "to be allowed to"
+            "to be allowed to",
+            "be allowed to"
           ],
           "reading": "kěyǐ"
         },
@@ -300,7 +312,8 @@
           "accept": [
             "to work",
             "job",
-            "work"
+            "work",
+            "work; job"
           ],
           "reading": "gōngzuò"
         },
@@ -311,7 +324,9 @@
           "accept": [
             "to live",
             "live",
-            "to stay"
+            "to stay",
+            "live (somewhere)",
+            "stay"
           ],
           "reading": "zhù"
         }
@@ -348,7 +363,8 @@
           "answer": "to get up",
           "accept": [
             "get up",
-            "to get out of bed"
+            "to get out of bed",
+            "get out of bed"
           ],
           "reading": "qǐchuáng"
         },
@@ -359,7 +375,9 @@
           "accept": [
             "open",
             "to turn on",
-            "to drive"
+            "to drive",
+            "turn on",
+            "drive"
           ],
           "reading": "kāi"
         },
@@ -370,7 +388,8 @@
           "accept": [
             "close",
             "shut",
-            "to turn off"
+            "to turn off",
+            "turn off"
           ],
           "reading": "guān"
         },
@@ -381,7 +400,9 @@
           "accept": [
             "sit",
             "to take (a bus)",
-            "to take"
+            "to take",
+            "take (a bus)",
+            "take"
           ],
           "reading": "zuò",
           "hint": "also for riding: 坐火车, take the train"

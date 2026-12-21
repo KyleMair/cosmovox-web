@@ -1,0 +1,505 @@
+{
+  "id": "complements",
+  "name": "Results and Directions",
+  "concept": "听懂, 听不懂, 进来, 把",
+  "description": "A second verb says how an action ended (写完, 找到) or where it went (进来, 出去). 把 and 被 move the object to the front.",
+  "icon": "motion",
+  "color": "#4FB36F",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this sentence mean?",
+    "reverse_choice": "Which sentence says this?",
+    "listen_choice": "Which sentence did you hear?",
+    "speak": "Read the sentence aloud",
+    "word_order": "Put the words in order",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Finisher",
+      "label": "Title: Finisher"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Result Captain",
+      "label": "Title: Result Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Complements",
+      "label": "Title: Master of Complements"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "cpl_1",
+      "title": "Done and Got It",
+      "description": "A second verb says how it ended: 听懂, 写完, 找到. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "cpl_wo_ting_dong_le",
+          "prompt": "我听懂了。",
+          "answer": "I understood.",
+          "reading": "wǒ tīng dǒng le.",
+          "exampleMeaning": "I understood.",
+          "order": "我 听懂 了",
+          "cloze": "我听[懂]了。",
+          "clozeOptions": [
+            "得",
+            "着"
+          ],
+          "clozeMeaning": "I understood."
+        },
+        {
+          "id": "cpl_zuoye_xie_wan_le",
+          "prompt": "作业写完了。",
+          "answer": "The homework is finished.",
+          "reading": "zuòyè xiě wán le.",
+          "exampleMeaning": "The homework is finished.",
+          "order": "作业 写完 了",
+          "cloze": "作业写[完]了。",
+          "clozeOptions": [
+            "得",
+            "着"
+          ],
+          "clozeMeaning": "The homework is finished."
+        },
+        {
+          "id": "cpl_wo_zhao_dao_le_wo_de_shouji",
+          "prompt": "我找到了我的手机。",
+          "answer": "I found my phone.",
+          "reading": "wǒ zhǎo dào le wǒ de shǒujī.",
+          "exampleMeaning": "I found my phone.",
+          "order": "我 找到 了 我的 手机",
+          "cloze": "我找[到]了我的手机。",
+          "clozeOptions": [
+            "得",
+            "很"
+          ],
+          "clozeMeaning": "I found my phone."
+        },
+        {
+          "id": "cpl_ni_kanjian_wo_de_shu_le_ma",
+          "prompt": "你看见我的书了吗？",
+          "answer": "Have you seen my book?",
+          "reading": "nǐ kànjiàn wǒ de shū le ma?",
+          "exampleMeaning": "Have you seen my book?",
+          "order": "你 看见 我的 书 了 吗",
+          "cloze": "你看[见]我的书了吗？",
+          "clozeOptions": [
+            "得",
+            "很"
+          ],
+          "clozeMeaning": "Have you seen my book?"
+        },
+        {
+          "id": "cpl_fan_zuo_hao_le",
+          "prompt": "饭做好了。",
+          "answer": "The food is ready.",
+          "reading": "fàn zuò hǎo le.",
+          "exampleMeaning": "The food is ready.",
+          "order": "饭 做好 了",
+          "cloze": "饭做[好]了。",
+          "clozeOptions": [
+            "得",
+            "很"
+          ],
+          "clozeMeaning": "The food is ready."
+        },
+        {
+          "id": "cpl_wo_mei_ting_qingchu",
+          "prompt": "我没听清楚。",
+          "answer": "I didn't hear it clearly.",
+          "reading": "wǒ méi tīng qīngchu.",
+          "exampleMeaning": "I didn't hear it clearly.",
+          "order": "我 没 听 清楚",
+          "cloze": "我[没]听清楚。",
+          "clozeOptions": [
+            "不",
+            "很"
+          ],
+          "clozeMeaning": "I didn't hear it clearly."
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    },
+    {
+      "id": "cpl_2",
+      "title": "Can and Can’t: 得 and 不",
+      "description": "听得懂: can understand. 听不懂: can’t. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "cpl_ni_ting_de_dong_ma",
+          "prompt": "你听得懂吗？",
+          "answer": "Can you understand?",
+          "reading": "nǐ tīng de dǒng ma?",
+          "exampleMeaning": "Can you understand?",
+          "order": "你 听得懂 吗",
+          "cloze": "你听[得]懂吗？",
+          "clozeOptions": [
+            "的",
+            "了"
+          ],
+          "clozeMeaning": "Can you understand?"
+        },
+        {
+          "id": "cpl_wo_ting_bu_dong",
+          "prompt": "我听不懂。",
+          "answer": "I don't understand.",
+          "reading": "wǒ tīng bu dǒng.",
+          "exampleMeaning": "I don't understand.",
+          "order": "我 听 不 懂",
+          "cloze": "我听[不]懂。",
+          "clozeOptions": [
+            "没",
+            "很"
+          ],
+          "clozeMeaning": "I don't understand."
+        },
+        {
+          "id": "cpl_zi_tai_xiao_le_wo_kan_bu_qin",
+          "prompt": "字太小了，我看不清楚。",
+          "answer": "The writing is too small, I can't read it.",
+          "reading": "zì tài xiǎo le, wǒ kàn bu qīngchu.",
+          "exampleMeaning": "The writing is too small, I can't read it.",
+          "order": "字 太 小 了 我 看不清楚",
+          "cloze": "字太小了，我看[不]清楚。",
+          "clozeOptions": [
+            "没",
+            "很"
+          ],
+          "clozeMeaning": "The writing is too small, I can't read it."
+        },
+        {
+          "id": "cpl_zheme_duo_cai_wo_chi_bu_wan",
+          "prompt": "这么多菜，我吃不完。",
+          "answer": "That's so much food, I can't finish it.",
+          "reading": "zhème duō cài, wǒ chī bu wán.",
+          "exampleMeaning": "That's so much food, I can't finish it.",
+          "order": "这么多 菜 我 吃不完",
+          "cloze": "这么多菜，我吃不[完]。",
+          "clozeOptions": [
+            "很",
+            "的"
+          ],
+          "clozeMeaning": "That's so much food, I can't finish it."
+        },
+        {
+          "id": "cpl_wo_mai_bu_dao_piao",
+          "prompt": "我买不到票。",
+          "answer": "I can't get a ticket.",
+          "reading": "wǒ mǎi bu dào piào.",
+          "exampleMeaning": "I can't get a ticket.",
+          "order": "我 买不到 票",
+          "cloze": "我买不[到]票。",
+          "clozeOptions": [
+            "很",
+            "的"
+          ],
+          "clozeMeaning": "I can't get a ticket."
+        },
+        {
+          "id": "cpl_men_tai_xiao_che_kai_bu_jinq",
+          "prompt": "门太小，车开不进去。",
+          "answer": "The gate is too small, the car can't get in.",
+          "reading": "mén tài xiǎo, chē kāi bu jìnqu.",
+          "exampleMeaning": "The gate is too small, the car can't get in.",
+          "order": "门 太 小 车 开不进去",
+          "cloze": "门太小，车开[不]进去。",
+          "clozeOptions": [
+            "没",
+            "很"
+          ],
+          "clozeMeaning": "The gate is too small, the car can't get in."
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    },
+    {
+      "id": "cpl_3",
+      "title": "Coming and Going: 来 and 去",
+      "description": "来: towards the speaker. 去: away. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "cpl_qing_jinlai",
+          "prompt": "请进来。",
+          "answer": "Please come in.",
+          "reading": "qǐng jìnlai.",
+          "exampleMeaning": "Please come in.",
+          "order": "请 进 来",
+          "cloze": "请进[来]。",
+          "clozeOptions": [
+            "得",
+            "着"
+          ],
+          "clozeMeaning": "Please come in."
+        },
+        {
+          "id": "cpl_ta_hui_jia_qu_le",
+          "prompt": "他回家去了。",
+          "answer": "He's gone home.",
+          "reading": "tā huí jiā qù le.",
+          "exampleMeaning": "He's gone home.",
+          "order": "他 回 家 去 了",
+          "cloze": "他回家[去]了。",
+          "clozeOptions": [
+            "得",
+            "着"
+          ],
+          "clozeMeaning": "He's gone home."
+        },
+        {
+          "id": "cpl_ni_shanglai_ba",
+          "prompt": "你上来吧。",
+          "answer": "Come on up.",
+          "reading": "nǐ shànglai ba.",
+          "exampleMeaning": "Come on up.",
+          "order": "你 上来 吧",
+          "cloze": "你上[来]吧。",
+          "clozeOptions": [
+            "得",
+            "着"
+          ],
+          "clozeMeaning": "Come on up."
+        },
+        {
+          "id": "cpl_ta_cong_lou_shang_zou_xialai",
+          "prompt": "他从楼上走下来了。",
+          "answer": "He came down the stairs.",
+          "reading": "tā cóng lóu shàng zǒu xiàlai le.",
+          "exampleMeaning": "He came down the stairs.",
+          "order": "他 从 楼上 走 下来 了",
+          "cloze": "他[从]楼上走下来了。",
+          "clozeOptions": [
+            "在",
+            "比"
+          ],
+          "clozeMeaning": "He came down the stairs."
+        },
+        {
+          "id": "cpl_wo_ba_shu_dai_lai_le",
+          "prompt": "我把书带来了。",
+          "answer": "I've brought the book.",
+          "reading": "wǒ bǎ shū dài lai le.",
+          "exampleMeaning": "I've brought the book.",
+          "order": "我 把 书 带 来 了",
+          "cloze": "我把书带[来]了。",
+          "clozeOptions": [
+            "得",
+            "着"
+          ],
+          "clozeMeaning": "I've brought the book."
+        },
+        {
+          "id": "cpl_qing_ba_shouji_na_chulai",
+          "prompt": "请把手机拿出来。",
+          "answer": "Please take out your phone.",
+          "reading": "qǐng bǎ shǒujī ná chūlai.",
+          "exampleMeaning": "Please take out your phone.",
+          "order": "请 把 手机 拿 出来",
+          "cloze": "请把手机拿[出来]。",
+          "clozeOptions": [
+            "得",
+            "着"
+          ],
+          "clozeMeaning": "Please take out your phone."
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    },
+    {
+      "id": "cpl_4",
+      "title": "把 and 被",
+      "description": "把 puts the object first; 被 says who did it to it. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "cpl_wo_ba_zuoye_xie_wan_le",
+          "prompt": "我把作业写完了。",
+          "answer": "I've finished my homework.",
+          "reading": "wǒ bǎ zuòyè xiě wán le.",
+          "exampleMeaning": "I've finished my homework.",
+          "order": "我 把 作业 写完 了",
+          "cloze": "我[把]作业写完了。",
+          "clozeOptions": [
+            "被",
+            "比"
+          ],
+          "clozeMeaning": "I've finished my homework."
+        },
+        {
+          "id": "cpl_qing_ba_men_guan_shang",
+          "prompt": "请把门关上。",
+          "answer": "Please shut the door.",
+          "reading": "qǐng bǎ mén guān shang.",
+          "exampleMeaning": "Please shut the door.",
+          "order": "请 把 门 关上",
+          "cloze": "请[把]门关上。",
+          "clozeOptions": [
+            "被",
+            "比"
+          ],
+          "clozeMeaning": "Please shut the door."
+        },
+        {
+          "id": "cpl_ta_ba_wo_de_dangao_chi_le",
+          "prompt": "他把我的蛋糕吃了。",
+          "answer": "He ate my cake.",
+          "reading": "tā bǎ wǒ de dàngāo chī le.",
+          "exampleMeaning": "He ate my cake.",
+          "order": "他 把 我的 蛋糕 吃 了",
+          "cloze": "他[把]我的蛋糕吃了。",
+          "clozeOptions": [
+            "被",
+            "比"
+          ],
+          "clozeMeaning": "He ate my cake."
+        },
+        {
+          "id": "cpl_wo_de_dangao_bei_ta_chi_le",
+          "prompt": "我的蛋糕被他吃了。",
+          "answer": "My cake was eaten by him.",
+          "reading": "wǒ de dàngāo bèi tā chī le.",
+          "exampleMeaning": "My cake was eaten by him.",
+          "order": "我的 蛋糕 被 他 吃 了",
+          "cloze": "我的蛋糕[被]他吃了。",
+          "clozeOptions": [
+            "把",
+            "比"
+          ],
+          "clozeMeaning": "My cake was eaten by him."
+        },
+        {
+          "id": "cpl_wo_de_zixingche_bei_tou_le",
+          "prompt": "我的自行车被偷了。",
+          "answer": "My bike was stolen.",
+          "reading": "wǒ de zìxíngchē bèi tōu le.",
+          "exampleMeaning": "My bike was stolen.",
+          "order": "我的 自行车 被 偷 了",
+          "cloze": "我的自行车[被]偷了。",
+          "clozeOptions": [
+            "把",
+            "比"
+          ],
+          "clozeMeaning": "My bike was stolen."
+        },
+        {
+          "id": "cpl_ni_ba_qian_fang_zai_nar_le",
+          "prompt": "你把钱放在哪儿了？",
+          "answer": "Where did you put the money?",
+          "reading": "nǐ bǎ qián fàng zài nǎr le?",
+          "exampleMeaning": "Where did you put the money?",
+          "order": "你 把 钱 放在 哪儿 了",
+          "cloze": "你把钱放[在]哪儿了？",
+          "clozeOptions": [
+            "得",
+            "着"
+          ],
+          "clozeMeaning": "Where did you put the money?"
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    }
+  ]
+}

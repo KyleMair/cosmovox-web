@@ -1,0 +1,505 @@
+{
+  "id": "compare",
+  "name": "Comparing",
+  "concept": "比, 一样, 得",
+  "description": "A 比 B 高: A is taller than B. 得 after a verb says how well: 说得很好.",
+  "icon": "cases",
+  "color": "#9B7FE0",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this sentence mean?",
+    "reverse_choice": "Which sentence says this?",
+    "listen_choice": "Which sentence did you hear?",
+    "speak": "Read the sentence aloud",
+    "word_order": "Put the words in order",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Judge",
+      "label": "Title: Judge"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Measure Captain",
+      "label": "Title: Measure Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Comparisons",
+      "label": "Title: Master of Comparisons"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "cmp_1",
+      "title": "Taller Than: 比",
+      "description": "A 比 B + adjective. Never 很 after 比. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "cmp_ta_bi_wo_gao",
+          "prompt": "他比我高。",
+          "answer": "He's taller than me.",
+          "reading": "tā bǐ wǒ gāo.",
+          "exampleMeaning": "He's taller than me.",
+          "order": "他 比 我 高",
+          "cloze": "他[比]我高。",
+          "clozeOptions": [
+            "很",
+            "是"
+          ],
+          "clozeMeaning": "He's taller than me."
+        },
+        {
+          "id": "cmp_jintian_bi_zuotian_leng",
+          "prompt": "今天比昨天冷。",
+          "answer": "Today is colder than yesterday.",
+          "reading": "jīntiān bǐ zuótiān lěng.",
+          "exampleMeaning": "Today is colder than yesterday.",
+          "order": "今天 比 昨天 冷",
+          "cloze": "今天[比]昨天冷。",
+          "clozeOptions": [
+            "很",
+            "跟"
+          ],
+          "clozeMeaning": "Today is colder than yesterday."
+        },
+        {
+          "id": "cmp_wo_jiejie_bi_wo_da_san_sui",
+          "prompt": "我姐姐比我大三岁。",
+          "answer": "My sister is three years older than me.",
+          "reading": "wǒ jiějie bǐ wǒ dà sān suì.",
+          "exampleMeaning": "My sister is three years older than me.",
+          "order": "我 姐姐 比 我 大 三岁",
+          "cloze": "我姐姐比我大三[岁]。",
+          "clozeOptions": [
+            "年",
+            "个"
+          ],
+          "clozeMeaning": "My sister is three years older than me."
+        },
+        {
+          "id": "cmp_zhege_bi_nage_pianyi_yidian",
+          "prompt": "这个比那个便宜一点。",
+          "answer": "This one is a bit cheaper than that one.",
+          "reading": "zhège bǐ nàge piányi yìdiǎn.",
+          "exampleMeaning": "This one is a bit cheaper than that one.",
+          "order": "这个 比 那个 便宜 一点",
+          "cloze": "这个比那个便宜[一点]。",
+          "clozeOptions": [
+            "很",
+            "非常"
+          ],
+          "clozeMeaning": "This one is a bit cheaper than that one."
+        },
+        {
+          "id": "cmp_zuo_ditie_bi_zuo_chuzuche_ku",
+          "prompt": "坐地铁比坐出租车快。",
+          "answer": "The metro is faster than a taxi.",
+          "reading": "zuò dìtiě bǐ zuò chūzūchē kuài.",
+          "exampleMeaning": "The metro is faster than a taxi.",
+          "order": "坐 地铁 比 坐 出租车 快",
+          "cloze": "坐地铁[比]坐出租车快。",
+          "clozeOptions": [
+            "很",
+            "是"
+          ],
+          "clozeMeaning": "The metro is faster than a taxi."
+        },
+        {
+          "id": "cmp_ta_bi_wo_geng_mang",
+          "prompt": "他比我更忙。",
+          "answer": "He's even busier than me.",
+          "reading": "tā bǐ wǒ gèng máng.",
+          "exampleMeaning": "He's even busier than me.",
+          "order": "他 比 我 更 忙",
+          "cloze": "他比我[更]忙。",
+          "clozeOptions": [
+            "很",
+            "太"
+          ],
+          "clozeMeaning": "He's even busier than me."
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    },
+    {
+      "id": "cmp_2",
+      "title": "Not As, The Same, The Most",
+      "description": "没有…, 跟…一样, 最. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "cmp_wo_meiyou_ta_gao",
+          "prompt": "我没有他高。",
+          "answer": "I'm not as tall as him.",
+          "reading": "wǒ méiyǒu tā gāo.",
+          "exampleMeaning": "I'm not as tall as him.",
+          "order": "我 没有 他 高",
+          "cloze": "我[没有]他高。",
+          "clozeOptions": [
+            "不",
+            "很"
+          ],
+          "clozeMeaning": "I'm not as tall as him."
+        },
+        {
+          "id": "cmp_beijing_meiyou_shanghai_re",
+          "prompt": "北京没有上海热。",
+          "answer": "Beijing isn't as hot as Shanghai.",
+          "reading": "Běijīng méiyǒu Shànghǎi rè.",
+          "exampleMeaning": "Beijing isn't as hot as Shanghai.",
+          "order": "北京 没有 上海 热",
+          "cloze": "北京[没有]上海热。",
+          "clozeOptions": [
+            "不",
+            "很"
+          ],
+          "clozeMeaning": "Beijing isn't as hot as Shanghai."
+        },
+        {
+          "id": "cmp_wo_gen_ni_yiyang_gao",
+          "prompt": "我跟你一样高。",
+          "answer": "I'm as tall as you.",
+          "reading": "wǒ gēn nǐ yíyàng gāo.",
+          "exampleMeaning": "I'm as tall as you.",
+          "order": "我 跟 你 一样 高",
+          "cloze": "我跟你[一样]高。",
+          "clozeOptions": [
+            "很",
+            "比"
+          ],
+          "clozeMeaning": "I'm as tall as you."
+        },
+        {
+          "id": "cmp_zhe_liang_ben_shu_yiyang",
+          "prompt": "这两本书一样。",
+          "answer": "These two books are the same.",
+          "reading": "zhè liǎng běn shū yíyàng.",
+          "exampleMeaning": "These two books are the same.",
+          "order": "这 两本 书 一样",
+          "cloze": "这两本书[一样]。",
+          "clozeOptions": [
+            "很",
+            "比"
+          ],
+          "clozeMeaning": "These two books are the same."
+        },
+        {
+          "id": "cmp_ta_de_zhongwen_gen_wo_de_bu_",
+          "prompt": "他的中文跟我的不一样。",
+          "answer": "His Chinese is different from mine.",
+          "reading": "tā de Zhōngwén gēn wǒ de bù yíyàng.",
+          "exampleMeaning": "His Chinese is different from mine.",
+          "order": "他的 中文 跟 我的 不 一样",
+          "cloze": "他的中文[跟]我的不一样。",
+          "clozeOptions": [
+            "比",
+            "很"
+          ],
+          "clozeMeaning": "His Chinese is different from mine."
+        },
+        {
+          "id": "cmp_ta_zui_piaoliang",
+          "prompt": "她最漂亮。",
+          "answer": "She's the prettiest.",
+          "reading": "tā zuì piàoliang.",
+          "exampleMeaning": "She's the prettiest.",
+          "order": "她 最 漂亮",
+          "cloze": "她[最]漂亮。",
+          "clozeOptions": [
+            "比",
+            "的"
+          ],
+          "clozeMeaning": "She's the prettiest."
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    },
+    {
+      "id": "cmp_3",
+      "title": "How Well: 得",
+      "description": "Verb + 得 + how well: 说得很好. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "cmp_ta_shuo_de_hen_hao",
+          "prompt": "他说得很好。",
+          "answer": "He speaks well.",
+          "reading": "tā shuō de hěn hǎo.",
+          "exampleMeaning": "He speaks well.",
+          "order": "他 说得 很 好",
+          "cloze": "他说[得]很好。",
+          "clozeOptions": [
+            "的",
+            "地"
+          ],
+          "clozeMeaning": "He speaks well."
+        },
+        {
+          "id": "cmp_ni_pao_de_hen_kuai",
+          "prompt": "你跑得很快。",
+          "answer": "You run fast.",
+          "reading": "nǐ pǎo de hěn kuài.",
+          "exampleMeaning": "You run fast.",
+          "order": "你 跑得 很 快",
+          "cloze": "你跑[得]很快。",
+          "clozeOptions": [
+            "的",
+            "了"
+          ],
+          "clozeMeaning": "You run fast."
+        },
+        {
+          "id": "cmp_wo_xie_de_bu_hao",
+          "prompt": "我写得不好。",
+          "answer": "I don't write well.",
+          "reading": "wǒ xiě de bù hǎo.",
+          "exampleMeaning": "I don't write well.",
+          "order": "我 写得 不 好",
+          "cloze": "我写得[不]好。",
+          "clozeOptions": [
+            "没",
+            "是"
+          ],
+          "clozeMeaning": "I don't write well."
+        },
+        {
+          "id": "cmp_ta_zhongwen_shuo_de_hen_liul",
+          "prompt": "他中文说得很流利。",
+          "answer": "He speaks Chinese fluently.",
+          "reading": "tā Zhōngwén shuō de hěn liúlì.",
+          "exampleMeaning": "He speaks Chinese fluently.",
+          "order": "他 中文 说得 很 流利",
+          "cloze": "他中文说[得]很流利。",
+          "clozeOptions": [
+            "的",
+            "了"
+          ],
+          "clozeMeaning": "He speaks Chinese fluently."
+        },
+        {
+          "id": "cmp_ni_jintian_lai_de_hen_zao",
+          "prompt": "你今天来得很早。",
+          "answer": "You're early today.",
+          "reading": "nǐ jīntiān lái de hěn zǎo.",
+          "exampleMeaning": "You're early today.",
+          "order": "你 今天 来得 很 早",
+          "cloze": "你今天来[得]很早。",
+          "clozeOptions": [
+            "的",
+            "着"
+          ],
+          "clozeMeaning": "You're early today."
+        },
+        {
+          "id": "cmp_ta_changge_chang_de_tai_hao_",
+          "prompt": "她唱歌唱得太好了。",
+          "answer": "She sings so well.",
+          "reading": "tā chànggē chàng de tài hǎo le.",
+          "exampleMeaning": "She sings so well.",
+          "order": "她 唱歌 唱得 太 好 了",
+          "cloze": "她唱歌唱得[太]好了。",
+          "clozeOptions": [
+            "比",
+            "是"
+          ],
+          "clozeMeaning": "She sings so well."
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    },
+    {
+      "id": "cmp_4",
+      "title": "Too, Very, A Bit",
+      "description": "太…了, 非常, 有点儿, 越来越. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "cmp_zhege_cai_tai_la_le",
+          "prompt": "这个菜太辣了。",
+          "answer": "This dish is too spicy.",
+          "reading": "zhège cài tài là le.",
+          "exampleMeaning": "This dish is too spicy.",
+          "order": "这个 菜 太 辣 了",
+          "cloze": "这个菜[太]辣了。",
+          "clozeOptions": [
+            "比",
+            "是"
+          ],
+          "clozeMeaning": "This dish is too spicy."
+        },
+        {
+          "id": "cmp_jintian_feichang_re",
+          "prompt": "今天非常热。",
+          "answer": "It's very hot today.",
+          "reading": "jīntiān fēicháng rè.",
+          "exampleMeaning": "It's very hot today.",
+          "order": "今天 非常 热",
+          "cloze": "今天[非常]热。",
+          "clozeOptions": [
+            "比",
+            "是"
+          ],
+          "clozeMeaning": "It's very hot today."
+        },
+        {
+          "id": "cmp_wo_youdianr_lei",
+          "prompt": "我有点儿累。",
+          "answer": "I'm a bit tired.",
+          "reading": "wǒ yǒudiǎnr lèi.",
+          "exampleMeaning": "I'm a bit tired.",
+          "order": "我 有点儿 累",
+          "cloze": "我[有点儿]累。",
+          "clozeOptions": [
+            "一点儿",
+            "比"
+          ],
+          "clozeMeaning": "I'm a bit tired."
+        },
+        {
+          "id": "cmp_tianqi_yue_lai_yue_leng_le",
+          "prompt": "天气越来越冷了。",
+          "answer": "It's getting colder and colder.",
+          "reading": "tiānqì yuè lái yuè lěng le.",
+          "exampleMeaning": "It's getting colder and colder.",
+          "order": "天气 越来越 冷 了",
+          "cloze": "天气[越来越]冷了。",
+          "clozeOptions": [
+            "比",
+            "是"
+          ],
+          "clozeMeaning": "It's getting colder and colder."
+        },
+        {
+          "id": "cmp_ta_de_zhongwen_yue_lai_yue_h",
+          "prompt": "他的中文越来越好。",
+          "answer": "His Chinese keeps getting better.",
+          "reading": "tā de Zhōngwén yuè lái yuè hǎo.",
+          "exampleMeaning": "His Chinese keeps getting better.",
+          "order": "他的 中文 越来越 好",
+          "cloze": "他的中文[越来越]好。",
+          "clozeOptions": [
+            "比",
+            "是"
+          ],
+          "clozeMeaning": "His Chinese keeps getting better."
+        },
+        {
+          "id": "cmp_zhe_jian_yifu_youdianr_gui",
+          "prompt": "这件衣服有点儿贵。",
+          "answer": "This top is a bit expensive.",
+          "reading": "zhè jiàn yīfu yǒudiǎnr guì.",
+          "exampleMeaning": "This top is a bit expensive.",
+          "order": "这 件 衣服 有点儿 贵",
+          "cloze": "这件衣服[有点儿]贵。",
+          "clozeOptions": [
+            "一点儿",
+            "比"
+          ],
+          "clozeMeaning": "This top is a bit expensive."
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    }
+  ]
+}

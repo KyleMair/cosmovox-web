@@ -1,0 +1,396 @@
+{
+  "id": "connectors",
+  "name": "Linking Ideas",
+  "concept": "Because, although, if, or",
+  "description": "Linking words come in pairs: 因为…所以, 虽然…但是, 如果…就. In questions, \"or\" is 还是.",
+  "icon": "speech",
+  "color": "#E05F9F",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this sentence mean?",
+    "reverse_choice": "Which sentence says this?",
+    "listen_choice": "Which sentence did you hear?",
+    "speak": "Read the sentence aloud",
+    "word_order": "Put the words in order",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Weaver",
+      "label": "Title: Weaver"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Link Captain",
+      "label": "Title: Link Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Connectors",
+      "label": "Title: Master of Connectors"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "con_1",
+      "title": "Because and But",
+      "description": "因为…所以, 虽然…但是, 可是. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "con_yinwei_xia_yu_suoyi_wo_mei_q",
+          "prompt": "因为下雨，所以我没去。",
+          "answer": "Because it rained, I didn't go.",
+          "reading": "yīnwèi xià yǔ, suǒyǐ wǒ méi qù.",
+          "exampleMeaning": "Because it rained, I didn't go.",
+          "order": "因为 下雨 所以 我 没 去",
+          "cloze": "因为下雨，[所以]我没去。",
+          "clozeOptions": [
+            "但是",
+            "虽然"
+          ],
+          "clozeMeaning": "Because it rained, I didn't go."
+        },
+        {
+          "id": "con_suiran_hen_lei_danshi_wo_hen",
+          "prompt": "虽然很累，但是我很高兴。",
+          "answer": "I'm tired, but I'm happy.",
+          "reading": "suīrán hěn lèi, dànshì wǒ hěn gāoxìng.",
+          "exampleMeaning": "I'm tired, but I'm happy.",
+          "order": "虽然 很 累 但是 我 很 高兴",
+          "cloze": "虽然很累，[但是]我很高兴。",
+          "clozeOptions": [
+            "所以",
+            "因为"
+          ],
+          "clozeMeaning": "I'm tired, but I'm happy."
+        },
+        {
+          "id": "con_wo_xiang_qu_keshi_meiyou_shi",
+          "prompt": "我想去，可是没有时间。",
+          "answer": "I'd like to go, but I don't have time.",
+          "reading": "wǒ xiǎng qù, kěshì méiyǒu shíjiān.",
+          "exampleMeaning": "I'd like to go, but I don't have time.",
+          "order": "我 想 去 可是 没有 时间",
+          "cloze": "我想去，[可是]没有时间。",
+          "clozeOptions": [
+            "所以",
+            "因为"
+          ],
+          "clozeMeaning": "I'd like to go, but I don't have time."
+        },
+        {
+          "id": "con_ta_mei_lai_yinwei_ta_bing_le",
+          "prompt": "他没来，因为他病了。",
+          "answer": "He didn't come because he was ill.",
+          "reading": "tā méi lái, yīnwèi tā bìng le.",
+          "exampleMeaning": "He didn't come because he was ill.",
+          "order": "他 没 来 因为 他 病了",
+          "cloze": "他没来，[因为]他病了。",
+          "clozeOptions": [
+            "所以",
+            "但是"
+          ],
+          "clozeMeaning": "He didn't come because he was ill."
+        },
+        {
+          "id": "con_suiran_zhongwen_hen_nan_dans",
+          "prompt": "虽然中文很难，但是很有意思。",
+          "answer": "Chinese is hard, but it is interesting.",
+          "reading": "suīrán Zhōngwén hěn nán, dànshì hěn yǒu yìsi.",
+          "exampleMeaning": "Chinese is hard, but it is interesting.",
+          "order": "虽然 中文 很 难 但是 很 有意思",
+          "cloze": "[虽然]中文很难，但是很有意思。",
+          "clozeOptions": [
+            "因为",
+            "所以"
+          ],
+          "clozeMeaning": "Chinese is hard, but it is interesting."
+        },
+        {
+          "id": "con_wo_hen_e_suoyi_xian_chi_fan",
+          "prompt": "我很饿，所以先吃饭。",
+          "answer": "I'm hungry, so I'll eat first.",
+          "reading": "wǒ hěn è, suǒyǐ xiān chī fàn.",
+          "exampleMeaning": "I'm hungry, so I'll eat first.",
+          "order": "我 很 饿 所以 先 吃饭",
+          "cloze": "我很饿，[所以]先吃饭。",
+          "clozeOptions": [
+            "但是",
+            "虽然"
+          ],
+          "clozeMeaning": "I'm hungry, so I'll eat first."
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    },
+    {
+      "id": "con_2",
+      "title": "If, Then, As Soon As",
+      "description": "如果…就, 先…然后, 一…就, 只要…就. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "con_ruguo_mingtian_xia_yu_wo_jiu",
+          "prompt": "如果明天下雨，我就不去了。",
+          "answer": "If it rains tomorrow, I won't go.",
+          "reading": "rúguǒ míngtiān xià yǔ, wǒ jiù bú qù le.",
+          "exampleMeaning": "If it rains tomorrow, I won't go.",
+          "order": "如果 明天 下雨 我 就 不去了",
+          "cloze": "[如果]明天下雨，我就不去了。",
+          "clozeOptions": [
+            "因为",
+            "虽然"
+          ],
+          "clozeMeaning": "If it rains tomorrow, I won't go."
+        },
+        {
+          "id": "con_ni_you_wenti_jiu_wen_wo",
+          "prompt": "你有问题就问我。",
+          "answer": "If you have a question, just ask me.",
+          "reading": "nǐ yǒu wèntí jiù wèn wǒ.",
+          "exampleMeaning": "If you have a question, just ask me.",
+          "order": "你 有 问题 就 问 我",
+          "cloze": "你有问题[就]问我。",
+          "clozeOptions": [
+            "很",
+            "是"
+          ],
+          "clozeMeaning": "If you have a question, just ask me."
+        },
+        {
+          "id": "con_yaoshi_ni_lei_le_jiu_xiuxi_y",
+          "prompt": "要是你累了，就休息一下。",
+          "answer": "If you're tired, have a rest.",
+          "reading": "yàoshi nǐ lèi le, jiù xiūxi yíxià.",
+          "exampleMeaning": "If you're tired, have a rest.",
+          "order": "要是 你 累了 就 休息 一下",
+          "cloze": "要是你累了，[就]休息一下。",
+          "clozeOptions": [
+            "但是",
+            "所以"
+          ],
+          "clozeMeaning": "If you're tired, have a rest."
+        },
+        {
+          "id": "con_xian_xi_shou_ranhou_chi_fan",
+          "prompt": "先洗手，然后吃饭。",
+          "answer": "Wash your hands first, then eat.",
+          "reading": "xiān xǐ shǒu, ránhòu chī fàn.",
+          "exampleMeaning": "Wash your hands first, then eat.",
+          "order": "先 洗手 然后 吃饭",
+          "cloze": "先洗手，[然后]吃饭。",
+          "clozeOptions": [
+            "但是",
+            "因为"
+          ],
+          "clozeMeaning": "Wash your hands first, then eat."
+        },
+        {
+          "id": "con_wo_yi_xiaban_jiu_hui_jia",
+          "prompt": "我一下班就回家。",
+          "answer": "I go home as soon as I finish work.",
+          "reading": "wǒ yí xiàbān jiù huí jiā.",
+          "exampleMeaning": "I go home as soon as I finish work.",
+          "order": "我 一 下班 就 回家",
+          "cloze": "我一下班[就]回家。",
+          "clozeOptions": [
+            "很",
+            "但是"
+          ],
+          "clozeMeaning": "I go home as soon as I finish work."
+        },
+        {
+          "id": "con_zhiyao_nuli_jiu_neng_xue_hao",
+          "prompt": "只要努力，就能学好。",
+          "answer": "As long as you work hard, you can learn it well.",
+          "reading": "zhǐyào nǔlì, jiù néng xué hǎo.",
+          "exampleMeaning": "As long as you work hard, you can learn it well.",
+          "order": "只要 努力 就 能 学好",
+          "cloze": "[只要]努力，就能学好。",
+          "clozeOptions": [
+            "虽然",
+            "但是"
+          ],
+          "clozeMeaning": "As long as you work hard, you can learn it well."
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    },
+    {
+      "id": "con_3",
+      "title": "Or, And, While",
+      "description": "还是 in questions, 或者 in statements; 一边…一边, 不但…而且. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "con_ni_he_cha_haishi_he_kafei",
+          "prompt": "你喝茶还是喝咖啡？",
+          "answer": "Would you like tea or coffee?",
+          "reading": "nǐ hē chá háishi hē kāfēi?",
+          "exampleMeaning": "Would you like tea or coffee?",
+          "order": "你 喝 茶 还是 喝 咖啡",
+          "cloze": "你喝茶[还是]喝咖啡？",
+          "clozeOptions": [
+            "或者",
+            "和"
+          ],
+          "clozeMeaning": "Would you like tea or coffee?"
+        },
+        {
+          "id": "con_women_xingqiliu_huozhe_xingq",
+          "prompt": "我们星期六或者星期天去。",
+          "answer": "We'll go on Saturday or Sunday.",
+          "reading": "wǒmen xīngqīliù huòzhě xīngqītiān qù.",
+          "exampleMeaning": "We'll go on Saturday or Sunday.",
+          "order": "我们 星期六 或者 星期天 去",
+          "cloze": "我们星期六[或者]星期天去。",
+          "clozeOptions": [
+            "还是",
+            "但是"
+          ],
+          "clozeMeaning": "We'll go on Saturday or Sunday."
+        },
+        {
+          "id": "con_ta_yibian_chi_fan_yibian_kan",
+          "prompt": "他一边吃饭一边看电视。",
+          "answer": "He watches TV while he eats.",
+          "reading": "tā yìbiān chī fàn yìbiān kàn diànshì.",
+          "exampleMeaning": "He watches TV while he eats.",
+          "order": "他 一边 吃饭 一边 看 电视",
+          "cloze": "他一边吃饭[一边]看电视。",
+          "clozeOptions": [
+            "还是",
+            "就"
+          ],
+          "clozeMeaning": "He watches TV while he eats."
+        },
+        {
+          "id": "con_ta_budan_hui_shuo_zhongwen_e",
+          "prompt": "她不但会说中文，而且会说日语。",
+          "answer": "She speaks not only Chinese but also Japanese.",
+          "reading": "tā búdàn huì shuō Zhōngwén, érqiě huì shuō Rìyǔ.",
+          "exampleMeaning": "She speaks not only Chinese but also Japanese.",
+          "order": "她 不但 会说 中文 而且 会说 日语",
+          "cloze": "她不但会说中文，[而且]会说日语。",
+          "clozeOptions": [
+            "所以",
+            "因为"
+          ],
+          "clozeMeaning": "She speaks not only Chinese but also Japanese."
+        },
+        {
+          "id": "con_wo_he_pengyou_yiqi_qu",
+          "prompt": "我和朋友一起去。",
+          "answer": "I'm going with a friend.",
+          "reading": "wǒ hé péngyou yìqǐ qù.",
+          "exampleMeaning": "I'm going with a friend.",
+          "order": "我 和 朋友 一起 去",
+          "cloze": "我和朋友[一起]去。",
+          "clozeOptions": [
+            "一边",
+            "还是"
+          ],
+          "clozeMeaning": "I'm going with a friend."
+        },
+        {
+          "id": "con_women_dou_shi_xuesheng",
+          "prompt": "我们都是学生。",
+          "answer": "We're all students.",
+          "reading": "wǒmen dōu shì xuésheng.",
+          "exampleMeaning": "We're all students.",
+          "order": "我们 都 是 学生",
+          "cloze": "我们[都]是学生。",
+          "clozeOptions": [
+            "和",
+            "还是"
+          ],
+          "clozeMeaning": "We're all students."
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    }
+  ]
+}

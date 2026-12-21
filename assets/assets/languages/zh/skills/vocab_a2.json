@@ -1,0 +1,962 @@
+{
+  "id": "vocab_a2",
+  "name": "Everyday Words",
+  "concept": "Daily life at A2",
+  "description": "Time, health, clothes, weather, transport, home, work and free time.",
+  "icon": "book",
+  "color": "#4FB3E0",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which one means this?",
+    "listen_choice": "Which did you hear?",
+    "typed": "Type the meaning in English",
+    "speak": "Read this aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Local",
+      "label": "Title: Local"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Daily Captain",
+      "label": "Title: Daily Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Life",
+      "label": "Title: Master of Life"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a2w_1",
+      "title": "Time and Routine",
+      "description": "Hours, before and after, often, sometimes. (A2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "a2w_xiaoshi",
+          "prompt": "小时",
+          "answer": "hour",
+          "accept": [
+            "hours"
+          ],
+          "reading": "xiǎoshí",
+          "hint": "for how long: 两个小时, two hours"
+        },
+        {
+          "id": "a2w_fenzhong",
+          "prompt": "分钟",
+          "answer": "minutes (how long)",
+          "accept": [
+            "minutes",
+            "minute"
+          ],
+          "reading": "fēnzhōng",
+          "hint": "十分钟: ten minutes"
+        },
+        {
+          "id": "a2w_ke",
+          "prompt": "刻",
+          "answer": "quarter of an hour",
+          "accept": [
+            "quarter"
+          ],
+          "reading": "kè",
+          "hint": "三点一刻: quarter past three"
+        },
+        {
+          "id": "a2w_yiqian",
+          "prompt": "以前",
+          "answer": "before",
+          "accept": [
+            "ago",
+            "in the past"
+          ],
+          "reading": "yǐqián"
+        },
+        {
+          "id": "a2w_yihou",
+          "prompt": "以后",
+          "answer": "after; later",
+          "accept": [
+            "after",
+            "later",
+            "afterwards",
+            "in the future"
+          ],
+          "reading": "yǐhòu"
+        },
+        {
+          "id": "a2w_jingchang",
+          "prompt": "经常",
+          "answer": "often",
+          "accept": [
+            "frequently"
+          ],
+          "reading": "jīngcháng"
+        },
+        {
+          "id": "a2w_you_shihou",
+          "prompt": "有时候",
+          "answer": "sometimes",
+          "reading": "yǒu shíhou"
+        },
+        {
+          "id": "a2w_mashang",
+          "prompt": "马上",
+          "answer": "right away",
+          "accept": [
+            "at once",
+            "immediately"
+          ],
+          "reading": "mǎshàng",
+          "hint": "literally \"on horseback\""
+        },
+        {
+          "id": "a2w_gangcai",
+          "prompt": "刚才",
+          "answer": "just now",
+          "accept": [
+            "a moment ago"
+          ],
+          "reading": "gāngcái"
+        },
+        {
+          "id": "a2w_yihuir",
+          "prompt": "一会儿",
+          "answer": "a moment",
+          "accept": [
+            "a little while",
+            "a while"
+          ],
+          "reading": "yíhuìr"
+        }
+      ]
+    },
+    {
+      "id": "a2w_2",
+      "title": "Body and Health",
+      "description": "Head, hands, ill, medicine. (A2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "a2w_shenti",
+          "prompt": "身体",
+          "answer": "body; health",
+          "accept": [
+            "body",
+            "health"
+          ],
+          "reading": "shēntǐ",
+          "hint": "身体好: in good health"
+        },
+        {
+          "id": "a2w_tou",
+          "prompt": "头",
+          "answer": "head",
+          "reading": "tóu"
+        },
+        {
+          "id": "a2w_yanjing",
+          "prompt": "眼睛",
+          "answer": "eye",
+          "accept": [
+            "eyes"
+          ],
+          "reading": "yǎnjing"
+        },
+        {
+          "id": "a2w_shou",
+          "prompt": "手",
+          "answer": "hand",
+          "accept": [
+            "hands"
+          ],
+          "reading": "shǒu"
+        },
+        {
+          "id": "a2w_jiao",
+          "prompt": "脚",
+          "answer": "foot",
+          "accept": [
+            "feet"
+          ],
+          "reading": "jiǎo"
+        },
+        {
+          "id": "a2w_shengbing",
+          "prompt": "生病",
+          "answer": "to get ill",
+          "accept": [
+            "get ill",
+            "to be ill",
+            "to get sick",
+            "get sick",
+            "be ill"
+          ],
+          "reading": "shēngbìng"
+        },
+        {
+          "id": "a2w_teng",
+          "prompt": "疼",
+          "answer": "to hurt",
+          "accept": [
+            "hurt",
+            "sore",
+            "painful",
+            "to ache",
+            "ache"
+          ],
+          "reading": "téng",
+          "hint": "我头疼: my head hurts"
+        },
+        {
+          "id": "a2w_yao",
+          "prompt": "药",
+          "answer": "medicine",
+          "accept": [
+            "medication",
+            "drug"
+          ],
+          "reading": "yào",
+          "hint": "吃药: take medicine, literally \"eat medicine\""
+        },
+        {
+          "id": "a2w_ganmao",
+          "prompt": "感冒",
+          "answer": "a cold",
+          "accept": [
+            "cold",
+            "to catch a cold",
+            "flu",
+            "catch a cold"
+          ],
+          "reading": "gǎnmào"
+        },
+        {
+          "id": "a2w_xiuxi",
+          "prompt": "休息",
+          "answer": "to rest",
+          "accept": [
+            "rest",
+            "to take a break",
+            "take a break"
+          ],
+          "reading": "xiūxi"
+        }
+      ]
+    },
+    {
+      "id": "a2w_3",
+      "title": "Clothes and Colours",
+      "description": "Wear, trousers, red, blue. (A2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "a2w_yifu",
+          "prompt": "衣服",
+          "answer": "clothes",
+          "accept": [
+            "clothing"
+          ],
+          "reading": "yīfu"
+        },
+        {
+          "id": "a2w_kuzi",
+          "prompt": "裤子",
+          "answer": "trousers",
+          "accept": [
+            "pants"
+          ],
+          "reading": "kùzi"
+        },
+        {
+          "id": "a2w_xie",
+          "prompt": "鞋",
+          "answer": "shoes",
+          "accept": [
+            "shoe"
+          ],
+          "reading": "xié"
+        },
+        {
+          "id": "a2w_maozi",
+          "prompt": "帽子",
+          "answer": "hat",
+          "accept": [
+            "cap"
+          ],
+          "reading": "màozi"
+        },
+        {
+          "id": "a2w_chuan",
+          "prompt": "穿",
+          "answer": "to wear",
+          "accept": [
+            "wear",
+            "to put on",
+            "put on"
+          ],
+          "reading": "chuān",
+          "hint": "clothes and shoes; hats use 戴 dài"
+        },
+        {
+          "id": "a2w_yanse",
+          "prompt": "颜色",
+          "answer": "colour",
+          "accept": [
+            "color"
+          ],
+          "reading": "yánsè"
+        },
+        {
+          "id": "a2w_hongse",
+          "prompt": "红色",
+          "answer": "red",
+          "reading": "hóngsè",
+          "hint": "the lucky colour"
+        },
+        {
+          "id": "a2w_baise",
+          "prompt": "白色",
+          "answer": "white",
+          "reading": "báisè"
+        },
+        {
+          "id": "a2w_heise",
+          "prompt": "黑色",
+          "answer": "black",
+          "reading": "hēisè"
+        },
+        {
+          "id": "a2w_lanse",
+          "prompt": "蓝色",
+          "answer": "blue",
+          "reading": "lánsè"
+        }
+      ]
+    },
+    {
+      "id": "a2w_4",
+      "title": "Weather and Seasons",
+      "description": "Rain, snow, sunny, the four seasons. (A2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "a2w_tianqi",
+          "prompt": "天气",
+          "answer": "weather",
+          "reading": "tiānqì"
+        },
+        {
+          "id": "a2w_xia_yu",
+          "prompt": "下雨",
+          "answer": "to rain",
+          "accept": [
+            "rain",
+            "raining"
+          ],
+          "reading": "xià yǔ",
+          "hint": "literally \"down rain\""
+        },
+        {
+          "id": "a2w_xia_xue",
+          "prompt": "下雪",
+          "answer": "to snow",
+          "accept": [
+            "snow",
+            "snowing"
+          ],
+          "reading": "xià xuě"
+        },
+        {
+          "id": "a2w_qing",
+          "prompt": "晴",
+          "answer": "sunny",
+          "accept": [
+            "clear",
+            "fine"
+          ],
+          "reading": "qíng",
+          "hint": "晴天: a sunny day"
+        },
+        {
+          "id": "a2w_yin",
+          "prompt": "阴",
+          "answer": "cloudy",
+          "accept": [
+            "overcast"
+          ],
+          "reading": "yīn"
+        },
+        {
+          "id": "a2w_gua_feng",
+          "prompt": "刮风",
+          "answer": "to be windy",
+          "accept": [
+            "windy",
+            "the wind blows",
+            "be windy"
+          ],
+          "reading": "guā fēng"
+        },
+        {
+          "id": "a2w_chuntian",
+          "prompt": "春天",
+          "answer": "spring",
+          "reading": "chūntiān"
+        },
+        {
+          "id": "a2w_xiatian",
+          "prompt": "夏天",
+          "answer": "summer",
+          "reading": "xiàtiān"
+        },
+        {
+          "id": "a2w_qiutian",
+          "prompt": "秋天",
+          "answer": "autumn",
+          "accept": [
+            "fall"
+          ],
+          "reading": "qiūtiān"
+        },
+        {
+          "id": "a2w_dongtian",
+          "prompt": "冬天",
+          "answer": "winter",
+          "reading": "dōngtiān"
+        }
+      ]
+    },
+    {
+      "id": "a2w_5",
+      "title": "Getting Around",
+      "description": "Plane, bus, metro, bike. (A2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "a2w_feiji",
+          "prompt": "飞机",
+          "answer": "plane",
+          "accept": [
+            "airplane",
+            "aeroplane",
+            "aircraft"
+          ],
+          "reading": "fēijī",
+          "hint": "literally \"flying machine\""
+        },
+        {
+          "id": "a2w_huoche",
+          "prompt": "火车",
+          "answer": "train",
+          "reading": "huǒchē"
+        },
+        {
+          "id": "a2w_gonggong_qiche",
+          "prompt": "公共汽车",
+          "answer": "bus",
+          "accept": [
+            "public bus"
+          ],
+          "reading": "gōnggòng qìchē",
+          "hint": "also 公交车 gōngjiāochē"
+        },
+        {
+          "id": "a2w_chuzuche",
+          "prompt": "出租车",
+          "answer": "taxi",
+          "accept": [
+            "cab"
+          ],
+          "reading": "chūzūchē"
+        },
+        {
+          "id": "a2w_ditie",
+          "prompt": "地铁",
+          "answer": "metro",
+          "accept": [
+            "subway",
+            "underground",
+            "tube"
+          ],
+          "reading": "dìtiě",
+          "hint": "literally \"ground iron\""
+        },
+        {
+          "id": "a2w_zixingche",
+          "prompt": "自行车",
+          "answer": "bicycle",
+          "accept": [
+            "bike"
+          ],
+          "reading": "zìxíngchē"
+        },
+        {
+          "id": "a2w_kaiche",
+          "prompt": "开车",
+          "answer": "to drive",
+          "accept": [
+            "drive",
+            "to drive a car",
+            "drive a car"
+          ],
+          "reading": "kāichē"
+        },
+        {
+          "id": "a2w_qi",
+          "prompt": "骑",
+          "answer": "to ride",
+          "accept": [
+            "ride"
+          ],
+          "reading": "qí",
+          "hint": "for bikes and horses: 骑自行车"
+        },
+        {
+          "id": "a2w_piao",
+          "prompt": "票",
+          "answer": "ticket",
+          "accept": [
+            "tickets"
+          ],
+          "reading": "piào"
+        },
+        {
+          "id": "a2w_lu",
+          "prompt": "路",
+          "answer": "road",
+          "accept": [
+            "way",
+            "street"
+          ],
+          "reading": "lù"
+        }
+      ]
+    },
+    {
+      "id": "a2w_6",
+      "title": "At Home",
+      "description": "Room, table, bed, computer, phone. (A2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "a2w_fangjian",
+          "prompt": "房间",
+          "answer": "room",
+          "reading": "fángjiān"
+        },
+        {
+          "id": "a2w_chuanghu",
+          "prompt": "窗户",
+          "answer": "window",
+          "reading": "chuānghu"
+        },
+        {
+          "id": "a2w_zhuozi",
+          "prompt": "桌子",
+          "answer": "table",
+          "accept": [
+            "desk"
+          ],
+          "reading": "zhuōzi"
+        },
+        {
+          "id": "a2w_yizi",
+          "prompt": "椅子",
+          "answer": "chair",
+          "reading": "yǐzi"
+        },
+        {
+          "id": "a2w_chuang",
+          "prompt": "床",
+          "answer": "bed",
+          "reading": "chuáng"
+        },
+        {
+          "id": "a2w_dianshi",
+          "prompt": "电视",
+          "answer": "TV",
+          "accept": [
+            "television",
+            "tv"
+          ],
+          "reading": "diànshì",
+          "hint": "literally \"electric vision\""
+        },
+        {
+          "id": "a2w_diannao",
+          "prompt": "电脑",
+          "answer": "computer",
+          "reading": "diànnǎo",
+          "hint": "literally \"electric brain\""
+        },
+        {
+          "id": "a2w_shouji",
+          "prompt": "手机",
+          "answer": "mobile phone",
+          "accept": [
+            "phone",
+            "cell phone",
+            "mobile",
+            "cellphone"
+          ],
+          "reading": "shǒujī",
+          "hint": "literally \"hand machine\""
+        },
+        {
+          "id": "a2w_xi",
+          "prompt": "洗",
+          "answer": "to wash",
+          "accept": [
+            "wash"
+          ],
+          "reading": "xǐ"
+        },
+        {
+          "id": "a2w_dasao",
+          "prompt": "打扫",
+          "answer": "to clean",
+          "accept": [
+            "clean",
+            "to tidy",
+            "tidy"
+          ],
+          "reading": "dǎsǎo"
+        }
+      ]
+    },
+    {
+      "id": "a2w_7",
+      "title": "Work and School",
+      "description": "Company, exams, homework, help. (A2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "a2w_gongsi",
+          "prompt": "公司",
+          "answer": "company",
+          "accept": [
+            "firm",
+            "business"
+          ],
+          "reading": "gōngsī"
+        },
+        {
+          "id": "a2w_shangban",
+          "prompt": "上班",
+          "answer": "to go to work",
+          "accept": [
+            "go to work",
+            "to start work",
+            "start work"
+          ],
+          "reading": "shàngbān"
+        },
+        {
+          "id": "a2w_xiaban",
+          "prompt": "下班",
+          "answer": "to finish work",
+          "accept": [
+            "finish work",
+            "to get off work",
+            "get off work"
+          ],
+          "reading": "xiàbān"
+        },
+        {
+          "id": "a2w_shangke",
+          "prompt": "上课",
+          "answer": "to go to class",
+          "accept": [
+            "go to class",
+            "class starts",
+            "to have class",
+            "have class"
+          ],
+          "reading": "shàngkè"
+        },
+        {
+          "id": "a2w_kaoshi",
+          "prompt": "考试",
+          "answer": "exam",
+          "accept": [
+            "test",
+            "to take an exam",
+            "take an exam"
+          ],
+          "reading": "kǎoshì"
+        },
+        {
+          "id": "a2w_zuoye",
+          "prompt": "作业",
+          "answer": "homework",
+          "accept": [
+            "assignment"
+          ],
+          "reading": "zuòyè"
+        },
+        {
+          "id": "a2w_wenti",
+          "prompt": "问题",
+          "answer": "question; problem",
+          "accept": [
+            "question",
+            "problem"
+          ],
+          "reading": "wèntí",
+          "hint": "没问题: no problem"
+        },
+        {
+          "id": "a2w_huida",
+          "prompt": "回答",
+          "answer": "to answer",
+          "accept": [
+            "answer",
+            "to reply",
+            "reply"
+          ],
+          "reading": "huídá"
+        },
+        {
+          "id": "a2w_zhunbei",
+          "prompt": "准备",
+          "answer": "to prepare",
+          "accept": [
+            "prepare",
+            "to get ready",
+            "get ready"
+          ],
+          "reading": "zhǔnbèi"
+        },
+        {
+          "id": "a2w_bangzhu",
+          "prompt": "帮助",
+          "answer": "to help",
+          "accept": [
+            "help"
+          ],
+          "reading": "bāngzhù",
+          "hint": "in speech, often just 帮"
+        }
+      ]
+    },
+    {
+      "id": "a2w_8",
+      "title": "Free Time",
+      "description": "Sport, swimming, films, music. (A2)",
+      "xpPerCard": 12,
+      "exercises": [
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "typed",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "a2w_yundong",
+          "prompt": "运动",
+          "answer": "sport",
+          "accept": [
+            "sports",
+            "exercise",
+            "to exercise"
+          ],
+          "reading": "yùndòng"
+        },
+        {
+          "id": "a2w_paobu",
+          "prompt": "跑步",
+          "answer": "to run",
+          "accept": [
+            "run",
+            "running",
+            "to jog",
+            "jogging",
+            "jog"
+          ],
+          "reading": "pǎobù"
+        },
+        {
+          "id": "a2w_youyong",
+          "prompt": "游泳",
+          "answer": "to swim",
+          "accept": [
+            "swim",
+            "swimming"
+          ],
+          "reading": "yóuyǒng"
+        },
+        {
+          "id": "a2w_ti_zuqiu",
+          "prompt": "踢足球",
+          "answer": "to play football",
+          "accept": [
+            "play football",
+            "play soccer",
+            "to play soccer"
+          ],
+          "reading": "tī zúqiú",
+          "hint": "踢 is \"to kick\""
+        },
+        {
+          "id": "a2w_changge",
+          "prompt": "唱歌",
+          "answer": "to sing",
+          "accept": [
+            "sing",
+            "singing"
+          ],
+          "reading": "chànggē"
+        },
+        {
+          "id": "a2w_tiaowu",
+          "prompt": "跳舞",
+          "answer": "to dance",
+          "accept": [
+            "dance",
+            "dancing"
+          ],
+          "reading": "tiàowǔ"
+        },
+        {
+          "id": "a2w_lvyou",
+          "prompt": "旅游",
+          "answer": "to travel",
+          "accept": [
+            "travel",
+            "tourism",
+            "to go sightseeing",
+            "go sightseeing"
+          ],
+          "reading": "lǚyóu"
+        },
+        {
+          "id": "a2w_dianying",
+          "prompt": "电影",
+          "answer": "film",
+          "accept": [
+            "movie",
+            "films",
+            "movies"
+          ],
+          "reading": "diànyǐng",
+          "hint": "literally \"electric shadow\""
+        },
+        {
+          "id": "a2w_yinyue",
+          "prompt": "音乐",
+          "answer": "music",
+          "reading": "yīnyuè"
+        },
+        {
+          "id": "a2w_zhaopian",
+          "prompt": "照片",
+          "answer": "photo",
+          "accept": [
+            "picture",
+            "photograph",
+            "photos"
+          ],
+          "reading": "zhàopiàn"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "id": "listening_a2",
+  "name": "Listening II",
+  "concept": "Phone, doctor, hotel",
+  "description": "What you will hear on the phone, at the doctor and at a hotel.",
+  "icon": "ear",
+  "color": "#4FB3A8",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this mean?",
+    "reverse_choice": "Which phrase means this?",
+    "listen_choice": "What did you hear?",
+    "speak": "Say it aloud"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Good Listener",
+      "label": "Title: Good Listener"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Echo Captain Listening",
+      "label": "Title: Echo Captain Listening"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of II",
+      "label": "Title: Master of II"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lis2_1",
+      "title": "On the Phone",
+      "description": "Making plans by phone. (A2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis2_wei",
+          "prompt": "喂",
+          "answer": "Hello? (on the phone)",
+          "reading": "wéi",
+          "hint": "only for the phone"
+        },
+        {
+          "id": "lis2_ni_xianzai_you_kong_ma",
+          "prompt": "你现在有空吗",
+          "answer": "Are you free now?",
+          "reading": "nǐ xiànzài yǒu kòng ma"
+        },
+        {
+          "id": "lis2_women_yiqi_qu_ba",
+          "prompt": "我们一起去吧",
+          "answer": "Let's go together",
+          "reading": "wǒmen yìqǐ qù ba",
+          "hint": "吧 makes a suggestion"
+        },
+        {
+          "id": "lis2_ji_dian_jian",
+          "prompt": "几点见",
+          "answer": "What time shall we meet?",
+          "reading": "jǐ diǎn jiàn"
+        },
+        {
+          "id": "lis2_bu_jian_bu_san",
+          "prompt": "不见不散",
+          "answer": "See you there, I'll wait",
+          "reading": "bú jiàn bú sàn",
+          "hint": "\"if we don't meet, we don't leave\""
+        },
+        {
+          "id": "lis2_ni_da_cuo_le",
+          "prompt": "你打错了",
+          "answer": "You've got the wrong number",
+          "reading": "nǐ dǎ cuò le"
+        },
+        {
+          "id": "lis2_deng_yixia",
+          "prompt": "等一下",
+          "answer": "Wait a moment",
+          "reading": "děng yíxià"
+        },
+        {
+          "id": "lis2_yihuir_jian",
+          "prompt": "一会儿见",
+          "answer": "See you soon",
+          "reading": "yíhuìr jiàn"
+        }
+      ]
+    },
+    {
+      "id": "lis2_2",
+      "title": "At the Doctor",
+      "description": "What the doctor asks and tells you. (A2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis2_ni_nar_bu_shufu",
+          "prompt": "你哪儿不舒服",
+          "answer": "What's the matter?",
+          "reading": "nǐ nǎr bù shūfu",
+          "hint": "literally \"where are you uncomfortable\""
+        },
+        {
+          "id": "lis2_wo_tou_teng",
+          "prompt": "我头疼",
+          "answer": "I have a headache",
+          "reading": "wǒ tóu téng"
+        },
+        {
+          "id": "lis2_wo_fashao_le",
+          "prompt": "我发烧了",
+          "answer": "I have a fever",
+          "reading": "wǒ fāshāo le"
+        },
+        {
+          "id": "lis2_duo_he_shui",
+          "prompt": "多喝水",
+          "answer": "Drink lots of water",
+          "reading": "duō hē shuǐ"
+        },
+        {
+          "id": "lis2_yi_tian_san_ci",
+          "prompt": "一天三次",
+          "answer": "Three times a day",
+          "reading": "yì tiān sān cì"
+        },
+        {
+          "id": "lis2_haohao_xiuxi",
+          "prompt": "好好休息",
+          "answer": "Get plenty of rest",
+          "reading": "hǎohǎo xiūxi"
+        },
+        {
+          "id": "lis2_bie_danxin",
+          "prompt": "别担心",
+          "answer": "Don't worry",
+          "reading": "bié dānxīn"
+        },
+        {
+          "id": "lis2_zhu_ni_zaori_kangfu",
+          "prompt": "祝你早日康复",
+          "answer": "Get well soon",
+          "reading": "zhù nǐ zǎorì kāngfù"
+        }
+      ]
+    },
+    {
+      "id": "lis2_3",
+      "title": "At a Hotel",
+      "description": "Checking in and out. (A2)",
+      "xpPerCard": 14,
+      "exercises": [
+        "listen_choice",
+        "choice",
+        "reverse_choice",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "lis2_wo_ding_le_fangjian",
+          "prompt": "我订了房间",
+          "answer": "I've booked a room",
+          "reading": "wǒ dìng le fángjiān"
+        },
+        {
+          "id": "lis2_qing_chushi_huzhao",
+          "prompt": "请出示护照",
+          "answer": "Your passport, please",
+          "reading": "qǐng chūshì hùzhào"
+        },
+        {
+          "id": "lis2_you_kong_fangjian_ma",
+          "prompt": "有空房间吗",
+          "answer": "Do you have any rooms free?",
+          "reading": "yǒu kòng fángjiān ma"
+        },
+        {
+          "id": "lis2_zhu_ji_tian",
+          "prompt": "住几天",
+          "answer": "How many nights?",
+          "reading": "zhù jǐ tiān"
+        },
+        {
+          "id": "lis2_zaofan_ji_dian_kaishi",
+          "prompt": "早饭几点开始",
+          "answer": "When does breakfast start?",
+          "reading": "zǎofàn jǐ diǎn kāishǐ"
+        },
+        {
+          "id": "lis2_fangjian_li_meiyou_reshui",
+          "prompt": "房间里没有热水",
+          "answer": "There's no hot water in the room",
+          "reading": "fángjiān lǐ méiyǒu rèshuǐ"
+        },
+        {
+          "id": "lis2_keyi_bang_wo_jiao_chuzuche_m",
+          "prompt": "可以帮我叫出租车吗",
+          "answer": "Could you call me a taxi?",
+          "reading": "kěyǐ bāng wǒ jiào chūzūchē ma"
+        },
+        {
+          "id": "lis2_wo_yao_tuifang",
+          "prompt": "我要退房",
+          "answer": "I'd like to check out",
+          "reading": "wǒ yào tuìfáng"
+        }
+      ]
+    }
+  ]
+}

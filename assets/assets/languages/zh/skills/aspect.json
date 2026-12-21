@@ -1,0 +1,511 @@
+{
+  "id": "aspect",
+  "name": "Past and Present",
+  "concept": "过, 在, 了 and how long",
+  "description": "Chinese verbs never change for time. 过 says you have done it before, 在 that it is happening now, 了 at the end that something is new.",
+  "icon": "verb",
+  "color": "#E07B4F",
+  "requires": {},
+  "instructions": {
+    "choice": "What does this sentence mean?",
+    "reverse_choice": "Which sentence says this?",
+    "listen_choice": "Which sentence did you hear?",
+    "speak": "Read the sentence aloud",
+    "word_order": "Put the words in order",
+    "gap_fill": "Fill the gap"
+  },
+  "unlocks": [
+    {
+      "level": 2,
+      "type": "shards",
+      "amount": 25,
+      "label": "First strike: 25 shards"
+    },
+    {
+      "level": 5,
+      "type": "shards",
+      "amount": 75,
+      "label": "75 shards"
+    },
+    {
+      "level": 10,
+      "type": "title",
+      "value": "Time Keeper",
+      "label": "Title: Time Keeper"
+    },
+    {
+      "level": 15,
+      "type": "shards",
+      "amount": 250,
+      "label": "250 shards"
+    },
+    {
+      "level": 20,
+      "type": "shards",
+      "amount": 500,
+      "label": "500 shards"
+    },
+    {
+      "level": 30,
+      "type": "title",
+      "value": "Chrono Captain",
+      "label": "Title: Chrono Captain"
+    },
+    {
+      "level": 50,
+      "type": "shards",
+      "amount": 2500,
+      "label": "2500 shards"
+    },
+    {
+      "level": 99,
+      "type": "title",
+      "value": "Master of Aspect",
+      "label": "Title: Master of Aspect"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "asp_1",
+      "title": "Been There: 过",
+      "description": "过 after a verb: you have done it before. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "asp_wo_qu_guo_zhongguo",
+          "prompt": "我去过中国。",
+          "answer": "I've been to China.",
+          "reading": "wǒ qù guo Zhōngguó.",
+          "exampleMeaning": "I've been to China.",
+          "order": "我 去过 中国",
+          "cloze": "我去[过]中国。",
+          "clozeOptions": [
+            "的",
+            "很"
+          ],
+          "clozeMeaning": "I've been to China."
+        },
+        {
+          "id": "asp_ni_chi_guo_jiaozi_ma",
+          "prompt": "你吃过饺子吗？",
+          "answer": "Have you ever had dumplings?",
+          "reading": "nǐ chī guo jiǎozi ma?",
+          "exampleMeaning": "Have you ever had dumplings?",
+          "order": "你 吃过 饺子 吗",
+          "cloze": "你吃[过]饺子吗？",
+          "clozeOptions": [
+            "很",
+            "的"
+          ],
+          "clozeMeaning": "Have you ever had dumplings?"
+        },
+        {
+          "id": "asp_wo_mei_kan_guo_zhege_dianyin",
+          "prompt": "我没看过这个电影。",
+          "answer": "I haven't seen this film.",
+          "reading": "wǒ méi kàn guo zhège diànyǐng.",
+          "exampleMeaning": "I haven't seen this film.",
+          "order": "我 没 看过 这个 电影",
+          "cloze": "我[没]看过这个电影。",
+          "clozeOptions": [
+            "不",
+            "很"
+          ],
+          "clozeMeaning": "I haven't seen this film."
+        },
+        {
+          "id": "asp_ta_xue_guo_zhongwen",
+          "prompt": "他学过中文。",
+          "answer": "He has studied Chinese before.",
+          "reading": "tā xué guo Zhōngwén.",
+          "exampleMeaning": "He has studied Chinese before.",
+          "order": "他 学过 中文",
+          "cloze": "他学[过]中文。",
+          "clozeOptions": [
+            "很",
+            "吗"
+          ],
+          "clozeMeaning": "He has studied Chinese before."
+        },
+        {
+          "id": "asp_wo_jian_guo_ta",
+          "prompt": "我见过他。",
+          "answer": "I've met him before.",
+          "reading": "wǒ jiàn guo tā.",
+          "exampleMeaning": "I've met him before.",
+          "order": "我 见过 他",
+          "cloze": "我见[过]他。",
+          "clozeOptions": [
+            "很",
+            "个"
+          ],
+          "clozeMeaning": "I've met him before."
+        },
+        {
+          "id": "asp_wo_conglai_mei_he_guo_pijiu",
+          "prompt": "我从来没喝过啤酒。",
+          "answer": "I've never had beer.",
+          "reading": "wǒ cónglái méi hē guo píjiǔ.",
+          "exampleMeaning": "I've never had beer.",
+          "order": "我 从来 没 喝过 啤酒",
+          "cloze": "我从来[没]喝过啤酒。",
+          "clozeOptions": [
+            "不",
+            "是"
+          ],
+          "clozeMeaning": "I've never had beer."
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    },
+    {
+      "id": "asp_2",
+      "title": "Right Now: 在 and 着",
+      "description": "在 before a verb: it is happening. 着: a state. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "asp_wo_zai_chi_fan",
+          "prompt": "我在吃饭。",
+          "answer": "I'm eating.",
+          "reading": "wǒ zài chī fàn.",
+          "exampleMeaning": "I'm eating.",
+          "order": "我 在 吃饭",
+          "cloze": "我[在]吃饭。",
+          "clozeOptions": [
+            "了",
+            "过"
+          ],
+          "clozeMeaning": "I'm eating."
+        },
+        {
+          "id": "asp_ta_zhengzai_shuijiao",
+          "prompt": "他正在睡觉。",
+          "answer": "He's sleeping right now.",
+          "reading": "tā zhèngzài shuìjiào.",
+          "exampleMeaning": "He's sleeping right now.",
+          "order": "他 正在 睡觉",
+          "cloze": "他[正在]睡觉。",
+          "clozeOptions": [
+            "很",
+            "个"
+          ],
+          "clozeMeaning": "He's sleeping right now."
+        },
+        {
+          "id": "asp_ni_zai_zuo_shenme",
+          "prompt": "你在做什么？",
+          "answer": "What are you doing?",
+          "reading": "nǐ zài zuò shénme?",
+          "exampleMeaning": "What are you doing?",
+          "order": "你 在 做 什么",
+          "cloze": "你[在]做什么？",
+          "clozeOptions": [
+            "了",
+            "很"
+          ],
+          "clozeMeaning": "What are you doing?"
+        },
+        {
+          "id": "asp_mama_zai_zuo_fan_ne",
+          "prompt": "妈妈在做饭呢。",
+          "answer": "Mum is cooking.",
+          "reading": "māma zài zuò fàn ne.",
+          "exampleMeaning": "Mum is cooking.",
+          "order": "妈妈 在 做饭 呢",
+          "cloze": "妈妈在做饭[呢]。",
+          "clozeOptions": [
+            "个",
+            "很"
+          ],
+          "clozeMeaning": "Mum is cooking."
+        },
+        {
+          "id": "asp_waimian_zai_xia_yu",
+          "prompt": "外面在下雨。",
+          "answer": "It's raining outside.",
+          "reading": "wàimian zài xià yǔ.",
+          "exampleMeaning": "It's raining outside.",
+          "order": "外面 在 下雨",
+          "cloze": "外面[在]下雨。",
+          "clozeOptions": [
+            "很",
+            "是"
+          ],
+          "clozeMeaning": "It's raining outside."
+        },
+        {
+          "id": "asp_men_kai_zhe",
+          "prompt": "门开着。",
+          "answer": "The door is open.",
+          "reading": "mén kāi zhe.",
+          "exampleMeaning": "The door is open.",
+          "order": "门 开 着",
+          "cloze": "门开[着]。",
+          "clozeOptions": [
+            "很",
+            "个"
+          ],
+          "clozeMeaning": "The door is open."
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    },
+    {
+      "id": "asp_3",
+      "title": "Things Change: 了 and 要…了",
+      "description": "了 at the end: something is new. 要…了: about to happen. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "asp_tian_leng_le",
+          "prompt": "天冷了。",
+          "answer": "It's got cold.",
+          "reading": "tiān lěng le.",
+          "exampleMeaning": "It's got cold.",
+          "order": "天 冷 了",
+          "cloze": "天冷[了]。",
+          "clozeOptions": [
+            "过",
+            "着"
+          ],
+          "clozeMeaning": "It's got cold."
+        },
+        {
+          "id": "asp_wo_hui_shuo_zhongwen_le",
+          "prompt": "我会说中文了。",
+          "answer": "I can speak Chinese now.",
+          "reading": "wǒ huì shuō Zhōngwén le.",
+          "exampleMeaning": "I can speak Chinese now.",
+          "order": "我 会 说 中文 了",
+          "cloze": "我会说中文[了]。",
+          "clozeOptions": [
+            "过",
+            "着"
+          ],
+          "clozeMeaning": "I can speak Chinese now."
+        },
+        {
+          "id": "asp_huoche_yao_kai_le",
+          "prompt": "火车要开了。",
+          "answer": "The train is about to leave.",
+          "reading": "huǒchē yào kāi le.",
+          "exampleMeaning": "The train is about to leave.",
+          "order": "火车 要 开 了",
+          "cloze": "火车[要]开了。",
+          "clozeOptions": [
+            "很",
+            "是"
+          ],
+          "clozeMeaning": "The train is about to leave."
+        },
+        {
+          "id": "asp_ta_yijing_zou_le",
+          "prompt": "他已经走了。",
+          "answer": "He has already left.",
+          "reading": "tā yǐjīng zǒu le.",
+          "exampleMeaning": "He has already left.",
+          "order": "他 已经 走 了",
+          "cloze": "他[已经]走了。",
+          "clozeOptions": [
+            "很",
+            "正在"
+          ],
+          "clozeMeaning": "He has already left."
+        },
+        {
+          "id": "asp_wo_bu_he_kafei_le",
+          "prompt": "我不喝咖啡了。",
+          "answer": "I don't drink coffee any more.",
+          "reading": "wǒ bù hē kāfēi le.",
+          "exampleMeaning": "I don't drink coffee any more.",
+          "order": "我 不 喝 咖啡 了",
+          "cloze": "我不喝咖啡[了]。",
+          "clozeOptions": [
+            "过",
+            "着"
+          ],
+          "clozeMeaning": "I don't drink coffee any more."
+        },
+        {
+          "id": "asp_kuai_dao_le",
+          "prompt": "快到了。",
+          "answer": "We're nearly there.",
+          "reading": "kuài dào le.",
+          "exampleMeaning": "We're nearly there.",
+          "order": "快 到 了",
+          "cloze": "[快]到了。",
+          "clozeOptions": [
+            "很",
+            "是"
+          ],
+          "clozeMeaning": "We're nearly there."
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    },
+    {
+      "id": "asp_4",
+      "title": "How Long and When",
+      "description": "How long after the verb; 以前, 以后, 的时候 at the start. (A2)",
+      "xpPerCard": 18,
+      "exercises": [
+        "gap_fill",
+        "choice",
+        "reverse_choice",
+        "listen_choice",
+        "word_order",
+        "speak"
+      ],
+      "parts": [],
+      "cards": [
+        {
+          "id": "asp_wo_xue_le_liang_nian_zhongwe",
+          "prompt": "我学了两年中文。",
+          "answer": "I studied Chinese for two years.",
+          "reading": "wǒ xué le liǎng nián Zhōngwén.",
+          "exampleMeaning": "I studied Chinese for two years.",
+          "order": "我 学了 两年 中文",
+          "cloze": "我学了两[年]中文。",
+          "clozeOptions": [
+            "个",
+            "点"
+          ],
+          "clozeMeaning": "I studied Chinese for two years."
+        },
+        {
+          "id": "asp_wo_deng_le_ni_ban_ge_xiaoshi",
+          "prompt": "我等了你半个小时。",
+          "answer": "I waited for you for half an hour.",
+          "reading": "wǒ děng le nǐ bàn ge xiǎoshí.",
+          "exampleMeaning": "I waited for you for half an hour.",
+          "order": "我 等了 你 半个 小时",
+          "cloze": "我等了你半个[小时]。",
+          "clozeOptions": [
+            "点",
+            "分"
+          ],
+          "clozeMeaning": "I waited for you for half an hour."
+        },
+        {
+          "id": "asp_chi_fan_de_shihou_bu_yao_kan",
+          "prompt": "吃饭的时候，不要看手机。",
+          "answer": "Don't look at your phone while you eat.",
+          "reading": "chī fàn de shíhou, bú yào kàn shǒujī.",
+          "exampleMeaning": "Don't look at your phone while you eat.",
+          "order": "吃饭 的时候 不要 看 手机",
+          "cloze": "吃饭[的时候]，不要看手机。",
+          "clozeOptions": [
+            "很",
+            "是"
+          ],
+          "clozeMeaning": "Don't look at your phone while you eat."
+        },
+        {
+          "id": "asp_xiake_yihou_women_qu_chi_fan",
+          "prompt": "下课以后，我们去吃饭。",
+          "answer": "After class we'll go and eat.",
+          "reading": "xiàkè yǐhòu, wǒmen qù chī fàn.",
+          "exampleMeaning": "After class we'll go and eat.",
+          "order": "下课 以后 我们 去 吃饭",
+          "orderAccept": [
+            "我们 下课 以后 去 吃饭"
+          ],
+          "cloze": "下课[以后]，我们去吃饭。",
+          "clozeOptions": [
+            "很",
+            "在"
+          ],
+          "clozeMeaning": "After class we'll go and eat."
+        },
+        {
+          "id": "asp_wo_mei_tian_paobu_yi_ge_xiao",
+          "prompt": "我每天跑步一个小时。",
+          "answer": "I run for an hour every day.",
+          "reading": "wǒ měi tiān pǎobù yí ge xiǎoshí.",
+          "exampleMeaning": "I run for an hour every day.",
+          "order": "我 每天 跑步 一个 小时",
+          "orderAccept": [
+            "每天 我 跑步 一个 小时"
+          ],
+          "cloze": "我每天跑步一个[小时]。",
+          "clozeOptions": [
+            "点",
+            "分"
+          ],
+          "clozeMeaning": "I run for an hour every day."
+        },
+        {
+          "id": "asp_shuijiao_yiqian_wo_xizao",
+          "prompt": "睡觉以前，我洗澡。",
+          "answer": "I have a shower before bed.",
+          "reading": "shuìjiào yǐqián, wǒ xǐzǎo.",
+          "exampleMeaning": "I have a shower before bed.",
+          "order": "睡觉 以前 我 洗澡",
+          "cloze": "睡觉[以前]，我洗澡。",
+          "clozeOptions": [
+            "很",
+            "是"
+          ],
+          "clozeMeaning": "I have a shower before bed."
+        }
+      ],
+      "instructions": {
+        "choice": "What does this sentence mean?",
+        "reverse_choice": "Which sentence says this?",
+        "listen_choice": "Which sentence did you hear?",
+        "speak": "Read the sentence aloud",
+        "word_order": "Put the words in order",
+        "gap_fill": "Fill the gap"
+      }
+    }
+  ]
+}
