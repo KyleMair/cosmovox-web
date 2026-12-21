@@ -30,6 +30,7 @@
     {
       "id": "azbuka",
       "name": "Azbuka",
+      "skip": "Already read Cyrillic?",
       "skills": [
         "script"
       ],

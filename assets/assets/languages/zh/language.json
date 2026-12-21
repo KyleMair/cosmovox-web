@@ -64,7 +64,8 @@
         "craters": true
       },
       "requires": {},
-      "subtitle": "Ringing world of the four tones"
+      "subtitle": "Ringing world of the four tones",
+      "skip": "Already know pinyin and the four tones?"
     },
     {
       "id": "hanzi",
